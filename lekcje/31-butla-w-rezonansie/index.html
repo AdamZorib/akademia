@@ -6,88 +6,126 @@
 <title>Lekcja o butli w pokoju rezonansu</title>
 <meta name="robots" content="noindex">
 <meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o butli z tlenem przyciągniętej przez magnes rezonansu. Uczestnik podchodzi z butlą do aparatu i widzi, jak nagle rośnie siła, potem decyduje, co może wejść do pokoju, i zmienia zasady. Krótki test i pytania o własny oddział. Jasnoniebieskie tło, pięć kroków u góry. Szkolenie, e-learning, rezonans magnetyczny, transport pacjenta, bezpieczeństwo pacjenta.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+/* Na ekranie jedna myśl, reszta schodzi z drogi. */
+:root{color-scheme:light dark;--bg:#fff;--card:#fff;--ink:#0f2438;--text:#3a5063;--dim:#566b7d;--line:#8195a6;--faint:#e3e9ee;--soft:#f3f6f8;--focus:#1a62d8;--accent:#006f70;--btn:#007773;--btnt:#fff;--ok:#08614c;--okb:#e6f6ee;--bad:#a3301e;--badb:#fff1ec;--gora:64px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
-h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
-h1:focus,h2:focus{outline:0}
-.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
-button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
-:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-.022em;line-height:1.16;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.5vw,56px);line-height:1.05;letter-spacing:-.035em}h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.03em}h2.m{font-size:clamp(25px,2.8vw,34px)}h3{font-size:19px}
+h1:focus,h2:focus,h3:focus{outline:0}
+p{margin:.8em 0 0;max-width:62ch;color:var(--text)}strong{color:var(--ink)}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+button{font-family:inherit;font-size:17px;font-weight:600;line-height:1.35;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 section[hidden],[hidden]{display:none!important}
-.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
-/* Przyciski dalej i wstecz */
-.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
-.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
-.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
-.note{font-size:15px}
-/* Pasek kroków */
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
-nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
-nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
-/* Pytania i wyjaśnienia */
-.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
-.opt{display:grid;gap:10px;margin-top:16px}
-.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
-.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
-.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
-.air .fb{background:var(--card)}
-.pyt{margin-bottom:34px}
-/* Ćwiczenie */
-.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
-.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
-.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
-/* Dlaczego */
-.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
-.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
-.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
-.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
-/* U nas */
-.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
-.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
-.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
-.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.ik{display:inline-block;flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+/* Jeden wiersz u góry: znak akademii i pięć kroków. Pozostałe strony portalu są na stronie startowej. */
+html .aka{position:absolute;left:0;right:0;z-index:6;background:none;color:var(--ink);pointer-events:none;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+html .aka div{width:min(1100px,100% - max(6vw,40px));max-width:none;padding:0}html .aka a{display:none}
+html .aka .dom{display:inline-flex;pointer-events:auto;color:var(--ink);font-size:17px;font-weight:650;letter-spacing:-.02em;gap:10px;border:0;min-height:var(--gora)}html .aka .dom:focus-visible{outline-color:var(--focus)}
+html .aka .dom::before{content:"";width:28px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23008581' d='M13 5Q13 2 16 2h8q3 0 3 3v8h8q3 0 3 3v8q0 3-3 3h-8v8q0 3-3 3h-8q-3 0-3-3v-8H5q-3 0-3-3v-8q0-3 3-3h8Z'/%3E%3Cpath d='M2 21H13l4-7 5 13 4-8 2 2h10' stroke='%23fff' stroke-linejoin='round' fill='none' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Pięć kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg)}
+nav div{width:min(1100px,100% - max(6vw,40px));margin:auto;display:flex;justify-content:flex-end;gap:26px}
+nav button{background:none;border:0;padding:0;min-height:var(--gora);font-size:15.5px;font-weight:500;color:var(--dim);box-shadow:inset 0 -2px transparent}
+nav button.byl{color:var(--ink)}nav button[aria-current]{color:var(--accent);font-weight:700;box-shadow:inset 0 -3px var(--btn)}
+@media(max-width:759px){html .aka{position:static}html .aka .dom{min-height:52px}nav div{gap:6px;padding-bottom:8px;display:grid;grid-template-columns:1.35fr 1.05fr 1.2fr .8fr .85fr;justify-content:stretch}nav button{min-height:44px;font-size:13.5px;letter-spacing:-.02em;text-align:center;border-top:3px solid var(--faint);box-shadow:none}nav button.byl{border-color:var(--line)}nav button[aria-current]{border-color:var(--btn);box-shadow:none}}
+/* Miejsce na treść */
+main{width:min(1100px,100% - max(6vw,40px));margin:18px auto 0}
+main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{from{opacity:0;transform:translateY(8px)}}
+.in{padding:0}.two{display:grid;gap:26px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center}.two.top{align-items:start}}
+.note{font-size:14.5px;color:var(--dim)}
+/* Krok 1: historia i jedno pytanie */
+.hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
+@media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
+@media(max-width:759px){.hist{margin:0 -8px}}
+.meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
+.dec h2{font-size:clamp(26px,2.8vw,36px)}.art{margin-top:28px}.art .pic svg{max-height:320px}@media(max-width:759px){.art .pic svg{max-height:270px}}
+.os{list-style:none;margin:20px 0 0;padding:0}.os li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 16px;padding-bottom:14px}.os b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* Przyciski */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:99px;padding:13px 26px;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px}
+#cta,#nast{scroll-margin:0 0 24px}
+.link{background:none;border:0;padding:0;color:var(--accent);text-align:left}
+.dal{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:28px}
+@media(max-width:759px){.go{width:100%}}
+@media(hover:hover){.link:hover{text-decoration:underline;text-underline-offset:4px}.go:hover{filter:brightness(.93)}}
+/* Odpowiedzi. Znaki ✓ i × są w stylu, żeby nie trafiały do tekstu przycisku. */
+.pic svg{display:block;width:100%;max-width:440px;max-height:460px;margin:auto}.pic text{font-size:17px;font-weight:600}.pic svg>rect:first-child{stroke:none;fill:var(--pole)}.art .pic svg>rect:first-child{fill:none}
+.opt{display:grid;gap:10px;margin-top:26px}
+.opt button{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;background:var(--soft);border:2px solid transparent;border-radius:16px;padding:16px 18px;min-height:64px;font-weight:550}
+.opt button.yes{background:var(--okb);color:var(--ok);border-color:var(--ok)}.opt button.yes::after{content:"✓"}.opt button.no{background:var(--badb);color:var(--bad);border-color:var(--bad)}.opt button.no::after{content:"×"}.opt button::after{font-size:21px;font-weight:700}
+@media(hover:hover){.opt button:not(.yes):not(.no):hover{border-color:var(--line)}}
+.fb{margin-top:22px;color:var(--text);scroll-margin:90px 0 20px}.fb:empty{display:none}.fb b{display:block;font-size:20px;letter-spacing:-.02em;color:var(--ink)}.fb.dobrze b{color:var(--ok)}.fb.zle b{color:var(--bad)}
+/* Krok 2: rysunek pierwszy, obok sterowanie */
+#s1 .air .in>h2{margin-bottom:22px}#s1>.in>p{max-width:70ch;margin-top:26px!important;font-size:14.5px;color:var(--dim)}
+#pic1.pic{background:var(--pole);border-radius:28px;padding:14px}
+.ctl,#s1 #wyb{display:grid;gap:9px}#s1 #wyb:not(:empty){margin:0 0 9px}
+.ctl button,#s1 #wyb button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--soft);border:2px solid transparent;border-radius:14px;padding:12px 16px;min-height:54px;text-align:left;font-weight:600}
+.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%;color:var(--accent)}.ctl button[aria-pressed=true],#s1 #wyb button[aria-pressed=true]{background:var(--okb);color:var(--ok);border-color:var(--ok)}.ctl button[aria-pressed=true] span{color:inherit}
+.fazy{display:flex;flex-wrap:wrap;gap:2px 20px;margin:-10px 0 20px;padding:0;list-style:none;font-size:15px;color:var(--dim)}.fazy li[aria-current]{color:var(--accent);font-weight:700}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:0 0 16px}.read dt{font-size:14.5px;color:var(--dim)}.read dd{margin:0;font-size:22px;font-weight:700;letter-spacing:-.03em;line-height:1.2}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+#s1 .fb{color:var(--ink);font-weight:550;margin-top:0}
+@media(max-width:759px){#s1 #pic1.pic{padding:10px;margin:0 -8px}#s1 #pic1.pic svg{max-height:42vh}}
+/* Krok 3: duże zdanie, wykres, stan nagły, cztery sytuacje */
+.hero{padding:clamp(14px,4vw,48px) 0 0}.hero{position:relative}.hero::before{content:"";position:absolute;z-index:-1;inset:-140px 0 -40px;background:radial-gradient(38% 50% at 40% 36%,var(--s1),transparent),radial-gradient(36% 46% at 63% 30%,var(--s2),transparent);opacity:.2;pointer-events:none}
+.hero h2{font-size:clamp(33px,5vw,58px);line-height:1.05;letter-spacing:-.036em;max-width:17ch}.hero p:not(.note){font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin-top:22px;max-width:56ch}
+.wykres{margin-top:34px}.wykres>.miara{margin-top:0}
+@media(min-width:960px){.hero.obok{display:grid;grid-template-columns:7fr 5fr;gap:0 72px;grid-template-rows:auto 1fr}.hero.obok>*{grid-column:1}.hero.obok .wykres{grid-column:2;grid-row:1/4;align-self:center;margin-top:0}.hero.obok .miara{margin:0}.hero.obok h2{font-size:52px}}
+.miara{margin:34px 0 0;display:grid;gap:20px;max-width:760px}.miara dt{font-weight:650}.miara dd{margin:7px 0 0;color:var(--text)}.miara i{display:block;height:26px;border-radius:8px;background:var(--btn);margin-bottom:5px}.miara .pusta{background:none;border:2.5px dashed var(--btn)}.miara .zle i{background:var(--bad)}.miara .zle span{color:var(--bad);font-weight:700}
+.nagle{margin-top:clamp(44px,6vw,76px);border-radius:28px;background:var(--badb);padding:clamp(24px,4vw,48px)}.nagle h2{font-size:clamp(25px,2.8vw,34px);color:var(--bad);max-width:24ch}.nagle h2 .ik{display:block;width:34px;height:34px;margin-bottom:12px}.nagle h3{margin-top:30px}.nagle>p{font-size:15.5px;color:var(--ink)}
+@media(max-width:759px){.nagle{margin-left:-8px;margin-right:-8px}}
+.obj{list-style:none;margin:20px 0 0;padding:0;columns:2;column-gap:24px;font-weight:600}.obj li{break-inside:avoid;padding:4px 0;line-height:1.3}@media(min-width:900px){.obj{columns:3}}
+.kogo{margin:22px 0 0}.kogo div{display:grid;gap:2px 34px;padding:14px 0;border-top:1px solid var(--bad)}.kogo dt{color:var(--ink)}.kogo dd{margin:0;font-weight:700;color:var(--bad)}@media(min-width:760px){.kogo div{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.kroczki{margin:18px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:14px;max-width:66ch}.kroczki li{counter-increment:n;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}.kroczki li::before{content:counter(n);font-weight:700;font-size:20px;line-height:1.3;color:var(--bad)}
+.blok{margin-top:clamp(44px,6vw,76px)}
+.ikony{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:30px 52px}@media(min-width:680px){.ikony{grid-template-columns:1fr 1fr}}
+.ikony li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 16px;align-items:start}.ikony .ik{width:36px;height:36px;color:var(--accent);stroke-width:1.5}.ikony b{display:block;font-size:19px;line-height:1.3;letter-spacing:-.015em}.ikony span{display:block;color:var(--text)}.ikony strong{display:block;color:var(--accent);font-weight:650}
+.wiecej{border-bottom:1px solid var(--faint)}.zw{border-top:1px solid var(--faint)}.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:62px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font-size:28px;font-weight:300;color:var(--accent)}.zw[open] summary::after{content:"−"}.zw[open]{padding-bottom:22px}.zw summary+p{margin-top:0}
+.lista{margin:0;padding:0 0 0 1.1em;color:var(--text);max-width:66ch}.lista li{margin-top:.45em}.lista li:first-child{margin-top:0}
+/* Krok 4: jedno pytanie naraz */
+.quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ktore{display:flex;gap:8px;margin-bottom:26px}#ktore button{width:44px;border:0;border-radius:50%;background:var(--soft);padding:0;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
+.pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* Krok 5 */
+#chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
+.nastepna{display:flex;align-items:center;gap:20px;margin-top:clamp(44px,6vw,76px);color:var(--ink);text-decoration:none}.nastepna svg{width:112px;height:112px;border-radius:22px;flex:none}.nastepna small{display:block;font-size:15px;color:var(--dim)}.nastepna b{font-size:clamp(20px,2.4vw,27px);line-height:1.2;letter-spacing:-.022em}
+.konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+/* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
+.pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
+#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+@media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
+/* Stopka i okna */
+footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items:start;gap:4px 40px;font-size:14px}footer p{margin:0;color:var(--dim);max-width:78ch;padding-top:11px}footer .link{font-size:14.5px;flex:none}@media(max-width:759px){footer{flex-direction:column}}
+.gora{display:flex;justify-content:space-between;align-items:center;gap:14px}.gora h2{font-size:26px}dialog{background:var(--card);color:var(--ink);border:0;border-radius:28px;padding:28px;width:min(94%,620px);max-height:88vh;overflow:auto}dialog::backdrop{background:#071d32a6}dialog .gora button{background:none;border:0;width:44px;padding:0;display:grid;place-items:center}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @page{size:A4;margin:13mm 14mm}
 #karta{display:none}
-@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+@media print{nav,button,.seg,.spis,footer,.licz{display:none!important}main,main>section{width:auto;margin:0;padding:0;border:0;box-shadow:none}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
 /* Karta na tablicę: klasa kd na czas druku */
-.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
-#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
-#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
-#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
-#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:12.6pt/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:10pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1,#karta h2{letter-spacing:-.02em}#karta p,#karta a{color:#000}#karta h1{font-size:28pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg[width]{width:auto;height:auto;max-width:100%;margin:auto}#karta svg text{font-size:17px;font-weight:600}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:16.5pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font-size:19pt;line-height:1;font-weight:700}
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
-.kd #karta.gk{font-size:12.4pt;line-height:1.3}#karta.gk h1{font-size:28pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+.kd #karta.gk{font-size:11.6pt;line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
 #karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
-/* Odczyty i porównania */
-.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
-.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
-.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
-.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
-.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
-.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
 /* Tylko ta lekcja */
 :root{--air:#b9d4f5}
 #wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 #wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
 .lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
 .znaki{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0 0}.znaki div{text-align:center}.znaki svg{width:64px;height:64px;display:block;margin:0 auto 6px}.znaki b{display:block}
-:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+:root{--hist0:#e6f0ff;--hist1:#c3d7f3;--hist2:#d8e5f7;--pole:#eff6ff;--s1:#6a9be0;--s2:#dbeaff}
 /* Ciemny motyw */
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#1d3f66;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
-:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#1d3f66;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--air:#1d3f66;--hist0:#162c4f;--hist1:#1d3b6f;--hist2:#19335e}}
+:root[data-theme=dark]{--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--air:#1d3f66;--hist0:#162c4f;--hist1:#1d3b6f;--hist2:#19335e}
 </style>
 </head>
 <body>
@@ -118,21 +156,18 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 <main>
 
 <section id="s0">
-  <div class="air"><div class="in two">
-    <div>
-      <h1>Butla z&nbsp;tlenem wjechała do pokoju rezonansu</h1>
-      <p>Pacjent jest w&nbsp;ciężkim stanie i&nbsp;w&nbsp;czasie badania potrzebuje tlenu. Obok stoi butla na wózku. Waży ponad 10&nbsp;kilogramów. Do aparatu są około 2&nbsp;metry.</p>
-      <p>Magnes porywa butlę razem z&nbsp;wózkiem. Wpadają do tunelu aparatu, w&nbsp;którym leży pacjent. Pacjent umiera.</p>
-      <p><strong>Zawiodła kontrola wejścia: nikt nie zatrzymał osoby bez szkolenia, która wniosła butlę. Znaki ostrzegawcze były na miejscu.</strong></p>
-    </div>
-    <div class="pic" id="pic0"></div>
-  </div></div>
-  <div class="in">
-    <h2 class="m">Przywozisz pacjenta z&nbsp;tlenem na rezonans. Drzwi do pokoju z&nbsp;aparatem są otwarte, badanie jeszcze się nie zaczęło. Co robisz?</h2>
-    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-    <div class="dal"><button class="go" data-go="1">Zobacz, jak działa magnes</button></div>
-    <p class="note">Zdarzenie z&nbsp;2021 roku i&nbsp;jego przyczynę opisał producent aparatu w&nbsp;zgłoszeniu do amerykańskiej agencji FDA. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić osoba odpowiedzialna za bezpieczeństwo w&nbsp;pracowni rezonansu.</p>
-  </div>
+ <div class="hist air">
+  <p class="meta">Lekcja 31 · 5 minut · wersja próbna</p>
+  <h1>Magnes porwał butlę z&nbsp;tlenem</h1>
+<p>Pacjent jest w&nbsp;ciężkim stanie i&nbsp;w&nbsp;czasie rezonansu potrzebuje tlenu. Do pokoju z&nbsp;aparatem trafia butla na wózku. Waży ponad 10&nbsp;kilogramów, a&nbsp;do aparatu jest około 2&nbsp;metrów. Magnes porywa butlę razem z&nbsp;wózkiem. Wpadają do tunelu, w&nbsp;którym leży pacjent. Pacjent umiera.</p>
+<p>Znaki ostrzegawcze były na miejscu. Zawiodła kontrola wejścia: nikt nie zatrzymał osoby bez szkolenia, która wniosła butlę.</p>
+  <div class="art"><div class="pic" id="pic0"></div></div>
+ </div>
+ <div class="dec">
+  <h2>Przywozisz pacjenta z&nbsp;tlenem na rezonans. Drzwi do pokoju z&nbsp;aparatem są otwarte, badanie jeszcze się nie zaczęło. Co robisz?</h2>
+  <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+  <div class="dal"><button class="go" data-go="1" id="cta">Zobacz, jak działa magnes <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+ </div>
 </section>
 
 <section id="s1">
@@ -153,87 +188,111 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     </div>
   </div></div>
   <div class="in"><p style="margin:0">To uproszczony schemat. Każdy aparat ma inne pole, więc prawdziwe odległości zna tylko wasza pracownia.</p>
-  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
 </section>
 
 <section id="s2">
-  <div class="air"><div class="in">
-    <h2>Najpierw nic nie czujesz. Potem jest za późno</h2>
-    <div class="cmp">
-      <div><b>Co się dzieje</b><div><i>przy drzwiach nic nie ciągnie</i><i>bliżej siła nagle rośnie</i><i class="x">butla leci do aparatu</i></div></div>
-      <div><b>Co to zatrzymuje</b><div><i>zamknięte drzwi</i><i>osoba z&nbsp;pracowni</i><i>sprzęt dopuszczony przez pracownię</i></div></div>
-    </div>
-    <p>Brytyjska agencja MHRA pisze: przedmiot, którego przy wejściu nic nie ciągnie, bliżej aparatu może nagle stać się pociskiem.</p>
-  </div></div>
-  <div class="in">
-    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
-    <div class="traps">
-      <div><h3>„Aparat stoi cicho”</h3><p>W&nbsp;innym szpitalu butlę wniesiono już po badaniu. Pacjent miał ranę głowy, założono dziesięć szwów. MHRA podaje, że w&nbsp;większości aparatów pole jest włączone zawsze.</p></div>
-      <div><h3>„Na drzwiach jest znak”</h3><p>Znak był też tam, gdzie pracownik przywiózł pacjenta z&nbsp;intensywnej terapii. Nie zauważył go. Miał złamane kości jednej dłoni i&nbsp;przecięte ścięgna w&nbsp;drugiej.</p></div>
-      <div><h3>„To nie wygląda na magnetyczne”</h3><p>Ten sam pracownik nie wiedział, że magnes przyciągnie butlę. MHRA przyznaje, że nie zawsze to widać.</p></div>
-      <div><h3>„Pacjent potrzebuje tlenu, więc wchodzę”</h3><p>Potrzeba jest prawdziwa. Dlatego tlen do badania trzeba zaplanować wcześniej, a&nbsp;nie pod drzwiami.</p></div>
-    </div>
+  <div class="hero obok">
+    <h2>Magnes ciągnie też wtedy, gdy aparat stoi cicho</h2>
+    <p>Brytyjska agencja MHRA podaje, że w&nbsp;większości aparatów pole jest włączone zawsze. Przedmiot, którego przy wejściu nic nie ciągnie, bliżej może nagle stać się pociskiem.</p>
+    <div class="wykres"><svg viewBox="0 0 320 178" width="320" style="display:block;width:100%;max-width:400px;height:auto" role="img" aria-label="Wykres siły przyciągania. Od drzwi przez większość drogi linia jest prawie płaska, a tuż przy aparacie gwałtownie rośnie."><path d="M8 140C130 139 196 134 228 108S262 44 268 14V142H8Z" style="fill:var(--bad);opacity:.16"/><path d="M8 140C130 139 196 134 228 108S262 44 268 14" style="fill:none;stroke:var(--bad);stroke-width:6;stroke-linecap:round"/><path d="M8 146H312" style="stroke:var(--line);stroke-width:2.5;stroke-linecap:round"/><rect x="276" y="40" width="38" height="104" rx="14" style="fill:var(--btn)"/><g style="fill:var(--ink);font-size:16px;font-weight:650"><text x="8" y="170">drzwi</text><text x="314" y="170" text-anchor="end">aparat</text><text x="8" y="112">nic nie czuć</text></g></svg>
+    <p class="note">Siła przyciągania. Schemat bez skali.</p></div>
+    <p>Na przykładowym rysunku MHRA pole rośnie stromo bliżej niż dwa metry od aparatu. To nie jest bezpieczna granica, bo każdy aparat jest inny.</p>
   </div>
-  <div class="soft"><div class="in num">
-    <div><b>3&nbsp;śmierci</b>związane z&nbsp;butlą z&nbsp;tlenem przy rezonansie wymienia MHRA jako szeroko opisane: z&nbsp;2001, 2018 i&nbsp;2021 roku. Ta ostatnia to najpewniej zdarzenie z&nbsp;początku lekcji (nasz wniosek).</div>
-    <div><b>2&nbsp;metry</b>tyle mniej więcej dzieliło butlę od aparatu. Na przykładowym rysunku MHRA pole rośnie stromo właśnie bliżej niż dwa metry. To nie jest bezpieczna granica: każdy aparat jest inny.</div>
-  </div></div>
-  <div class="in" style="padding-bottom:0"><p style="margin:0">Trzy zgłoszenia opisane w&nbsp;tej lekcji napisali producenci aparatów. To ich opis, a&nbsp;nie wynik niezależnego badania. Nie da się z&nbsp;nich policzyć, jak często dochodzi do takich wypadków.</p>
-    <h2 class="m" style="margin-top:28px">Trzy znaki, które warto znać</h2>
+  <div class="nagle">
+    <h2><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg>Coś metalowego jest już w&nbsp;pokoju</h2>
+    <dl class="kogo">
+      <div><dt>Butla stoi w&nbsp;pokoju i&nbsp;nic się nie dzieje</dt><dd>Nie ruszaj jej. Zatrzymajcie badanie i&nbsp;wołajcie osobę z&nbsp;pracowni</dd></div>
+      <div><dt>Przedmiot kogoś przygniótł</dt><dd>Natychmiast wciśnijcie awaryjny wyłącznik magnesu</dd></div>
+      <div><dt>Przedmiot przywarł, ale nikomu nic nie grozi</dt><dd>Przerwijcie badanie. Wszyscy od razu wychodzą, także pacjent. Nikt nie odrywa przedmiotu</dd></div>
+    </dl>
+    <p><strong>Nie stawaj między butlą a&nbsp;aparatem.</strong> Osoba z&nbsp;pracowni oceni, jak bezpiecznie usunąć butlę. Pacjent jest do butli podłączony? Nie przesuwajcie stołu ani przewodu, dopóki osoba z&nbsp;pracowni nie zdecyduje.</p>
+    <h3>Awaryjny wyłącznik magnesu</h3>
+    <p>Jest w&nbsp;pokoju i&nbsp;w&nbsp;sterowni, pod osłoną. To inny przycisk niż wyłącznik prądu. Pole znika dopiero po chwili, a&nbsp;przedmiot wtedy spadnie. Niektórych magnesów nie da się wyłączyć.</p>
+    <p>Po wciśnięciu może być słychać huk i&nbsp;pojawić się biała chmura. To skroplona para wodna, a&nbsp;nie dym. Zimny hel zwykle uchodzi rurą na zewnątrz, ale może dostać się do pokoju i&nbsp;wyprzeć tlen.</p>
+    <ol class="kroczki"><li><span><strong>Zablokujcie drzwi tak, żeby zostały otwarte.</strong></span></li><li><span><strong>Wszyscy od razu wychodzą, razem z&nbsp;pacjentem,</strong> z&nbsp;pokoju i&nbsp;jego okolicy, nisko przy podłodze.</span></li><li><span><strong>Nie wracajcie,</strong> dopóki uprawniona osoba nie sprawdzi, że pole zanikło.</span></li></ol>
+    <h3>Pacjent w&nbsp;aparacie nie reaguje i&nbsp;nie oddycha prawidłowo</h3>
+    <ol class="kroczki"><li><span><strong>Wysuńcie stół z&nbsp;tunelu, od razu zacznijcie resuscytację i&nbsp;wezwijcie zespół.</strong></span></li><li><span><strong>Jak najszybciej wywieźcie pacjenta z&nbsp;pokoju</strong> stołem aparatu albo wózkiem pracowni, nigdy łóżkiem z&nbsp;oddziału.</span></li><li><span><strong>Wnieść wolno tylko sprzęt dopuszczony przez pracownię.</strong></span></li></ol>
+    <p>Główne kroki pochodzą od MHRA. Rady o&nbsp;podłączonym pacjencie, wysunięciu stołu i&nbsp;łóżku z&nbsp;oddziału są nasze. Pierwszeństwo ma procedura pracowni.</p>
+  </div>
+  <div class="blok">
+    <h2 class="m">Przywozisz pacjenta na rezonans</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.800 5.800l12.400 12.400"/></svg><div><b>Zatrzymaj się przed drzwiami</b><strong>Wchodzisz tylko z&nbsp;osobą z&nbsp;pracowni, także po badaniu.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2.600A4.500 4.500 0 0 1 20 9c0 6-8 11-8 11z"/></svg><div><b>Masz rozrusznik, inny wszczepiony aparat lub metal w&nbsp;ciele?</b><span>Powiedz o&nbsp;tym pracowni, zanim wejdziesz.</span><strong>Bez jej zgody nie wchodź, także w&nbsp;nagłym wypadku.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9c4-2 12-2 16 0v5c-3 5-13 5-16 0zM4 10H2v3l2 1M20 10h2v3l-2 1M8 12h8"/></svg><div><b>Pacjent ma tlen przez cały czas</b><span>Przed drzwiami zostaje na butli z&nbsp;oddziału. Najpierw uruchomcie nowe źródło i&nbsp;sprawdźcie, czy tlen płynie.</span><strong>Dopiero potem odłączcie stare.</strong><span>Tlen ze ściany w&nbsp;pokoju nie wystarczy na drogę od drzwi. Na nią potrzebna jest butla dopuszczona przez pracownię. Tak samo przy wyjeździe.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18v12H3zM9 8V4h6v4M12 11v6M9 14h6"/></svg><div><b>Opróżnij kieszenie</b><span>Telefon, zegarek, karty, monety, klucze, nożyczki, spinki.</span><strong>Wózek, poduszka i&nbsp;stojak z&nbsp;oddziału też mogą zostać przyciągnięte.</strong></div></li>
+    </ul>
+    <p class="note">Zasady wejścia i&nbsp;sprzętu pochodzą od MHRA. Rady o&nbsp;ciągłości tlenu są nasze.</p>
+  </div>
+  <div class="blok">
+    <h2 class="m">Dlaczego ktoś jednak wchodzi</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>„Aparat już skończył”</b><span>W&nbsp;innym szpitalu butlę wniesiono po badaniu. Pacjent miał ranę głowy, założono dziesięć szwów.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><b>„Na drzwiach jest znak”</b><span>Pracownik, który przywiózł pacjenta z&nbsp;intensywnej terapii, nie zauważył znaku. Miał złamane kości jednej dłoni i&nbsp;przecięte ścięgna w&nbsp;drugiej.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v13h-9l-5 4v-4H3z"/><path d="M9.800 8.500a2.300 2.300 0 1 1 3.200 2.300c-.7.3-1 .7-1 1.400M12 14.300v.1"/></svg><div><b>„To nie wygląda na magnetyczne”</b><span>Ten sam pracownik nie wiedział, że magnes przyciągnie butlę. MHRA przyznaje, że nie zawsze to widać.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9a8 8 0 0 1 14-3l2 2M20 3v5h-5M20 15a8 8 0 0 1-14 3l-2-2M4 21v-5h5"/></svg><div><b>„Pacjent potrzebuje tlenu”</b><span>To prawda. Dlatego tlen do badania trzeba zaplanować wcześniej, a&nbsp;nie pod drzwiami.</span></div></li>
+    </ul>
+  </div>
+  <div class="blok">
+    <h2 class="m">Trzy znaki na sprzęcie</h2>
     <div class="znaki" id="znaki"></div>
-    <p>Nie ma żadnego znaku? Traktuj przedmiot jak niebezpieczny, dopóki pracownia nie sprawdzi go i&nbsp;nie powie inaczej. Tak zaleca MHRA. Sam znak też nie wystarczy: żółty dotyczy tylko aparatów i&nbsp;warunków podanych na etykiecie.</p></div>
-  <div class="in two top">
-    <div><h2 class="m">Gdy przywozisz pacjenta</h2>
-    <ul class="lista"><li><strong>Zatrzymaj się przed drzwiami.</strong> Wchodzisz tylko z&nbsp;osobą z&nbsp;pracowni, także po badaniu.</li><li><strong>Masz rozrusznik, inny wszczepiony aparat lub metal w&nbsp;ciele?</strong> Powiedz o&nbsp;tym pracowni, zanim wejdziesz. Bez jej zgody nie wchodź, także w&nbsp;nagłym wypadku.</li><li><strong>Pacjent ma tlen przez cały czas.</strong> Przed drzwiami zostaje na butli z&nbsp;oddziału. Najpierw uruchomcie nowe źródło i&nbsp;sprawdźcie, czy tlen płynie. Dopiero potem odłączcie stare.</li><li>Tlen ze ściany w&nbsp;pokoju nie wystarczy na drogę od drzwi. Na nią potrzebna jest butla dopuszczona przez pracownię. Tak samo przy wyjeździe.</li><li>Opróżnij kieszenie: telefon, zegarek, karty, monety, klucze, nożyczki, spinki.</li><li>Wózek, poduszka i&nbsp;stojak z&nbsp;oddziału też mogą zostać przyciągnięte.</li></ul>
-    <p>Zasady wejścia i&nbsp;sprzętu pochodzą od MHRA. Rady o&nbsp;ciągłości tlenu są nasze.</p></div>
-    <div><h2 class="m">Gdy coś poszło źle</h2>
-    <ul class="lista"><li><strong>Butla jest w&nbsp;pokoju, ale stoi.</strong> Nie ruszaj jej i&nbsp;nie stawaj między nią a&nbsp;aparatem. Zatrzymajcie badanie i&nbsp;wołajcie osobę z&nbsp;pracowni: ona oceni, jak ją bezpiecznie usunąć. Pacjent jest do niej podłączony? Nie przesuwajcie stołu ani przewodu, dopóki ona nie zdecyduje.</li><li><strong>Przedmiot kogoś przygniótł.</strong> Trzeba natychmiast wcisnąć awaryjny wyłącznik magnesu. Jest w&nbsp;pokoju i&nbsp;w&nbsp;sterowni, pod osłoną. To inny przycisk niż wyłącznik prądu. Pole znika dopiero po chwili, a&nbsp;przedmiot wtedy spadnie.</li><li><strong>Przedmiot przywarł, ale nikomu nic nie grozi.</strong> Przerwijcie badanie. Wszyscy wychodzą, także pacjent. Nikt go nie odrywa.</li><li><strong>Pacjent w&nbsp;aparacie nie reaguje i&nbsp;nie oddycha prawidłowo.</strong> Wysuńcie stół z&nbsp;tunelu, od razu zacznijcie resuscytację i&nbsp;wezwijcie zespół. Jak najszybciej wywieźcie pacjenta stołem aparatu albo wózkiem pracowni, nigdy łóżkiem z&nbsp;oddziału. Wnieść wolno tylko sprzęt dopuszczony przez pracownię.</li></ul>
-    <p>Główne kroki pochodzą od MHRA. Rady o&nbsp;podłączonym pacjencie, wysunięciu stołu i&nbsp;łóżku z&nbsp;oddziału są nasze. Pierwszeństwo ma procedura pracowni.</p></div>
+    <p>Żółty znak dotyczy tylko aparatów i&nbsp;warunków podanych na etykiecie. <strong>Nie ma żadnego znaku? Traktuj przedmiot jak niebezpieczny,</strong> dopóki pracownia go nie sprawdzi i&nbsp;nie powie inaczej. Tak zaleca MHRA.</p>
   </div>
-  <div class="in" style="padding-top:0">
-    <div class="pl"><h3>Po awaryjnym wyłączeniu magnesu</h3><p>Może być słychać huk i&nbsp;pojawić się biała chmura. To skroplona para wodna, a&nbsp;nie dym. Zimny hel zwykle uchodzi rurą na zewnątrz, ale może dostać się do pokoju i&nbsp;wyprzeć tlen. Zablokujcie drzwi tak, żeby zostały otwarte. Wszyscy, razem z&nbsp;pacjentem, wychodzą od razu z&nbsp;pokoju i&nbsp;jego okolicy, nisko przy podłodze. Nie wracajcie, dopóki uprawniona osoba nie sprawdzi, że pole zanikło.</p></div>
-    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Zasady pochodzą z&nbsp;Wielkiej Brytanii, a&nbsp;zdarzenia ze zgłoszeń do urzędu w&nbsp;USA. Zapytajcie swoją pracownię: gdzie zamieniacie butlę, kto może wejść i&nbsp;kto wciska awaryjny wyłącznik, gdy osoby z&nbsp;pracowni nie ma obok. To trzeba ustalić wcześniej. Niektórych magnesów nie da się wyłączyć.</p></div>
+  <div class="blok wiecej">
+    <details class="zw"><summary><h3>Ile było takich wypadków</h3></summary>
+      <p>MHRA wymienia <strong>3 szeroko opisane śmierci</strong> związane z&nbsp;butlą z&nbsp;tlenem przy rezonansie: z&nbsp;2001, 2018 i&nbsp;2021 roku. Ostatnia to najpewniej zdarzenie z&nbsp;początku lekcji (nasz wniosek).</p>
+      <p>Trzy zgłoszenia opisane w&nbsp;tej lekcji napisali producenci aparatów. To ich opis, a&nbsp;nie wynik niezależnego badania. Nie da się z&nbsp;nich policzyć, jak często dochodzi do takich wypadków.</p></details>
+    <details class="zw"><summary><h3>Co ustalić z&nbsp;pracownią w&nbsp;Polsce</h3></summary>
+      <p>Zasady pochodzą z&nbsp;Wielkiej Brytanii, a&nbsp;zdarzenia ze zgłoszeń do urzędu w&nbsp;USA. Zapytajcie swoją pracownię wcześniej, gdzie zamieniacie butlę, kto może wejść i&nbsp;kto wciska awaryjny wyłącznik, gdy osoby z&nbsp;pracowni nie ma obok.</p></details>
   </div>
-  <div class="air"><div class="in">
-    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
-    <ol class="four"><li><b>Magnes działa cały czas</b>także przed badaniem i&nbsp;po nim</li><li><b>Stój przed drzwiami</b>wchodzisz tylko z&nbsp;osobą z&nbsp;pracowni</li><li><b>Wchodzi to, co dopuściła pracownia</b>butla, wózek, poduszka, kieszenie</li><li><b>Pacjent nie reaguje i&nbsp;nie oddycha?</b>resuscytacja i&nbsp;wyjazd z&nbsp;pokoju na sprzęcie pracowni</li></ol>
-    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
-  </div></div>
+  <div class="dal"><button class="go" data-go="3">Przejdź do testu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
 </section>
 
 <section id="s3">
-  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
-  <div class="in" id="quiz" style="padding-bottom:0"></div>
-  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+  <div class="quiz">
+    <div id="ktore" role="group" aria-label="Pytania testu"></div>
+    <h2 class="cichy">Test</h2>
+    <div id="quiz"></div>
+    <p id="score" aria-live="polite"></p>
+    <div class="dal"><button class="go" id="nast"></button></div>
+  </div>
 </section>
 
 <section id="s4">
-  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
-  <div class="in" id="chk" style="padding-top:10px"></div>
-  <div class="soft"><div class="in two top">
-    <div>
-      <h2 class="m">Lista do wyjaśnienia</h2>
-      <div class="txt" id="out" tabindex="0"></div>
-      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
-    </div>
-    <div>
-      <h2 class="m">Minuta na odprawie lub raporcie</h2>
-      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
-      <div class="txt" id="odp" tabindex="0"></div>
-      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
-    </div>
-  </div></div>
-  <div class="in note" id="zrodla">
-    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div id="chk"></div>
+  <div class="blok" id="lis">
+    <h2 class="m">Lista do wyjaśnienia</h2>
+    <div class="txt" id="out" tabindex="0"></div>
+    <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+  </div>
+  <div class="blok">
+    <h2 class="m">Opowiedz o&nbsp;tym na odprawie</h2>
+    <p>Mamy gotowy tekst na minutę i&nbsp;kartę A4 na tablicę.</p>
+    <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę</button><span id="cp2" aria-live="polite"></span></div>
+    <details class="zw" id="dodp"><summary><h3>Zobacz tekst</h3></summary><div class="txt" id="odp" tabindex="0"></div></details>
+  </div>
+  <a class="nastepna" href="../32-godzina-czy-doba/index.html"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="o32a" gradientTransform="rotate(40.4 .5 .5)"><stop stop-color="#43a7a0"/><stop offset="1" stop-color="#1d4f6b"/></linearGradient><linearGradient id="o32b" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d2f3d6"/></linearGradient><radialGradient id="o32c" cx="0.8400000000000001" cy="0" r=".9"><stop stop-color="#d2f3d6" stop-opacity=".75"/><stop offset="1" stop-color="#d2f3d6" stop-opacity="0"/></radialGradient></defs><rect width="400" height="400" fill="url(#o32a)"/><rect width="400" height="400" fill="url(#o32c)"/><circle cx="200" cy="214" r="150" fill="#1d4f6b" opacity=".3"/><circle cx="200" cy="204" r="150" fill="url(#o32b)"/><path d="M112 256A102 102 0 1 1 288 256" fill="none" stroke="#43a7a0" stroke-width="24" stroke-linecap="round" opacity=".45"/><path d="M112 256A102 102 0 0 1 128 131" fill="none" stroke="#1d4f6b" stroke-width="24" stroke-linecap="round"/><g transform="rotate(9.3 200 204)"><path d="M200 214V128" stroke="#1d4f6b" stroke-width="15" stroke-linecap="round"/></g><circle cx="200" cy="204" r="19" fill="#1d4f6b"/></svg><span><small>Następna lekcja</small><b>Lek na pięć dni. Pompa podała go w&nbsp;pięć godzin</b></span></a>
+  <div class="dal konc"><a class="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" href="../../powtorka.html">Pięć pytań na dziś</a><button class="link" data-okno="ono">Zacznij tę lekcję od nowa</button></div>
+</section>
+
+<footer><p id="nota">Zdarzenie z&nbsp;2021 roku i&nbsp;jego przyczynę opisał producent aparatu w&nbsp;zgłoszeniu do amerykańskiej agencji FDA. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić osoba odpowiedzialna za bezpieczeństwo w&nbsp;pracowni rezonansu.</p><p id="notak" hidden>Wersja próbna. Przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista.</p><button class="link" data-okno="ozr">Źródła</button></footer>
+
+<dialog id="ozr" aria-labelledby="hzr"><div class="gora"><h2 id="hzr">Źródła i&nbsp;zastrzeżenia</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <div id="zrodla">
     <p>Główne zdarzenie: <a href="https://api.fda.gov/device/event.json?search=mdr_report_key:12739907">FDA, zgłoszenie 2183553-2021-00012</a> z&nbsp;2&nbsp;listopada 2021. Dwa pozostałe: <a href="https://api.fda.gov/device/event.json?search=mdr_report_key:19371744">3002808157-2024-00008</a> i&nbsp;<a href="https://api.fda.gov/device/event.json?search=mdr_report_key:20852017">3004754211-2024-00005</a>. Dane openFDA są w&nbsp;domenie publicznej (CC0). FDA nie zatwierdziła tej lekcji.</p>
     <p>Zasady: <a href="https://www.gov.uk/government/publications/safety-guidelines-for-magnetic-resonance-imaging-equipment-in-clinical-use">MHRA, Safety Guidelines for Magnetic Resonance Imaging Equipment in Clinical Use</a>, wydanie piąte, wersja 5.0.3, wrzesień 2026.</p>
-    <p>Nasze wnioski, a&nbsp;nie treść źródeł: słowa w&nbsp;cudzysłowach przy pułapkach, przebieg ćwiczenia i&nbsp;rady oznaczone jako nasze.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść źródeł: słowa w&nbsp;cudzysłowach w&nbsp;kroku „Dlaczego”, przebieg ćwiczenia i&nbsp;rady oznaczone jako nasze.</p>
     <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. MHRA go nie zatwierdziła.</p>
     <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić osoba odpowiedzialna za bezpieczeństwo w pracowni rezonansu. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
     <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
-    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
   </div>
-</section>
+</dialog>
+<dialog id="ono" aria-labelledby="hno"><div class="gora"><h2 id="hno">Zacząć od nowa?</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p>Znikną odpowiedzi, wynik testu i&nbsp;lista z&nbsp;tej lekcji. Postęp w&nbsp;innych lekcjach zostanie.</p>
+  <div class="dal"><button class="go" id="nowa">Wyczyść i&nbsp;zacznij</button></div>
+</dialog>
 
 <!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
 <div id="karta" data-kto="osoba odpowiedzialna za bezpieczeństwo w pracowni rezonansu" data-zat=""></div>
@@ -242,25 +301,25 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 {
 // ===== Treść tej lekcji =====
 const INFO={nr:'31',lista:'Transport na rezonans: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: przejdźcie z pracownią całą drogę pacjenta na tlenie, aż pod same drzwi.',
-odprawa:`Pacjent w czasie rezonansu potrzebował tlenu. Nikt nie pilnował wejścia i do pokoju trafiła zwykła butla. Magnes wciągnął ją do aparatu i pacjent zmarł.
+odprawa:`Pacjent w czasie rezonansu potrzebował tlenu. Kontrola wejścia zawiodła i do pokoju trafiła zwykła butla. Magnes wciągnął ją do aparatu i pacjent zmarł.
 
 Prosimy o cztery rzeczy:
 1. Zatrzymujemy się przed drzwiami pokoju z aparatem. Wchodzimy tylko z osobą z pracowni, także po badaniu, bo magnes nadal działa.
-2. Butla z oddziału zostaje za drzwiami. Najpierw uruchamiamy tlen dopuszczony przez pracownię, dopiero potem odłączamy stary.
+2. Butla z oddziału zostaje za drzwiami. Najpierw uruchamiamy tlen dopuszczony przez pracownię i sprawdzamy, czy płynie. Dopiero potem odłączamy stary.
 3. Wnosimy tylko to, co pracownia sprawdziła i dopuściła. Opróżniamy kieszenie. Mówimy o rozruszniku i metalu w ciele.
-4. Pacjent nie reaguje i nie oddycha prawidłowo? Wzywamy zespół resuscytacyjny, zaczynamy resuscytację i wywozimy go z pokoju stołem aparatu lub wózkiem pracowni. Zwykły sprzęt do reanimacji zostaje za drzwiami.
+4. Pacjent nie reaguje i nie oddycha prawidłowo? Wysuwamy stół z tunelu i zaczynamy resuscytację, a ktoś inny od razu wzywa zespół resuscytacyjny. Jak najszybciej wywozimy pacjenta z pokoju stołem aparatu lub wózkiem pracowni. Zwykły sprzęt do reanimacji zostaje za drzwiami.
 
-Gdzie dokładnie zamieniamy butlę, gdy pacjent na tlenie jedzie na rezonans?`};
+Gdzie dokładnie zamieniamy butlę przed rezonansem?`};
 const QS=[
  {o:[['Wjeżdżam, bo aparat jeszcze nie pracuje',0,'Magnes działa cały czas.','W innym szpitalu butlę wciągnęło już po zakończonym badaniu.'],
-     ['Zatrzymuję się i czekam na osobę z pracowni',1,'Tak.','Pacjent zostaje na swojej butli, a wy razem decydujecie, co może wejść. Nikt nie przychodzi? Dzwoń do pracowni, nie wchodź.'],
+     ['Zatrzymuję się i czekam na osobę z pracowni',1,'Tak.','Pacjent zostaje na swojej butli, a z osobą z pracowni ustalasz, co może wejść. Nikt nie przychodzi? Zadzwoń do pracowni, ale nie wchodź.'],
      ['Zostawiam wózek, a wnoszę samą butlę',0,'Sama butla też poleci.','MHRA wymienia trzy szeroko opisane śmierci związane z butlą z tlenem.']]},
- {q:'Pacjent w aparacie nagle przestaje reagować i nie oddycha. Wózek reanimacyjny stoi na korytarzu. Co robicie?',
-  o:[['Wjeżdżamy z wózkiem, bo liczą się sekundy',0,'Wózek może polecieć do aparatu.','Zwykły sprzęt do reanimacji nigdy nie może wjechać tam, gdzie działa magnes.'],['Czekamy przed pokojem na zespół reanimacyjny',0,'Nie wolno czekać.','Resuscytację zaczyna się od razu, a zespół wzywa się w tym samym czasie.'],['Wysuwamy stół, zaczynamy resuscytację i wywozimy pacjenta',1,'Tak.','Dalej ratujecie go w ustalonym miejscu poza pokojem. Ktoś pilnuje, żeby nikt nie wszedł do pokoju z aparatem.']]},
+ {q:'Pacjent w aparacie nagle przestaje reagować i nie oddycha prawidłowo. Wózek reanimacyjny stoi na korytarzu. Co robicie?',
+  o:[['Wjeżdżamy z wózkiem, bo liczą się sekundy',0,'Wózek może polecieć do aparatu.','Zwykły sprzęt do reanimacji nigdy nie może wjechać tam, gdzie działa magnes.'],['Czekamy przed pokojem na zespół resuscytacyjny',0,'Nie wolno czekać.','Resuscytację zaczyna się od razu, a zespół wzywa się w tym samym czasie.'],['Wysuwamy stół, zaczynamy resuscytację i wywozimy pacjenta',1,'Tak.','W tym samym czasie ktoś wzywa zespół. Resuscytację prowadzicie dalej w ustalonym miejscu poza pokojem. Ktoś pilnuje, żeby nikt nie wszedł do pokoju z aparatem.']]},
  {q:'Butla bez oznaczenia stoi już w pokoju, przy ścianie. Nic się nie dzieje. Co robisz?',
-  o:[['Nie ruszam jej i wołam osobę z pracowni',1,'Tak.','Najpierw trzeba ocenić, jak ją bezpiecznie usunąć. Zatrzymajcie badanie i nie stawajcie między butlą a aparatem.'],['Wynoszę ją szybko, zanim coś się stanie',0,'Jeden krok w złą stronę wystarczy.','Bliżej aparatu siła rośnie nagle i nie utrzymasz butli.'],['Przesuwam ją dalej i zostawiam do końca badania',0,'Nadal może polecieć.','Butla nie może zostać w pokoju, a przesuwać ją można dopiero po ocenie osoby z pracowni.']]},
+  o:[['Nie ruszam jej i wołam osobę z pracowni',1,'Tak.','Najpierw trzeba ocenić, jak ją bezpiecznie usunąć. Zatrzymajcie badanie i nie stawajcie między butlą a aparatem.'],['Wynoszę ją szybko, zanim coś się stanie',0,'Wystarczy krok w złą stronę.','Bliżej aparatu siła nagle rośnie i nie utrzymasz butli.'],['Przesuwam ją dalej i zostawiam do końca badania',0,'Nadal może polecieć.','Butla nie może zostać w pokoju, a przesuwać ją można dopiero po ocenie osoby z pracowni.']]},
  {q:'Badanie się skończyło, technik wyszedł na chwilę. Przychodzisz z butlą po pacjenta, który potrzebuje tlenu. Co robisz?',
-  o:[['Wchodzę po niego, bo aparat już skończył',0,'To powtórka prawdziwego zdarzenia.','Pacjent leżał jeszcze na stole, gdy wniesiono butlę. Miał ranę głowy.'],['Czekam z butlą za drzwiami i wołam osobę z pracowni',1,'Tak.','Pacjent wyjeżdża na butli dopuszczonej przez pracownię. Na swoją przechodzi dopiero za drzwiami, bez przerwy w tlenie.'],['Proszę pacjenta, żeby wyszedł do mnie bez tlenu',0,'Pacjent potrzebuje tlenu cały czas.','Wyjazd z pokoju też trzeba zaplanować razem z pracownią.']]}];
+  o:[['Wchodzę po niego, bo aparat już skończył',0,'Tak właśnie doszło do jednego z wypadków.','Pacjent leżał jeszcze na stole, gdy wniesiono butlę. Miał ranę głowy.'],['Czekam z butlą za drzwiami i wołam osobę z pracowni',1,'Tak.','Pacjent wyjeżdża na butli dopuszczonej przez pracownię. Na twoją przechodzi dopiero za drzwiami, bez przerwy w tlenie.'],['Proszę pacjenta, żeby wyszedł do mnie bez tlenu',0,'Pacjent potrzebuje tlenu cały czas.','Wyjazd z pokoju też trzeba zaplanować razem z pracownią.']]}];
 const PM='kierownik pracowni rezonansu',SZ='osoba odpowiedzialna za szkolenia';
 const CH=[['Czy wiemy, gdzie dokładnie zamienia się butlę przed rezonansem?',PM],['Czy pracownia ma butlę dopuszczoną do pokoju z aparatem albo tlen ze ściany?',PM],['Czy każdy, kto wozi pacjentów na rezonans, miał podstawowe szkolenie?',SZ],['Czy wiadomo, kto wciska awaryjny wyłącznik magnesu, gdy nie ma osoby z pracowni?',PM],['Czy wejście do pokoju z aparatem jest zamknięte także między badaniami?',PM],['Czy w ostatnim roku ćwiczono wywiezienie nieprzytomnego pacjenta z rezonansu?',PM]];
 
@@ -292,7 +351,7 @@ const PR=[
  ['Wózek inwalidzki z oddziału. Nie ma na nim żadnego znaku',0,'Bez znaku traktuj go jak niebezpieczny. Pacjent przesiada się na sprzęt pracowni.',`<g fill="none" stroke="${k}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><circle cx="190" cy="190" r="46" fill="#fff"/><path d="M160 90V148H236L250 214H276M142 90H160M160 122H226"/></g><circle cx="190" cy="190" r="9" fill="${k}"/>`+T(205,272,'wózek z oddziału',18)],
  ['Pompa z żółtym znakiem. Osoba z pracowni sprawdziła, że warunki są spełnione',1,'Żółty znak pozwala wejść tylko na podanych warunkach. Pompa zostaje w miejscu, które wskaże pracownia.',`<rect x="140" y="72" width="130" height="150" rx="16" fill="#e6edf1" stroke="${k}" stroke-width="6"/><rect x="158" y="90" width="94" height="42" rx="6" fill="#22424f"/>${znak('cond',205,184,1)}`+T(205,272,'pompa ze znakiem',18)],
  ['Poduszka z oddziału. Jest miękka i nie ma znaku',0,'W poduszce mogą być sprężyny, a w worku z piaskiem metalowe kulki. Ostrzega przed tym MHRA.',`<path d="M118 120Q205 96 292 120Q306 164 292 208Q205 232 118 208Q104 164 118 120Z" fill="#fff" stroke="${k}" stroke-width="6" stroke-linejoin="round"/><path d="M150 164q9 -18 18 0t18 0t18 0t18 0t18 0t18 0" fill="none" stroke="${CZ}" stroke-width="5" stroke-dasharray="2 8" stroke-linecap="round"/>`+T(205,272,'co jest w środku?',18)],
- ['Torba reanimacyjna. Pacjent w aparacie nie reaguje i nie oddycha',0,'Wysuńcie stół, zacznijcie resuscytację i wywoźcie pacjenta. Zwykła torba i defibrylator czekają za drzwiami.',`<path d="M170 104V88Q170 74 184 74H226Q240 74 240 88V104" fill="none" stroke="${k}" stroke-width="7"/><rect x="112" y="104" width="186" height="118" rx="16" fill="#e0523a" stroke="${k}" stroke-width="6"/><path d="M205 128V198M170 163H240" stroke="#fff" stroke-width="16"/>`+T(205,272,'torba reanimacyjna',18)],
+ ['Torba reanimacyjna. Pacjent w aparacie nie reaguje i nie oddycha prawidłowo',0,'Wysuńcie stół, zacznijcie resuscytację, wezwijcie zespół i wywieźcie pacjenta. Zwykła torba i defibrylator czekają za drzwiami.',`<path d="M170 104V88Q170 74 184 74H226Q240 74 240 88V104" fill="none" stroke="${k}" stroke-width="7"/><rect x="112" y="104" width="186" height="118" rx="16" fill="#e0523a" stroke="${k}" stroke-width="6"/><path d="M205 128V198M170 163H240" stroke="#fff" stroke-width="16"/>`+T(205,272,'torba reanimacyjna',18)],
  ['Twoja kieszeń: telefon, nożyczki i klucze',0,'Wszystko zostaje w szafce przed wejściem. To zasada dla każdego, także na chwilę.',`<path d="M122 84H288V176Q288 226 205 226T122 176Z" fill="#8fc7b8" stroke="${k}" stroke-width="6" stroke-linejoin="round"/><rect x="146" y="58" width="42" height="76" rx="8" fill="#22424f" stroke="${k}" stroke-width="5"/><path d="M222 60L236 128M250 60L228 128" stroke="${k}" stroke-width="7" stroke-linecap="round"/><path d="M122 106H288" stroke="${k}" stroke-width="5"/><path d="M122 106H288V176Q288 226 205 226T122 176Z" fill="#8fc7b8"/><path d="M122 106V176Q122 226 205 226T288 176V106" fill="none" stroke="${k}" stroke-width="6"/>`+T(205,272,'pełna kieszeń',18)]];
 const rzecz=s=>{const p=PR[s.n],o=s.o!==null;return rama(336,`Przedmiot ${s.n+1} z 5: ${p[0]}.${o?p[1]?' Może wejść.':' Zostaje za drzwiami.':''}`,`${p[3]}${kropki(s.n,5,o,304)}${o?pasek(p[1]?'może wejść':'zostaje za drzwiami',p[1]?TE:CZ,32):''}`)};
 const ZAB={drz:['Drzwi','otwarte między badaniami','zamknięte'],kto:['Kto wchodzi','kto przywiózł pacjenta','osoba z pracowni i kto z nią'],but:['Butla','jedzie pod sam aparat','zamiana przed drzwiami'],cwi:['Nagły wypadek','plan w segregatorze','ćwiczenie co rok']};
@@ -321,17 +380,17 @@ draw(s){
  const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
  const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
  $('tyt').textContent=f===0?(l?'Butla poleciała':s.a==='ozn'&&s.m===2?'Ta butla została na miejscu':'Podejdź z butlą do aparatu'):f===1?'Czy wniesiesz to do pokoju?':'Zatrzymaj wypadek przed drzwiami';
- $('opis').textContent=f===0?'Badanie się skończyło. Aparat stoi cicho.':f===1?P[0]+'.':'Włączaj zmiany i patrz, gdzie jeszcze łatwo o pomyłkę.';
+ $('opis').textContent=f===0?'Badanie się skończyło. Aparat stoi cicho.':f===1?P[0]+'.':'Włączaj zmiany i patrz, co jeszcze może trafić do pokoju z aparatem.';
  if(f===0){w(1,'Miejsce',s.a?OM[s.m]:'nie wybrano');w(2,'Co czujesz',!s.a?'nie wiadomo':l?'szarpnięcie':'nic',l?'b':'')}
  else if(f===1){w(1,'Przedmiot',s.n+1+' z 5');w(2,'Trafnie',s.ok+' z '+(s.n+(s.o===null?0:1)))}
  else{w(1,'Gotowe',4-ile+' z 4',ile?'':'g');w(2,'Luki',ile?''+ile:'brak znanych',ile?'b':'g')}
  $('kom').textContent=f===0?(!s.a?'Wybierz butlę i podejdź krok po kroku.'
-   :l?'Jeszcze krok wcześniej nic nie było czuć. Nie zdążysz jej utrzymać. Magnes działał, choć badanie się skończyło.'+(s.dob?'':' Spróbuj z butlą dopuszczoną.')
+   :l?'Jeszcze krok wcześniej nic nie było czuć, a teraz butli nie da się utrzymać. Magnes działa, choć badanie się skończyło.'+(s.dob?'':' Spróbuj teraz z butlą dopuszczoną przez pracownię.')
    :s.m===2?'Pracownia sprawdziła, że ta butla może stać w tym miejscu przy tym aparacie. W innym miejscu mogłaby być groźna.'+(s.zle?'':' Zobacz też, co zrobi zwykła butla.')
-   :s.m===1?'Nadal nic nie czuć. Łatwo pomyśleć, że jest bezpiecznie.':'Przy drzwiach magnes nie daje o sobie znać.')
-  :f===1?(s.o===null?'Pokój z aparatem jest za drzwiami. Magnes działa.':(s.o===P[1]?'Dobrze. ':P[1]?'To może wejść. ':'To musi zostać. ')+P[2])
+   :s.m===1?'Nadal nic nie czuć, więc łatwo pomyśleć, że jest bezpiecznie.':'Przy drzwiach nic nie czuć.')
+  :f===1?(s.o===null?'Pokój z aparatem jest za drzwiami, a magnes działa.':(s.o===P[1]?'Dobrze. ':P[1]?'To może wejść. ':'To musi zostać. ')+P[2])
   :ile===4?'Dziś przed wypadkiem chroni tylko znak na drzwiach.'
-  :ile===0?'Teraz pomyłkę może zatrzymać kilka zabezpieczeń, a nie tylko znak na drzwiach.'
+  :ile===0?'Teraz butlę zatrzyma nie tylko znak, ale też zamknięte drzwi, osoba z pracowni i zamiana przed wejściem.'
   :!z.drz?'Przez otwarte drzwi nadal można wjechać bez pytania.'
   :!z.kto?'Osoba bez szkolenia nadal może wejść sama.'
   :!z.but?'Zwykła butla nadal jedzie z pacjentem pod aparat.'
@@ -340,39 +399,135 @@ draw(s){
  if(f===2)zmiany(ZAB,z);else pokaz('ctl','');
  pokaz('dalej',f===0&&s.zle&&s.dob?'<button class="go" data-t="rze">Sprawdź inne przedmioty</button>':f===1&&s.o!==null?(s.n<4?'<button class="go" data-t="nast">Następny przedmiot</button>':'<button class="go" data-t="odd">Zmień zasady</button>'):'');$('reset').hidden=!f&&!s.a}};
 
-// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+{const G=(a,b,k=0)=>`url(#~g${a.slice(1)}${b.slice(1)}${k})`;
+const BL=(a,o=90)=>`url(#~r${a.slice(1)}_${o})`;
+const scena=(P,w,h,opis,x,{tlo=['#fff4e8','#ffd9c4'],blask=[w*.3,h*.4,h*.55],podl}={})=>{const t=`<rect width="${w}" height="${h}" fill="${G(tlo[0],tlo[1],1)}"/>${blask?`<circle cx="${blask[0]}" cy="${blask[1]}" r="${blask[2]}" fill="${BL('#ffffff',90)}"/>`:''}${podl?`<path d="M0 ${podl[0]}Q${w/2} ${podl[0]-12} ${w} ${podl[0]}V${h}H0Z" fill="${G(podl[1],podl[2])}"/>`:''}`+x,d=[...new Set([...t.matchAll(/~(g[0-9a-f]{12}\d|r[0-9a-f]{6}_\d+)/g)].map(m=>m[1]))].map(i=>i[0]==='g'?`<linearGradient id="${P}${i}" x2="${[0,.35,1][i[13]]}" y2="${[1,1,0][i[13]]}"><stop stop-color="#${i.slice(1,7)}"/><stop offset="1" stop-color="#${i.slice(7,13)}"/></linearGradient>`:`<radialGradient id="${P}${i}"><stop stop-color="#${i.slice(1,7)}" stop-opacity="${i.split('_')[1]/100}"/><stop offset="1" stop-color="#${i.slice(1,7)}" stop-opacity="0"/></radialGradient>`).join('');return `<svg viewBox="0 0 ${w} ${h}" width="${w*3}" height="${h*3}" role="img" aria-label="${opis}"><defs>${d}</defs>${t.replaceAll('#~','#'+P).replaceAll('"~','"'+P)}</svg>`};
+const wst=(x,y,s,t,r=0)=>`<g transform="translate(${x} ${y})${r?` rotate(${r})`:''}${s!==1?` scale(${s})`:''}">${t}</g>`;
+const nap=(x,y,t,s=17,f='#0f2438',a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const cien=(x,y,rx,ry=rx*.15,o=.15)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#3b1730" opacity="${o}"/>`;
+const znak=(x,y,ok,r=13)=>`<circle cx="${x}" cy="${y}" r="${r+3}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${r}" fill="${ok?'#00807a':'#c22f3d'}"/><path d="${ok?`M${x-6} ${y+.5}l4 4.500 8-9`:`M${x-4.5} ${y-4.5}l9 9M${x+4.5} ${y-4.5}l-9 9`}" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+const pigula=(x,y,t,f='#00706c',w=t.length*9.2+34)=>`<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="${f}"/>${nap(x,y+6,t,17,'#fff')}`;
+const dymek=(x,y,t,c='#0f2438',{w=t.length*9+28,og=1,ox=0}={})=>`${og?`<path d="M${x+ox-9} ${y+15}L${x+ox} ${y+31}L${x+ox+9} ${y+15}Z" fill="#fff"/>`:''}<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="#fff"/>${nap(x,y+6,t,16.5,c)}`;
+const plytka=(x,y,w,h,t='',f='#ffffff')=>`<rect x="${x+2}" y="${y+5}" width="${w}" height="${h}" rx="${Math.min(22,h/3)}" fill="#3b1730" opacity=".1"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${Math.min(22,h/3)}" fill="${f}"/>${t}`;
+const strzalka=(d,c='#00807a',id='s')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 11"/>`;
+const SK={j:'#f6c6a0',s:'#e0a97e',c:'#a9714d',b:'#efcfba',z:'#dcd0cf'};
+const twarz=(oc='o',us='n',k='#5a3340',pol=.4)=>`<g fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round">${oc==='z'?'<path d="M-15 3q4 4 8 0M7 3q4 4 8 0"/>':`<circle cx="-11" cy="2" r="2.900" fill="${k}" stroke="none"/><circle cx="11" cy="2" r="2.900" fill="${k}" stroke="none"/>`}${us==='o'?'<ellipse cy="15" rx="6" ry="5" fill="#a5525f" stroke="none"/>':`<path d="${{n:'M-5 15H5',u:'M-7 12Q0 19 7 12',s:'M-7 17Q0 11 7 17'}[us]}"/>`}</g><circle cx="-18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/><circle cx="18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/>`;
+const WL={kr:'M-31-1Q-35-37 0-37Q35-37 31-1Q25-18 9-20Q-11-15-21-15Q-28-11-31-1Z',pr:'M-31 0Q-36-38 2-37Q35-36 31 0Q27-14 20-18Q0-10-22-18Q-28-12-31 0Z',ly:'M-31 4Q-34-8-29-14Q-28-4-27 4ZM31 4Q34-8 29-14Q28-4 27 4Z'};
+const glowa=(sk,wl,fr,tw)=>`<circle cx="-30" cy="4" r="6" fill="${sk}"/><circle cx="30" cy="4" r="6" fill="${sk}"/>${fr==='kok'?`<circle cx="4" cy="-39" r="13" fill="${wl}"/>`:''}<circle r="31" fill="${sk}"/><ellipse cx="-8" cy="-10" rx="20" ry="16" fill="#fff" opacity=".13"/><path d="${WL[fr]||WL.kr}" fill="${wl}"/>${tw}`;
+const buzia=({sk=SK.j,wl='#6b3b34',fr='kr',oc,us,pol,ms,ma,wa,cz}={})=>glowa(sk,wl,fr,twarz(oc,ms||ma?'n':us,undefined,pol))+(cz?'<path d="M-33-6Q-36-42 0-42Q36-42 33-6Q0-22-33-6Z" fill="#8fd0d6"/><path d="M-33-6Q0-22 33-6" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>':'')+(ms?'<path d="M-24 7Q0 1 24 7L20 24Q0 34-20 24Z" fill="#d9eff5"/><path d="M-24 8L-30 3M24 8L30 3M-15 14H15M-14 20H14" stroke="#a9d3df" stroke-width="2.200" stroke-linecap="round"/>':'')+(ma?'<path d="M-30 6Q0-2 30 6" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M-15 6Q0-6 15 6L17 20Q0 32-17 20Z" fill="#dff4f7" opacity=".9"/><path d="M-10 9Q-2 1 7 5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>':'')+(wa?'<path d="M-30 5Q-14 12-4 9M30 5Q14 12 4 9" fill="none" stroke="#9fd9e2" stroke-width="3.500" stroke-linecap="round"/>':'');
+const osoba=(x,y,s,o={})=>{const {sk=SK.j,wl='#6b3b34',fr='kr',ub='#5aa9c9',le}=o;return wst(x,y,s,`${fr==='dl'?`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L37 38Q0 54-37 38Z" fill="${wl}"/>`:''}<path d="M-58 200L-56 108Q-58 52-18 43H18Q58 52 56 108L58 200Z" fill="${le?'#fff':ub}"/><path d="M-11 20H11V44Q0 56-11 44Z" fill="${sk}"/><path d="M-11 30Q0 40 11 30V36Q0 46-11 36Z" fill="#8a3b3b" opacity=".16"/>${le?`<path d="M-18 43L-4 76L-10 200H10L4 76L18 43L8 49Q0 56-8 49Z" fill="${ub}"/><path d="M-20 45Q-26 78-8 84M20 45Q27 70 16 82" fill="none" stroke="#33495c" stroke-width="4" stroke-linecap="round"/><circle cx="15" cy="87" r="6" fill="#33495c"/>`:''}${buzia(o)}`)};
+const postac=(x,y,s,o={})=>{const {sk=SK.j,ub='#7b8fe0',sp='#4b578c',le,wg}=o;return wst(x,y,s,`${o.fr==='dl'?wst(0,-222,.74,`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L38 46Q0 56-38 46Z" fill="${o.wl||'#6b3b34'}"/>`):''}${cien(0,0,46,7,.2)}<path d="M-11-98L-14-18M11-98L14-18" stroke="${sp}" stroke-width="27" stroke-linecap="round"/><path d="M-20-6H-9M9-6H20" stroke="#fff" stroke-width="15" stroke-linecap="round"/><path d="M-20-168L-42-134L-49-110M20-168L${wg?'48-146L74-160':'42-134L49-110'}" fill="none" stroke="${le?'#fff':ub}" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-51" cy="-102" r="9" fill="${sk}"/><circle cx="${wg?80:51}" cy="${wg?-164:-102}" r="9" fill="${sk}"/><path d="M-32-170Q-30-190-11-192H11Q30-190 32-170L31-${le?62:102}Q30-${le?54:94} 20-${le?54:94}H-20Q-30-${le?54:94}-31-${le?62:102}Z" fill="${le?'#fff':ub}"/>${le?`<path d="M-11-192L0-160L11-192Z" fill="${ub}"/><path d="M-13-190Q-17-164-4-160" fill="none" stroke="#33495c" stroke-width="3.500" stroke-linecap="round"/>`:''}<path d="M-9-208H9V-190Q0-181-9-190Z" fill="${sk}"/>${wst(0,-222,.74,buzia(o))}`)};
+const lozko=(x,y,s,o={})=>{const {ko=['#5fb3b8','#2f7f93'],pot,brzuch=0}=o;return wst(x,y,s,`${cien(176,2,172,9,.16)}<path d="M34-24V-4M318-24V-4" stroke="#b9c6d2" stroke-width="8" stroke-linecap="round"/><circle cx="34" cy="0" r="7" fill="#5b6b7c"/><circle cx="318" cy="0" r="7" fill="#5b6b7c"/><rect x="0" y="-128" width="13" height="108" rx="6.500" fill="#fff"/><rect x="336" y="-94" width="13" height="74" rx="6.500" fill="#fff"/><rect x="6" y="-50" width="338" height="27" rx="12" fill="${G('#ffffff','#dfe9f1')}"/><g transform="rotate(-9 52 -78)"><rect x="14" y="-100" width="82" height="46" rx="20" fill="#fff"/></g>${wst(64,-92,.8,buzia(o)+(pot?'<path d="M-26-22q-6 9 0 11q6-2 0-11ZM29-16q-5 8 0 10q5-2 0-10Z" fill="#7cc3e6"/>':''),-7)}<path d="M80-38Q74-70 104-76Q152-80 184-${90+brzuch}Q206-${100+brzuch*2} 232-${92+brzuch}Q262-82 278-74Q302-68 326-66Q340-62 340-48Q340-36 330-36H92Q82-36 80-38Z" fill="${G(ko[0],ko[1],1)}"/><path d="M104-76Q94-70 94-56Q142-58 178-72Q172-82 168-84Q146-79 104-76Z" fill="#fff" opacity=".85"/><path d="M196-${84+brzuch*1.6}Q214-${92+brzuch*1.6} 234-82M280-56Q302-58 320-52" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".25"/>`)};
+const serce=(x,y,s=1,c='#d63a56')=>wst(x,y,s,`<path d="M0 26C-40 0-34-34-14-32C-6-31-2-24 0-18C2-24 6-31 14-32C34-34 40 0 0 26Z" fill="${c}"/><path d="M-22-14Q-20-24-12-24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>`);
+const pompa=(x,y,s=1,{t='',t2='',al=0}={})=>wst(x,y,s,`<rect x="-68" y="-44" width="140" height="98" rx="18" fill="#3b1730" opacity=".14"/><rect x="-70" y="-50" width="140" height="98" rx="18" fill="${G('#ffffff','#ccd8e3')}"/><rect x="-58" y="-38" width="116" height="48" rx="10" fill="#12263f"/>${t?nap(0,t2?-17:-7,t,t2?17:20,al?'#ff9c8a':'#a5ebf2'):''}${t2?nap(0,2,t2,14.5,'#fff'):''}<g fill="#8fa1b3"><circle cx="-42" cy="29" r="8"/><circle cx="-18" cy="29" r="8"/></g><rect x="4" y="20" width="50" height="18" rx="9" fill="${al?'#c22f3d':'#00807a'}"/>`);
+const drzwi=(x,y,w,h,{ot=0,noc=0,szyld='',c=['#d9b48c','#b98a5e']}={})=>`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+9}" rx="10" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="5" fill="${ot?noc?G('#241c4e','#7d3f86'):G('#fff6e2','#ffe0b0'):G(c[0],c[1])}"/>${ot?`<path d="M${x} ${y}L${x+w*.34} ${y+14}V${y+h-8}L${x} ${y+h}Z" fill="${c[1]}"/>`:`<circle cx="${x+w-14}" cy="${y+h*.55}" r="5" fill="#fff"/>`}${szyld?`<rect x="${x+w/2-szyld.length*5-12}" y="${y-38}" width="${szyld.length*10+24}" height="28" rx="10" fill="#00706c"/>${nap(x+w/2,y-18,szyld,16,'#fff')}`:''}`;
+const stol=(x,y,w,c=['#ffffff','#d5e0ea'],nogi=46)=>`${nogi?`<path d="M${x+22} ${y+14}V${y+nogi}M${x+w-22} ${y+14}V${y+nogi}" stroke="#b9c6d2" stroke-width="9" stroke-linecap="round"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="17" rx="8.500" fill="${G(c[0],c[1])}"/>`;
+const szafka=(x,y,w,h,n=3,{c=['#ffffff','#dfe7f0'],wn='#eef3f8'}={})=>`${cien(x+w/2,y+h+4,w*.52,7,.16)}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="${G(c[0],c[1])}"/><rect x="${x+8}" y="${y+8}" width="${w-16}" height="${h-16}" rx="8" fill="${wn}"/>${Array.from({length:n-1},(_,i)=>`<rect x="${x+8}" y="${y+h/n*(i+1)-4}" width="${w-16}" height="8" fill="${c[1]}"/>`).join('')}`;
+const butla=(x,y,s=1,{ile=.7,ko=['#f4f7fa','#b4c4d2'],glowa=1}={})=>wst(x,y,s,`${cien(0,100,34,6,.2)}<path d="M-28-34Q-28-62 0-66Q28-62 28-34V88Q28 100 16 100H-16Q-28 100-28 88Z" fill="${G(ko[0],ko[1],2)}"/><path d="M-18-34V84" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".7"/><rect x="-8" y="-82" width="16" height="20" rx="4" fill="#8fa1b3"/>${glowa?`<circle cy="-94" r="20" fill="#fff"/><path d="M-13-88A14 14 0 1 1 13-88" fill="none" stroke="#e8edf3" stroke-width="6"/><path d="M-13-88A14 14 0 0 1-9-104" fill="none" stroke="#d63a56" stroke-width="6"/><path d="M0-94L${(Math.cos(Math.PI*(1-ile))*14).toFixed(1)} ${(-94-Math.sin(Math.PI*(1-ile))*14).toFixed(1)}" stroke="#33495c" stroke-width="3.500" stroke-linecap="round"/><circle cy="-94" r="3.500" fill="#33495c"/>`:''}`);
+const grot=(x,y,r,c,s=1)=>`<path d="M-8-8L2 0L-8 8" transform="translate(${x} ${y}) rotate(${r}) scale(${s})" fill="none" stroke="${c}" stroke-width="6.500" stroke-linecap="round" stroke-linejoin="round"/>`;
+// Lekcja 31: aparat do rezonansu z tunelem po prawej, butla na wózku, która do niego leci; pięć przedmiotów przed drzwiami i pracownia z czterema zabezpieczeniami. Stan i teksty (PR, OM) są w treści lekcji
+{const ZIE='#00706c',ZLY='#b8263c',GRA='#1c3f7c',POLE='#3f74d6',TLO={tlo:['#f3f7ff','#b7cdf2'],podl:null},PODL=['#a3bdea','#6d90cf'];
+const sygn=(t,x,y,s=1)=>wst(x,y,s,t==='safe'?`<rect x="-23" y="-23" width="46" height="46" rx="9" fill="#12834a"/>${nap(0,7,'MR',20,'#ffffff')}`:t==='cond'?`<path d="M0-24L27 21H-27Z" fill="#ffd21f" stroke="#1b2440" stroke-width="5" stroke-linejoin="round"/>${nap(0,14,'MR',17,'#1b2440')}`:`<circle r="22" fill="#ffffff" stroke="#c4161c" stroke-width="6"/>${nap(0,7,'MR',19,'#1b2440')}<path d="M-15-15L15 15" stroke="#c4161c" stroke-width="6"/>`);
+// łuki pola magnetycznego wokół wlotu tunelu
+const pole=(x,y,n=3,s=1)=>Array.from({length:n},(_,i)=>`<path d="M${x-(28+i*26)*s} ${y-(74+i*20)*s}Q${x-(74+i*42)*s} ${y} ${x-(28+i*26)*s} ${y+(74+i*20)*s}" fill="none" stroke="${POLE}" stroke-width="4.500" stroke-dasharray="1 11" stroke-linecap="round" opacity="${.85-i*.2}"/>`).join('');
+// aparat ustawiony lekko bokiem: środek wlotu w (x,y), stół wysunięty w lewo; pac rysuje nogi pacjenta pod kocem, znikają w tunelu
+const aparat=(x,y,s,{pac=0,stol=1,id='t'}={})=>`${cien(x+60*s,y+118*s,150*s,10*s,.18)}${wst(x,y,s,`<rect x="6" y="-124" width="190" height="240" rx="58" fill="${G('#e3ecfb','#9db4de',2)}"/><path d="M150-96V88" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity=".35"/><ellipse cx="8" cy="-4" rx="66" ry="121" fill="${G('#ffffff','#d5e1f6')}"/><ellipse cx="2" cy="-4" rx="47" ry="82" fill="#b9cbee"/><ellipse cx="0" cy="-4" rx="41" ry="75" fill="${G('#2a4c8f','#101f45')}"/><path d="M22-56Q38-4 22 48" fill="none" stroke="#7fa4ec" stroke-width="6" stroke-linecap="round" opacity=".55"/>`)}${stol?`<clipPath id="~${id}"><path d="M-20 0H${x}V${y+130*s}H-20Z"/><ellipse cx="${x}" cy="${y-4*s}" rx="${41*s}" ry="${75*s}"/></clipPath><path d="M${x-112*s} ${y+50*s}h34v66h-34Z" fill="${G('#cfdcf3','#93abd8',2)}"/><rect x="${x-124*s}" y="${y+112*s}" width="${62*s}" height="${10*s}" rx="${5*s}" fill="#7f99cb"/><g clip-path="url(#~${id})">${pac?`<g fill="${SK.b}"><ellipse cx="${x-137*s}" cy="${y+10*s}" rx="${9*s}" ry="${20*s}" transform="rotate(-12 ${x-137*s} ${y+10*s})"/><ellipse cx="${x-127*s}" cy="${y+12*s}" rx="${9*s}" ry="${19*s}" transform="rotate(8 ${x-127*s} ${y+12*s})"/></g><path d="M${x-134*s} ${y+36*s}Q${x-130*s} ${y+14*s} ${x-112*s} ${y+13*s}Q${x-82*s} ${y+12*s} ${x-62*s} ${y-8*s}Q${x-48*s} ${y-20*s} ${x-34*s} ${y-6*s}Q${x} ${y+4*s} ${x+44*s} ${y-6*s}V${y+36*s}Z" fill="${G('#7fc4c0','#3d8d97',1)}"/><path d="M${x-104*s} ${y+22*s}Q${x-76*s} ${y+20*s} ${x-56*s} ${y+4*s}" fill="none" stroke="#ffffff" stroke-width="${5*s}" stroke-linecap="round" opacity=".35"/>`:''}<rect x="${x-160*s}" y="${y+34*s}" width="${230*s}" height="${17*s}" rx="${8.5*s}" fill="${G('#ffffff','#c9d8f1')}"/></g>`:''}`;
+// butla na dwukołowym wózku, koła na wysokości y; z: 'ozn' to butla dopuszczona (zielona, z żółtym znakiem)
+const naWozku=(x,y,s,z='zwy',r=0)=>wst(x,y,s,`<path d="M-34-196H-22Q-14-196-14-186V-14" fill="none" stroke="#6b7f9e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>${wst(16,-112,1,`<path d="M-27-34Q-27-62 0-66Q27-62 27-34V88Q27 98 17 98H-17Q-27 98-27 88Z" fill="${z==='ozn'?G('#a9e6d4','#3fa38f',2):G('#f7f9fc','#a9b7c8',2)}"/><path d="M-17-34V84" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity=".65"/><rect x="-8" y="-84" width="16" height="22" rx="4" fill="#7488a0"/><path d="M-14-86H14" stroke="#33495c" stroke-width="8" stroke-linecap="round"/>${z==='ozn'?'':nap(2,28,'tlen',24,GRA)}`)}<path d="M-14-40H44M-14-120H44" stroke="#6b7f9e" stroke-width="6" stroke-linecap="round" opacity=".75"/><path d="M-16-13H46" stroke="#6b7f9e" stroke-width="9" stroke-linecap="round"/><circle cx="-4" cy="0" r="13" fill="#33495c"/><circle cx="-4" cy="0" r="5" fill="#c3d2de"/>${z==='ozn'?sygn('cond',17,-96,.77/s):''}`,r);
+const smuga=(x,y,k=-1,c='#e0602c')=>`<path d="M${x} ${y}h${k*42}M${x-k*4} ${y+20}h${k*58}M${x} ${y+40}h${k*36}" stroke="${c}" stroke-width="5.500" stroke-linecap="round" opacity=".85"/>`;
+const PIE={ub:'#5aa9c9',sp:'#3f5f8c',wl:'#5a3b24'},TECH={ub:'#6f62c9',sp:'#463c8f',wl:'#3a2430',fr:'kok',sk:SK.s};
+// osoba z ręką wyciągniętą do uchwytu wózka, stopy w (x,y)
+const ciagnie=(x,y,s,hx,hy,o)=>`${postac(x,y,s,o)}<path d="M${x+20*s} ${y-162*s}Q${x+40*s} ${y-130*s} ${hx} ${hy}" fill="none" stroke="${o.ub}" stroke-width="${22*s}" stroke-linecap="round"/><circle cx="${hx+3}" cy="${hy}" r="${10*s}" fill="${o.sk||SK.j}"/>`;
+// krok 1
+const wstep=P=>scena(P,400,320,'Zwykła butla z tlenem oderwała się od podłogi razem z wózkiem i leci do tunelu aparatu, w którym leży pacjent. Osoba, która ją wniosła, już jej nie trzyma.',
+`${aparat(292,150,1.02,{pac:1})}${pole(262,146,3,.98)}${postac(54,302,.84,{...PIE,us:'o',wg:1})}${smuga(128,52)}${naWozku(138,104,.62,'zwy',76)}`,{...TLO,podl:[262,...PODL],blask:[110,120,170]});
+// ćwiczenie 1: droga od drzwi do aparatu, niżej wykres siły w tych samych miejscach
+const BX=[112,160,216],BY=[373,371,360],droga31=(P,s)=>{const l=s.a==='zwy'&&s.m===2,x=BX[s.m],Y=262,stoi=s.a&&!l;return scena(P,400,404,`Pokój rezonansu. ${!s.a?'W drzwiach stoi osoba bez butli.':(s.a==='ozn'?'Butla dopuszczona przez pracownię, ':'Zwykła butla z oddziału, ')+OM[s.m]+'.'} ${!s.a?'':l?'Butla razem z wózkiem oderwała się od podłogi i leci do tunelu.':'Butla stoi na podłodze.'} Pod spodem wykres: siła przyciągania rośnie gwałtownie tuż przy aparacie.`,
+`<rect x="6" y="52" width="82" height="214" rx="10" fill="#ffffff"/><rect x="14" y="60" width="66" height="206" rx="5" fill="${G('#fff3d8','#ffdca6')}"/>
+${aparat(322,144,.98,{})}${pole(298,140,3,.92)}
+${!s.a?postac(48,266,.82,PIE):l?`${postac(120,270,.82,{...PIE,us:'o',wg:1})}${smuga(196,86)}${naWozku(206,128,.55,'zwy',76)}`:`${ciagnie(x-56,270,.82,x-19,154,PIE)}${naWozku(x,266,.57,s.a)}`}
+${s.a==='ozn'&&s.m===2?znak(x+16,126,1,14):''}
+<rect x="14" y="296" width="372" height="98" rx="22" fill="#ffffff" opacity=".93"/><path d="M34 373C160 373 204 371 230 352S262 322 268 300V377H34Z" fill="${ZLY}" opacity=".13"/><path d="M34 373C160 373 204 371 230 352S262 322 268 300" fill="none" stroke="${ZLY}" stroke-width="5.500" stroke-linecap="round"/><path d="M30 379H370" stroke="#c3d0e6" stroke-width="3" stroke-linecap="round"/><rect x="284" y="312" width="84" height="62" rx="16" fill="#c9d8f1"/>${nap(326,349,'aparat',16,GRA)}${nap(34,322,'siła przyciągania',16,GRA,'start')}
+${s.a?`<circle cx="${l?263:x}" cy="${l?318:BY[s.m]}" r="13" fill="#ffffff"/><circle cx="${l?263:x}" cy="${l?318:BY[s.m]}" r="9" fill="${l?ZLY:GRA}"/>`:''}`,{...TLO,podl:[256,...PODL],blask:[120,150,180]})};
+// znak ostrzegawczy z magnesem na drzwiach i drzwi do pokoju z aparatem: ot otwarte (w środku tr), inaczej zamknięte
+const magnes=(x,y,s=1)=>wst(x,y,s,`<path d="M0-30L34 28H-34Z" fill="#ffd21f" stroke="#1b2440" stroke-width="5" stroke-linejoin="round"/><path d="M-11 21V4A11 11 0 0 1 11 4V21" fill="none" stroke="#1b2440" stroke-width="8"/><path d="M-11 21V14M11 21V14" stroke="#ffffff" stroke-width="4"/>`);
+const wejscie=(x,y,w,h,ot,tr='')=>`<rect x="${x-10}" y="${y-10}" width="${w+20}" height="${h+10}" rx="14" fill="#ffffff"/>${ot?`<clipPath id="~we"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6"/></clipPath><g clip-path="url(#~we)"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${G('#eef4ff','#b4caf3')}"/><rect x="${x}" y="${y+h-34}" width="${w}" height="34" fill="#8faae0"/>${tr}</g>`:`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${G('#cfdcf5','#93abdb')}"/><path d="M${x+w/2} ${y+8}V${y+h}" stroke="#ffffff" stroke-width="4" opacity=".7"/><rect x="${x+w/2-22}" y="${y+h*.58}" width="9" height="34" rx="4.500" fill="#ffffff"/><rect x="${x+w/2+13}" y="${y+h*.58}" width="9" height="34" rx="4.500" fill="#ffffff"/>${magnes(x+w/2,y+h*.3,1)}`}`;
+// ćwiczenie 2: pięć przedmiotów; każdy narysowany wokół (0,0), k: 0 przed decyzją, 1 został, 2 leci
+const tel=(x,y,r)=>wst(x,y,1,'<rect x="-17" y="-32" width="34" height="64" rx="8" fill="#1b2440"/><rect x="-13" y="-25" width="26" height="46" rx="4" fill="#8fb4ff"/><circle cy="26" r="2.500" fill="#ffffff"/>',r);
+const nozyczki=(x,y,r)=>wst(x,y,1,'<path d="M-9 30L8-30M9 30L-8-30" stroke="#8fa1b3" stroke-width="6" stroke-linecap="round"/><circle cx="-13" cy="36" r="9" fill="none" stroke="#e2566a" stroke-width="6"/><circle cx="13" cy="36" r="9" fill="none" stroke="#e2566a" stroke-width="6"/>',r);
+const klucze=(x,y,r)=>wst(x,y,1,'<circle cy="-16" r="13" fill="none" stroke="#c99a35" stroke-width="6"/><path d="M4-4L14 30M14 30L24 27M11 18L19 16" stroke="#d9ac45" stroke-width="6.500" stroke-linecap="round"/><path d="M-4-4L-12 28M-12 28L-22 25" stroke="#8fa1b3" stroke-width="6.500" stroke-linecap="round"/>',r);
+const sprezyna=(x,y)=>`<path d="M${x} ${y}h16l-16 8h16l-16 8h16l-16 8h16l-16 8h16" fill="none" stroke="${ZLY}" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>`;
+const RZ=[
+()=>`${cien(6,86,70,8,.2)}<path d="M-50-84H-34V16H36L48 66H72" fill="none" stroke="#3f5f8c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="-38" y="-70" width="17" height="80" rx="8" fill="#5b8fd0"/><rect x="-36" y="4" width="78" height="17" rx="8" fill="#5b8fd0"/><path d="M-30-26H26" stroke="#3f5f8c" stroke-width="9" stroke-linecap="round"/><circle cx="-14" cy="36" r="46" fill="none" stroke="#33495c" stroke-width="8"/><circle cx="-14" cy="36" r="35" fill="none" stroke="#c3d2de" stroke-width="5"/><path d="M-14-6V78M-56 36H28M-44 6L16 66M16 6L-44 66" stroke="#c3d2de" stroke-width="3"/><circle cx="-14" cy="36" r="8" fill="#33495c"/><circle cx="46" cy="70" r="13" fill="none" stroke="#33495c" stroke-width="7"/>`,
+()=>`${cien(0,90,50,7,.2)}<path d="M0-96V86M-34 88Q0 70 34 88" fill="none" stroke="#a9b8c6" stroke-width="8" stroke-linecap="round"/>${pompa(0,-36,.94,{})}<path d="M-46-52H-20M-10-52H34" stroke="#a5ebf2" stroke-width="5" stroke-linecap="round"/>${sygn('cond',0,42,1.05)}`,
+k=>`${cien(0,56,74,8,.18)}<path d="M-76-34Q0-58 76-34Q90 8 76 46Q0 66-76 46Q-90 8-76-34Z" fill="${G('#ffffff','#d6e2f6')}"/><path d="M-62-24Q0-42 62-24" fill="none" stroke="#a9bfe6" stroke-width="4" stroke-linecap="round" opacity=".7"/>${k?`<rect x="-54" y="-20" width="108" height="50" rx="18" fill="#ffe9e4" opacity=".95"/>${[-44,-20,4,28].map(x=>sprezyna(x,-11)).join('')}`:nap(0,20,'?',42,'#6d87bd')}`,
+()=>`${cien(0,76,78,8,.2)}<path d="M-34-40V-56Q-34-70-20-70H20Q34-70 34-56V-40" fill="none" stroke="#8e2437" stroke-width="9" stroke-linecap="round"/><rect x="-78" y="-42" width="156" height="114" rx="20" fill="${G('#f0705c','#c23a44')}"/><path d="M-78-12H78" stroke="#ffffff" stroke-width="4" opacity=".4"/><circle cx="0" cy="10" r="27" fill="#ffffff"/>${serce(0,12,.62)}${nap(0,60,'reanimacja',17,'#ffffff')}`,
+k=>k===1?`${szafka(-64,-80,128,160,2)}${tel(-26,-32,0)}${klucze(24,-36,0)}${nozyczki(0,34,90)}`:`${k===2?'':tel(-34,-40,-6)+nozyczki(6,-44,184)+klucze(42,-30,180)}<path d="M-78-22H78V38Q78 84 0 84T-78 38Z" fill="${G('#4fa7a8','#2b7684')}"/><path d="M-78-22H78V-6H-78Z" fill="#ffffff" opacity=".22"/><path d="M-66 34Q-62 70 0 72Q62 70 66 34" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round" opacity=".7"/>`];
+const lot=(t,x,y,s,r)=>`${smuga(x-62,y-36)}${wst(x,y,s,t,r)}`;
+const rzecz31=(P,s)=>{const p=PR[s.n],o=s.o,wolno=p[1],k=o===null?0:o?2:1,zam=o===0&&!wolno,X=112,Y=184;
+const wPokoju=aparat(338,132,.56,{pac:s.n===3,id:'t'})+pole(324,130,2,.56);
+return scena(P,400,372,`Przedmiot ${s.n+1} z 5: ${p[0]}.${k?wolno?o?' Może wejść i stoi w wyznaczonym miejscu.':' Został za drzwiami, choć może wejść.':o?' Wniesiony do pokoju może polecieć do aparatu.':' Zostaje za drzwiami, drzwi są zamknięte.':' Drzwi do pokoju z aparatem są otwarte.'}`,
+`${wejscie(230,34,150,238,!zam,wPokoju)}
+${k<2?wst(X,Y+(s.n===2?22:0),1,RZ[s.n](k)):wolno?`<path d="M238 264L252 238H330L318 264Z" fill="#ffd21f" opacity=".85"/><path d="M245 260L255 242H323L313 260Z" fill="#8faae0"/>${wst(284,186,.76,RZ[1](2))}${postac(126,294,.92,{...TECH,wg:1,us:'u'})}`:s.n===4?`${wst(X,Y,1,RZ[4](2))}${smuga(150,96)}${tel(188,78,70)}${nozyczki(236,112,240)}${klucze(212,160,-60)}`:lot(RZ[s.n](2),196,s.n===2?150:138,.74,-20)}
+${k?pigula(200,330,wolno?o?'może wejść':'mogła wejść':o?'może polecieć':'zostaje za drzwiami',o===wolno?ZIE:ZLY):''}${k?znak(200+(o===wolno?wolno?72:112:wolno?80:86),312,o===wolno,12):''}`,{...TLO,podl:[258,...PODL],blask:[100,150,170]})};
+// ćwiczenie 3: wejście do pracowni i cztery zmiany
+const oddz31=(P,z)=>{const g=n=>` data-t="${n}" style="cursor:pointer"`,F=374;return scena(P,400,410,`Wejście do pokoju rezonansu. Drzwi są ${z.drz?'zamknięte':'otwarte, widać aparat'}. ${z.kto?'Przy drzwiach stoi osoba z pracowni':'Przy drzwiach nie ma nikogo z pracowni'}. ${z.but?'Butlę z oddziału zamienia się przed drzwiami na dopuszczoną':'Zwykła butla jedzie z pacjentem prosto do aparatu'}. ${z.cwi?'Zespół ćwiczy wywożenie pacjenta co rok':'Plan na nagły wypadek leży w segregatorze'}. Zrobione zmiany: ${Object.values(z).filter(x=>x).length} z 4.`,
+`<g${g('drz')}>${wejscie(236,30,146,240,!z.drz,aparat(344,134,.56,{id:'t'})+pole(330,132,2,.56))}</g>
+<g${g('cwi')}>${plytka(14,16,192,122)}${z.cwi?`<rect x="22" y="24" width="176" height="78" rx="14" fill="${G('#e3f5f1','#b9e2da')}"/>${lozko(66,98,.27,{fr:'pr',wl:'#c9ccd6',oc:'z',sk:SK.b})}${postac(48,100,.29,{...TECH})}${postac(176,100,.29,{ub:'#2f8f97',sp:'#24666d',wl:'#5a3b24'})}${nap(110,126,'ćwiczenie co rok',16.500,ZIE)}`:`<rect x="30" y="98" width="160" height="9" rx="4.500" fill="#b9c9e6"/>${[['#8fa7d8',0],['#6f8fd0',26],['#a9b8d6',52]].map(([c,x])=>`<rect x="${40+x}" y="34" width="22" height="64" rx="5" fill="${c}"/><rect x="${44+x}" y="46" width="14" height="22" rx="3" fill="#ffffff" opacity=".8"/>`).join('')}<g transform="rotate(14 146 70)"><rect x="126" y="36" width="30" height="64" rx="6" fill="#e2566a"/><rect x="131" y="46" width="20" height="26" rx="3" fill="#ffffff"/></g>${nap(110,127,'plan w segregatorze',16,'#a3203a')}`}</g>
+${z.but?`<g${g('but')}><path d="M96 ${F+22}L112 ${F-12}H216L204 ${F+22}Z" fill="#ffd21f"/><path d="M103 ${F+17}L116 ${F-7}H208L199 ${F+17}Z" fill="#7f9cd8"/>${naWozku(120,F,.56)}${naWozku(176,F,.56,'ozn')}${strzalka(`M130 240Q156 218 178 236`,ZIE)}${grot(183,242,58,ZIE,.8)}</g>${postac(58,F,.8,{...PIE})}`:`<g${g('but')}>${ciagnie(62,F,.8,110,F-108,PIE)}${naWozku(128,F,.58)}${z.drz?'':strzalka('M168 300Q184 284 196 264',ZLY)+grot(200,257,-60,ZLY)}</g>`}
+<g${g('kto')}>${z.kto?postac(252,F-6,.84,{...TECH,us:'n'})+dymek(342,300,'z pracowni',ZIE,{og:0,w:106}):`<g transform="translate(252 ${F-6}) scale(.84)"><path d="M-23-222A23 23 0 1 1 23-222Q22-204 11-196Q32-190 36-166L52-108L36-104V-10H-36V-104L-52-108L-36-166Q-32-190-11-196Q-22-204-23-222Z" fill="#ffffff" fill-opacity=".5" stroke="#ffffff" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/></g>${nap(252,F-182,'?',32,'#a3203a')}`}</g>`,{...TLO,podl:[264,...PODL],blask:[110,210,190]})};
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=s.f===0?droga31('b',s):s.f===1?rzecz31('b',s):oddz31('b',s.z);
+$('znaki').innerHTML=[['safe','MR Safe','może wejść'],['cond','MR Conditional','tylko na podanych warunkach'],['uns','MR Unsafe','nie może wejść']].map(([t,a,b])=>`<div><svg viewBox="-34 -34 68 68" aria-hidden="true">${sygn(t,0,0)}</svg><b>${a}</b>${b}</div>`).join('')}}}
+
+// ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
-const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+const nowy=()=>({step:0,pyt:1,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
 let S=nowy();
 $('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
-$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+$('ktore').innerHTML=[1,2,3].map(i=>`<button data-p="${i}">${i}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt" id="pyt${i}"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
 document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
 $('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
 $('odp').textContent=INFO.odprawa;
 // Lista z kroku 5, pogrupowana według tego, kogo zapytać
 const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
  return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+// najbliższe pytanie bez odpowiedzi, najpierw dalsze, potem pominięte; 4 to krok „U nas”
+const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||4;
+// przewija tylko tyle, żeby było widać wyjaśnienie
+const pokaz=e=>{if(!e||!e.getClientRects().length)return;const r=e.getBoundingClientRect(),g=document.querySelector('nav').getBoundingClientRect().bottom;if(r.bottom>innerHeight-12||r.top<g)e.scrollIntoView({block:'nearest'})};
 const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
  KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
  sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
  document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
-  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h;e.className='fb '+(a===null?'':QS[i].o[a][1]?'dobrze':'zle')}});
  const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
- $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ $('score').textContent=an.length<3?'':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Wróć do pytań oznaczonych ×.`;
+ // Test pokazuje jedno pytanie naraz. Pozostałe są ukryte, ale zostają na stronie (czyta je katalog i powtórka).
+ [1,2,3].forEach(i=>{const a=S.q[i],w=a===null?0:QS[i].o[a][1]?1:2,b=$('ktore').children[i-1];$('pyt'+i).hidden=i!==S.pyt;b.textContent=[i,'✓','×'][w];b.className=['','yes','no'][w];b.setAttribute('aria-label',`Pytanie ${i}, ${['bez odpowiedzi','poprawnie','do poprawy'][w]}`);i===S.pyt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ const cel=dokad();$('nast').innerHTML=(cel>3?'Jak jest u was?':cel<=S.pyt?'Wróć do pominiętego':'Dalej')+' <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';$('nast').hidden=S.q[S.pyt]===null;
+ // Przycisk „dalej” pokazuje się dopiero po odpowiedzi. Kto chce pominąć pytanie, ma kroki u góry i numery pytań.
+ $('cta').hidden=S.q[0]===null;$('lis').hidden=!S.c.some(v=>v>0)&&S.c.includes(null);$('nota').hidden=S.step>0;$('notak').hidden=!S.step||!!$('karta').dataset.zat;
  document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
  $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
  try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
 const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
-const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{const o=$(id).closest('details');if(o)o.open=true;getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k],[data-p],[data-okno],[data-zamknij]');if(!b)return;const d=b.dataset;
+ if(d.okno)return $(d.okno).showModal();
+ if('zamknij'in d)return b.closest('dialog').close();
+ if(d.p)return pytanie(+d.p);
  if(d.go)return go(+d.go,1);
  if(d.k)return kopiuj(...d.k.split(' '));
  if(d.t)sim.act(S.s,d.t);
  if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
  if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
- draw()});
+ draw();if(d.a){const w=$('fb'+b.parentNode.dataset.q),n=$(b.parentNode.dataset.q==='0'?'cta':'nast');pokaz(n.getBoundingClientRect().bottom-w.getBoundingClientRect().top<innerHeight-170?n:w)}if(d.t)pokaz($('kom'))});
+const pytanie=i=>{S.pyt=i;draw();const h=$('q'+i);h.tabIndex=-1;h.focus({preventScroll:true});scrollTo(0,0)};
+$('nast').onclick=()=>{const i=dokad();i>3?go(4,1):pytanie(i)};
+document.querySelectorAll('dialog').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.close()}));
 $('reset').onclick=()=>{S.s=sim.start();draw()};
-$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+$('nowa').onclick=()=>{$('ono').close();S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
 addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
 const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
 const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
@@ -383,9 +538,6 @@ const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 $('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
 addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
-// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
-if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
- for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
 draw();
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
 }

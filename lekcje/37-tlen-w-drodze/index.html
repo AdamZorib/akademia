@@ -6,87 +6,125 @@
 <title>Lekcja o tlenie w drodze na badanie</title>
 <meta name="robots" content="noindex">
 <meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o butli z tlenem, która opróżniła się w drodze na rezonans, i o respiratorze, który po powrocie był wyłączony. Uczestnik jedzie z pacjentem, sam decyduje, kiedy sprawdzić butlę, potem układa kolejność przy łóżku i zmienia zasady na oddziale. Krótki test i pytania o własny oddział. Jasnoniebieskie tło, pięć kroków u góry. Szkolenie, e-learning, transport pacjenta, intensywna terapia, bezpieczeństwo pacjenta.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+/* Na ekranie jedna myśl, reszta schodzi z drogi. */
+:root{color-scheme:light dark;--bg:#fff;--card:#fff;--ink:#0f2438;--text:#3a5063;--dim:#566b7d;--line:#8195a6;--faint:#e3e9ee;--soft:#f3f6f8;--focus:#1a62d8;--accent:#006f70;--btn:#007773;--btnt:#fff;--ok:#08614c;--okb:#e6f6ee;--bad:#a3301e;--badb:#fff1ec;--gora:64px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
-h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
-h1:focus,h2:focus{outline:0}
-.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
-button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
-:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-.022em;line-height:1.16;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.5vw,56px);line-height:1.05;letter-spacing:-.035em}h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.03em}h2.m{font-size:clamp(25px,2.8vw,34px)}h3{font-size:19px}
+h1:focus,h2:focus,h3:focus{outline:0}
+p{margin:.8em 0 0;max-width:62ch;color:var(--text)}strong{color:var(--ink)}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+button{font-family:inherit;font-size:17px;font-weight:600;line-height:1.35;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 section[hidden],[hidden]{display:none!important}
-.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
-/* Przyciski dalej i wstecz */
-.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
-.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
-.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
-.note{font-size:15px}
-/* Pasek kroków */
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
-nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
-nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
-/* Pytania i wyjaśnienia */
-.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
-.opt{display:grid;gap:10px;margin-top:16px}
-.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
-.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
-.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
-.air .fb{background:var(--card)}
-.pyt{margin-bottom:34px}
-/* Ćwiczenie */
-.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
-.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
-.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
-/* Dlaczego */
-.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
-.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
-.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
-.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
-/* U nas */
-.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
-.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
-.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
-.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.ik{display:inline-block;flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+/* Jeden wiersz u góry: znak akademii i pięć kroków. Pozostałe strony portalu są na stronie startowej. */
+html .aka{position:absolute;left:0;right:0;z-index:6;background:none;color:var(--ink);pointer-events:none;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+html .aka div{width:min(1100px,100% - max(6vw,40px));max-width:none;padding:0}html .aka a{display:none}
+html .aka .dom{display:inline-flex;pointer-events:auto;color:var(--ink);font-size:17px;font-weight:650;letter-spacing:-.02em;gap:10px;border:0;min-height:var(--gora)}html .aka .dom:focus-visible{outline-color:var(--focus)}
+html .aka .dom::before{content:"";width:28px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23008581' d='M13 5Q13 2 16 2h8q3 0 3 3v8h8q3 0 3 3v8q0 3-3 3h-8v8q0 3-3 3h-8q-3 0-3-3v-8H5q-3 0-3-3v-8q0-3 3-3h8Z'/%3E%3Cpath d='M2 21H13l4-7 5 13 4-8 2 2h10' stroke='%23fff' stroke-linejoin='round' fill='none' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Pięć kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg)}
+nav div{width:min(1100px,100% - max(6vw,40px));margin:auto;display:flex;justify-content:flex-end;gap:26px}
+nav button{background:none;border:0;padding:0;min-height:var(--gora);font-size:15.5px;font-weight:500;color:var(--dim);box-shadow:inset 0 -2px transparent}
+nav button.byl{color:var(--ink)}nav button[aria-current]{color:var(--accent);font-weight:700;box-shadow:inset 0 -3px var(--btn)}
+@media(max-width:759px){html .aka{position:static}html .aka .dom{min-height:52px}nav div{gap:6px;padding-bottom:8px;display:grid;grid-template-columns:1.35fr 1.05fr 1.2fr .8fr .85fr;justify-content:stretch}nav button{min-height:44px;font-size:13.5px;letter-spacing:-.02em;text-align:center;border-top:3px solid var(--faint);box-shadow:none}nav button.byl{border-color:var(--line)}nav button[aria-current]{border-color:var(--btn);box-shadow:none}}
+/* Miejsce na treść */
+main{width:min(1100px,100% - max(6vw,40px));margin:18px auto 0}
+main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{from{opacity:0;transform:translateY(8px)}}
+.in{padding:0}.two{display:grid;gap:26px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center}.two.top{align-items:start}}
+.note{font-size:14.5px;color:var(--dim)}
+/* Krok 1: historia i jedno pytanie */
+.hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
+@media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
+@media(max-width:759px){.hist{margin:0 -8px}}
+.meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
+.dec h2{font-size:clamp(26px,2.8vw,36px)}.art{margin-top:28px}.art .pic svg{max-height:320px}@media(max-width:759px){.art .pic svg{max-height:270px}}
+.os{list-style:none;margin:20px 0 0;padding:0}.os li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 16px;padding-bottom:14px}.os b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* Przyciski */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:99px;padding:13px 26px;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px}
+#cta,#nast{scroll-margin:0 0 24px}
+.link{background:none;border:0;padding:0;color:var(--accent);text-align:left}
+.dal{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:28px}
+@media(max-width:759px){.go{width:100%}}
+@media(hover:hover){.link:hover{text-decoration:underline;text-underline-offset:4px}.go:hover{filter:brightness(.93)}}
+/* Odpowiedzi. Znaki ✓ i × są w stylu, żeby nie trafiały do tekstu przycisku. */
+.pic svg{display:block;width:100%;max-width:440px;max-height:460px;margin:auto}.pic text{font-size:17px;font-weight:600}.pic svg>rect:first-child{stroke:none;fill:var(--pole)}.art .pic svg>rect:first-child{fill:none}
+.opt{display:grid;gap:10px;margin-top:26px}
+.opt button{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;background:var(--soft);border:2px solid transparent;border-radius:16px;padding:16px 18px;min-height:64px;font-weight:550}
+.opt button.yes{background:var(--okb);color:var(--ok);border-color:var(--ok)}.opt button.yes::after{content:"✓"}.opt button.no{background:var(--badb);color:var(--bad);border-color:var(--bad)}.opt button.no::after{content:"×"}.opt button::after{font-size:21px;font-weight:700}
+@media(hover:hover){.opt button:not(.yes):not(.no):hover{border-color:var(--line)}}
+.fb{margin-top:22px;color:var(--text);scroll-margin:90px 0 20px}.fb:empty{display:none}.fb b{display:block;font-size:20px;letter-spacing:-.02em;color:var(--ink)}.fb.dobrze b{color:var(--ok)}.fb.zle b{color:var(--bad)}
+/* Krok 2: rysunek pierwszy, obok sterowanie */
+#s1 .air .in>h2{margin-bottom:22px}#s1>.in>p{max-width:70ch;margin-top:26px!important;font-size:14.5px;color:var(--dim)}
+#pic1.pic{background:var(--pole);border-radius:28px;padding:14px}
+.ctl,#s1 #wyb{display:grid;gap:9px}#s1 #wyb:not(:empty){margin:0 0 9px}
+.ctl button,#s1 #wyb button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--soft);border:2px solid transparent;border-radius:14px;padding:12px 16px;min-height:54px;text-align:left;font-weight:600}
+.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%;color:var(--accent)}.ctl button[aria-pressed=true],#s1 #wyb button[aria-pressed=true]{background:var(--okb);color:var(--ok);border-color:var(--ok)}.ctl button[aria-pressed=true] span{color:inherit}
+.fazy{display:flex;flex-wrap:wrap;gap:2px 20px;margin:-10px 0 20px;padding:0;list-style:none;font-size:15px;color:var(--dim)}.fazy li[aria-current]{color:var(--accent);font-weight:700}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:0 0 16px}.read dt{font-size:14.5px;color:var(--dim)}.read dd{margin:0;font-size:22px;font-weight:700;letter-spacing:-.03em;line-height:1.2}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+#s1 .fb{color:var(--ink);font-weight:550;margin-top:0}
+@media(max-width:759px){#s1 #pic1.pic{padding:10px;margin:0 -8px}#s1 #pic1.pic svg{max-height:42vh}}
+/* Krok 3: duże zdanie, wykres, stan nagły, cztery sytuacje */
+.hero{padding:clamp(14px,4vw,48px) 0 0}.hero{position:relative}.hero::before{content:"";position:absolute;z-index:-1;inset:-140px 0 -40px;background:radial-gradient(38% 50% at 40% 36%,var(--s1),transparent),radial-gradient(36% 46% at 63% 30%,var(--s2),transparent);opacity:.2;pointer-events:none}
+.hero h2{font-size:clamp(33px,5vw,58px);line-height:1.05;letter-spacing:-.036em;max-width:17ch}.hero p:not(.note){font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin-top:22px;max-width:56ch}
+.wykres{margin-top:34px}.wykres>.miara{margin-top:0}
+@media(min-width:960px){.hero.obok{display:grid;grid-template-columns:7fr 5fr;gap:0 72px;grid-template-rows:auto 1fr}.hero.obok>*{grid-column:1}.hero.obok .wykres{grid-column:2;grid-row:1/4;align-self:center;margin-top:0}.hero.obok .miara{margin:0}.hero.obok h2{font-size:52px}}
+.miara{margin:34px 0 0;display:grid;gap:20px;max-width:760px}.miara dt{font-weight:650}.miara dd{margin:7px 0 0;color:var(--text)}.miara i{display:block;height:26px;border-radius:8px;background:var(--btn);margin-bottom:5px}.miara .pusta{background:none;border:2.5px dashed var(--btn)}.miara .zle i{background:var(--bad)}.miara .zle span{color:var(--bad);font-weight:700}
+.nagle{margin-top:clamp(44px,6vw,76px);border-radius:28px;background:var(--badb);padding:clamp(24px,4vw,48px)}.nagle h2{font-size:clamp(25px,2.8vw,34px);color:var(--bad);max-width:24ch}.nagle h2 .ik{display:block;width:34px;height:34px;margin-bottom:12px}.nagle h3{margin-top:30px}.nagle>p{font-size:15.5px;color:var(--ink)}
+@media(max-width:759px){.nagle{margin-left:-8px;margin-right:-8px}}
+.obj{list-style:none;margin:20px 0 0;padding:0;columns:2;column-gap:24px;font-weight:600}.obj li{break-inside:avoid;padding:4px 0;line-height:1.3}@media(min-width:900px){.obj{columns:3}}
+.kogo{margin:22px 0 0}.kogo div{display:grid;gap:2px 34px;padding:14px 0;border-top:1px solid var(--bad)}.kogo dt{color:var(--ink)}.kogo dd{margin:0;font-weight:700;color:var(--bad)}@media(min-width:760px){.kogo div{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.kroczki{margin:18px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:14px;max-width:66ch}.kroczki li{counter-increment:n;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}.kroczki li::before{content:counter(n);font-weight:700;font-size:20px;line-height:1.3;color:var(--bad)}
+.blok{margin-top:clamp(44px,6vw,76px)}
+.ikony{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:30px 52px}@media(min-width:680px){.ikony{grid-template-columns:1fr 1fr}}
+.ikony li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 16px;align-items:start}.ikony .ik{width:36px;height:36px;color:var(--accent);stroke-width:1.5}.ikony b{display:block;font-size:19px;line-height:1.3;letter-spacing:-.015em}.ikony span{display:block;color:var(--text)}.ikony strong{display:block;color:var(--accent);font-weight:650}
+.wiecej{border-bottom:1px solid var(--faint)}.zw{border-top:1px solid var(--faint)}.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:62px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font-size:28px;font-weight:300;color:var(--accent)}.zw[open] summary::after{content:"−"}.zw[open]{padding-bottom:22px}.zw summary+p{margin-top:0}
+.lista{margin:0;padding:0 0 0 1.1em;color:var(--text);max-width:66ch}.lista li{margin-top:.45em}.lista li:first-child{margin-top:0}
+/* Krok 4: jedno pytanie naraz */
+.quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ktore{display:flex;gap:8px;margin-bottom:26px}#ktore button{width:44px;border:0;border-radius:50%;background:var(--soft);padding:0;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
+.pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* Krok 5 */
+#chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
+.nastepna{display:flex;align-items:center;gap:20px;margin-top:clamp(44px,6vw,76px);color:var(--ink);text-decoration:none}.nastepna svg{width:112px;height:112px;border-radius:22px;flex:none}.nastepna small{display:block;font-size:15px;color:var(--dim)}.nastepna b{font-size:clamp(20px,2.4vw,27px);line-height:1.2;letter-spacing:-.022em}
+.konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+/* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
+.pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
+#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+@media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
+/* Stopka i okna */
+footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items:start;gap:4px 40px;font-size:14px}footer p{margin:0;color:var(--dim);max-width:78ch;padding-top:11px}footer .link{font-size:14.5px;flex:none}@media(max-width:759px){footer{flex-direction:column}}
+.gora{display:flex;justify-content:space-between;align-items:center;gap:14px}.gora h2{font-size:26px}dialog{background:var(--card);color:var(--ink);border:0;border-radius:28px;padding:28px;width:min(94%,620px);max-height:88vh;overflow:auto}dialog::backdrop{background:#071d32a6}dialog .gora button{background:none;border:0;width:44px;padding:0;display:grid;place-items:center}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @page{size:A4;margin:13mm 14mm}
 #karta{display:none}
-@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+@media print{nav,button,.seg,.spis,footer,.licz{display:none!important}main,main>section{width:auto;margin:0;padding:0;border:0;box-shadow:none}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
 /* Karta na tablicę: klasa kd na czas druku */
-.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
-#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
-#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
-#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
-#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:12.6pt/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:10pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1,#karta h2{letter-spacing:-.02em}#karta p,#karta a{color:#000}#karta h1{font-size:28pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg[width]{width:auto;height:auto;max-width:100%;margin:auto}#karta svg text{font-size:17px;font-weight:600}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:16.5pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font-size:19pt;line-height:1;font-weight:700}
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
-.kd #karta.gk{font-size:12.4pt;line-height:1.3}#karta.gk h1{font-size:28pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+.kd #karta.gk{font-size:11.6pt;line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
 #karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
-/* Odczyty i porównania */
-.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
-.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
-.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
-.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
-.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
-.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
 /* Tylko ta lekcja */
 :root{--air:#c7ecff}
 #wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 #wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
 .lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
-:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+:root{--hist0:#e6f0ff;--hist1:#c3d7f3;--hist2:#d8e5f7;--pole:#eff6ff;--s1:#6a9be0;--s2:#dbeaff}
 /* Ciemny motyw */
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#0e4a66;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
-:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#0e4a66;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--air:#0e4a66;--hist0:#162c4f;--hist1:#1d3b6f;--hist2:#19335e}}
+:root[data-theme=dark]{--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--air:#0e4a66;--hist0:#162c4f;--hist1:#1d3b6f;--hist2:#19335e}
 </style>
 </head>
 <body>
@@ -117,21 +155,18 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 <main>
 
 <section id="s0">
-  <div class="air"><div class="in two">
-    <div>
-      <h1>Tlenu miało wystarczyć na drogę. Skończył się przed badaniem</h1>
-      <p>Pacjent po wypadku motocyklowym ma niestabilne złamanie kręgosłupa. Jest pod respiratorem. Jedzie na rezonans. Butla z&nbsp;tlenem jest pełna w&nbsp;dwóch trzecich.</p>
-      <p>W&nbsp;pracowni trzeba usunąć cewnik z&nbsp;czujnikiem i&nbsp;przepiąć monitor. Czas mija. Przy układaniu do badania pacjent sinieje, a&nbsp;jego serce się zatrzymuje.</p>
-      <p><strong>Butla była pusta. Krążenie szybko wróciło, ale mózg został uszkodzony z&nbsp;niedotlenienia.</strong></p>
-    </div>
-    <div class="pic" id="pic0"></div>
-  </div></div>
-  <div class="in">
-    <h2 class="m">Za chwilę wieziesz na rezonans pacjenta pod respiratorem. Butla jest pełna w&nbsp;dwóch trzecich. Co robisz?</h2>
-    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-    <div class="dal"><button class="go" data-go="1">Jedź z&nbsp;pacjentem</button></div>
-    <p class="note">Zdarzenie z&nbsp;Francji opisał w&nbsp;2024 roku HAS, urząd do spraw jakości opieki zdrowotnej. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog.</p>
-  </div>
+ <div class="hist air">
+  <p class="meta">Lekcja 37 · 5 minut · wersja próbna</p>
+  <h1>Tlen skończył się przed rezonansem</h1>
+<p>Pacjent po wypadku motocyklowym ma niestabilne złamanie kręgosłupa. Jest pod respiratorem i&nbsp;jedzie na rezonans. Butla z&nbsp;tlenem jest pełna w&nbsp;dwóch trzecich. W&nbsp;pracowni trzeba usunąć cewnik z&nbsp;czujnikiem i&nbsp;przepiąć monitor. Czas mija.</p>
+<p>Przy układaniu do badania pacjent sinieje, a&nbsp;jego serce się zatrzymuje. Butla była pusta. Krążenie szybko wróciło, ale mózg został uszkodzony z&nbsp;niedotlenienia.</p>
+  <div class="art"><div class="pic" id="pic0"></div></div>
+ </div>
+ <div class="dec">
+  <h2>Za chwilę wieziesz na rezonans pacjenta pod respiratorem. Butla jest pełna w&nbsp;dwóch trzecich. Co robisz?</h2>
+  <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+  <div class="dal"><button class="go" data-go="1" id="cta">Jedź z&nbsp;pacjentem <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+ </div>
 </section>
 
 <section id="s1">
@@ -152,85 +187,115 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     </div>
   </div></div>
   <div class="in"><p style="margin:0">Rysunek nie pokazuje prawdziwego zużycia tlenu. To, na ile wystarczy butla, zależy od jej wielkości, ciśnienia i&nbsp;ustawień respiratora.</p>
-  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
 </section>
 
 <section id="s2">
-  <div class="air"><div class="in">
+  <div class="hero obok">
     <h2>Butla opróżniała się przez cały czas czekania</h2>
-    <div class="cmp">
-      <div><b>W&nbsp;zdarzeniu</b><div><i>droga</i><i>czujnik w&nbsp;cewniku</i><i>zmiana monitora</i><i class="x">pusta butla</i></div></div>
-      <div><b>Bezpieczniej</b><div><i>zapas policzony przed wyjazdem</i><i>w&nbsp;pracowni tlen ze ściany</i></div></div>
-    </div>
-    <p>Respirator był podłączony do butli także w&nbsp;pracowni. Gniazdo z&nbsp;tlenem w&nbsp;ścianie nie pomogło, bo nie było wystarczająco długiego przewodu.</p>
-  </div></div>
-  <div class="in">
-    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
-    <div class="traps">
-      <div><h3>„To tylko krótka droga”</h3><p>Dużo czasu zajęło przygotowanie. Sprawdzano, czy czujnik temperatury w&nbsp;cewniku może wejść do rezonansu, usunięto cewnik i&nbsp;przepinano monitor.</p></div>
-      <div><h3>„Dwie trzecie wystarczy”</h3><p>Pacjent dostawał bardzo dużo tlenu, więc butla szybko się opróżniała. Oddział miał od niedawna butle innej marki. Nie wszyscy przeszli szkolenie, a&nbsp;zapas trudniej było odczytać.</p></div>
-      <div><h3>„Respirator da znać”</h3><p>Na ekranie zawartość tlenu spadła z&nbsp;80% do 21%. Alarmu dźwiękowego ani świetlnego nikt nie zauważył.</p></div>
-      <div><h3>„Na oddziale wszystko czeka”</h3><p>W&nbsp;innym zdarzeniu zespół karetki przywiózł pacjenta po badaniu serca. Na oddziale zmieniła się obsada i&nbsp;nie ustalono, kto co robi. Pacjenta podłączono do wyłączonego respiratora. W&nbsp;czasie przekładania nie był pod monitorem. Zmarł.</p></div>
-    </div>
+    <p>Także w&nbsp;pracowni respirator brał tlen z&nbsp;butli. Do gniazda w&nbsp;ścianie nie było wystarczająco długiego przewodu.</p>
+    <div class="wykres"><svg viewBox="0 0 320 176" width="320" style="display:block;width:100%;max-width:400px;height:auto" role="img" aria-label="Cztery butle. Przy wyjeździe pełna w dwóch trzecich, przy usuwaniu cewnika mniej, przy zmianie monitora mało, przed badaniem pusta."><g style="fill:var(--line)"><rect x="18" y="22" width="44" height="118" rx="20"/><rect x="98" y="22" width="44" height="118" rx="20"/><rect x="178" y="22" width="44" height="118" rx="20"/><rect x="258" y="22" width="44" height="118" rx="20"/><rect x="33" y="8" width="14" height="20" rx="5"/><rect x="113" y="8" width="14" height="20" rx="5"/><rect x="193" y="8" width="14" height="20" rx="5"/><rect x="273" y="8" width="14" height="20" rx="5"/></g><g style="fill:var(--btn)"><path d="M18 61H62V120Q62 140 42 140H38Q18 140 18 120Z"/><path d="M98 95H142V120Q142 140 122 140H118Q98 140 98 120Z"/></g><path d="M178 116H222V120Q222 140 202 140H198Q178 140 178 120Z" style="fill:var(--bad)"/><path d="M270 71L290 91M290 71L270 91" style="stroke:var(--bad);stroke-width:6;stroke-linecap:round"/><g style="fill:var(--ink);font-size:16px;font-weight:650" text-anchor="middle"><text x="40" y="166">wyjazd</text><text x="120" y="166">cewnik</text><text x="200" y="166">monitor</text><text x="279" y="166">badanie</text></g></svg>
+    <p class="note">Zapas w&nbsp;butli. Schemat bez skali.</p></div>
   </div>
-  <div class="soft"><div class="in num">
-    <div><b>80% → 21%</b>tyle pokazał respirator, gdy butla się opróżniła. 21% to tyle, ile jest w&nbsp;zwykłym powietrzu.</div>
-    <div><b>7 do 17 na 100</b>przewozów pacjentów w&nbsp;ciężkim stanie wiąże się z&nbsp;powikłaniem groźnym dla życia. Badania bardzo się tu różnią.</div>
-  </div></div>
-  <div class="in two top">
-    <div><h2 class="m">Zanim wyjedziecie</h2>
-    <ul class="lista"><li><strong>Zapytaj, czy ten przewóz jest konieczny</strong> właśnie teraz.</li><li><strong>Policz tlen na całość:</strong> droga tam, przygotowanie, badanie, droga z&nbsp;powrotem i&nbsp;zapas na opóźnienie.</li><li><strong>Weź długi przewód</strong> do gniazda w&nbsp;ścianie oraz worek samorozprężalny z&nbsp;maską, zbiornikiem i&nbsp;przewodem do tlenu.</li><li><strong>Zadzwoń do pracowni:</strong> co nie może wejść do rezonansu? Na jakim respiratorze i&nbsp;na jakim tlenie pacjent będzie w&nbsp;środku? Cewnik z&nbsp;czujnikiem wymieńcie na oddziale, jeśli lekarz się zgodzi.</li><li><strong>Wasza butla, respirator i&nbsp;worek zostają przed pokojem z&nbsp;magnesem,</strong> chyba że pracownia je dopuściła.</li><li><strong>Pacjent jest cały czas pod monitorem,</strong> z&nbsp;saturacją i&nbsp;pomiarem wydychanego CO₂. W&nbsp;pracowni najpierw podłączcie nowy monitor, potem odłączcie stary.</li><li><strong>Jedna osoba pilnuje tlenu.</strong> Odczytuje butlę na głos na każdym przystanku.</li></ul>
-    <h2 class="m" style="margin-top:28px">Gdy pacjent wraca na oddział</h2>
-    <ul class="lista"><li>Respirator oddziału <strong>już działa na sztucznym płucu,</strong> zanim pacjent przyjedzie.</li><li>Zanim go przełączycie, ustalcie na głos, <strong>kto co robi.</strong></li><li>Pacjent zostaje pod monitorem, gdy go przekładacie. Sprawdźcie zapas w&nbsp;butli: może być resztka.</li><li>Po przełączeniu patrzycie: <strong>czy klatka się unosi, a&nbsp;ekran pokazuje wydychaną objętość i&nbsp;CO₂?</strong></li><li>Respirator transportowy zostaje włączony przy łóżku, dopóki tego nie sprawdzicie.</li></ul>
-    <p>HAS zaleca: ocenić, czy przewóz jest konieczny, nie przerywać obserwacji, zapewnić przeszkolony zespół z&nbsp;lekami ratunkowymi, procedurę, sprzęt, listę kontrolną i&nbsp;możliwość wezwania pomocy. Przypomina też o&nbsp;pomiarze saturacji i&nbsp;CO₂. Pozostałe szczegóły to nasze rady.</p></div>
-    <div><h2 class="m">Gdy pacjent pod respiratorem sinieje lub spada saturacja</h2>
-    <ul class="lista"><li><strong>Głośno wołajcie pomoc.</strong></li><li><strong>Jesteście w&nbsp;pokoju z&nbsp;magnesem?</strong> Od razu wywieźcie pacjenta stołem aparatu lub wózkiem pracowni. Nie odłączajcie działającego respiratora, dopóki nie macie w&nbsp;ręku worka. Wolno tam używać tylko sprzętu, który dopuściła pracownia. Nie ma tętna? Uciskajcie klatkę od razu i&nbsp;jak najszybciej wyjedźcie.</li><li><strong>Pierwsza osoba zostaje przy głowie:</strong> odłącza respirator i&nbsp;wentyluje workiem przez rurkę.</li><li><strong>Druga osoba podłącza tlen do worka,</strong> ze ściany albo z&nbsp;nowej butli. Otwiera zawór i&nbsp;patrzy, czy zbiornik worka się wypełnia. Bez tlenu worek podaje tylko powietrze.</li><li><strong>W&nbsp;tym samym czasie sprawdźcie tętno na szyi.</strong> Nie ma go lub nie macie pewności? Zacznijcie resuscytację.</li><li><strong>Klatka się nie unosi albo nie widać wydychanego CO₂?</strong> Rurka mogła się wysunąć, zagiąć lub zatkać. Wysunęła się? Wentylujcie przez maskę i&nbsp;wezwijcie osobę, która intubuje.</li><li><strong>Nie ma poprawy mimo tlenu?</strong> Lekarz szuka innej przyczyny, na przykład odmy.</li></ul>
-    <p>Uraz kręgosłupa nie jest powodem, żeby czekać z&nbsp;wentylacją lub uciskaniem klatki. Przenoście pacjenta w&nbsp;kilka osób, z&nbsp;głową i&nbsp;tułowiem w&nbsp;jednej linii.</p>
-    <p>To nasza rada, a&nbsp;nie treść HAS. Pierwszeństwo ma procedura szpitala.</p></div>
+  <div class="nagle">
+    <h2><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg>Pacjent pod respiratorem sinieje lub spada mu saturacja</h2>
+    <ol class="kroczki">
+      <li><span><strong>Głośno wołajcie pomoc.</strong></span></li>
+      <li><span><strong>Jesteście w&nbsp;pokoju z&nbsp;magnesem? Od razu wywieźcie pacjenta</strong> stołem aparatu lub wózkiem pracowni. Nie odłączajcie działającego respiratora, dopóki nie macie w&nbsp;ręku worka. Wolno tam używać tylko sprzętu, który dopuściła pracownia. Nie ma tętna? Uciskajcie klatkę od razu i&nbsp;jak najszybciej wyjedźcie.</span></li>
+      <li><span><strong>Pierwsza osoba zostaje przy głowie:</strong> odłącza respirator i&nbsp;wentyluje workiem przez rurkę.</span></li>
+      <li><span><strong>Druga osoba podłącza tlen do worka,</strong> ze ściany albo z&nbsp;nowej butli. Otwiera zawór i&nbsp;patrzy, czy zbiornik worka się wypełnia. Bez tlenu worek podaje tylko powietrze.</span></li>
+      <li><span><strong>W&nbsp;tym samym czasie sprawdźcie tętno na szyi.</strong> Nie ma go lub nie macie pewności? Zacznijcie resuscytację.</span></li>
+    </ol>
+    <dl class="kogo">
+      <div><dt>Klatka się nie unosi albo nie widać wydychanego CO₂</dt><dd>Rurka mogła się wysunąć, zagiąć lub zatkać. Wysunęła się? Wentylujcie przez maskę i&nbsp;wezwijcie osobę, która intubuje</dd></div>
+      <div><dt>Nie ma poprawy mimo tlenu</dt><dd>Lekarz szuka innej przyczyny, na przykład odmy</dd></div>
+    </dl>
+    <p><strong>Uraz kręgosłupa nie jest powodem, żeby czekać</strong> z&nbsp;wentylacją lub uciskaniem klatki. Przenoście pacjenta w&nbsp;kilka osób, z&nbsp;głową i&nbsp;tułowiem w&nbsp;jednej linii.</p>
+    <p>To nasza rada, a&nbsp;nie treść HAS. Pierwszeństwo ma procedura szpitala.</p>
   </div>
-  <div class="in" style="padding-top:0">
-    <div class="pl"><h3 data-zwin>Trzecie zdarzenie: źle złożony układ</h3><p>Szpital nie miał wolnego respiratora do rezonansu, więc w&nbsp;czasie badania pacjenta wentylowano ręcznie. Układ rur był źle złożony, a&nbsp;nikt doświadczony go nie sprawdził. Serce się zatrzymało, ale krążenie wróciło. W&nbsp;magazynie nie było gotowego zestawu ani rysunku, jak go złożyć.</p></div>
-    <div class="pl" style="margin-top:16px"><h3>W&nbsp;Polsce</h3><p>Butle, zawory i&nbsp;respiratory transportowe różnią się między szpitalami. Zapytajcie dział gazów medycznych lub producenta o&nbsp;tabelę, która pokazuje, na ile wystarcza wasza butla przy waszym respiratorze. Niektóre respiratory zużywają tlen także do własnego napędu, więc tabela dla maski może wprowadzić w&nbsp;błąd.</p></div>
+  <div class="blok">
+    <h2 class="m">Zanim wyjedziecie</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v13h-9l-5 4v-4H3z"/><path d="M9.800 8.500a2.300 2.300 0 1 1 3.200 2.300c-.7.3-1 .7-1 1.400M12 14.300v.1"/></svg><div><b>Zapytajcie, czy ten przewóz jest konieczny właśnie teraz</b></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Policzcie tlen na całość</b><strong>Droga tam, przygotowanie, badanie, droga z&nbsp;powrotem i&nbsp;zapas na opóźnienie.</strong><span>W&nbsp;Polsce butle, zawory i&nbsp;respiratory są różne, więc poproście dział gazów medycznych lub producenta o&nbsp;tabelę dla waszej butli i&nbsp;waszego respiratora. Tabela dla maski może wprowadzić w&nbsp;błąd, bo niektóre respiratory zużywają tlen także do własnego napędu.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18v12H3zM9 8V4h6v4M12 11v6M9 14h6"/></svg><div><b>Weźcie długi przewód i&nbsp;worek</b><strong>Przy dłuższym postoju, także w&nbsp;pracowni, przełączcie pacjenta na tlen ze ściany.</strong><span>Worek samorozprężalny ma mieć maskę, zbiornik i&nbsp;przewód do tlenu.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h3.500l1.500 5-2.200 1.700a12 12 0 0 0 5.500 5.500L16 13l5 1.500V18a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg><div><b>Zadzwońcie do pracowni</b><span>Co nie może wejść do rezonansu? Na jakim respiratorze i&nbsp;na jakim tlenie pacjent będzie w&nbsp;środku? Cewnik z&nbsp;czujnikiem wymieńcie na oddziale, jeśli lekarz się zgodzi.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.800 5.800l12.400 12.400"/></svg><div><b>Wasza butla, respirator i&nbsp;worek zostają przed pokojem z&nbsp;magnesem</b><strong>Wjeżdża tylko to, co dopuściła pracownia.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2.600A4.500 4.500 0 0 1 20 9c0 6-8 11-8 11z"/></svg><div><b>Pacjent jest cały czas pod monitorem</b><span>Z&nbsp;saturacją i&nbsp;pomiarem wydychanego CO₂.</span><strong>W&nbsp;pracowni najpierw podłączcie nowy monitor, potem odłączcie stary.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><b>Jedna osoba pilnuje tlenu</b><span>Odczytuje butlę na głos na każdym przystanku.</span></div></li>
+    </ul>
   </div>
-  <div class="air"><div class="in">
-    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
-    <ol class="four"><li><b>Licz tlen razem z&nbsp;czekaniem</b>i&nbsp;dodaj zapas</li><li><b>Dłuższy postój? Tlen ze ściany</b>butla nie wjeżdża do pokoju z&nbsp;magnesem</li><li><b>Sinieje? Worek i&nbsp;tlen</b>jedna osoba wentyluje, druga podłącza tlen</li><li><b>Respirator działa, zanim go podłączysz</b>potem patrz na klatkę</li></ol>
-    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
-  </div></div>
+  <div class="blok">
+    <h2 class="m">Pacjent wraca na oddział</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9a8 8 0 0 1 14-3l2 2M20 3v5h-5M20 15a8 8 0 0 1-14 3l-2-2M4 21v-5h5"/></svg><div><b>Respirator oddziału już działa</b><span>Pracuje na płucu testowym (sztucznym płucu), zanim pacjent przyjedzie.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15.500 5a3.500 3.500 0 0 1 0 6.500M17 14.300c3 .6 5 2.500 5 5.700"/></svg><div><b>Przed przełączeniem ustalcie na głos, kto co robi</b></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2.600A4.500 4.500 0 0 1 20 9c0 6-8 11-8 11z"/></svg><div><b>Pacjent zostaje pod monitorem, gdy go przekładacie</b><span>Sprawdźcie zapas w&nbsp;butli: może być resztka.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><b>Po przełączeniu patrzcie</b><strong>Czy klatka się unosi, a&nbsp;ekran pokazuje wydychaną objętość i&nbsp;CO₂?</strong><span>Dopóki tego nie sprawdzicie, respirator transportowy zostaje włączony przy łóżku.</span></div></li>
+    </ul>
+    <p class="note">HAS zaleca: ocenić, czy przewóz jest konieczny, nie przerywać obserwacji, zapewnić przeszkolony zespół z&nbsp;lekami ratunkowymi, procedurę, sprzęt, listę kontrolną i&nbsp;możliwość wezwania pomocy. Przypomina też o&nbsp;pomiarze saturacji i&nbsp;CO₂. Pozostałe szczegóły, na tej liście i&nbsp;na liście „Zanim wyjedziecie”, to nasze rady.</p>
+  </div>
+  <div class="blok">
+    <h2 class="m">Dlaczego łatwo to przeoczyć</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>„To tylko krótka droga”</b><span>Długo trwało przygotowanie: pytanie, czy czujnik temperatury w&nbsp;cewniku może wejść do rezonansu, usunięcie cewnika i&nbsp;zmiana monitora.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="7"/><path d="M15.700 15.700 21 21"/></svg><div><b>„Dwie trzecie wystarczy”</b><span>Pacjent dostawał bardzo dużo tlenu, więc butla szybko się opróżniała. Oddział miał od niedawna butle innej marki. Nie wszyscy przeszli szkolenie, a&nbsp;zapas trudniej było odczytać.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg><div><b>„Respirator da znać”</b><span>Na ekranie zawartość tlenu spadła z&nbsp;80% do 21%, czyli do tylu, ile jest w&nbsp;zwykłym powietrzu. Alarmu dźwiękowego ani świetlnego nikt nie zauważył.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5v14M3 16h18v3M21 16v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="12" r="1.800"/></svg><div><b>„Na oddziale wszystko czeka”</b><span>W&nbsp;innym zdarzeniu zespół karetki przywiózł pacjenta po badaniu serca. Na oddziale zmieniła się obsada i&nbsp;nie ustalono, kto co robi. Pacjenta podłączono do wyłączonego respiratora. W&nbsp;czasie przekładania nie był pod monitorem. Zmarł.</span></div></li>
+    </ul>
+  </div>
+  <div class="blok wiecej">
+    <details class="zw"><summary><h3>Trzecie zdarzenie: źle złożony układ</h3></summary>
+      <p>Szpital nie miał wolnego respiratora do rezonansu, więc w&nbsp;czasie badania pacjenta wentylowano ręcznie. Układ rur był źle złożony, a&nbsp;nikt doświadczony go nie sprawdził. Serce się zatrzymało, ale krążenie wróciło. W&nbsp;magazynie nie było gotowego zestawu ani rysunku, jak go złożyć.</p></details>
+    <details class="zw"><summary><h3>Jak często przewóz się komplikuje</h3></summary>
+      <p><strong>Od 7 do 17 na 100</strong> przewozów pacjentów w&nbsp;ciężkim stanie wiąże się z&nbsp;powikłaniem groźnym dla życia. Badania bardzo się tu różnią.</p></details>
+  </div>
+  <div class="dal"><button class="go" data-go="3">Przejdź do testu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
 </section>
 
 <section id="s3">
-  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
-  <div class="in" id="quiz" style="padding-bottom:0"></div>
-  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+  <div class="quiz">
+    <div id="ktore" role="group" aria-label="Pytania testu"></div>
+    <h2 class="cichy">Test</h2>
+    <div id="quiz"></div>
+    <p id="score" aria-live="polite"></p>
+    <div class="dal"><button class="go" id="nast"></button></div>
+  </div>
 </section>
 
 <section id="s4">
-  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
-  <div class="in" id="chk" style="padding-top:10px"></div>
-  <div class="soft"><div class="in two top">
-    <div>
-      <h2 class="m">Lista do wyjaśnienia</h2>
-      <div class="txt" id="out" tabindex="0"></div>
-      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
-    </div>
-    <div>
-      <h2 class="m">Minuta na odprawie lub raporcie</h2>
-      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
-      <div class="txt" id="odp" tabindex="0"></div>
-      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
-    </div>
-  </div></div>
-  <div class="in note" id="zrodla">
-    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div id="chk"></div>
+  <div class="blok" id="lis">
+    <h2 class="m">Lista do wyjaśnienia</h2>
+    <div class="txt" id="out" tabindex="0"></div>
+    <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+  </div>
+  <div class="blok">
+    <h2 class="m">Opowiedz o&nbsp;tym na odprawie</h2>
+    <p>Mamy gotowy tekst na minutę i&nbsp;kartę A4 na tablicę.</p>
+    <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę</button><span id="cp2" aria-live="polite"></span></div>
+    <details class="zw" id="dodp"><summary><h3>Zobacz tekst</h3></summary><div class="txt" id="odp" tabindex="0"></div></details>
+  </div>
+  <a class="nastepna" href="../38-brakujacy-gazik/index.html"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="o38a" gradientTransform="rotate(72.1 .5 .5)"><stop stop-color="#3b8fb0"/><stop offset="1" stop-color="#173f6b"/></linearGradient><linearGradient id="o38b" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cdeef0"/></linearGradient><radialGradient id="o38c" cx="0.27" cy="0" r=".9"><stop stop-color="#cdeef0" stop-opacity=".75"/><stop offset="1" stop-color="#cdeef0" stop-opacity="0"/></radialGradient></defs><rect width="400" height="400" fill="url(#o38a)"/><rect width="400" height="400" fill="url(#o38c)"/><circle cx="283.6" cy="-22.7" r="330" fill="#3b8fb0" opacity="0.3"/><circle cx="283.6" cy="-22.7" r="262" fill="#cdeef0" opacity="0.4"/><circle cx="283.6" cy="-22.7" r="196" fill="#3b8fb0" opacity="0.5"/><circle cx="283.6" cy="-22.7" r="132" fill="#cdeef0" opacity="0.7"/><circle cx="283.6" cy="-22.7" r="72" fill="#3b8fb0" opacity="0.8"/><path d="M83.6 420L237.6 -22.7H329.6L483.6 420Z" fill="#fff" opacity=".22"/><rect x="107" y="319.8" width="182.2" height="26" rx="13" fill="#cdeef0"/></svg><span><small>Następna lekcja</small><b>Brakowało jednego gazika. Zdjęcie go nie pokazało</b></span></a>
+  <div class="dal konc"><a class="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" href="../../powtorka.html">Pięć pytań na dziś</a><button class="link" data-okno="ono">Zacznij tę lekcję od nowa</button></div>
+</section>
+
+<footer><p id="nota">Zdarzenie z&nbsp;Francji opisał w&nbsp;2024 roku HAS, urząd do spraw jakości opieki zdrowotnej. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog.</p><p id="notak" hidden>Wersja próbna. Przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista.</p><button class="link" data-okno="ozr">Źródła</button></footer>
+
+<dialog id="ozr" aria-labelledby="hzr"><div class="gora"><h2 id="hzr">Źródła i&nbsp;zastrzeżenia</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <div id="zrodla">
     <p>Zdarzenia, przyczyny, liczby i&nbsp;zalecenia: <a href="https://www.has-sante.fr/jcms/p_3502633">HAS, Flash sécurité patient: „Transport intrahospitalier des patients de soins critiques. Le transport lui aussi est critique”</a>, 21 marca 2024. HAS podaje od 6,7% do 16,8% przewozów. Zaokrągliliśmy to.</p>
-    <p>Nasze wnioski, a&nbsp;nie treść HAS: słowa w&nbsp;cudzysłowach przy pułapkach, kolejne przystanki i&nbsp;zużycie tlenu w&nbsp;ćwiczeniu, kolejność przełączania po powrocie, uwagi o&nbsp;magnesie i&nbsp;napędzie respiratora, sytuacje w&nbsp;teście oraz lista „Gdy pacjent pod respiratorem sinieje”.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść HAS: słowa w&nbsp;cudzysłowach w&nbsp;kroku „Dlaczego”, kolejne przystanki i&nbsp;zużycie tlenu w&nbsp;ćwiczeniu, kolejność przełączania po powrocie, uwagi o&nbsp;magnesie i&nbsp;napędzie respiratora, sytuacje w&nbsp;teście oraz czerwona ramka „Pacjent pod respiratorem sinieje lub spada mu saturacja”.</p>
     <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
     <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
     <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
-    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
   </div>
-</section>
+</dialog>
+<dialog id="ono" aria-labelledby="hno"><div class="gora"><h2 id="hno">Zacząć od nowa?</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p>Znikną odpowiedzi, wynik testu i&nbsp;lista z&nbsp;tej lekcji. Postęp w&nbsp;innych lekcjach zostanie.</p>
+  <div class="dal"><button class="go" id="nowa">Wyczyść i&nbsp;zacznij</button></div>
+</dialog>
 
 <!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
 <div id="karta" data-kto="anestezjolog" data-zat=""></div>
@@ -239,28 +304,28 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 {
 // ===== Treść tej lekcji =====
 const INFO={nr:'37',lista:'Tlen w transporcie: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: weźcie swoją butlę i niech każdy powie, na ile wystarczy pacjentowi, który potrzebuje dużo tlenu.',
-odprawa:`We Francji pacjent pod respiratorem jechał na rezonans. Przygotowanie w pracowni się przeciągnęło i butla z tlenem się opróżniła. Alarmu nikt nie zauważył. Serce pacjenta się zatrzymało, a mózg został uszkodzony.
+odprawa:`We Francji pacjent pod respiratorem jechał na rezonans. Przygotowanie trwało długo, butla się opróżniła, alarmu nikt nie zauważył. Serce stanęło, a mózg został uszkodzony.
 
 Prosimy o pięć rzeczy:
-1. Liczymy tlen na drogę, czekanie, badanie i powrót. Dodajemy zapas.
-2. Przy dłuższym postoju przełączamy pacjenta na tlen ze ściany. Zwykła butla nigdy nie wjeżdża do pokoju z magnesem.
-3. Pacjent jest cały czas pod monitorem. Worek ze zbiornikiem na tlen jedzie razem z nim.
-4. Pacjent sinieje? Wołamy pomoc. Jedna osoba wentyluje workiem, druga podłącza do worka tlen.
-5. Respirator oddziału działa na sztucznym płucu, zanim pacjent wróci. Po przełączeniu patrzymy na klatkę.
+1. Liczymy tlen na drogę, czekanie, badanie i powrót, z zapasem.
+2. Na dłuższym postoju dajemy tlen ze ściany. Zwykła butla nigdy nie wjeżdża do pokoju z magnesem, worek tylko za zgodą pracowni.
+3. Pacjent jest stale pod monitorem. Worek ze zbiornikiem na tlen jedzie z nim.
+4. Pacjent sinieje albo spada mu saturacja? Wołamy pomoc. Jedna osoba wentyluje workiem, druga podłącza do niego tlen. Sprawdzamy tętno. Nie ma go lub nie mamy pewności? Resuscytacja. Z pokoju z magnesem jak najszybciej wyjeżdżamy stołem aparatu lub wózkiem pracowni.
+5. Respirator oddziału działa na płucu testowym, zanim pacjent wróci. Po przełączeniu patrzymy na klatkę.
 
-Na ile wystarczy nasza butla pacjentowi, który potrzebuje dużo tlenu?`};
+Na ile starczy nasza butla, gdy pacjent bierze dużo tlenu?`};
 const QS=[
  {o:[['Jadę od razu, bo do pracowni jest naprawdę blisko',0,'Droga to tylko część czasu.','W opisanym zdarzeniu tlen skończył się w pracowni, w czasie przygotowań.'],
      ['Jadę, a w pracowni będę pilnować alarmu respiratora',0,'Alarm może umknąć.','W opisanym zdarzeniu nikt go nie zauważył. To za późny sygnał.'],
      ['Liczę tlen na drogę, czekanie, badanie i powrót',1,'Tak.','Dodaj zapas i weź długi przewód do gniazda w ścianie. Nie umiesz policzyć? Zapytaj, zanim ruszycie.']]},
  {q:'W pracowni słyszysz, że przygotowanie się przedłuży. Co robisz najpierw?',
-  o:[['Pomagam, żeby pacjent szybciej trafił na badanie',0,'Tlenu ubywa, gdy pomagasz.','Najpierw zapewnij tlen, potem przyspieszaj przygotowania.'],['Sprawdzam butlę i przełączam na tlen ze ściany',1,'Tak.','Potem sprawdź saturację i ekran respiratora, zakręć butlę i policz, czy wystarczy na powrót. Jeśli nie, od razu poproś o nową.'],['Pytam, ile to potrwa, i siadam przy monitorze',0,'Samo patrzenie nie doda tlenu.','Saturacja może spaść dopiero wtedy, gdy butla jest już pusta.']]},
+  o:[['Pomagam, żeby pacjent szybciej trafił na badanie',0,'W tym czasie tlenu ubywa.','Najpierw przełącz pacjenta na tlen ze ściany, potem pomagaj w przygotowaniach.'],['Sprawdzam butlę i przełączam na tlen ze ściany',1,'Tak.','Potem sprawdź saturację i ekran respiratora, zakręć butlę i policz, czy wystarczy na powrót. Jeśli nie, od razu poproś o nową.'],['Pytam, ile to potrwa, i siadam przy monitorze',0,'Samo patrzenie nie doda tlenu.','Saturacja może spaść dopiero wtedy, gdy butla jest już pusta.']]},
  {q:'Pacjent pod respiratorem sinieje. Butla jest pusta. Co robisz?',
   o:[['Wentyluję workiem i wołam, żeby ktoś przyniósł tlen',1,'Tak.','Na razie to tylko powietrze, a ten pacjent potrzebuje dużo tlenu. Druga osoba jak najszybciej podłącza tlen do worka.'],['Biegnę po nową butlę i jak najszybciej wracam',0,'Pacjent zostaje bez tlenu i bez opieki.','Zostań i wentyluj. Po butlę wyślij kogoś innego.'],['Ustawiam na respiratorze najwyższe stężenie tlenu',0,'Z pustej butli nic nie popłynie.','Wentyluj workiem, a druga osoba niech podłączy do niego tlen.']]},
  {q:'Pacjent wraca z badania. Kiedy przełączasz go na respirator oddziału?',
-  o:[['Gdy ekran respiratora świeci i nic nie alarmuje',0,'Może być tylko w trybie czuwania.','Ekran może świecić, a urządzenie nie podaje oddechów.'],['Gdy respirator podaje już oddechy na sztuczne płuco',1,'Tak.','Potem od razu popatrz, czy klatka się unosi, a ekran pokazuje wydychaną objętość i CO₂.'],['Od razu, a uruchamiam go zaraz po podłączeniu',0,'Tak doszło do innego zdarzenia.','Pacjenta podłączono do wyłączonego respiratora.']]}];
+  o:[['Gdy ekran respiratora świeci i nic nie alarmuje',0,'Może być tylko w trybie czuwania.','Ekran może świecić, a urządzenie nie podaje oddechów.'],['Gdy respirator podaje już oddechy na płuco testowe',1,'Tak.','Potem od razu popatrz, czy klatka się unosi, a ekran pokazuje wydychaną objętość i CO₂.'],['Od razu, a uruchamiam go zaraz po podłączeniu',0,'Tak doszło do innego zdarzenia.','Pacjenta podłączono do wyłączonego respiratora.']]}];
 const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',LE='lekarz kierujący oddziałem',GA='osoba odpowiedzialna za gazy medyczne',PR='kierownik pracowni rezonansu',AP='osoba odpowiedzialna za sprzęt';
-const CH=[['Czy przy butlach wisi tabela, na ile wystarczają przy różnym zużyciu?',GA],['Czy wszyscy umieją odczytać zapas na butlach, których teraz używamy?',OD],['Czy długi przewód do gniazda z tlenem jedzie zawsze z pacjentem i pasuje w pracowni?',AP],['Czy mamy listę kontrolną na przewóz pacjenta pod respiratorem?',LE],['Czy przed wyjazdem wiemy, co trzeba zdjąć lub wymienić do rezonansu?',PR],['Czy respirator na powrót pacjenta czeka włączony, na sztucznym płucu?',OD]];
+const CH=[['Czy przy butlach wisi tabela, na ile wystarczają przy różnym zużyciu?',GA],['Czy wszyscy umieją odczytać zapas na butlach, których teraz używamy?',OD],['Czy długi przewód do gniazda z tlenem jedzie zawsze z pacjentem i pasuje w pracowni?',AP],['Czy mamy listę kontrolną na przewóz pacjenta pod respiratorem?',LE],['Czy przed wyjazdem wiemy, co trzeba zdjąć lub wymienić do rezonansu?',PR],['Czy respirator na powrót pacjenta czeka włączony, na płucu testowym?',OD]];
 
 // Ćwiczenie. f: 0 droga, 1 kolejność przy łóżku, 2 oddział. k = przystanek 0-5, v = sprawdzono butlę na tym przystanku, kab = próba z krótkim przewodem
 // kon = koniec drogi ('' | zap zapas przed wyjazdem | nowa druga butla | pus pusta), c = zrobione czynności, bl = błąd na ekranie, ile = liczba błędów, z = zmiany
@@ -287,7 +352,7 @@ ${respT(160,128,pus?'21%':'80%',pus)}${T(64,128,'tlen',15)}${T(64,146,'dla pacje
 ${zegar(s.k,s.v||s.kon,s.kon)}${T(326,284,dob?'pełna butla':pus?'pusta':s.v?POZ[s.k][1]:'nie sprawdzono',17,pus||(s.v&&!dob&&s.k>2)?CZ:TE)}${T(326,130,'butla',15)}
 ${s.kab&&!s.kon?`<rect x="376" y="296" width="22" height="26" rx="4" fill="#fff" stroke="${k}" stroke-width="4"/><circle cx="387" cy="309" r="4" fill="${k}"/><path d="M244 309H306" stroke="${k}" stroke-width="8" stroke-linecap="round"/><path d="M244 309H306" stroke="${TL}" stroke-width="3.5" stroke-linecap="round"/><path d="M314 309H372" stroke="${CZ}" stroke-width="4" stroke-dasharray="6 7"/>`:''}`)};
 // kolejność po powrocie
-const CZY={wlc:'Uruchom respirator oddziału na sztucznym płucu',mon:'Dopilnuj, żeby monitor działał przy przekładaniu',prz:'Przełącz pacjenta na respirator oddziału',klt:'Sprawdź ruch klatki i wydychane CO₂'};
+const CZY={wlc:'Uruchom respirator oddziału na płucu testowym',mon:'Dopilnuj, żeby monitor działał przy przekładaniu',prz:'Przełącz pacjenta na respirator oddziału',klt:'Sprawdź ruch klatki i wydychane CO₂'};
 const fala=(x,y,c,d)=>`<path d="M${x} ${y}h12l5 -${d}l7 ${d*1.7}l6 -${d*.7}h16" stroke="${c}" stroke-width="3.5" fill="none" stroke-linejoin="round"/>`;
 const lozko=s=>{const h=x=>s.c.includes(x),e=s.bl,na=h('prz')||e,dz=h('wlc'),mo=h('mon'),sin=e==='wlc';return rama(334,`Pacjent wrócił z badania. Respirator oddziału: ${dz?'działa':'wyłączony'}. ${na?'Pacjent jest do niego podłączony.':'Pacjent jest jeszcze na respiratorze transportowym.'} ${sin?'Nie dostaje oddechów i sinieje.':''}`,`
 <rect x="150" y="18" width="98" height="64" rx="8" fill="#e9eef1" stroke="${k}" stroke-width="5"/><rect x="159" y="27" width="80" height="46" rx="4" fill="#17414d"/>${mo?fala(172,56,'#8ff0c4',18):T(199,58,e==='mon'?'brak':'?',20,e==='mon'?'#ffb9a6':'#fff')}${T(199,102,'monitor',15)}
@@ -296,7 +361,7 @@ ${lezy(sin)}${respT(64,86,na?'—':'działa',0).replace('font-size:19px','font-s
 <path d="M340 306V214M312 308H368" stroke="${k}" stroke-width="7" stroke-linecap="round"/><rect x="290" y="112" width="100" height="104" rx="10" fill="#e9eef1" stroke="${k}" stroke-width="5"/><rect x="300" y="122" width="80" height="54" rx="5" fill="${dz?'#17414d':sin?CZ:'#3b4a50'}"/>${dz?fala(316,158,TL,20):T(340,156,'wyłącz.',17,'#fff')}<circle cx="312" cy="196" r="6" fill="${dz?TE:'#fff'}" stroke="${k}" stroke-width="3"/>${T(340,100,'oddziałowy',15)}
 ${dz&&!na?`<path d="M290 200Q272 214 272 232" stroke="${k}" stroke-width="7" fill="none"/><path d="M272 230Q254 246 260 266Q272 278 284 266Q290 246 272 230Z" fill="#7fc3b4" stroke="${k}" stroke-width="4"/>${T(274,292,'sztuczne',14)}${T(274,308,'płuco',14)}`:''}
 ${h('klt')?`<path d="M128 190Q160 166 196 190" stroke="${TE}" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M150 164L162 150L174 164" stroke="${TE}" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:''}${sin?T(170,226,'brak oddechów',17,CZ):''}`)};
-const ZAB={zap:['Zapas tlenu','oceniany na oko','liczony z czekaniem'],prz:['Przewód do ściany','za krótki','długi, jedzie z pacjentem'],res:['Respirator na powrót','wyłączony','działa na sztucznym płucu'],lis:['Lista przed wyjazdem','każdy ma swoją w głowie','jedna, czytana na głos']};
+const ZAB={zap:['Zapas tlenu','oceniany na oko','liczony z czekaniem'],prz:['Przewód do ściany','za krótki','długi, jedzie z pacjentem'],res:['Respirator na powrót','wyłączony','działa na płucu testowym'],lis:['Lista przed wyjazdem','każdy ma swoją w głowie','jedna, czytana na głos']};
 const oddz=z=>rama(340,`Sprzęt do przewozu i cztery zasady. Zrobione zmiany: ${Object.values(z).filter(x=>x).length} z 4.`,`
 ${[52,z.zap?92:0].filter(x=>x).map(x=>`<path d="M${x-15} 104V46Q${x-15} 32 ${x} 32T${x+15} 46V104Z" fill="#eef2f4" stroke="${k}" stroke-width="4.5"/><path d="M${x-6} 32V22H${x+6}V32" stroke="${k}" stroke-width="4.5" fill="#c9d3d8"/>${T(x,78,'O₂',15)}`).join('')}${z.zap?'':`<rect x="77" y="32" width="30" height="72" rx="8" fill="none" stroke="${CZ}" stroke-width="4" stroke-dasharray="8 6"/>${T(92,76,'?',22,CZ)}`}
 <rect x="158" y="46" width="30" height="34" rx="5" fill="#fff" stroke="${k}" stroke-width="4.5"/><circle cx="173" cy="63" r="6" fill="${k}"/><path d="M${z.prz?120:120} 92Q132 110 ${z.prz?'164 66':'136 74'}" stroke="${z.prz?TE:CZ}" stroke-width="7" fill="none" stroke-linecap="round" ${z.prz?'':'stroke-dasharray="1 0"'}/>${T(150,124,z.prz?'sięga':'za krótki',15,z.prz?TE:CZ)}
@@ -332,23 +397,23 @@ draw(s){
  const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
  const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
  $('tyt').textContent=f===0?(s.kon==='pus'?'Butla jest pusta':s.kon?'Pacjent ma tlen':['Przed wyjazdem','Czekacie na windę','Cewnik z czujnikiem','Zmiana monitora','Zaraz badanie'][s.k]):f===1?(s.c.length===4?'Pacjent bezpiecznie przełączony':'Pacjent wraca na oddział'):'Ułatw bezpieczny przewóz';
- $('opis').textContent=f===0?['Pacjent jest gotowy do drogi. Butla wisi pod wózkiem.','Winda jest zajęta. Trzeba poczekać.','Personel pracowni pyta, czy cewnik z czujnikiem temperatury może wejść do rezonansu.','Trzeba przepiąć pacjenta na monitor, który działa przy magnesie.','Wszystko gotowe. Zostało ułożenie pacjenta.','Pacjent sinieje przy układaniu do badania.'][s.k]:f===1?'Wybierz, co robisz najpierw, a co potem.':'Włączaj zmiany i patrz, gdzie jeszcze łatwo o pomyłkę.';
+ $('opis').textContent=f===0?['Pacjent jest gotowy do drogi. Butla wisi pod wózkiem.','Winda jest zajęta, więc czekacie.','Personel pracowni pyta, czy cewnik z czujnikiem temperatury może wejść do rezonansu.','Trzeba przepiąć pacjenta na monitor, który działa przy magnesie.','Wszystko gotowe. Zostało ułożenie pacjenta.','Pacjent sinieje przy układaniu do badania.'][s.k]:f===1?'Wybierz, co robisz najpierw, a co potem.':'Włączaj zmiany i patrz, czego jeszcze brakuje w drodze.';
  if(f===0){const zle=s.kon==='pus',dob=s.kon&&!zle;w(1,'Zapas w butli',dob?'pełny':zle?'pusta':s.v?POZ[s.k][1]:'nie sprawdzono',dob?'g':zle||s.k>2&&s.v?'b':'');w(2,'Tlen dla pacjenta',zle?'jak w powietrzu':'dużo',zle?'b':'')}
  else if(f===1){w(1,'Zrobione',s.c.length+' z 4',s.c.length===4?'g':'');w(2,'Błędna kolejność',s.ile?s.ile+(s.ile===1?' raz':' razy'):'ani razu',s.ile?'b':'')}
  else{w(1,'Gotowe',4-br+' z 4',br?'':'g');w(2,'Luki',br?''+br:'brak znanych',br?'b':'g')}
- $('kom').textContent=f===0?(s.kon==='pus'?'Tak było w opisanym zdarzeniu. Ekran pokazał spadek z 80% do 21%, ale alarmu nikt nie zauważył. Teraz jedna osoba wentyluje workiem, a druga podłącza do niego tlen.'
+ $('kom').textContent=f===0?(s.kon==='pus'?'Tak było w opisanym zdarzeniu. Ekran pokazał spadek z 80% do 21%, ale alarmu nikt nie zauważył. Teraz wołacie pomoc. Jedna osoba wentyluje workiem, druga podłącza do niego tlen.'
    :s.kon==='zap'?'Zapas i długi przewód jadą z wami. Butla zostanie przed pokojem z magnesem. Chcesz zobaczyć, co się dzieje bez zapasu? Zacznij od nowa.'
    :s.kon==='nowa'?'Udało się w porę. Zwykła butla zostaje przed pokojem z magnesem. Następnym razem łatwiej wziąć zapas na początku.'
    :s.kab?'Przewód jest za krótki, żeby sięgnąć do ściany. Tak było też w opisanym zdarzeniu.'
    :s.v?['Dwie trzecie. Czy to wystarczy na drogę, czekanie, badanie i powrót?','Już mniej, a jeszcze nie dojechaliście.','Poniżej połowy, a badanie się nie zaczęło.','Mało. Trzeba działać teraz.','Została resztka. Trzeba działać natychmiast.'][s.k]
    :s.k===0?'Co robisz przed wyjazdem?':'Respirator cały czas bierze tlen z butli.')
-  :f===1?(s.bl==='wlc'?'Respirator był wyłączony, więc pacjent nie dostaje oddechów. Tak było w innym zdarzeniu. Przy łóżku: od razu wentyluj workiem z tlenem albo wróć na respirator transportowy i wołaj pomoc.'
+  :f===1?(s.bl==='wlc'?'Respirator był wyłączony, więc pacjent nie dostaje oddechów. Tak było w innym zdarzeniu. Przy łóżku od razu wołaj pomoc i wentyluj workiem z tlenem albo wróć na respirator transportowy.'
    :s.bl==='mon'?'Respirator działa, ale przy przekładaniu nikt nie widział tętna ani saturacji. Pogorszenie zauważono by za późno.'
    :s.bl==='klt'?'To dobry odruch. Najważniejsze jest zaraz po przełączeniu, więc wróć do tego za chwilę.'
-   :s.c.length===4?'Klatka się unosi, a ekran pokazuje wydychane CO₂. Dopiero teraz wiadomo, że oddział przejął oddech pacjenta.'
+   :s.c.length===4?'Klatka się unosi, a ekran pokazuje wydychane CO₂. Dopiero teraz wiesz, że respirator oddziału naprawdę działa.'
    :s.c.includes('prz')?'Pacjent jest przełączony. Skąd wiesz, że naprawdę oddycha?'
    :s.c.length?'Dobrze. Co dalej?':'Pacjent oddycha jeszcze dzięki respiratorowi transportowemu. Od czego zaczynasz?')
-  :br===4?'Dziś bezpieczeństwo zależy od tego, czy ktoś akurat pamięta.'
+  :br===4?'Dziś wszystko zależy od tego, czy ktoś akurat pamięta.'
   :br===0?'Tlen jest policzony, przewód sięga, a respirator czeka włączony.'
   :!z.zap?'Nadal nikt nie wie, na ile wystarczy butla.'
   :!z.res?'Po powrocie pacjent nadal może trafić na wyłączony respirator.'
@@ -359,39 +424,141 @@ draw(s){
  if(f===2)zmiany(ZAB,z);else pokaz('ctl','');
  pokaz('dalej',f===0&&s.kon?`<button class="go" data-t="wra">${s.kon==='pus'?'Inny pacjent wraca na oddział':'Pacjent wraca na oddział'}</button>`:f===1&&s.bl?'<button class="go" data-t="cof">Cofnij i wybierz inaczej</button>':f===1&&s.c.length===4?'<button class="go" data-t="zas">Zmień zasady na oddziale</button>':'');$('reset').hidden=!f&&!s.k&&!s.v&&!s.kon}};
 
-// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+{const G=(a,b,k=0)=>`url(#~g${a.slice(1)}${b.slice(1)}${k})`;
+const BL=(a,o=90)=>`url(#~r${a.slice(1)}_${o})`;
+const scena=(P,w,h,opis,x,{tlo=['#fff4e8','#ffd9c4'],blask=[w*.3,h*.4,h*.55],podl}={})=>{const t=`<rect width="${w}" height="${h}" fill="${G(tlo[0],tlo[1],1)}"/>${blask?`<circle cx="${blask[0]}" cy="${blask[1]}" r="${blask[2]}" fill="${BL('#ffffff',90)}"/>`:''}${podl?`<path d="M0 ${podl[0]}Q${w/2} ${podl[0]-12} ${w} ${podl[0]}V${h}H0Z" fill="${G(podl[1],podl[2])}"/>`:''}`+x,d=[...new Set([...t.matchAll(/~(g[0-9a-f]{12}\d|r[0-9a-f]{6}_\d+)/g)].map(m=>m[1]))].map(i=>i[0]==='g'?`<linearGradient id="${P}${i}" x2="${[0,.35,1][i[13]]}" y2="${[1,1,0][i[13]]}"><stop stop-color="#${i.slice(1,7)}"/><stop offset="1" stop-color="#${i.slice(7,13)}"/></linearGradient>`:`<radialGradient id="${P}${i}"><stop stop-color="#${i.slice(1,7)}" stop-opacity="${i.split('_')[1]/100}"/><stop offset="1" stop-color="#${i.slice(1,7)}" stop-opacity="0"/></radialGradient>`).join('');return `<svg viewBox="0 0 ${w} ${h}" width="${w*3}" height="${h*3}" role="img" aria-label="${opis}"><defs>${d}</defs>${t.replaceAll('#~','#'+P).replaceAll('"~','"'+P)}</svg>`};
+const wst=(x,y,s,t,r=0)=>`<g transform="translate(${x} ${y})${r?` rotate(${r})`:''}${s!==1?` scale(${s})`:''}">${t}</g>`;
+const nap=(x,y,t,s=17,f='#0f2438',a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const cien=(x,y,rx,ry=rx*.15,o=.15)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#3b1730" opacity="${o}"/>`;
+const znak=(x,y,ok,r=13)=>`<circle cx="${x}" cy="${y}" r="${r+3}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${r}" fill="${ok?'#00807a':'#c22f3d'}"/><path d="${ok?`M${x-6} ${y+.5}l4 4.500 8-9`:`M${x-4.5} ${y-4.5}l9 9M${x+4.5} ${y-4.5}l-9 9`}" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+const pigula=(x,y,t,f='#00706c',w=t.length*9.2+34)=>`<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="${f}"/>${nap(x,y+6,t,17,'#fff')}`;
+const dymek=(x,y,t,c='#0f2438',{w=t.length*9+28,og=1,ox=0}={})=>`${og?`<path d="M${x+ox-9} ${y+15}L${x+ox} ${y+31}L${x+ox+9} ${y+15}Z" fill="#fff"/>`:''}<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="#fff"/>${nap(x,y+6,t,16.5,c)}`;
+const SK={j:'#f6c6a0',s:'#e0a97e',c:'#a9714d',b:'#efcfba',z:'#dcd0cf'};
+const twarz=(oc='o',us='n',k='#5a3340',pol=.4)=>`<g fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round">${oc==='z'?'<path d="M-15 3q4 4 8 0M7 3q4 4 8 0"/>':`<circle cx="-11" cy="2" r="2.900" fill="${k}" stroke="none"/><circle cx="11" cy="2" r="2.900" fill="${k}" stroke="none"/>`}${us==='o'?'<ellipse cy="15" rx="6" ry="5" fill="#a5525f" stroke="none"/>':`<path d="${{n:'M-5 15H5',u:'M-7 12Q0 19 7 12',s:'M-7 17Q0 11 7 17'}[us]}"/>`}</g><circle cx="-18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/><circle cx="18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/>`;
+const WL={kr:'M-31-1Q-35-37 0-37Q35-37 31-1Q25-18 9-20Q-11-15-21-15Q-28-11-31-1Z',pr:'M-31 0Q-36-38 2-37Q35-36 31 0Q27-14 20-18Q0-10-22-18Q-28-12-31 0Z',ly:'M-31 4Q-34-8-29-14Q-28-4-27 4ZM31 4Q34-8 29-14Q28-4 27 4Z'};
+const glowa=(sk,wl,fr,tw)=>`<circle cx="-30" cy="4" r="6" fill="${sk}"/><circle cx="30" cy="4" r="6" fill="${sk}"/>${fr==='kok'?`<circle cx="4" cy="-39" r="13" fill="${wl}"/>`:''}<circle r="31" fill="${sk}"/><ellipse cx="-8" cy="-10" rx="20" ry="16" fill="#fff" opacity=".13"/><path d="${WL[fr]||WL.kr}" fill="${wl}"/>${tw}`;
+const buzia=({sk=SK.j,wl='#6b3b34',fr='kr',oc,us,pol,ms,ma,wa,cz}={})=>glowa(sk,wl,fr,twarz(oc,ms||ma?'n':us,undefined,pol))+(cz?'<path d="M-33-6Q-36-42 0-42Q36-42 33-6Q0-22-33-6Z" fill="#8fd0d6"/><path d="M-33-6Q0-22 33-6" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>':'')+(ms?'<path d="M-24 7Q0 1 24 7L20 24Q0 34-20 24Z" fill="#d9eff5"/><path d="M-24 8L-30 3M24 8L30 3M-15 14H15M-14 20H14" stroke="#a9d3df" stroke-width="2.200" stroke-linecap="round"/>':'')+(ma?'<path d="M-30 6Q0-2 30 6" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M-15 6Q0-6 15 6L17 20Q0 32-17 20Z" fill="#dff4f7" opacity=".9"/><path d="M-10 9Q-2 1 7 5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>':'')+(wa?'<path d="M-30 5Q-14 12-4 9M30 5Q14 12 4 9" fill="none" stroke="#9fd9e2" stroke-width="3.500" stroke-linecap="round"/>':'');
+const osoba=(x,y,s,o={})=>{const {sk=SK.j,wl='#6b3b34',fr='kr',ub='#5aa9c9',le}=o;return wst(x,y,s,`${fr==='dl'?`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L37 38Q0 54-37 38Z" fill="${wl}"/>`:''}<path d="M-58 200L-56 108Q-58 52-18 43H18Q58 52 56 108L58 200Z" fill="${le?'#fff':ub}"/><path d="M-11 20H11V44Q0 56-11 44Z" fill="${sk}"/><path d="M-11 30Q0 40 11 30V36Q0 46-11 36Z" fill="#8a3b3b" opacity=".16"/>${le?`<path d="M-18 43L-4 76L-10 200H10L4 76L18 43L8 49Q0 56-8 49Z" fill="${ub}"/><path d="M-20 45Q-26 78-8 84M20 45Q27 70 16 82" fill="none" stroke="#33495c" stroke-width="4" stroke-linecap="round"/><circle cx="15" cy="87" r="6" fill="#33495c"/>`:''}${buzia(o)}`)};
+const worek=(x,y,s=1,{ety='',ek='#ffffff',pl=['#cfeafa','#8fc6e8'],ile=.8}={})=>{const t=20+118*(1-ile);return wst(x,y,s,`<path d="M0 0v16" stroke="#9fb0bd" stroke-width="4" stroke-linecap="round"/><rect x="-33" y="17" width="76" height="126" rx="20" fill="#3b1730" opacity=".1"/><path d="M-37 32q0-18 18-18h38q18 0 18 18v84q0 18-14 23l-13 5h-20l-13-5q-14-5-14-23Z" fill="${G('#ffffff','#e3f1fa')}"/>${ile>.12?`<path d="M-37 ${Math.max(32,t)}q18-7 37 0t37 0V116q0 18-14 23l-13 5h-20l-13-5q-14-5-14-23Z" fill="${G(pl[0],pl[1])}"/>`:''}<rect x="-10" y="21" width="20" height="7" rx="3.500" fill="#8fb9d2" opacity=".7"/><path d="M-28 34V106" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".75"/>${ety?`<rect x="${-Math.max(37,ety.length*5+8)}" y="64" width="${Math.max(74,ety.length*10+16)}" height="38" rx="11" fill="${ek}"/>${nap(0,89,ety,16,ek==='#ffffff'?'#0f2438':'#fff')}`:'<rect x="-22" y="64" width="46" height="42" rx="7" fill="#fff" opacity=".95"/><path d="M-14 74h29M-14 82h22M-14 90h27M-14 98h15" stroke="#9db0c0" stroke-width="3" stroke-linecap="round"/>'}<rect x="-5" y="142" width="10" height="13" rx="3" fill="#7fa9c4"/><rect x="-8" y="154" width="16" height="28" rx="7" fill="#fff" opacity=".9"/><path d="M-8 170h16v5a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7Z" fill="${pl[1]}"/>`)};
+const monitor=(x,y,w,h,t='')=>`<rect x="${x+2}" y="${y+6}" width="${w}" height="${h}" rx="20" fill="#3b1730" opacity=".16"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="20" fill="${G('#1b3350','#0d1c30')}"/>${t}`;
+const fala=(x,y,w,typ='ekg',c='#74e4ea',a=22)=>{let d=`M${x} ${y}`;const n=Math.max(2,Math.round(w/48)),q=w/n;for(let i=0;i<n;i++){const s=x+i*q;d+=typ==='ekg'?`H${s+q*.3}l${q*.07} ${-a*.25}l${q*.07} ${a*.25}h${q*.06}l${q*.06} ${a*.25}l${q*.08} ${-a*1.25}l${q*.09} ${a*1.4}l${q*.05} ${-a*.4}`:typ==='oddech'?`Q${s+q*.25} ${y-a} ${s+q*.5} ${y}T${s+q} ${y}`:typ==='puls'?`Q${s+q*.18} ${y-a*1.5} ${s+q*.36} ${y-a*.3}Q${s+q*.5} ${y-a*.7} ${s+q*.62} ${y-a*.1}T${s+q} ${y}`:''}return `<path d="${d}H${x+w}" fill="none" stroke="${c}" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/>`};
+const ekran=(x,y,w,h,t='',{pasek='',c='#00706c',nozka=1}={})=>`${nozka?`<path d="M${x+w/2-14} ${y+h}h28l6 22h-40Z" fill="#b9c6d2"/><rect x="${x+w/2-42}" y="${y+h+20}" width="84" height="9" rx="4.500" fill="#a9b8c6"/>`:''}<rect x="${x+2}" y="${y+6}" width="${w}" height="${h}" rx="16" fill="#3b1730" opacity=".14"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="16" fill="#24364f"/><rect x="${x+7}" y="${y+7}" width="${w-14}" height="${h-14}" rx="10" fill="#fff"/>${pasek?`<path d="M${x+7} ${y+39}V${y+17}a10 10 0 0 1 10-10H${x+w-17}a10 10 0 0 1 10 10V${y+39}Z" fill="${c}"/>${nap(x+20,y+29,pasek,15.5,'#fff','start')}`:''}${t}`;
+const kartka=(x,y,w,h,t='',{tyt='',kat=0,klips=0}={})=>`<g${kat?` transform="rotate(${kat} ${x+w/2} ${y+h/2})"`:''}><rect x="${x+3}" y="${y+6}" width="${w}" height="${h}" rx="12" fill="#3b1730" opacity=".13"/>${klips?`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+18}" rx="16" fill="${G('#c98f5c','#a56a3c')}"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${klips?6:12}" fill="#fff"/>${klips?`<rect x="${x+w/2-26}" y="${y-18}" width="52" height="18" rx="7" fill="#8fa1b3"/>`:''}${tyt?`${nap(x+16,y+28,tyt,16.5,'#0f2438','start')}<path d="M${x+16} ${y+39}H${x+w-16}" stroke="#dbe3ec" stroke-width="3" stroke-linecap="round"/>`:''}${t}</g>`;
+const okno=(x,y,w,h,pora=0)=>{const [a,b]=[['#a9ddf5','#e6f6fb'],['#2c2a63','#7d4b8c'],['#ffb98a','#ffe5b8'],['#1f2152','#553a7c']][pora],m=x+w/2;return `<rect x="${x-7}" y="${y-7}" width="${w+14}" height="${h+14}" rx="18" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${G(a,b)}"/>${pora%2?`<path d="M${x+w*.76} ${y+h*.24}a16 16 0 1 0 9 25a14 14 0 0 1-9-25Z" fill="#fff3cf"/><g fill="#fff"><circle cx="${x+w*.18}" cy="${y+h*.26}" r="1.800"/><circle cx="${x+w*.38}" cy="${y+h*.5}" r="1.500"/><circle cx="${x+w*.24}" cy="${y+h*.76}" r="1.800"/></g>`:pora===2?`<circle cx="${x+w*.7}" cy="${y+h*.62}" r="${h*.24}" fill="#fff6d8"/>`:`<circle cx="${x+w*.76}" cy="${y+h*.3}" r="${h*.18}" fill="#fff3b8"/><g fill="#fff"><circle cx="${x+w*.22}" cy="${y+h*.66}" r="${h*.14}"/><circle cx="${x+w*.36}" cy="${y+h*.58}" r="${h*.18}"/></g>`}<path d="M${m} ${y}V${y+h}" stroke="#fff" stroke-width="5"/>`};
+const drzwi=(x,y,w,h,{ot=0,noc=0,szyld='',c=['#d9b48c','#b98a5e']}={})=>`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+9}" rx="10" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="5" fill="${ot?noc?G('#241c4e','#7d3f86'):G('#fff6e2','#ffe0b0'):G(c[0],c[1])}"/>${ot?`<path d="M${x} ${y}L${x+w*.34} ${y+14}V${y+h-8}L${x} ${y+h}Z" fill="${c[1]}"/>`:`<circle cx="${x+w-14}" cy="${y+h*.55}" r="5" fill="#fff"/>`}${szyld?`<rect x="${x+w/2-szyld.length*5-12}" y="${y-38}" width="${szyld.length*10+24}" height="28" rx="10" fill="#00706c"/>${nap(x+w/2,y-18,szyld,16,'#fff')}`:''}`;
+const butla=(x,y,s=1,{ile=.7,ko=['#f4f7fa','#b4c4d2'],glowa=1}={})=>wst(x,y,s,`${cien(0,100,34,6,.2)}<path d="M-28-34Q-28-62 0-66Q28-62 28-34V88Q28 100 16 100H-16Q-28 100-28 88Z" fill="${G(ko[0],ko[1],2)}"/><path d="M-18-34V84" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".7"/><rect x="-8" y="-82" width="16" height="20" rx="4" fill="#8fa1b3"/>${glowa?`<circle cy="-94" r="20" fill="#fff"/><path d="M-13-88A14 14 0 1 1 13-88" fill="none" stroke="#e8edf3" stroke-width="6"/><path d="M-13-88A14 14 0 0 1-9-104" fill="none" stroke="#d63a56" stroke-width="6"/><path d="M0-94L${(Math.cos(Math.PI*(1-ile))*14).toFixed(1)} ${(-94-Math.sin(Math.PI*(1-ile))*14).toFixed(1)}" stroke="#33495c" stroke-width="3.500" stroke-linecap="round"/><circle cy="-94" r="3.500" fill="#33495c"/>`:''}`);
+const grot=(x,y,r,c,s=1)=>`<path d="M-8-8L2 0L-8 8" transform="translate(${x} ${y}) rotate(${r}) scale(${s})" fill="none" stroke="${c}" stroke-width="6.500" stroke-linecap="round" stroke-linejoin="round"/>`;
+// Lekcja 37: pacjent pod respiratorem na wózku z butlą pod spodem, wskaźnik butli w powiększeniu; przełączenie na respirator oddziału i cztery rzeczy przygotowane do drogi. Stan i teksty (POZ, PRZ) są w treści lekcji
+{const ZIE='#00706c',ZLY='#b8263c',GRA='#1c3f7c',TL='#4aa3d2',TLO={tlo:['#f3f7ff','#bcd1f4']},PODL=['#a3bdea','#6d90cf'],SINY='#aeb9da';
+const TECH={ub:'#6f62c9',sp:'#463c8f',wl:'#3a2430',fr:'kok',sk:SK.s},PIEL={ub:'#5aa9c9',sp:'#3f5f8c',wl:'#5a3b24'},PAC={wl:'#6b4630',oc:'z',us:'n'};
+// wózek (albo łóżko) z pacjentem leżącym na płasko: lewy górny róg materaca w (0,0), koła na wysokości 96
+const wozek=(x,y,s,{sin=0,polka=1}={})=>wst(x,y,s,`${cien(150,100,160,9,.2)}<path d="M36 22V88M268 22V88" stroke="#8ea3c6" stroke-width="10" stroke-linecap="round"/>${polka?'<rect x="24" y="66" width="256" height="9" rx="4.500" fill="#8ea3c6"/>':''}<circle cx="36" cy="92" r="11" fill="#33495c"/><circle cx="36" cy="92" r="4" fill="#c3d2de"/><circle cx="268" cy="92" r="11" fill="#33495c"/><circle cx="268" cy="92" r="4" fill="#c3d2de"/><rect x="0" y="0" width="304" height="24" rx="12" fill="${G('#ffffff','#d5e1f3')}"/><rect x="10" y="-15" width="80" height="19" rx="9.500" fill="#ffffff"/>${wst(50,-36,.92,buzia({...PAC,sk:sin?SINY:SK.j,pol:sin?0:.4,us:sin?'s':'n'}))}<path d="M86 4V-24Q88-46 116-48H208Q240-48 262-38Q290-34 292-16V4Z" fill="${G('#7fc4c0','#3d8d97',1)}"/><path d="M88-24Q90-46 116-48H150Q146-30 150-14H88Z" fill="#ffffff" opacity=".9"/><path d="M176-34Q214-38 246-28" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".3"/><rect x="288" y="-34" width="9" height="42" rx="4.500" fill="#8ea3c6"/>`);
+// rura od ust do respiratora i miejsce przy ustach
+const rura37=(d,c='#8fb7e8')=>`<path d="${d}" fill="none" stroke="#3b1730" stroke-width="13" stroke-linecap="round" opacity=".1" transform="translate(1 4)"/><path d="${d}" fill="none" stroke="${c}" stroke-width="12" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${c}" stroke-width="8" stroke-dasharray="1.500 6"/>`;
+const usta=(x,y)=>`<rect x="${x-11}" y="${y-5}" width="22" height="10" rx="5" fill="#ffffff"/><rect x="${x-5}" y="${y-8}" width="10" height="13" rx="4" fill="#4d9fc4"/>`;
+// respirator: środek ekranu w (0,0); st: tekst, zly: czerwony ekran, fal: krzywa oddechu, off: wyłączony
+const resp=(x,y,s,{t='',zly=0,fal=0,off=0}={})=>wst(x,y,s,`<rect x="-52" y="-36" width="108" height="86" rx="17" fill="#3b1730" opacity=".14"/><rect x="-54" y="-41" width="108" height="86" rx="17" fill="${G('#ffffff','#c9d6ea')}"/><rect x="-44" y="-31" width="88" height="48" rx="10" fill="${zly?ZLY:off?'#55647a':'#12263f'}"/>${fal?fala(-36,-6,72,'oddech','#74e4ea',13):''}${t?nap(0,1,t,21,'#ffffff'):''}<circle cx="-32" cy="31" r="6" fill="#8fa1b3"/><circle cx="-14" cy="31" r="6" fill="#8fa1b3"/><rect x="4" y="24" width="38" height="13" rx="6.500" fill="${off||zly?'#c22f3d':'#00807a'}"/>`);
+const slup=(x,y1,y2)=>`<rect x="${x-5}" y="${y1}" width="10" height="${y2-y1}" rx="5" fill="${G('#e8eef8','#93a7ca',2)}"/>`;
+const plucoS=(x,y,s=1)=>wst(x,y,s,`<rect x="-7" y="-34" width="14" height="16" rx="5" fill="#c9d6e2"/><path d="M0-20Q-30-10-29 14Q-27 36 0 36Q27 36 29 14Q30-10 0-20Z" fill="${G('#8fd0d6','#3f8f9c')}"/><path d="M-16-1Q-21 12-15 22" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".55"/>`);
+// leżąca butla z zaworem po prawej
+const lezaca=(x,y,s=1)=>wst(x,y,s,`<rect x="-66" y="-15" width="122" height="33" rx="15" fill="#3b1730" opacity=".12"/><path d="M-52-17H34Q52-17 58 0Q52 17 34 17H-52Q-68 17-68 0T-52-17Z" fill="${G('#ffffff','#aebfd6')}"/><path d="M-50-8H30" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/><rect x="56" y="-7" width="16" height="14" rx="4" fill="#7488a0"/><path d="M72-11V11" stroke="#33495c" stroke-width="7" stroke-linecap="round"/>${nap(-10,7,'tlen',Math.max(19,15/s),GRA)}`);
+// zwinięty długi przewód do gniazda w ścianie
+const zwoj=(x,y,s=1)=>wst(x,y,s,`<g fill="none" stroke="${TL}" stroke-width="5.500"><ellipse rx="27" ry="13"/><ellipse cx="2" cy="-6" rx="27" ry="13"/><path d="M27-2Q38 6 34 17" stroke-linecap="round"/></g><rect x="27" y="14" width="13" height="13" rx="4" fill="#23324a"/>`);
+// wskaźnik butli; ile 0-1 albo null, gdy nikt nie sprawdził
+const wskaznik=(x,y,r,ile)=>{const P2=(a,q)=>`${(x+Math.cos(a)*q).toFixed(1)} ${(y+8-Math.sin(a)*q).toFixed(1)}`,q=r*.7,k=Math.PI*.72,a=Math.PI*(1-(ile||0));return `<circle cx="${x+2}" cy="${y+6}" r="${r+7}" fill="#3b1730" opacity=".12"/><circle cx="${x}" cy="${y}" r="${r+7}" fill="#ffffff"/><circle cx="${x}" cy="${y}" r="${r}" fill="${G('#f2f7ff','#dbe7fa')}"/>${ile===null?nap(x,y+18,'?',52,GRA):`<path d="M${P2(Math.PI,q)}A${q} ${q} 0 0 1 ${P2(k,q)}" fill="none" stroke="${ZLY}" stroke-width="12"/><path d="M${P2(k-.05,q)}A${q} ${q} 0 0 1 ${P2(0,q)}" fill="none" stroke="#1f9d94" stroke-width="12"/><path d="M${x} ${y+8}L${P2(a,q*.86)}" stroke="#23324a" stroke-width="7" stroke-linecap="round"/><circle cx="${x}" cy="${y+8}" r="8" fill="#23324a"/>${nap(x,y+r-10,'O₂',16,GRA)}`}`};
+const magnes=(x,y,s=1)=>wst(x,y,s,`<path d="M0-30L34 28H-34Z" fill="#ffd21f" stroke="#1b2440" stroke-width="5" stroke-linejoin="round"/><path d="M-11 21V4A11 11 0 0 1 11 4V21" fill="none" stroke="#1b2440" stroke-width="8"/><path d="M-11 21V14M11 21V14" stroke="#ffffff" stroke-width="4"/>`);
+const gniazdo=(x,y)=>`<rect x="${x-19}" y="${y-23}" width="40" height="50" rx="11" fill="#3b1730" opacity=".1"/><rect x="${x-20}" y="${y-26}" width="40" height="50" rx="11" fill="#ffffff"/><circle cx="${x}" cy="${y-6}" r="9" fill="#4aa3d2"/><circle cx="${x}" cy="${y-6}" r="4" fill="#12263f"/>${nap(x,y+18,'O₂',15,GRA)}`;
+// osoba stojąca za wózkiem: nic nie wystaje pod materacem
+const zaLoz=(t,y=284)=>`<clipPath id="~za"><path d="M0 0H400V${y}H0Z"/></clipPath><g clip-path="url(#~za)">${t}</g>`;
+// tło przystanku: 0 oddział, 1 winda, 2 pytanie o cewnik, 3 zmiana monitora, 4 drzwi pokoju z magnesem
+const TLA=[()=>okno(28,92,104,74),
+()=>`<rect x="16" y="92" width="136" height="188" rx="12" fill="#ffffff"/><rect x="26" y="102" width="116" height="178" rx="6" fill="${G('#c5d3ec','#8ea6d4')}"/><path d="M84 102V280" stroke="#ffffff" stroke-width="4"/><rect x="166" y="96" width="30" height="50" rx="9" fill="#ffffff"/><path d="M174 116L181 107L188 116" fill="none" stroke="#c3cfdd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M174 128L181 137L188 128" fill="none" stroke="${ZLY}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`,
+()=>`${zaLoz(osoba(112,182,.8,TECH))}${dymek(94,102,'co z czujnikiem?',GRA,{w:150,ox:14})}`,
+()=>`${zaLoz(osoba(54,156,.78,TECH))}${monitor(94,84,86,58,`${fala(104,106,66,'ekg','#74e4ea',14)}${fala(104,131,66,'puls','#ffd75e',8)}`)}${magnes(208,114,.62)}`,
+()=>`<rect x="16" y="92" width="136" height="188" rx="12" fill="#ffffff"/><rect x="26" y="102" width="116" height="178" rx="6" fill="${G('#c5d3ec','#8ea6d4')}"/><path d="M84 102V280" stroke="#ffffff" stroke-width="4"/>${magnes(84,146,.95)}`];
+const scenaDrogi=(s,b=0)=>{const pus=s.kon==='pus',dob=s.kon&&!pus,n=Math.min(s.k,4),kab=s.kab&&!s.kon,ile=dob?.95:s.v||pus?POZ[s.k][0]:null;return `${TLA[n]()}
+${n>1?gniazdo(366,120):''}
+<path d="M202 318Q246 322 241 284L234 214" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><path${pus?'':' class="plyn"'} d="M202 318Q246 322 241 284L234 214" fill="none" stroke="${pus?'#c3cfdd':TL}" stroke-width="4.500" stroke-dasharray="9 9"/>
+${slup(214,190,264)}${wozek(16,272,.84,{sin:pus})}
+${s.kon==='zap'?lezaca(74,318,.64)+lezaca(164,318,.64)+zwoj(134,243):lezaca(134,318,.92)}
+${rura37('M60 254Q98 222 160 198')}${usta(58,254)}
+${resp(208,184,.92,{t:pus?'21%':'80%',zly:pus})}
+<path d="M278 236L200 316L306 268Z" fill="#ffffff" opacity=".82"/>${wskaznik(328,216,50,ile)}
+${pigula(322,304,dob?'pełna butla':pus?'pusta':s.v?POZ[s.k][1]:'nie sprawdzono',pus||(s.v&&!dob&&s.k>2)?ZLY:s.v||dob?ZIE:'#4a679f',dob?120:pus?88:s.v?136:138)}${dob?znak(379,287,1,11):''}
+${kab?`<path d="M256 168Q284 176 300 150" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/><path d="M256 168Q284 176 300 150" fill="none" stroke="${TL}" stroke-width="6" stroke-linecap="round"/><path d="M308 138Q322 116 342 114" fill="none" stroke="${ZLY}" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 10"/>${dymek(286,100,'za krótki',ZLY,{og:0,w:92})}`:''}`};
+const droga37=(P,s)=>{const pus=s.kon==='pus',dob=s.kon&&!pus,n=Math.min(s.k,4);return scena(P,400,392,`Pacjent pod respiratorem na wózku. Przystanek: ${PRZ[n]}. ${pus?'Butla jest pusta, pacjent sinieje.':s.v||dob?'Zapas w butli: '+(dob?'pełny':POZ[s.k][1])+'.':'Zapasu w butli nikt jeszcze nie sprawdził.'}`,
+`<rect x="10" y="10" width="380" height="62" rx="20" fill="#ffffff" opacity=".93"/><path d="M46 30H354" stroke="#d3def2" stroke-width="6" stroke-linecap="round"/><path d="M46 30H${46+n*77}" stroke="${ZIE}" stroke-width="6" stroke-linecap="round"/>${PRZ.map((x,i)=>`<circle cx="${46+i*77}" cy="30" r="${i===n?10:7}" fill="${i===n&&pus?ZLY:i<=n?ZIE:'#b4c5e4'}" stroke="#ffffff" stroke-width="3"/>${nap(46+i*77,59,x,15.5,i===n?(pus?ZLY:ZIE):'#3d4f6e')}`).join('')}
+${scenaDrogi(s)}`,{...TLO,podl:[280,...PODL],blask:[120,190,190]})};
+const wstep37=P=>scena(P,400,322,'Pacjent pod respiratorem leży na wózku przed pokojem rezonansu i sinieje. Butla pod wózkiem jest pusta, a respirator pokazuje 21%.',`<g transform="translate(0 -72)">${scenaDrogi({k:5,v:1,kab:0,kon:'pus'})}</g>`,{...TLO,podl:[208,...PODL],blask:[120,120,190]});
+// ćwiczenie 2: pacjent między respiratorem transportowym (po lewej) i oddziałowym (po prawej)
+const lozko37=(P,s)=>{const h=x=>s.c.includes(x),e=s.bl,na=h('prz')||e==='wlc'||e==='mon',dz=h('wlc'),mo=h('mon'),sin=e==='wlc',kl=h('klt');return scena(P,400,392,`Pacjent wrócił z badania. Respirator oddziału: ${dz?'działa':'wyłączony'}. ${na?'Pacjent jest do niego podłączony.':'Pacjent jest jeszcze na respiratorze transportowym.'}${sin?' Nie dostaje oddechów i sinieje.':''} Monitor: ${mo?'działa':'nie widać zapisu'}.`,
+`${zaLoz(osoba(222,152,.78,{...PIEL,us:sin||e==='mon'?'s':kl?'u':'n'}),270)}
+${mo?monitor(134,18,122,86,`${fala(148,44,94,'ekg','#74e4ea',17)}${kl?fala(148,84,60,'oddech','#ffd75e',11)+nap(243,88,'CO₂',15,'#ffd75e','end'):fala(148,82,94,'puls','#ffd75e',11)}`):monitor(134,18,122,86,`${nap(195,58,'– – –',26,e==='mon'?'#ff9c8a':'#ffffff')}${nap(195,86,e==='mon'?'brak zapisu':'monitor',16,e==='mon'?'#ff9c8a':'#a9bbd6')}`)}
+${slup(62,170,268)}${slup(338,220,352)}<path d="M302 356Q338 338 374 356" fill="none" stroke="#93a7ca" stroke-width="9" stroke-linecap="round"/><circle cx="302" cy="359" r="7" fill="#33495c"/><circle cx="374" cy="359" r="7" fill="#33495c"/>
+${wozek(36,262,.78,{sin,polka:0})}
+${dz&&!na?`${rura37('M312 236Q290 250 292 282')}${plucoS(292,316,.86)}${dymek(196,330,'płuco testowe',ZIE,{w:134,og:0})}<path d="M263 326L272 322" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>`:''}
+${na?rura37('M78 246Q120 192 196 205T300 194'):rura37('M78 246Q118 226 92 184')}${usta(75,246)}
+${resp(62,146,.86,na?{t:'czeka'}:{fal:1})}${nap(62,94,'transportowy',15.5,GRA)}
+${resp(338,190,1,dz?{fal:1}:{t:'wył.',off:!sin,zly:sin})}${nap(336,140,'oddziałowy',15.5,GRA)}
+${kl?`${[136,164].map(q=>`<path d="M${q} 256V238" stroke="${ZIE}" stroke-width="6" stroke-linecap="round"/>${grot(q,237,-90,ZIE,.8)}`).join('')}`:''}
+${sin?pigula(172,352,'brak oddechów',ZLY,150):e==='mon'?pigula(172,352,'nikt nie widzi tętna',ZLY,196):kl?pigula(172,352,'klatka się unosi',ZIE,166):''}${s.c.length===4?znak(255,334,1,12):''}`,{...TLO,podl:[280,...PODL],blask:[190,170,180]})};
+// ćwiczenie 3: kącik ze sprzętem do przewozu, cztery rzeczy
+const oddz37=(P,z)=>{const g=n=>` data-t="${n}" style="cursor:pointer"`,et=(x,y,t,ok,w)=>pigula(x,y,t,ok?ZIE:ZLY,w);return scena(P,400,418,`Sprzęt do przewozu. Zapas tlenu ${z.zap?'policzony, są dwie butle':'oceniany na oko, jest jedna butla'}. Przewód ${z.prz?'sięga do ściany':'jest za krótki'}. Respirator na powrót ${z.res?'działa na płucu testowym':'jest wyłączony'}. ${z.lis?'Jest jedna lista przed wyjazdem':'Nie ma listy przed wyjazdem'}. Zrobione zmiany: ${Object.values(z).filter(x=>x).length} z 4.`,
+`<g${g('lis')}>${z.lis?kartka(34,34,112,112,['tlen','monitor','worek'].map((t,i)=>`<path d="M46 ${66+i*28}l5 6l9-12" fill="none" stroke="${ZIE}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>${nap(70,73+i*28,t,17,'#23324a','start')}`).join(''),{klips:1}):`<rect x="25" y="25" width="130" height="130" rx="16" fill="#ffffff" fill-opacity=".45" stroke="#ffffff" stroke-width="5" stroke-dasharray="2 11" stroke-linecap="round"/>${nap(90,106,'?',50,ZLY)}`}${et(90,180,z.lis?'jedna lista':'brak listy',z.lis,z.lis?122:112)}</g>
+<g${g('prz')}><rect x="176" y="20" width="100" height="180" fill="#ffffff" opacity="0"/>${gniazdo(226,50)}${z.prz?`<path d="M219 45Q178 60 192 104Q208 150 238 136Q260 114 228 108Q198 106 204 150" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/><path d="M219 45Q178 60 192 104Q208 150 238 136Q260 114 228 108Q198 106 204 150" fill="none" stroke="${TL}" stroke-width="7" stroke-linecap="round"/>`:`<path d="M226 74V98" stroke="${ZLY}" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 10"/><path d="M226 110Q206 126 226 148" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/><path d="M226 110Q206 126 226 148" fill="none" stroke="${TL}" stroke-width="7" stroke-linecap="round"/><rect x="219" y="102" width="14" height="13" rx="4" fill="#23324a"/>`}${et(226,180,z.prz?'sięga':'za krótki',z.prz,z.prz?86:112)}</g>
+<g${g('res')}>${slup(338,130,352)}<path d="M302 356Q338 338 374 356" fill="none" stroke="#93a7ca" stroke-width="9" stroke-linecap="round"/><circle cx="302" cy="359" r="7" fill="#33495c"/><circle cx="374" cy="359" r="7" fill="#33495c"/>${resp(338,104,1,z.res?{fal:1}:{t:'wył.',off:1})}${z.res?`${rura37('M322 152Q300 176 312 206')}${plucoS(312,240,1)}`:''}${et(330,306,z.res?'już działa':'wyłączony',z.res,120)}</g>
+<g${g('zap')}>${cien(140,366,140,9,.2)}<path d="M40 262V356M240 262V356" stroke="#8ea3c6" stroke-width="10" stroke-linecap="round"/><rect x="14" y="240" width="252" height="24" rx="12" fill="${G('#ffffff','#d5e1f3')}"/><rect x="24" y="226" width="68" height="18" rx="9" fill="#ffffff"/><path d="M110 240V228Q110 218 122 218H236Q252 218 252 232V240Z" fill="${G('#7fc4c0','#3d8d97',1)}"/><rect x="28" y="334" width="224" height="9" rx="4.500" fill="#8ea3c6"/><circle cx="40" cy="362" r="11" fill="#33495c"/><circle cx="40" cy="362" r="4" fill="#c3d2de"/><circle cx="240" cy="362" r="11" fill="#33495c"/><circle cx="240" cy="362" r="4" fill="#c3d2de"/>${lezaca(92,317,.74)}${z.zap?lezaca(190,317,.74):`<rect x="156" y="300" width="80" height="32" rx="14" fill="#ffffff" fill-opacity=".4" stroke="#ffffff" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/>${nap(196,325,'?',25,ZLY)}`}${et(140,388,z.zap?'zapas policzony':'zapas na oko',z.zap,z.zap?166:142)}</g>`,{...TLO,podl:[284,...PODL],blask:[130,170,190]})};
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep37('a');$('pic1').innerHTML=s.f===0?droga37('b',s):s.f===1?lozko37('b',s):oddz37('b',s.z)}}}
+
+// ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
-const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+const nowy=()=>({step:0,pyt:1,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
 let S=nowy();
 $('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
-$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+$('ktore').innerHTML=[1,2,3].map(i=>`<button data-p="${i}">${i}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt" id="pyt${i}"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
 document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
 $('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
 $('odp').textContent=INFO.odprawa;
 // Lista z kroku 5, pogrupowana według tego, kogo zapytać
 const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
  return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+// najbliższe pytanie bez odpowiedzi, najpierw dalsze, potem pominięte; 4 to krok „U nas”
+const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||4;
+// przewija tylko tyle, żeby było widać wyjaśnienie
+const pokaz=e=>{if(!e||!e.getClientRects().length)return;const r=e.getBoundingClientRect(),g=document.querySelector('nav').getBoundingClientRect().bottom;if(r.bottom>innerHeight-12||r.top<g)e.scrollIntoView({block:'nearest'})};
 const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
  KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
  sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
  document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
-  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h;e.className='fb '+(a===null?'':QS[i].o[a][1]?'dobrze':'zle')}});
  const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
- $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ $('score').textContent=an.length<3?'':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Wróć do pytań oznaczonych ×.`;
+ // Test pokazuje jedno pytanie naraz. Pozostałe są ukryte, ale zostają na stronie (czyta je katalog i powtórka).
+ [1,2,3].forEach(i=>{const a=S.q[i],w=a===null?0:QS[i].o[a][1]?1:2,b=$('ktore').children[i-1];$('pyt'+i).hidden=i!==S.pyt;b.textContent=[i,'✓','×'][w];b.className=['','yes','no'][w];b.setAttribute('aria-label',`Pytanie ${i}, ${['bez odpowiedzi','poprawnie','do poprawy'][w]}`);i===S.pyt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ const cel=dokad();$('nast').innerHTML=(cel>3?'Jak jest u was?':cel<=S.pyt?'Wróć do pominiętego':'Dalej')+' <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';$('nast').hidden=S.q[S.pyt]===null;
+ // Przycisk „dalej” pokazuje się dopiero po odpowiedzi. Kto chce pominąć pytanie, ma kroki u góry i numery pytań.
+ $('cta').hidden=S.q[0]===null;$('lis').hidden=!S.c.some(v=>v>0)&&S.c.includes(null);$('nota').hidden=S.step>0;$('notak').hidden=!S.step||!!$('karta').dataset.zat;
  document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
  $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
  try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
 const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
-const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{const o=$(id).closest('details');if(o)o.open=true;getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k],[data-p],[data-okno],[data-zamknij]');if(!b)return;const d=b.dataset;
+ if(d.okno)return $(d.okno).showModal();
+ if('zamknij'in d)return b.closest('dialog').close();
+ if(d.p)return pytanie(+d.p);
  if(d.go)return go(+d.go,1);
  if(d.k)return kopiuj(...d.k.split(' '));
  if(d.t)sim.act(S.s,d.t);
  if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
  if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
- draw()});
+ draw();if(d.a){const w=$('fb'+b.parentNode.dataset.q),n=$(b.parentNode.dataset.q==='0'?'cta':'nast');pokaz(n.getBoundingClientRect().bottom-w.getBoundingClientRect().top<innerHeight-170?n:w)}if(d.t)pokaz($('kom'))});
+const pytanie=i=>{S.pyt=i;draw();const h=$('q'+i);h.tabIndex=-1;h.focus({preventScroll:true});scrollTo(0,0)};
+$('nast').onclick=()=>{const i=dokad();i>3?go(4,1):pytanie(i)};
+document.querySelectorAll('dialog').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.close()}));
 $('reset').onclick=()=>{S.s=sim.start();draw()};
-$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+$('nowa').onclick=()=>{$('ono').close();S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
 addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
 const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
 const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
@@ -402,9 +569,6 @@ const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 $('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
 addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
-// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
-if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
- for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
 draw();
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
 }
