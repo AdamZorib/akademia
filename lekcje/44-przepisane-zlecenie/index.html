@@ -205,8 +205,8 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     <h2><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg>Widzisz, że zlecenie przepisano źle</h2>
     <p><strong>Najpierw sprawdź pacjenta:</strong> przytomność, oddech, tętno, ciśnienie, saturację, a&nbsp;przy senności także cukier we krwi.</p>
     <dl class="kogo">
-      <div><dt>Nie reaguje i&nbsp;nie oddycha prawidłowo</dt><dd>Wezwij zespół resuscytacyjny i&nbsp;zacznij resuscytację</dd></div>
-      <div><dt>Źle wygląda</dt><dd>Zostań przy nim i&nbsp;wezwij pomoc</dd></div>
+      <div><dt>Nie reaguje i&nbsp;nie oddycha prawidłowo</dt><dd>Wezwij zespół resuscytacyjny lub 112 i&nbsp;zacznij resuscytację</dd></div>
+      <div><dt>Źle wygląda</dt><dd>Zostań przy nim i&nbsp;od razu wezwij lekarza</dd></div>
       <div><dt>Jest senny lub splątany</dt><dd>Nic doustnie, ani leków, ani picia, ani jedzenia, dopóki nie oceni go lekarz</dd></div>
       <div><dt>Czuje się dobrze</dt><dd>I&nbsp;tak od razu dzwoń do lekarza. Nie czekaj do pory następnej dawki, bo objawy mogą przyjść później</dd></div>
       <div><dt>Płynie lek, który podtrzymuje ciśnienie lub pracę serca</dt><dd>Nie zatrzymuj wlewu, tylko natychmiast wołaj lekarza</dd></div>
@@ -242,7 +242,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
       <ul class="lista"><li>Zlecenia wpisuje tylko osoba, która ma prawo je wydawać. We Francji innym nie wolno ich przepisywać.</li><li>Jest jeden program do zleceń i&nbsp;podawania leków. A&nbsp;jeśli są dwa, to takie, które się łączą.</li><li>Zawsze jest dostępny lekarz, który może wydać lub poprawić zlecenie.</li><li>Ktoś nadzoruje zlecenia lekarzy w&nbsp;trakcie szkolenia.</li><li>Przy przyjęciu uzgadnia się leki: co pacjent brał do tej pory, a&nbsp;co ma teraz zlecone.</li><li>Szpital regularnie szuka miejsc, w&nbsp;których nadal coś się przepisuje.</li></ul></details>
     <details class="zw"><summary><h3>Co mówi polska ustawa</h3></summary>
       <p>Pielęgniarka i&nbsp;położna wykonują zlecenia <strong>zapisane w&nbsp;dokumentacji medycznej</strong>. Wyjątkiem jest stan nagłego zagrożenia zdrowotnego. Gdy mają uzasadnione wątpliwości, mogą żądać, żeby lekarz uzasadnił zlecenie.</p>
-      <p>Sprawdźcie, kto według procedury waszego szpitala może wpisywać i&nbsp;przepisywać zlecenia.</p></details>
+      <p>Sprawdźcie, kto według procedury Waszego szpitala może wpisywać i&nbsp;przepisywać zlecenia.</p></details>
   </div>
   <div class="dal"><button class="go" data-go="3">Przejdź do testu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
 </section>
@@ -258,7 +258,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -306,7 +306,7 @@ Prosimy o pięć rzeczy:
 2. Dziwna dawka albo rzadki lek? Pytamy lekarza lub farmaceutę, zanim podamy.
 3. Leki podajemy ze zlecenia, nie z własnych kartek.
 4. Nowe objawy po nowym leku? Sprawdzamy też lek, nawet gdy jest inne wyjaśnienie.
-5. Przepisano źle? Najpierw sprawdzamy pacjenta. Nie reaguje i nie oddycha prawidłowo? Wzywamy zespół i od razu zaczynamy resuscytację. Czuje się dobrze? I tak od razu dzwonimy do lekarza. Nie podajemy leku według błędnego zlecenia. Błędny wlew zatrzymujemy. Wyjątek: leku podtrzymującego ciśnienie lub pracę serca nie zatrzymujemy, tylko natychmiast wołamy lekarza.
+5. Przepisano źle? Najpierw sprawdzamy pacjenta. Nie reaguje i nie oddycha prawidłowo? Wzywamy zespół resuscytacyjny, a gdy go nie ma, 112, i od razu zaczynamy resuscytację. Źle wygląda, jest senny lub splątany? Zostajemy, od razu lekarz, nic do ust. Czuje się dobrze? I tak od razu dzwonimy do lekarza. Nie podajemy leku według błędnego zlecenia. Błędny wlew zatrzymujemy. Wyjątek: leku podtrzymującego ciśnienie lub pracę serca nie zatrzymujemy, tylko natychmiast wołamy lekarza.
 
 Gdzie u nas zlecenia nadal się przepisuje?`};
 const QS=[
@@ -315,7 +315,7 @@ const QS=[
      ['Sprawdzam każdy lek i porównuję z oryginałem',1,'Tak.','Najlepiej we dwie osoby: jedna czyta, druga patrzy na nowy wpis.']]},
  {q:'Zlecona dawka jest dziesięć razy większa niż zwykle. Lekarz jest zajęty. Pacjent czuje się dobrze. Co robisz?',
   o:[['Podaję, bo zlecenie jest podpisane',0,'Podpis nie chroni przed pomyłką w cyfrze.','Przy uzasadnionych wątpliwościach możesz żądać wyjaśnienia.'],['Nie podaję, dopóki tego nie wyjaśnię',1,'Tak.','Wyjaśnij to od razu: zadzwoń jeszcze raz albo do innego lekarza na dyżurze. Farmaceuta pomoże ocenić dawkę, ale zlecenie poprawia lekarz. Pominięcie ważnego leku też może zaszkodzić.'],['Podaję na razie zwykłą, mniejszą dawkę',0,'Tego nikt nie zlecił.','Dawkę zmienia lekarz, a nie osoba, która podaje lek.']]},
- {q:'Na twojej kartce lek jest na dziś. Program nie pozwala potwierdzić podania. Co robisz?',
+ {q:'Na Twojej kartce lek jest na dziś. Program nie pozwala potwierdzić podania. Co robisz?',
   o:[['Otwieram zlecenie i sprawdzam datę',1,'Tak.','Program może mieć rację. W opisanym zdarzeniu lek był zlecony na inny dzień.'],['Podaję lek, a wpis zrobię później',0,'Tak doszło do jednego z opisanych zdarzeń.','Lek podano tydzień za wcześnie.'],['Zgłaszam awarię programu i podaję lek',0,'To może nie być awaria.','Najpierw sprawdź, na kiedy lek jest zlecony.']]},
  {q:'Starsza pacjentka od kilku dni bierze nowy lek. Dziś jest splątana i senna. Ma zakażenie moczu. Co sprawdzasz?',
   o:[['Tylko zakażenie, bo to ono tłumaczy objawy',0,'Tak samo było w opisanym zdarzeniu.','Zakażenie odwróciło uwagę od zbyt dużej dawki.'],['Na razie nic, w jej wieku to się zdarza',0,'Nagła senność i splątanie zawsze wymagają sprawdzenia.','Wezwij lekarza i sprawdź, co pacjentka dostaje.'],['Jej stan, a potem lek: kopię i oryginał',1,'Tak.','Wołaj też lekarza i nie podawaj nic doustnie, dopóki jej nie oceni. Dwie przyczyny mogą występować naraz.']]}];

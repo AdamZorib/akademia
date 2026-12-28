@@ -243,7 +243,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     <details class="zw"><summary><h3>Gdy zmienia się procedura</h3></summary>
       <ul class="lista"><li>Połóż starą i&nbsp;nową wersję obok siebie. Każdy usunięty krok musi mieć powód.</li><li>Brakuje kroku? Zgłoś to tego samego dnia i&nbsp;zapytaj, która wersja obowiązuje.</li><li>Niech sprawdzi ją osoba, która robi to na co dzień.</li></ul>
       <p>To nasza rada. HAS zaleca aktualne, łatwo dostępne procedury, zatwierdzone przez zespół higieny szpitalnej.</p>
-      <p>Zasady mycia skóry przed odkażeniem różnią się między krajami. U&nbsp;was decyduje procedura szpitala.</p></details>
+      <p>Zasady mycia skóry przed odkażeniem różnią się między krajami. U&nbsp;Was decyduje procedura szpitala.</p></details>
   </div>
   <div class="dal"><button class="go" data-go="3">Przejdź do testu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
 </section>
@@ -259,7 +259,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -348,7 +348,7 @@ const kar=(x,t,l,c)=>`<rect x="${x}" y="22" width="176" height="236" rx="8" fill
 const pro=s=>{const ok=s.p==='myc';return rama(280,ok?'Dwie wersje procedury. W nowej brakuje mycia skóry.':'Dwie wersje procedury, stara ma sześć kroków, nowa pięć.',kar(20,'stara wersja',KR.map(([n,x])=>[x,ok&&n==='myc'?CZ:n===s.p?TE:k]))+kar(214,'nowa wersja',KR.filter(([n])=>n!=='myc').map(([n,x])=>[x,n===s.p?TE:k]))+(ok?`<rect x="26" y="126" width="164" height="27" rx="7" fill="none" stroke="${CZ}" stroke-width="3.5"/>${s.g===0?`<rect x="226" y="222" width="152" height="28" rx="7" fill="${TE}"/>${T(302,242,'zgłoszone',15.5,'#fff')}`:''}`:''))};
 const RP=[
  ['Dzień po wypisie dzwoni pacjentka: „Drętwieje mi krocze i nie czuję, kiedy chcę siusiu”.',['Proszę położną, żeby odwiedziła ją jutro rano','Kieruję ją teraz na SOR i uprzedzam lekarza'],1,['Do jutra ucisk może uszkodzić nerwy na stałe.','Dobrze. Najlepiej SOR z całodobowym rezonansem. Nie wiesz, gdzie jest? Najbliższy SOR lub 112. Niech nie prowadzi sama auta.']],
- ['SOR, północ. Tydzień po porodzie: ból pleców i słaba noga, bez gorączki. Rezonans działa u was od ósmej.',['Dzwonię teraz do ośrodka z rezonansem i neurochirurgią','Zostawiam ją do rana na obserwacji i zlecam rezonans'],0,['Dobrze. Rezonans jak najszybciej, nie później niż 4 godziny od zlecenia. Ośrodek odmawia? Zapisz rozmówcę, dzwoń dalej i włącz szefa oddziału.','Osiem godzin czekania to za długo. Brak gorączki niczego nie wyklucza.']],
+ ['SOR, północ. Tydzień po porodzie: ból pleców i słaba noga, bez gorączki. Rezonans działa u Was od ósmej.',['Dzwonię teraz do ośrodka z rezonansem i neurochirurgią','Zostawiam ją do rana na obserwacji i zlecam rezonans'],0,['Dobrze. Rezonans jak najszybciej, nie później niż 4 godziny od zlecenia. Ośrodek odmawia? Zapisz rozmówcę, dzwoń dalej i włącz szefa oddziału.','Osiem godzin czekania to za długo. Brak gorączki niczego nie wyklucza.']],
  ['Położnictwo. Od cięcia cesarskiego i ostatniej dawki znieczulenia minęło pięć godzin. Pacjentka nie unosi żadnej prostej nogi.',['Każdy organizm jest inny, sprawdzę za dwie godziny','Wzywam anestezjologa teraz'],1,['Może to być krwiak. Dwie godziny czekania mogą kosztować sprawność nóg.','Dobrze. Po czterech godzinach od ostatniej dawki noga powinna się unieść. Do przyjścia anestezjologa nie podawaj heparyny.']]];
 const boks=(y,a,b,c)=>`<rect x="222" y="${y}" width="170" height="${b?62:42}" rx="10" fill="#fff" stroke="${c||k}" stroke-width="4.5"/>${T(307,y+27,a,16.5,c||k)}${b?T(307,y+49,b,16.5,c||k):''}`;
 const SY=[[{c:1},'dzień po wypisie','','krocze drętwieje','nie czuje pęcherza'],[{b:2,l:1},'SOR, północ','','słaba noga','bez gorączki'],[{l:2},'5 godzin','po znieczuleniu','obie nogi','nie unoszą się']];

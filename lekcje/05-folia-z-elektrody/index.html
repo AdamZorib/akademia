@@ -184,7 +184,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
       </div>
     </div>
   </div></div>
-  <div class="in"><p style="margin:0">Rysunek jest uproszczony, a&nbsp;folia za każdym razem leży gdzie indziej. Elektrody i&nbsp;układy oddechowe w&nbsp;twoim szpitalu mogą wyglądać inaczej.</p>
+  <div class="in"><p style="margin:0">Rysunek jest uproszczony, a&nbsp;folia za każdym razem leży gdzie indziej. Elektrody i&nbsp;układy oddechowe w&nbsp;Twoim szpitalu mogą wyglądać inaczej.</p>
   <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
 </section>
 
@@ -213,7 +213,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     <p class="note">Folia od razu do kosza i&nbsp;sprawdzenie drożności to nasze rady, a&nbsp;nie treść alertu.</p>
   </div>
   <div class="blok wiecej">
-    <details class="zw"><summary><h3>Sprawdź w&nbsp;30 sekund, czy widać waszą folię</h3></summary>
+    <details class="zw"><summary><h3>Sprawdź w&nbsp;30 sekund, czy widać Waszą folię</h3></summary>
       <p>Nie wiemy, jakie elektrody kupują polskie szpitale. Weź jedną elektrodę, odklej folię i&nbsp;połóż ją na blacie, z&nbsp;dala od sprzętu. Spójrz na nią z&nbsp;odległości metra. Trudno ją zauważyć? Macie ten sam problem. Folię od razu wyrzuć do kosza.</p></details>
     <details class="zw"><summary><h3>Ile było takich zdarzeń</h3></summary>
       <p>W&nbsp;alercie z&nbsp;2020 roku NHS podaje zdarzenia z&nbsp;sześciu lat. <strong>5 osób</strong> wciągnęło ciało obce do dróg oddechowych. <strong>4 razy</strong> zauważono je i&nbsp;usunięto podczas intubacji.</p>
@@ -233,7 +233,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -255,7 +255,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 <dialog id="ozr" aria-labelledby="hzr"><div class="gora"><h2 id="hzr">Źródła i&nbsp;zastrzeżenia</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
   <div id="zrodla">
     <p>Przypadek, liczby, przyczyny i&nbsp;zalecenia: <a href="https://www.england.nhs.uk/2020/09/foreign-body-aspiration-during-intubation-advanced-airway-management-or-ventilation/">alert NatPSA/2020/006/NHSPS z&nbsp;1 września 2020</a> (<a href="https://www.health-ni.gov.uk/sites/default/files/publications/health/HSC-SQSD-17-20-TabA.PDF">kopia PDF na stronie Department of Health, Irlandia Północna</a>).</p>
-    <p>Nasze wnioski, a&nbsp;nie treść alertu: folia od razu do kosza, zgłoszenie duszności lekarzowi i&nbsp;pytanie o&nbsp;znieczulenie w&nbsp;ostatnich miesiącach, próba z&nbsp;folią na blacie oraz przypomnienie, by przed podłączeniem pacjenta zdjąć zatyczkę i&nbsp;sprawdzić drożność układu. Czasy w&nbsp;ćwiczeniu mierzą tylko twoją próbę i&nbsp;nie są wynikiem badania.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: folia od razu do kosza, zgłoszenie duszności lekarzowi i&nbsp;pytanie o&nbsp;znieczulenie w&nbsp;ostatnich miesiącach, próba z&nbsp;folią na blacie oraz przypomnienie, by przed podłączeniem pacjenta zdjąć zatyczkę i&nbsp;sprawdzić drożność układu. Czasy w&nbsp;ćwiczeniu mierzą tylko Twoją próbę i&nbsp;nie są wynikiem badania.</p>
     <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
     <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz, najlepiej anestezjolog. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
     <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
@@ -334,7 +334,7 @@ draw(s){
  const fol=!s.z.taca&&!s.z.kol,zat=!s.z.rura&&!s.z.uwiez,x=s.t[0],y=s.t[1];
  $('kom').textContent=f===0?'Za chwilę odkryjesz tacę. Gdzieś na niej leży przezroczysta folia z elektrody EKG. Dotknij jej, gdy ją zobaczysz.':
   sz?(s.pud?'To nie folia. Szukaj dalej.':f===1?'Szukaj uważnie. Folia jest mała i przezroczysta.':'Szukaj kolorowej folii.'):
-  f===2?(x==null?'Trudno ją zauważyć. Czerwona ramka pokazuje, gdzie leży.':'Jest. Tylko że ty wiesz o folii, a podczas prawdziwej intubacji nikt cię o niej nie uprzedzi.'):
+  f===2?(x==null?'Trudno ją zauważyć. Czerwona ramka pokazuje, gdzie leży.':'Jest. Tylko że ty wiesz o folii, a podczas prawdziwej intubacji nikt Cię o niej nie uprzedzi.'):
   f===4?(x==null&&y!=null?'Przezroczystej nie udało się znaleźć, a kolorową tak. W pracy jest trudniej, bo nikt nie wie, że trzeba szukać.':x!=null&&y!=null&&x>y*1.15?`Kolorową widać od razu. Tym razem poszło ${(x/y).toFixed(1).replace('.',',')} raza szybciej.`:'Tym razem kolor nie przyspieszył szukania. To tylko jedna próba. W pracy nikt nie wie, że trzeba szukać. Alert wymaga folii kolorowej lub wzorzystej albo jednego dużego arkusza.'):
   fol&&zat?'Folia leży na rurce, a zatyczka jest w otwartej rurze. Obie rzeczy mogą trafić do dróg oddechowych. Zmień to.':
   fol?(s.z.rura?'Rura jest zamknięta. Folia nadal leży na rurce i prawie jej nie widać.':'Ta zatyczka już nie wpadnie, ale rura jest otwarta na inne drobiazgi. Folia nadal leży na rurce i prawie jej nie widać.'):

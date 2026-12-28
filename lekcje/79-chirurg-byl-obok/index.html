@@ -260,7 +260,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -308,7 +308,7 @@ Prosimy o pięć rzeczy:
 2. Nowy lub rosnący ból, także w klatce, szybkie tętno lub oddech, gorączka albo za niska temperatura, wymioty, wzdęty brzuch, mało moczu? Wystarczy jedno: od razu chirurg lub lekarz dyżurny. Do decyzji nic do ust, bez lewatyw. Od razu pytamy o kroplówkę, insulinę i leki, których nie wolno pominąć.
 3. Mówimy całość: operacja, data, wszystkie objawy. Chirurg jest u kogoś innego? Prosimy go też tutaj. Nie ma go w szpitalu? Lekarz organizuje pilny transport.
 4. Szybkie tętno, a do tego ból, gorączka lub wymioty? Niskie ciśnienie, splątanie, blada lub plamista skóra? Zespół wczesnego reagowania lub anestezjolog i chirurg. Trudno go obudzić, źle oddycha? Zespół resuscytacyjny. Nie reaguje i nie oddycha prawidłowo? Wołamy zespół i zaczynamy resuscytację. Nie ma zespołu? 112. U dziecka nie czekamy na spadek ciśnienia.
-5. Podejrzenie sepsy? Leczenie od razu, nie po tomografii. Na skierowaniu operacja, objawy, podejrzenie. Lekarz ustala godzinę. Jest gorzej? Chirurg mówi, czy czekać na obraz.
+5. Podejrzenie sepsy? Leczenie od razu, nie po tomografii. Na skierowaniu operacja, objawy, podejrzenie. Lekarz ustala godzinę operacji. Jest gorzej? Chirurg mówi, czy czekać na obraz.
 
 Który pacjent po operacji wygląda dziś inaczej niż wczoraj?`};
 const QS=[
@@ -427,7 +427,7 @@ const tomo=(x,y,s)=>wst(x,y,s,`${cien(0,84,66,7,.2)}<rect x="-62" y="-66" width=
 const LUD=[{wl:'#5a2f3a',ub:'#e58a5e'},{wl:'#2f2730',ub:'#5b8fd0',sk:SK.s},{wl:'#c98b4a',ub:'#7fbf8e'},{wl:'#6b3b34',ub:'#c77fb0'},{wl:'#2f2730',ub:'#59a7a0',sk:SK.c},{wl:'#c9ccd6',ub:'#8fa7d8',sk:SK.b}];
 const POLA=[['op','operacja','nie wpisana','6 dni temu, zszyte jelito'],['st','stan','„ból brzucha”','silny ból, podejrzenie sepsy'],['pr','termin','„pilne”','dziś do 16:00'],['ro','rozmowa','sam formularz','lekarz dzwoni do radiologa']];
 const kolej=(P,s)=>{const p=Math.max(5-2*s.st-s.ro-s.op-s.pr,s.st?0:3),X=i=>146+i*44,mx=X(p),dx=Math.max(100,Math.min(322,mx)),kc=p>3?CZE:p>1?'#8a4b00':ZIE;let j=0;
-return scena(P,400,424,`Kolejka do tomografii: twój pacjent jest ${p+1}. z 6. Skierowanie: ${POLA.map(([z,a,b,c])=>a+': '+(s[z]?c:b)).join('; ')}.`,`${tomo(60,112,.86)}${[0,1,2,3,4,5].map(i=>i===p?`<ellipse cx="${X(i)}" cy="183" rx="30" ry="9" fill="#ffffff" opacity=".9"/>${siedzi(X(i),184,.46,{wl:'#3a2a22',ub:kc,sk:'#f1dccb',us:'s',pol:.1})}`:siedzi(X(i),180,.4,{...LUD[j++],us:'n'})).join('')}${dymek(dx,40,'twój pacjent',kc,{ox:mx-dx})}
+return scena(P,400,424,`Kolejka do tomografii: Twój pacjent jest ${p+1}. z 6. Skierowanie: ${POLA.map(([z,a,b,c])=>a+': '+(s[z]?c:b)).join('; ')}.`,`${tomo(60,112,.86)}${[0,1,2,3,4,5].map(i=>i===p?`<ellipse cx="${X(i)}" cy="183" rx="30" ry="9" fill="#ffffff" opacity=".9"/>${siedzi(X(i),184,.46,{wl:'#3a2a22',ub:kc,sk:'#f1dccb',us:'s',pol:.1})}`:siedzi(X(i),180,.4,{...LUD[j++],us:'n'})).join('')}${dymek(dx,40,'twój pacjent',kc,{ox:mx-dx})}
 ${pigula(200,218,p>3?'poczeka do jutra':p>1?'bliżej, ale jeszcze czeka':p?'prawie na początku':'następny w kolejce',kc)}${kartka(12,248,376,164,`${POLA.map(([z,a,b,c],i)=>{const y=256+i*38;return `<g data-t="${z}" style="cursor:pointer"><rect x="20" y="${y}" width="360" height="34" rx="11" fill="${s[z]?'#dff1ec':'#fbeae7'}"/>${nap(32,y+22.500,a,15,SZA,'start')}${nap(120,y+22.500,s[z]?c:b,15.5,s[z]?ZIE:CZE,'start')}</g>`}).join('')}`)}`,{...TLO,podl:[150,...POD]})};
 // Krok 3: trzy sytuacje
 const termo=(x,y,s,h,c)=>wst(x,y,s,`<rect x="-31" y="-66" width="66" height="136" rx="24" fill="#3b1730" opacity=".13"/><rect x="-33" y="-70" width="66" height="136" rx="24" fill="#ffffff"/><path d="M-9-48a9 9 0 0 1 18 0V22a17 17 0 1 1-18 0Z" fill="#e6eef5"/><path d="M0 34V${34-h}" stroke="${c}" stroke-width="8" stroke-linecap="round"/><circle cy="37" r="11.500" fill="${c}"/><path d="M15-44H22M15-26H22M15-8H22" stroke="#b9c6d2" stroke-width="3" stroke-linecap="round"/>`);

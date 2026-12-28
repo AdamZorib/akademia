@@ -227,7 +227,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     <h2 class="m">Co robić, gdy…</h2>
     <ul class="ikony">
       <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="7"/><path d="M15.700 15.700 21 21"/></svg><div><b>Brakuje informacji o&nbsp;pacjencie</b><span>Sprawdź stare wypisy. Zapytaj pacjenta, czy możesz zadzwonić do bliskich.</span><strong>Nie może odpowiedzieć, a&nbsp;sprawa jest pilna? Zdecyduj z&nbsp;lekarzem.</strong></div></li>
-      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h3.500l1.500 5-2.200 1.700a12 12 0 0 0 5.500 5.500L16 13l5 1.500V18a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg><div><b>Rodzina dzwoni sama</b><strong>Możesz jej wysłuchać także wtedy, gdy nie wolno ci nic powiedzieć o&nbsp;stanie pacjenta.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h3.500l1.500 5-2.200 1.700a12 12 0 0 0 5.500 5.500L16 13l5 1.500V18a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg><div><b>Rodzina dzwoni sama</b><strong>Możesz jej wysłuchać także wtedy, gdy nie wolno Ci nic powiedzieć o&nbsp;stanie pacjenta.</strong></div></li>
       <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2.600A4.500 4.500 0 0 1 20 9c0 6-8 11-8 11z"/></svg><div><b>Pacjent czeka na łóżko</b><span>Ustalcie, jak często ktoś mierzy oddech, saturację, tętno i&nbsp;ciśnienie oraz sprawdza przytomność. Lekarz podaje wartości, przy których trzeba go wołać. Przy POChP mogą być inne.</span><strong>Wołaj też, gdy potrzeba coraz więcej tlenu.</strong></div></li>
       <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9a8 8 0 0 1 14-3l2 2M20 3v5h-5M20 15a8 8 0 0 1-14 3l-2-2M4 21v-5h5"/></svg><div><b>Łóżko się zwolniło</b><strong>Zmierz wszystko jeszcze raz tuż przed przewiezieniem.</strong></div></li>
     </ul>
@@ -255,7 +255,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -303,7 +303,7 @@ Prosimy o pięć rzeczy:
 2. Pacjenta z dusznością zawsze pytamy o przebyty zakrzep lub zator i o stałe leki. Za zgodą pacjenta pytamy też rodzinę.
 3. Gorączka, kaszel i prawidłowe zdjęcie płuc nie wykluczają zatoru.
 4. Pacjent czeka na łóżko? W karcie jest wpisane, kto do niego zagląda (z nazwiska), co mierzy i kiedy woła lekarza.
-5. Nagle większa duszność, zasłabnięcie, ból w klatce lub spadek saturacji? Od razu lekarz. Mówimy, co widzimy, i pytamy: „Czy to może być zator?”. Mdleje, ma niskie ciśnienie albo coraz gorzej oddycha? Zespół resuscytacyjny. Nie reaguje i nie oddycha prawidłowo? Wzywamy zespół i od razu zaczynamy resuscytację. Nie ma zespołu? 112.
+5. Nagle większa duszność, ból w klatce, spadek saturacji albo omdlenie, które już minęło? Od razu lekarz. Mówimy, co widzimy, i pytamy: „Czy to może być zator?”. Mdleje, ma niskie ciśnienie albo coraz gorzej oddycha? Zespół resuscytacyjny. Nie reaguje i nie oddycha prawidłowo? Wzywamy zespół i od razu zaczynamy resuscytację. Nie ma zespołu? 112.
 
 Kto teraz odpowiada za pacjentów, którzy czekają na łóżko?`};
 const QS=[
@@ -313,7 +313,7 @@ const QS=[
  {q:'Zdjęcie płuc jest prawidłowe. Pacjent po operacji biodra ma nagłą duszność. Co to znaczy dla podejrzenia zatoru?',
   o:[['Zator jest wykluczony, bo byłoby go widać',0,'Zwykłe zdjęcie najczęściej go nie pokaże.','Zator potwierdza się innym badaniem, najczęściej tomografią z kontrastem.'],['Zator nadal jest możliwy',1,'Tak.','Prawidłowe zdjęcie go nie wyklucza. Operacja biodra zwiększa ryzyko. Od razu wołaj lekarza.'],['Trzeba powtórzyć zdjęcie jutro',0,'Nie ma na to czasu.','Nagła duszność po operacji wymaga lekarza teraz.']]},
  {q:'Córka dzwoni na SOR: „Mama miała dwa lata temu zator”. Masz trzy inne sprawy naraz. Co robisz?',
-  o:[['Proszę, żeby powiedziała to na oddziale',0,'Na oddziale może być za późno.','Lekarz potrzebuje tego teraz, zanim zamknie rozpoznanie.'],['Odpowiadam, że nie udzielamy informacji',0,'Córka o nic nie pyta, tylko coś ci mówi.','Wysłuchać rodziny możesz zawsze.'],['Zapisuję to i od razu mówię lekarzowi',1,'Tak.','Jedno zdanie może zmienić plan. Zapytaj też o leki i zapisz numer telefonu.']]},
+  o:[['Proszę, żeby powiedziała to na oddziale',0,'Na oddziale może być za późno.','Lekarz potrzebuje tego teraz, zanim zamknie rozpoznanie.'],['Odpowiadam, że nie udzielamy informacji',0,'Córka o nic nie pyta, tylko coś Ci mówi.','Wysłuchać rodziny możesz zawsze.'],['Zapisuję to i od razu mówię lekarzowi',1,'Tak.','Jedno zdanie może zmienić plan. Zapytaj też o leki i zapisz numer telefonu.']]},
  {q:'Pacjent z zapaleniem płuc czeka na SOR szóstą godzinę na łóżko. Co jest najważniejsze?',
   o:[['Wyznaczona osoba, pomiary i próg, przy którym woła',1,'Tak.','Wtedy pogorszenie ktoś zauważy, zanim będzie za późno.'],['Dzwonek przy łóżku i prośba, żeby wołał, gdy będzie gorzej',0,'Dzwonek jest potrzebny, ale nie wystarczy.','Pacjent, któremu brakuje tlenu, może nie mieć siły ani świadomości, żeby zadzwonić.'],['Szybki telefon na oddział, kiedy zwolni się łóżko',0,'To pomoże, ale nie w tej chwili.','Do przeniesienia ktoś musi pacjenta obserwować.']]}];
 const OR='lekarz kierujący oddziałem',KO='pielęgniarka oddziałowa lub pielęgniarz oddziałowy';

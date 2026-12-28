@@ -211,7 +211,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
       <div><dt>Wziął lek i&nbsp;nie ma objawów</dt><dd>Od razu lekarz. Decyduje, czy pacjent jedzie do szpitala</dd></div>
       <div><dt>Lekarz nie odbiera</dt><dd>Przychodnia, nocna i&nbsp;świąteczna opieka. Nadal nikt? 112</dd></div>
       <div><dt>Pacjent nie odbiera</dt><dd>Dzwoń dalej, także pod inne numery. Dalej nic? 112 i&nbsp;adres</dd></div>
-      <div><dt>Jest w&nbsp;szpitalu i&nbsp;ma objaw</dt><dd>Zostań, budź go i&nbsp;wołaj pomoc. Nie reaguje albo oddycha bardzo wolno lub płytko? Zespół resuscytacyjny</dd></div>
+      <div><dt>Jest w&nbsp;szpitalu i&nbsp;ma objaw</dt><dd>Zostań, budź go i&nbsp;wezwij zespół resuscytacyjny. Nie reaguje i&nbsp;nie oddycha prawidłowo? Od razu też resuscytacja</dd></div>
     </dl>
     <p><strong>Poprawił się? Obserwujcie dalej,</strong> bo poprawa może być chwilowa. Jak długo, ustala lekarz.</p>
     <p><strong>Bierze opioidy od dawna?</strong> To krótka przerwa, a&nbsp;nie odstawienie. Morfiny nie wolno nagle odstawić na własną rękę. Decyduje lekarz, najlepiej przed porą następnej dawki.</p>
@@ -252,7 +252,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -301,7 +301,7 @@ Prosimy o sześć rzeczy:
 2. Druga osoba dostaje receptę i pudełko i sama mówi, co widzi. Nie pytamy: „Sześćdziesiąt, zgadza się?”.
 3. Odbieramy lek na oddział? Przed wyjściem z apteki porównujemy moc z zapotrzebowaniem lub zleceniem. Jest inna? Nie zabieramy, pytamy farmaceutę.
 4. Mocny opioid wydajemy przy otwartym pudełku. Pytamy, jaką moc pacjent brał dotąd.
-5. Pacjent ma już za mocny opioid? Od razu dzwonimy do niego, a potem do lekarza. Pacjent nie odbiera, także pod innymi numerami? 112 i adres. Do decyzji lekarza nie bierze następnej dawki i nie zostaje sam, nawet gdy czuje się dobrze: lek może działać wiele godzin. To przerwa, a nie odstawienie.
+5. Pacjent ma już za mocny opioid? Od razu dzwonimy do niego, a potem do lekarza. Śpi? Niech ktoś go teraz obudzi. Pacjent nie odbiera, także pod innymi numerami? 112 i adres. Do decyzji lekarza nie bierze następnej dawki i nie zostaje sam, nawet gdy czuje się dobrze: lek może działać wiele godzin. To przerwa, a nie odstawienie.
 6. Po opioidzie pacjenta trudno obudzić, jest bardzo senny lub splątany, sinieje, oddycha wolno, płytko albo nierówno? 112, a w szpitalu zespół resuscytacyjny. Nic do ust. Nie reaguje i nie oddycha prawidłowo? Tak samo i od razu resuscytacja. Poprawił się? Nadal go obserwujemy.
 
 Czy nasz program zatrzyma nas, gdy zeskanujemy inną moc niż na recepcie?`};
@@ -332,7 +332,7 @@ const LI=[['10','mg','mg',{mg:'Dziesięć miligramów',szt:'Dziesięć kapsułek
  ['2','razy na dobę','raz',{mg:'Dwa miligramy',szt:'Dwie kapsułki',raz:'Dwa razy na dobę'},()=>'Spójrz na słowo obok liczby. Przy dwójce jest „razy na dobę”.'],
  ['60','kapsułek','szt',{mg:'Sześćdziesiąt miligramów',szt:'Sześćdziesiąt kapsułek',raz:'Sześćdziesiąt razy na dobę'},t=>(t==='mg'?'Tak odczytano tę liczbę w Anglii. ':'')+'Przy sześćdziesięciu jest „kapsułek”.']];
 const ZAB={moc:['Moce na półce','obok siebie','osobno','Pudełka 10 i 60 mg leżą osobno, więc trudniej sięgnąć po niewłaściwe.'],
- ska:['Skan kodu','tylko stan zapasu','porównany z receptą','Program pokazuje różnicę między pudełkiem a receptą. Sprawdźcie, czy wasz to potrafi.'],
+ ska:['Skan kodu','tylko stan zapasu','porównany z receptą','Program pokazuje różnicę między pudełkiem a receptą. Sprawdźcie, czy Wasz to potrafi.'],
  wyd:['Wydruk recepty','moc drobnym drukiem','moc dużymi literami','Moc jest dużymi literami, a liczba sztuk osobno i mniejsza. Trudniej wziąć jedną za drugą.'],
  dru:['Druga osoba','słyszy „zgadza się?”','sama czyta receptę','Druga osoba czyta bez podpowiedzi. To może pomóc, ale nie daje pewności: NHS England pisze, że podwójna kontrola nigdy nie jest niezawodna.'],
  otw:['Pudełko przy pacjencie','zamknięte w torbie','otwarte na ladzie','Pacjent widzi lek, zanim wyjdzie, i może powiedzieć, że dotąd brał inny.']},ZN=Object.keys(ZAB),ile=s=>ZN.filter(k=>s[k]).length;

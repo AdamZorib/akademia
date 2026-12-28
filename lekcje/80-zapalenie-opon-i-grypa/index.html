@@ -276,7 +276,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -321,9 +321,9 @@ odprawa:`We Francji młody mężczyzna miał gorączkę w czasie epidemii grypy.
 
 Prosimy o pięć rzeczy:
 1. Przy gorączce pytamy o ból głowy, kark, światło, wymioty i senność. Rozbieramy pacjenta i oglądamy całą skórę, także stopy i pod pieluchą. Jest gorzej niż wczoraj? Oceniamy od nowa.
-2. Silny ból głowy, sztywny kark, światłowstręt, senność lub plamki, które nie bledną pod szklanką? Niemowlę nie chce jeść, jest drażliwe lub inaczej płacze? Od razu lekarz, a poza szpitalem 112. Także bez plamek i gdy bledną.
+2. Silny ból głowy, sztywny kark, światłowstręt, senność lub plamki, które nie bledną pod szklanką? Niemowlę nie chce jeść, jest drażliwe lub inaczej płacze? Od razu lekarz, a poza szpitalem 112. Także bez plamek i gdy bledną. Dziecko poniżej trzech miesięcy i gorączka od 38°C? Pilnie do szpitala, nawet gdy wygląda dobrze.
 3. Plamki nie bledną albo pacjent jest splątany, blady lub ma zimne dłonie i stopy? Zespół wczesnego reagowania lub anestezjolog. Trudno go obudzić, ma drgawki, źle oddycha albo niemowlę jest wiotkie? Zespół resuscytacyjny. Nie ma zespołu? 112. Nie reaguje i nie oddycha normalnie? Wołamy zespół i resuscytujemy.
-4. Mówimy: „Podejrzenie zapalenia opon lub sepsy” i podajemy uczulenia. Lekarz od razu decyduje o antybiotyku, badania go nie opóźniają. Dzwonimy na SOR, zanim pacjent dojedzie.
+4. Mówimy: „Podejrzenie zapalenia opon lub sepsy” i podajemy uczulenia. Senny lub wymiotuje? Nic do ust. Lekarz od razu decyduje o antybiotyku, badania go nie opóźniają. Dzwonimy na SOR, zanim pacjent dojedzie.
 5. Od początku nosimy maseczkę. Wydzielina trafiła do ust lub nosa? Zgłaszamy od razu.
 
 Kto dziś gorączkuje, a nikt nie obejrzał jego skóry?`};
@@ -368,7 +368,7 @@ const OB=[(ok,z)=>`<path d="M62 176Q58 140 108 138T156 176Z" fill="#f7d774" stro
 const RP=[
  ['Niemowlę było wczoraj na SOR. Test wykazał wirusa, rozpoznanie: grypa. Dziś rodzice wracają. Dziecko jest blade, jęczy i wymiotuje. Poczekalnia jest pełna.',['Od razu wołam lekarza. Dziecko trzeba zbadać od nowa','Rozpoznanie już jest, więc czekają na swoją kolej'],0,['Dobrze. Dziecko wróciło w gorszym stanie, a to sygnał alarmowy. Zapytaj też laboratorium o posiew krwi z wczoraj.','Wirus nie wyklucza zakażenia bakteryjnego. We Francji nakłucie zrobiono dopiero dwie i pół godziny po przyjeździe.'],'druga wizyta na SOR',['lekarz bada dziecko od nowa','wczorajsza diagnoza zostaje']],
  ['Trzydziestolatek ma gorączkę, ból głowy, mięśni i wymioty. Kark jest miękki, plamek nie widać. Ktoś mówi: „To żołądek, niech idzie do domu”.',['Kark jest miękki, więc zapalenie opon odpada. Wypis','Proszę starszego lekarza o ocenę, zanim pacjent wyjdzie'],1,['Miękki kark niczego nie wyklucza. We Francji pacjent z takimi objawami wrócił do domu i zmarł jeszcze tej samej nocy.','Dobrze. Gorączka z bólem głowy wystarczy, żeby pomyśleć o zapaleniu opon. O nakłuciu decyduje lekarz.'],'„to pewnie żołądek”',['ocena przed wypisem','wraca nieprzytomny']],
- ['Pomagasz przy odsysaniu pacjenta z podejrzeniem meningokoków. Zakaszlał ci prosto w twarz. Maseczki nie było.',['Zgłaszam to od razu i pytam o antybiotyk zapobiegawczy','Myję twarz i czekam, czy pojawi się gorączka'],0,['Dobrze. Wydzielina w ustach lub nosie może oznaczać, że potrzebujesz antybiotyku zapobiegawczego. Decyduje lekarz. Sama opieka nad chorym go nie wymaga.','Zachorowanie jest rzadkie, ale groźne. Antybiotyk zapobiegawczy najlepiej podać w ciągu doby od rozpoznania u chorego.'],'wydzielina na twarzy',['lekarz decyduje dziś','lekarz nic nie wie']]];
+ ['Pomagasz przy odsysaniu pacjenta z podejrzeniem meningokoków. Zakaszlał Ci prosto w twarz. Maseczki nie było.',['Zgłaszam to od razu i pytam o antybiotyk zapobiegawczy','Myję twarz i czekam, czy pojawi się gorączka'],0,['Dobrze. Wydzielina w ustach lub nosie może oznaczać, że potrzebujesz antybiotyku zapobiegawczego. Decyduje lekarz. Sama opieka nad chorym go nie wymaga.','Zachorowanie jest rzadkie, ale groźne. Antybiotyk zapobiegawczy najlepiej podać w ciągu doby od rozpoznania u chorego.'],'wydzielina na twarzy',['lekarz decyduje dziś','lekarz nic nie wie']]];
 const syt=s=>{const R=RP[s.n],ok=s.o===R[2];return rama(262,'Sytuacja: '+R[4].replace(/[„”]/g,'')+'.',dym(20,R[4])+OB[s.n](s.o!==null&&ok,s.o!==null&&!ok)+(s.o===null?'':dym(200,R[5][ok?0:1],ok?TE:CZ)))};
 const sim={start:()=>({f:0,b:0,p:0,g:0,z:0,ze:0,dk:0,sz:0,ro:0,n:0,o:null}),
 act(s,t){

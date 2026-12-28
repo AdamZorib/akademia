@@ -254,7 +254,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -301,14 +301,14 @@ Prosimy o pięć rzeczy:
 1. Leki zwiotczające trzymamy osobno, w pudełku „zatrzymuje oddech”, w temperaturze z ulotki. Z zestawu ratunkowego nikt ich nie zabiera bez zgody apteki i anestezjologa.
 2. Luźnej ampułki nie wkładamy do cudzego pudełka. Strzykawkę od razu opisujemy: nazwa, ile leku w ilu ml.
 3. Nazwę na ampułce lub fiolce czytamy we dwie osoby. Obca nazwa? Najpierw pytamy aptekę lub lekarza. W nagłym stanie nie czekamy: jedna osoba czyta nazwę na głos i podaje lek.
-4. Po zastrzyku pacjent wiotczeje i nie oddycha? Przerywamy. Zespół resuscytacyjny, a gdy go nie ma, 112. Udrażniamy drogi oddechowe, tętno sprawdzamy najwyżej 10 sekund. Wyraźne? Wentylujemy workiem lub maską kieszonkową, tętno co minutę. Nie ma go albo nie mamy pewności? Resuscytacja.
+4. Po zastrzyku drżą mięśnie, opadają powieki, słabnie głos albo pacjent wiotczeje? Przerywamy i od razu zespół resuscytacyjny, a gdy go nie ma, 112. Nie oddycha? Udrażniamy drogi oddechowe, tętno sprawdzamy najwyżej 10 sekund. Wyraźne? Wentylujemy workiem lub maską kieszonkową, tętno co minutę. Nie ma go albo nie mamy pewności? Resuscytacja.
 5. Zespołowi mówimy: „możliwy lek zwiotczający, pacjent może być przytomny”. Mówimy też do pacjenta. Wkłucia nie usuwamy i sami nie płuczemy, zespół może go użyć od razu. Duszność, wysypka, obrzęk? Możliwa anafilaksja: zespół i szpitalna procedura, pacjent nie wstaje.
 
 Które leki w naszej lodówce i szafce mogą zatrzymać oddech?`};
 const QS=[
  {o:[['Biorę lek o nazwie, która brzmi najbliżej. Leki mają często po dwie nazwy',0,'We Francji pomyłka zaczęła się tak samo.','Nazwa handlowa i międzynarodowa mogą być zupełnie różne. Podobne brzmienie nic nie znaczy.'],
      ['Podaję bardzo powoli i patrzę, czy z pacjentem coś się dzieje',0,'Przy niektórych lekach to za późno.','Lek zwiotczający działa po około minucie. Zanim zauważysz objawy, pacjent może już nie oddychać.'],
-     ['Czytam nazwę na ampułce i dzwonię do apteki. Do tego czasu nie podaję',1,'Tak.','Farmaceuta powie, jakie nazwy ma ten lek. Apteka jest zamknięta? Zapytaj lekarza. Potem ampułkę i zlecenie czyta z tobą druga osoba.']]},
+     ['Czytam nazwę na ampułce i dzwonię do apteki. Do tego czasu nie podaję',1,'Tak.','Farmaceuta powie, jakie nazwy ma ten lek. Apteka jest zamknięta? Zapytaj lekarza. Potem ampułkę i zlecenie czyta z Tobą druga osoba.']]},
  {q:'Tuż po zastrzyku pacjent wiotczeje i przestaje oddychać. Tętno jest dobrze wyczuwalne. Co robisz?',
   o:[['Wołam zespół i wentyluję workiem z maską',1,'Tak.','Serce bije, ale bez oddechu wkrótce się zatrzyma. Mów do pacjenta, bo może być przytomny. Tętno sprawdzaj co minutę.'],['Układam go na boku i czekam, bo lek zaraz przestanie działać',0,'Kilka minut bez oddechu to za długo.','Na boku układamy kogoś, kto oddycha. Tu trzeba od razu wentylować.'],['Biegnę do lodówki sprawdzić, co to była za ampułka',0,'Najpierw oddech.','Zespół musi poznać nazwę leku, ale może ją sprawdzić ktoś inny, gdy ty wentylujesz.']]},
  {q:'Gdzie na oddziale powinien stać lek zwiotczający?',
@@ -350,8 +350,8 @@ const OB=[(ok,z)=>twarz(108,126,.8,0,1)+(ok?T(300,122,'„Oddychamy',18,TE)+T(30
  (ok,z)=>strz(150,130,1.25,ok?'oksytocyna':'',NI)+(ok?amp(330,126,NI,1.2):T(330,126,z?'co było':'co jest',18,z?CZ:k)+T(330,150,'w środku?',18,z?CZ:k))];
 const RP=[
  ['Pacjentka dostała przez pomyłkę lek zwiotczający. Zespół oddycha za nią workiem z maską. Nie rusza się i nie otwiera oczu.',['Mówię do niej: co się stało, że oddychamy za nią i że to minie','Nic nie mówię. Nie reaguje, więc nie słyszy'],0,['Dobrze. Ten lek zatrzymuje mięśnie, ale nie odbiera świadomości. Od razu powiedz też lekarzowi, że może być przytomna i potrzebuje leku nasennego.','Nie reaguje, bo mięśnie nie działają. Może wszystko słyszeć i czuć.'],'nie rusza się',['wie, co się dzieje','słyszy, a nikt do niej nie mówi']],
- ['Zostaje ci jedna ampułka leku zwiotczającego, już bez blistra. W lodówce jest miejsce w pudełku z oksytocyną.',['Wkładam ją tam. Napis na ampułce jest przecież czytelny','Nie wkładam jej do cudzego pudełka. Pytam farmaceutę, co z nią zrobić'],1,['Na francuskiej porodówce ampułka też trafiła do pudełka z oksytocyną. Nikt nie przeczytał napisu i dostała ją rodząca.','Dobrze. Bez blistra łatwo ją pomylić z inną. Ustalcie na stałe, gdzie odkładać takie ampułki.'],'luźna ampułka',['w pudełku jest tylko oksytocyna','lek zwiotczający wśród oksytocyny']],
- ['Zaraz po porodzie ktoś z zespołu podaje ci strzykawkę bez opisu: „To oksytocyna, szybko”.',['Proszę o ampułkę. Czytamy nazwę razem, potem podaję','Podaję. Ta osoba sama ją przed chwilą nabrała'],0,['Dobrze. To kilka sekund. Nie ma ampułki? Nabierzcie lek od nowa i od razu opiszcie strzykawkę: nazwa i ile leku w ilu mililitrach.','Na francuskiej porodówce też jedna osoba nabrała lek, a druga go podała. Strzykawka nie miała opisu.'],'strzykawka bez opisu',['wiadomo, co jest w strzykawce','nikt nie wie, co podano']]];
+ ['Zostaje Ci jedna ampułka leku zwiotczającego, już bez blistra. W lodówce jest miejsce w pudełku z oksytocyną.',['Wkładam ją tam. Napis na ampułce jest przecież czytelny','Nie wkładam jej do cudzego pudełka. Pytam farmaceutę, co z nią zrobić'],1,['Na francuskiej porodówce ampułka też trafiła do pudełka z oksytocyną. Nikt nie przeczytał napisu i dostała ją rodząca.','Dobrze. Bez blistra łatwo ją pomylić z inną. Ustalcie na stałe, gdzie odkładać takie ampułki.'],'luźna ampułka',['w pudełku jest tylko oksytocyna','lek zwiotczający wśród oksytocyny']],
+ ['Zaraz po porodzie ktoś z zespołu podaje Ci strzykawkę bez opisu: „To oksytocyna, szybko”.',['Proszę o ampułkę. Czytamy nazwę razem, potem podaję','Podaję. Ta osoba sama ją przed chwilą nabrała'],0,['Dobrze. To kilka sekund. Nie ma ampułki? Nabierzcie lek od nowa i od razu opiszcie strzykawkę: nazwa i ile leku w ilu mililitrach.','Na francuskiej porodówce też jedna osoba nabrała lek, a druga go podała. Strzykawka nie miała opisu.'],'strzykawka bez opisu',['wiadomo, co jest w strzykawce','nikt nie wie, co podano']]];
 const syt=s=>{const R=RP[s.n],ok=s.o===R[2];return rama(262,'Sytuacja: '+R[4]+'.',dym(20,R[4])+OB[s.n](s.o!==null&&ok,s.o!==null&&!ok)+(s.o===null?'':dym(200,R[5][ok?0:1],ok?TE:CZ)))};
 const sim={start:()=>({f:0,w:0,spr:0,os:0,na:0,cz:0,st:0,n:0,o:null}),
 act(s,t){

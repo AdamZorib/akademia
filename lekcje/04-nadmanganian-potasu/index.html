@@ -207,7 +207,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     <dl class="kogo">
       <div><dt>Połknął tabletkę lub wypił roztwór, także rozcieńczony i&nbsp;także gdy czuje się dobrze</dt><dd>Od razu wezwij lekarza</dd></div>
       <div><dt>Ma trudności z&nbsp;oddychaniem albo krwawi z&nbsp;ust</dt><dd>Wezwij zespół resuscytacyjny, poza szpitalem 112, i&nbsp;zostań przy pacjencie</dd></div>
-      <div><dt>Nie reaguje i&nbsp;nie oddycha prawidłowo</dt><dd>Zacznij resuscytację, a&nbsp;ktoś inny wzywa pomoc. Nie ma nikogo obok? Najpierw zadzwoń, włącz głośnik i&nbsp;od razu zacznij</dd></div>
+      <div><dt>Nie reaguje i&nbsp;nie oddycha prawidłowo</dt><dd>Zacznij resuscytację, a ktoś inny wzywa zespół resuscytacyjny, a gdy go nie ma, 112. Nie ma nikogo obok? Najpierw zadzwoń, włącz głośnik i&nbsp;od razu zacznij</dd></div>
     </dl>
     <p><strong>Nie wywołuj wymiotów i&nbsp;nie podawaj nic do picia bez decyzji lekarza.</strong></p>
     <p>To nasza rada, a&nbsp;nie treść alertu. Już w&nbsp;2014 roku NHS zauważył, że personel nie zawsze traktował połknięcie jak stan nagły.</p>
@@ -248,7 +248,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -340,7 +340,7 @@ draw(s){
  $('mysl').textContent=['„wszystko jasne”',pac,nast][s.o];$('mysl').className=s.o===1?(s.tab&&s.mie?'g':'b'):s.o===2?(s.sl&&s.nacz?'g':'b'):'';
  $('kom').textContent=!s.ruch?'Ty wiesz, że to lek na skórę. Sprawdź teraz, co widzi pacjentka.':
   !zle?'Pacjentka widzi tylko wodę, a następna zmiana wie, że to roztwór na skórę. NHS zaleca trzymać lek osobno i nie zostawiać go przy pacjencie. Podpisana miska i jasne słowa to nasza propozycja.':
-  s.o===0?'Ty wiesz, do czego służy ten lek, więc trudno ci zauważyć ryzyko. Sprawdź, co widzą inni.':
+  s.o===0?'Ty wiesz, do czego służy ten lek, więc trudno Ci zauważyć ryzyko. Sprawdź, co widzą inni.':
   s.o===1?(!s.tab?'Pacjentka dostaje zwykle tabletki do połknięcia, więc może uznać, że te też są jej lekiem. Zabierz je z szafki.':!s.mie?(s.nacz?'Podpis pomaga, ale roztwór nadal stoi w zasięgu ręki. Rozcieńczaj lek z dala od łóżka.':'Kubek stoi obok wody, a fioletowy płyn wygląda jak sok. Rozcieńczaj lek z dala od łóżka.'):'Przy łóżku jest już tylko woda. Sprawdź jeszcze, co widzi następna zmiana.'):
   !s.sl?'Koleżanka usłyszała słowo „tabletki”, więc może je podać do połknięcia. Zmień to, co mówisz.':!s.nacz?'Płyn w kubku wygląda jak lek do wypicia. Przygotuj go w naczyniu, z którego nikt nie pije.':'Koleżanka wie, co robić. Zostało to, co leży w zasięgu pacjentki.'}};
 

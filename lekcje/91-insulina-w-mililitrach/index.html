@@ -205,7 +205,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     <ul class="obj"><li>zimne poty, bladość</li><li>drżenie, niepokój</li><li>silny głód</li><li>kołatanie serca</li><li>osłabienie, senność</li><li>zaburzenia widzenia</li><li>splątanie</li><li>drgawki</li><li>utrata przytomności</li></ul>
     <p>Zwykle przychodzą nagle. Kto długo choruje na cukrzycę, może ich wcześniej nie poczuć.</p>
     <dl class="kogo">
-      <div><dt>Jest senny lub splątany</dt><dd>Nic do ust. Natychmiast wezwij pomoc</dd></div>
+      <div><dt>Jest senny lub splątany</dt><dd>Nic do ust. Natychmiast wezwij lekarza, a&nbsp;gdy go nie ma, 112</dd></div>
       <div><dt>Ma drgawki</dt><dd>Nic do ust. Wezwij zespół resuscytacyjny</dd></div>
       <div><dt>Nie reaguje, ale oddycha prawidłowo</dt><dd>Nic do ust. Wezwij zespół resuscytacyjny i&nbsp;ułóż go na boku</dd></div>
       <div><dt>Nie reaguje i&nbsp;nie oddycha prawidłowo</dt><dd>Wezwij zespół resuscytacyjny i&nbsp;zacznij resuscytację</dd></div>
@@ -255,7 +255,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -304,15 +304,15 @@ Prosimy o sześć rzeczy:
 2. Z pena nigdy nie nabieramy insuliny strzykawką. Nie ma pena ze zlecenia albo igieł do niego? Dzwonimy do lekarza.
 3. Kto się uczy, ma obok doświadczoną osobę: od fiolki do zastrzyku.
 4. Przed podaniem druga osoba sama czyta zlecenie, fiolkę, podziałkę i kreskę przy tłoku.
-5. Pacjent dostał za dużo albo nie wiadomo, ile? Od razu mierzymy cukier i wołamy lekarza, nawet gdy czuje się dobrze. Nie zostawiamy go samego. Niski cukier leczymy od razu, według zasad oddziału. Jeden dobry wynik nie wystarczy. Lekarz ustala, jak długo mierzyć.
-6. Zimne poty, drżenie, niepokój? To może być niski cukier. Senny lub splątany: nic do ust, natychmiast pomoc. Drgawki albo nie reaguje: nic do ust, zespół resuscytacyjny lub 112. Nie reaguje i nie oddycha prawidłowo: także resuscytacja.
+5. Pacjent dostał za dużo albo nie wiadomo, ile? Od razu mierzymy cukier i wołamy lekarza, nawet gdy czuje się dobrze. Nie zostawiamy go samego. Niski cukier leczymy od razu, według zasad oddziału. Następnej insuliny nie podajemy bez decyzji lekarza. Jeden dobry wynik nie wystarczy. Lekarz ustala, jak długo mierzyć.
+6. Zimne poty, drżenie, niepokój? To może być niski cukier: od razu mierzymy. Senny lub splątany: nic do ust, natychmiast lekarz, a gdy go nie ma, 112. Drgawki albo nie reaguje: nic do ust, zespół resuscytacyjny lub 112. Nie reaguje i nie oddycha prawidłowo: także resuscytacja.
 
 Gdzie u nas leżą strzykawki insulinowe, a gdzie zwykłe 1 ml?`};
 const QS=[
  {o:[['Biorę strzykawkę 1\u00a0ml, bo jest cienka i dokładna',0,'Ona mierzy mililitry, a nie jednostki.','6 jednostek to na niej ledwie szósta drobna kreska. Przy cyfrze 0,6 jest ich już 60.'],
      ['Pożyczam pen od innego pacjenta',0,'Pen jest tylko dla jednej osoby.','Nawet po zmianie igły.'],
      ['Dzwonię do lekarza i szukam strzykawki insulinowej',1,'Tak.','Lekarz poprawi zlecenie na fiolkę, a ty nabierzesz insulinę strzykawką z podziałką w jednostkach. Powiedz, jeśli dawka się opóźni.']]},
- {q:'Dotarł pen dla twojego pacjenta, ale bez igieł. Obok leży strzykawka insulinowa. Co robisz?',
+ {q:'Dotarł pen dla Twojego pacjenta, ale bez igieł. Obok leży strzykawka insulinowa. Co robisz?',
   o:[['Dzwonię po igły do pena i mówię lekarzowi',1,'Tak.','Igły może mieć apteka lub sąsiedni oddział. Lekarz musi wiedzieć, że dawka się opóźnia.'],['Nabieram z pena, bo strzykawka ma jednostki',0,'Z pena nie nabieraj strzykawką.','W penie może być insulina dwa lub trzy razy mocniejsza, a podziałka strzykawki pasuje tylko do 100 jednostek w mililitrze. Nie rób tego przy żadnej mocy.'],['Odkładam insulinę do jutra, aż będą igły',0,'Nie decyduj o tym w pojedynkę.','Pominięta insulina też może zaszkodzić.']]},
  {q:'Na tacy leży strzykawka insulinowa napełniona do szóstej kreski. Nie ma na niej żadnego opisu. Co robisz?',
   o:[['Podaję, bo dawka jest taka jak w zleceniu',0,'Zgadza się tylko liczba.','Nie wiesz, jaki to lek ani dla kogo.'],['Wyrzucam ją i przygotowuję nową',1,'Tak.','Nową opisz od razu: pacjent, nazwa insuliny, liczba jednostek, godzina i kto ją przygotował.'],['Pytam, kto ją zostawił, i naklejam opis',0,'Opis byłby zgadywaniem.','Ta osoba może mieć na myśli inną strzykawkę.']]},
@@ -329,9 +329,9 @@ const ml=v=>String(v/100).replace('.',',')+' ml';
 const ile=s=>s.zle+s.str+s.opi+s.kon;
 // opis, odpowiedzi, numer dobrej, wyjaśnienia do kolejnych odpowiedzi, napis na rysunku po dobrej i po złej
 const RP=[
- ['Skończyły się strzykawki insulinowe. Ktoś podaje ci zwykłą: „Sześć jednostek to 0,06 ml, dasz radę”.',['Odmierzam 0,06 ml i bardzo uważam','Dzwonię po strzykawki na sąsiedni oddział'],1,['Rachunek jest dobry. Wystarczy jednak pomylić 0,06 z 0,6 i pacjent dostanie dziesięć razy za dużo.','Dobrze. Powiedz też lekarzowi, że dawka się opóźni. Nie odkładaj jej na własną rękę.'],['strzykawki w drodze','6 czy 60?']],
- ['Zmieniasz opatrunek. Osoba na praktykach ma podać insulinę i pyta, czy może zacząć bez ciebie.',['Proszę, żeby poczekała. Zrobimy to razem','Tak, dawkę sprawdzę, jak skończę'],0,['Dobrze. Stoisz obok od wyboru strzykawki do zastrzyku.','Zanim skończysz, insulina może być już podana. We Francji osoba w trakcie nauki była bez nadzoru i nikt nie sprawdził dawki drugi raz.'],['robicie to razem','nikt nie patrzy']],
- ['Ktoś pokazuje ci gotową strzykawkę: „Sześć jednostek insuliny, zgadza się?”',['Widzę szóstkę, więc potwierdzam','Biorę zlecenie i fiolkę, czytam podziałkę'],1,['Szóstka jest, ale po zerze i przecinku. 0,6 ml to 60 jednostek.','Dobrze. Na strzykawce jest 0,6 ml, czyli 60 jednostek. Nie podajecie jej i zaczynacie od nowa, strzykawką insulinową.'],['pomyłka zatrzymana','to jest 60!']]];
+ ['Skończyły się strzykawki insulinowe. Ktoś podaje Ci zwykłą: „Sześć jednostek to 0,06 ml, dasz radę”.',['Odmierzam 0,06 ml i bardzo uważam','Dzwonię po strzykawki na sąsiedni oddział'],1,['Rachunek jest dobry. Wystarczy jednak pomylić 0,06 z 0,6 i pacjent dostanie dziesięć razy za dużo.','Dobrze. Powiedz też lekarzowi, że dawka się opóźni. Nie odkładaj jej na własną rękę.'],['strzykawki w drodze','6 czy 60?']],
+ ['Zmieniasz opatrunek. Osoba na praktykach ma podać insulinę i pyta, czy może zacząć bez Ciebie.',['Proszę, żeby poczekała. Zrobimy to razem','Tak, dawkę sprawdzę, jak skończę'],0,['Dobrze. Stoisz obok od wyboru strzykawki do zastrzyku.','Zanim skończysz, insulina może być już podana. We Francji osoba w trakcie nauki była bez nadzoru i nikt nie sprawdził dawki drugi raz.'],['robicie to razem','nikt nie patrzy']],
+ ['Ktoś pokazuje Ci gotową strzykawkę: „Sześć jednostek insuliny, zgadza się?”',['Widzę szóstkę, więc potwierdzam','Biorę zlecenie i fiolkę, czytam podziałkę'],1,['Szóstka jest, ale po zerze i przecinku. 0,6 ml to 60 jednostek.','Dobrze. Na strzykawce jest 0,6 ml, czyli 60 jednostek. Nie podajecie jej i zaczynacie od nowa, strzykawką insulinową.'],['pomyłka zatrzymana','to jest 60!']]];
 const sim={start:()=>({f:0,st:'',v:0,pod:0,bi:0,bm:0,um:0,zle:0,str:0,opi:0,kon:0,n:0,o:null}),
 act(s,t){
  if(s.f===0){const nowa=x=>{s.st=x;s.v=0;s.pod=0};
@@ -348,7 +348,7 @@ draw(s){
  const B=(t,x,q='')=>`<button data-t="${t}"${q}>${x}</button>`,G=(t,x)=>`<button class="go" data-t="${t}" data-f>${x}</button>`,L=(t,x)=>`<button class="link" data-t="${t}">${x}</button>`;
  const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
  $('tyt').textContent=f===0?(!s.st?'Wybierz strzykawkę':!s.pod?'Nabierz 6 jednostek':'W strzykawce jest '+J):f===1?'Zmień cztery rzeczy':'Co robisz?';
- $('opis').textContent=f===0?(!s.st?'Zlecenie: 6 jednostek szybko działającej insuliny. W fiolce jest 100 jednostek w mililitrze. Masz dwie strzykawki.':s.pod?'':m?'Podziałka jest w mililitrach, od 0 do 1. Ustaw tłok tam, gdzie według ciebie jest 6 jednostek.':'Podziałka jest w jednostkach, od 0 do 50. Ustaw tłok na 6.')
+ $('opis').textContent=f===0?(!s.st?'Zlecenie: 6 jednostek szybko działającej insuliny. W fiolce jest 100 jednostek w mililitrze. Masz dwie strzykawki.':s.pod?'':m?'Podziałka jest w mililitrach, od 0 do 1. Ustaw tłok tam, gdzie według Ciebie jest 6 jednostek.':'Podziałka jest w jednostkach, od 0 do 50. Ustaw tłok na 6.')
   :f===1?'To samo zlecenie: 6 jednostek insuliny. Zmieniaj warunki i patrz, co dzieje się przy blacie.':R[0];$('opis').hidden=!$('opis').textContent;
  if(f===0){w(1,'Tłok stoi na',!s.st?'?':m?ml(v):v+' jedn.');w(2,'Insuliny jest',s.pod?v+' jedn.':'?',s.pod?ok?'g':'b':'')}
  else if(f===1){w(1,'Podziałka strzykawek',s.str?'w jednostkach':'w mililitrach',s.str?'g':'b');w(2,'Zabezpieczenia',n+' z 4',n===4?'g':n?'':'b')}

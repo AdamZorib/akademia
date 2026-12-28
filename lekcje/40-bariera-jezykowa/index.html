@@ -216,7 +216,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
   </div>
   <div class="blok wiecej">
     <details class="zw" open><summary><h3>Przed ważną rozmową i&nbsp;wypisem</h3></summary>
-      <ul class="lista"><li><strong>Wezwij profesjonalnego tłumacza.</strong> Nie może przyjść? Połącz się przez telefon lub wideo.</li><li><strong>Bliscy, pracownicy i&nbsp;aplikacje</strong> mogą tłumaczyć tylko w&nbsp;nagłej sytuacji albo w&nbsp;prostych sprawach niemedycznych, na przykład przy ustalaniu wizyty. Szczególnie nie proś o&nbsp;to dzieci.</li><li><strong>Poproś, żeby pacjent powtórzył</strong> własnymi słowami, w&nbsp;swoim języku. Tłumacz powie ci, co usłyszał. Coś się nie zgadza? Wyjaśnij jeszcze raz i&nbsp;znów poproś o&nbsp;powtórzenie.</li><li><strong>Daj sprawdzoną kartkę</strong> w&nbsp;języku pacjenta albo z&nbsp;obrazkami. Nie drukuj zaleceń, które przetłumaczyła tylko aplikacja.</li><li><strong>Podaj numer,</strong> pod który można zadzwonić z&nbsp;pytaniem.</li><li><strong>Przekaż informacje lekarzowi rodzinnemu.</strong></li><li><strong>Zapisz w&nbsp;dokumentacji</strong> język pacjenta i&nbsp;to, kto tłumaczył.</li></ul>
+      <ul class="lista"><li><strong>Wezwij profesjonalnego tłumacza.</strong> Nie może przyjść? Połącz się przez telefon lub wideo.</li><li><strong>Bliscy, pracownicy i&nbsp;aplikacje</strong> mogą tłumaczyć tylko w&nbsp;nagłej sytuacji albo w&nbsp;prostych sprawach niemedycznych, na przykład przy ustalaniu wizyty. Szczególnie nie proś o&nbsp;to dzieci.</li><li><strong>Poproś, żeby pacjent powtórzył</strong> własnymi słowami, w&nbsp;swoim języku. Tłumacz powie Ci, co usłyszał. Coś się nie zgadza? Wyjaśnij jeszcze raz i&nbsp;znów poproś o&nbsp;powtórzenie.</li><li><strong>Daj sprawdzoną kartkę</strong> w&nbsp;języku pacjenta albo z&nbsp;obrazkami. Nie drukuj zaleceń, które przetłumaczyła tylko aplikacja.</li><li><strong>Podaj numer,</strong> pod który można zadzwonić z&nbsp;pytaniem.</li><li><strong>Przekaż informacje lekarzowi rodzinnemu.</strong></li><li><strong>Zapisz w&nbsp;dokumentacji</strong> język pacjenta i&nbsp;to, kto tłumaczył.</li></ul>
       <p>To zalecenia HAS. Nasze są uwagi o&nbsp;aplikacji, o&nbsp;tym, co powie tłumacz i&nbsp;co zrobić, gdy coś się nie zgadza, a&nbsp;także ostatni punkt. Nasze są też pierwsze dwie rady przy sytuacjach wyżej.</p></details>
     <details class="zw"><summary><h3>Trzecie zdarzenie: cewnik w&nbsp;domu</h3></summary>
       <p>Pacjentka z&nbsp;białaczką wróciła do domu z&nbsp;cewnikiem w&nbsp;żyle ramienia. Trochę mówiła po francusku, ale zaleceń nie zrozumiała, choć pomagała jej znajoma. Każdy z&nbsp;dwóch oddziałów myślał, że ulotkę o&nbsp;pielęgnacji cewnika dał jej ten drugi. Po sześciu dniach trafiła do szpitala we wstrząsie septycznym. Leczono ją na intensywnej terapii i&nbsp;jej stan się poprawił.</p></details>
@@ -241,7 +241,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -366,11 +366,11 @@ draw(s){
  const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
  const wi=s.kto&&s.spr==='wla',ok=wi?WY[s.kto].filter(x=>x===1).length:0;
  $('tyt').textContent=f===0?(s.e<3?'Jesteś w obcym szpitalu':'Na miejscu'):f===1?'Co zrozumiała pacjentka?':'Ułatw porozumienie';
- $('opis').textContent=f===0?(s.e===0?'Twoja partnerka krwawi, a ty nie znasz języka ani napisów. Znajdź położnictwo.':s.e<3?'Szukaj dalej. Czas płynie.':s.e===3?'Oto oddział położniczy.':'Ta sama droga, ale ktoś z personelu jedzie z wami.'):f===1?'Pacjentka wychodzi do domu. Ma wrócić do swoich tabletek. Wybierz, kto tłumaczy i jak sprawdzisz, co dotarło.':'Włączaj zmiany i sprawdzaj, gdzie jeszcze łatwo się nie zrozumieć.';
+ $('opis').textContent=f===0?(s.e===0?'Twoja partnerka krwawi, a ty nie znasz języka ani napisów. Znajdź położnictwo.':s.e<3?'Szukaj dalej. Czas płynie.':s.e===3?'Oto oddział położniczy.':'Ta sama droga, ale ktoś z personelu jedzie z Wami.'):f===1?'Pacjentka wychodzi do domu. Ma wrócić do swoich tabletek. Wybierz, kto tłumaczy i jak sprawdzisz, co dotarło.':'Włączaj zmiany i sprawdzaj, gdzie jeszcze łatwo się nie zrozumieć.';
  if(f===0){w(1,'Minęło',s.m+' min',s.m>=16?'b':'');w(2,s.e<3?'Etap':'Z kimś (przykład)',s.e<3?s.e+1+' z 3':s.e===3?'?':'3 min',s.e===4?'g':'')}
  else if(f===1){w(1,'Tłumaczy',{'':'nikt',syn:'syn',apk:'aplikacja',tlu:'tłumacz'}[s.kto],s.kto?'':'b');w(2,'Na pewno wie',wi?ok+' z 3':'nie wiadomo',wi?(ok===3?'g':'b'):'')}
  else{w(1,'Gotowe',4-ile+' z 4',ile?'':'g');w(2,'Luki',ile?''+ile:'brak znanych',ile?'b':'g')}
- $('kom').textContent=f===0?(s.e<3?(s.os>=0?ET[s.e].d[s.os][3]:ET[s.e].o):s.e===3?`W ćwiczeniu zajęło wam to ${s.m} min. W opisanym zdarzeniu trwało to 16 minut.`:'Żeby pokazać drogę, nie trzeba znać języka. W prawdziwym szpitalu personel medyczny najpierw ocenia stan pacjentki, a potem z nią jedzie.')
+ $('kom').textContent=f===0?(s.e<3?(s.os>=0?ET[s.e].d[s.os][3]:ET[s.e].o):s.e===3?`W ćwiczeniu zajęło Wam to ${s.m} min. W opisanym zdarzeniu trwało to 16 minut.`:'Żeby pokazać drogę, nie trzeba znać języka. W prawdziwym szpitalu personel medyczny najpierw ocenia stan pacjentki, a potem z nią jedzie.')
   :f===1?(!s.kto?'Najpierw wybierz, kto tłumaczy.'
    :!s.spr?(s.kto==='syn'?'Tak było w opisanym zdarzeniu. Syn sam nie znał języka w pełni. Jak sprawdzisz, co dotarło?':s.kto==='apk'?'HAS ostrzega, że jakość takiego tłumaczenia bywa gorsza. Jak sprawdzisz, co dotarło?':'Dobry wybór przy wypisie. Jak sprawdzisz, co dotarło?')
    :s.spr==='jas'?'Pacjentka mówi „tak, tak”. Nadal nie wiesz, co zrozumiała.'

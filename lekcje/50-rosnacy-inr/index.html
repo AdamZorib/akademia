@@ -257,7 +257,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -305,7 +305,7 @@ Prosimy o pięć rzeczy:
 2. INR za wysoki, za niski, szybko się zmienia albo nie ma wyniku? Najpierw dzwonimy do lekarza. Nie odbiera? Do następnego. Przy za wysokim INR dawka czeka na decyzję.
 3. Nazwę leku i miligramy na każdy dzień porównujemy z tym, co pacjent brał w domu.
 4. Zapisujemy, kto i o której zdecydował. Lekarz wpisuje to do zleceń. Pacjent wyjeżdża? Na piśmie: INR, dawka i data następnego badania.
-5. Krwawienie, silny ból głowy, nagła senność lub uderzenie w głowę, nawet bez objawów? Od razu lekarz, a poza szpitalem 112. Trudno go obudzić, ma drgawki lub źle oddycha? Zespół resuscytacyjny. Zostajemy przy pacjencie. Lek czeka na decyzję lekarza.
+5. Krwawienie duże lub takie, które nie ustaje, czarny stolec, silny ból głowy, nagła senność, kłopot z mową, słaba ręka lub noga albo uderzenie w głowę, nawet bez objawów? Od razu lekarz, a poza szpitalem 112. Nic do ust. Trudno go obudzić, ma drgawki lub źle oddycha? Zespół resuscytacyjny. Zostajemy przy pacjencie. Lek czeka na decyzję lekarza.
 
 Gdzie u nas widać obok siebie INR i dawkę?`};
 const QS=[
@@ -348,7 +348,7 @@ const tyg=s=>X.slice(0,s.t?s.t+1:s.d>2?2:s.d+1).map((x,i)=>i<s.d&&!(s.t&&i>=s.t)
 // sytuacje
 const RP=[
  ['Zastrzyk heparyny był o 9:00. Teraz jest 9:30. W zleceniu: krew 4–6 godzin po zastrzyku.',['Pobieram teraz, bo już tu jestem','Wracam o godzinie ze zlecenia'],1,['Wynik mógłby wyglądać dobrze mimo za dużej dawki. Tak było w innym opisanym zdarzeniu.','Dobrze. Zapisz obie godziny. Krew pobrano już o złej porze? Powiedz lekarzowi i laboratorium. Taki wynik może wprowadzić w błąd.']],
- ['Godzina 19. Pacjentka z domu opieki ma INR 6. Lekarz mówi ci: „Mają odstawić lek”.',['Dzwonię, wysyłam zlecenie podpisane przez lekarza i czekam na potwierdzenie','Dzwonię i mówię osobie, która odbierze'],0,['Dobrze. Zapytaj też, czy pacjentka nie krwawi i czy nie upadła. Na piśmie musi być data kolejnego INR i to, kto zdecyduje o powrocie do leku.','Nowa zmiana może o tym nie wiedzieć. W opisanym zdarzeniu lek podawano dalej.']],
+ ['Godzina 19. Pacjentka z domu opieki ma INR 6. Lekarz mówi Ci: „Mają odstawić lek”.',['Dzwonię, wysyłam zlecenie podpisane przez lekarza i czekam na potwierdzenie','Dzwonię i mówię osobie, która odbierze'],0,['Dobrze. Zapytaj też, czy pacjentka nie krwawi i czy nie upadła. Na piśmie musi być data kolejnego INR i to, kto zdecyduje o powrocie do leku.','Nowa zmiana może o tym nie wiedzieć. W opisanym zdarzeniu lek podawano dalej.']],
  ['Pacjentka bierze lek przeciwkrzepliwy. Upadła i uderzyła się w głowę. Mówi, że nic jej nie jest.',['Obserwuję. Wezwę lekarza, gdy zaboli ją głowa','Od razu wzywam lekarza i zostaję przy niej'],1,['Krwawienie w głowie może dać objawy dopiero później. Lekarz musi wiedzieć teraz.','Dobrze. Powiedz, jaki lek bierze i jaki był ostatni INR. Jesteś z nią w domu lub w domu opieki? Dzwoń pod 112.']]];
 const syt=s=>s.n===0?rama(250,'Oś czasu. Zastrzyk o 9:00, teraz 9:30. Krew według zlecenia między 13:00 a 15:00.',`<path d="M34 150H380" stroke="${k}" stroke-width="5" stroke-linecap="round"/><rect x="236" y="118" width="96" height="64" rx="8" fill="#bfe3df" stroke="${TE}" stroke-width="4"/>${T(284,156,'krew',19,TE)}${T(284,208,'13:00–15:00',16.5,TE)}<circle cx="60" cy="150" r="10" fill="${k}"/>${T(66,186,'9:00',16.5)}${T(66,208,'zastrzyk',16.5)}<path d="M88 150V68" stroke="${CZ}" stroke-width="5" stroke-linecap="round"/><circle cx="88" cy="150" r="9" fill="${CZ}"/>${T(100,60,'teraz 9:30',18,CZ,'start')}`)
  :s.n===1?rama(270,'Oddział i dom opieki. Między nimi polecenie: odstawić lek.',`${osoba(82,164,'',{s:.95,wl:'#5a3b24'})}${T(82,256,'oddział',16.5)}<path d="M150 172H236M224 160L238 172L224 184" stroke="${CZ}" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${T(194,148,'INR 6',18,CZ)}<path d="M252 138L322 78L392 138" fill="#d08b6a" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><rect x="266" y="138" width="112" height="84" fill="#fff" stroke="${k}" stroke-width="5"/><rect x="306" y="172" width="32" height="50" fill="#9fc3d8" stroke="${k}" stroke-width="4"/>${T(322,256,'dom opieki',16.5)}<path d="M28 28H246V80H128L104 102L106 80H28Z" fill="#fff" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>${T(137,61,'„Mają odstawić lek”',18)}`)

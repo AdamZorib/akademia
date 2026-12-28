@@ -187,7 +187,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
       </div>
     </div>
   </div></div>
-  <div class="in"><p style="margin:0">To uproszczony schemat. Każdy aparat ma inne pole, więc prawdziwe odległości zna tylko wasza pracownia.</p>
+  <div class="in"><p style="margin:0">To uproszczony schemat. Każdy aparat ma inne pole, więc prawdziwe odległości zna tylko Wasza pracownia.</p>
   <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
 </section>
 
@@ -212,7 +212,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     <p>Po wciśnięciu może być słychać huk i&nbsp;pojawić się biała chmura. To skroplona para wodna, a&nbsp;nie dym. Zimny hel zwykle uchodzi rurą na zewnątrz, ale może dostać się do pokoju i&nbsp;wyprzeć tlen.</p>
     <ol class="kroczki"><li><span><strong>Zablokujcie drzwi tak, żeby zostały otwarte.</strong></span></li><li><span><strong>Wszyscy od razu wychodzą, razem z&nbsp;pacjentem,</strong> z&nbsp;pokoju i&nbsp;jego okolicy, nisko przy podłodze.</span></li><li><span><strong>Nie wracajcie,</strong> dopóki uprawniona osoba nie sprawdzi, że pole zanikło.</span></li></ol>
     <h3>Pacjent w&nbsp;aparacie nie reaguje i&nbsp;nie oddycha prawidłowo</h3>
-    <ol class="kroczki"><li><span><strong>Wysuńcie stół z&nbsp;tunelu, od razu zacznijcie resuscytację i&nbsp;wezwijcie zespół.</strong></span></li><li><span><strong>Jak najszybciej wywieźcie pacjenta z&nbsp;pokoju</strong> stołem aparatu albo wózkiem pracowni, nigdy łóżkiem z&nbsp;oddziału.</span></li><li><span><strong>Wnieść wolno tylko sprzęt dopuszczony przez pracownię.</strong></span></li></ol>
+    <ol class="kroczki"><li><span><strong>Wysuńcie stół z&nbsp;tunelu, od razu zacznijcie resuscytację i&nbsp;wezwijcie zespół resuscytacyjny lub 112.</strong></span></li><li><span><strong>Jak najszybciej wywieźcie pacjenta z&nbsp;pokoju</strong> stołem aparatu albo wózkiem pracowni, nigdy łóżkiem z&nbsp;oddziału.</span></li><li><span><strong>Wnieść wolno tylko sprzęt dopuszczony przez pracownię.</strong></span></li></ol>
     <p>Główne kroki pochodzą od MHRA. Rady o&nbsp;podłączonym pacjencie, wysunięciu stołu i&nbsp;łóżku z&nbsp;oddziału są nasze. Pierwszeństwo ma procedura pracowni.</p>
   </div>
   <div class="blok">
@@ -260,7 +260,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -305,9 +305,9 @@ odprawa:`Pacjent w czasie rezonansu potrzebował tlenu. Kontrola wejścia zawiod
 
 Prosimy o cztery rzeczy:
 1. Zatrzymujemy się przed drzwiami pokoju z aparatem. Wchodzimy tylko z osobą z pracowni, także po badaniu, bo magnes nadal działa.
-2. Butla z oddziału zostaje za drzwiami. Najpierw uruchamiamy tlen dopuszczony przez pracownię i sprawdzamy, czy płynie. Dopiero potem odłączamy stary.
+2. Butla z oddziału zostaje za drzwiami. Najpierw uruchamiamy tlen dopuszczony przez pracownię i sprawdzamy, czy płynie. Dopiero potem odłączamy stary. Butla stoi już w pokoju? Nie ruszamy jej i wołamy osobę z pracowni. Kogoś przygniotło? Wciskamy awaryjny wyłącznik magnesu.
 3. Wnosimy tylko to, co pracownia sprawdziła i dopuściła. Opróżniamy kieszenie. Mówimy o rozruszniku i metalu w ciele.
-4. Pacjent nie reaguje i nie oddycha prawidłowo? Wysuwamy stół z tunelu i zaczynamy resuscytację, a ktoś inny od razu wzywa zespół resuscytacyjny. Jak najszybciej wywozimy pacjenta z pokoju stołem aparatu lub wózkiem pracowni. Zwykły sprzęt do reanimacji zostaje za drzwiami.
+4. Pacjent nie reaguje i nie oddycha prawidłowo? Wysuwamy stół z tunelu i zaczynamy resuscytację, a ktoś inny od razu wzywa zespół resuscytacyjny, a gdy go nie ma, 112. Jak najszybciej wywozimy pacjenta z pokoju stołem aparatu lub wózkiem pracowni. Zwykły sprzęt do reanimacji zostaje za drzwiami.
 
 Gdzie dokładnie zamieniamy butlę przed rezonansem?`};
 const QS=[
@@ -319,7 +319,7 @@ const QS=[
  {q:'Butla bez oznaczenia stoi już w pokoju, przy ścianie. Nic się nie dzieje. Co robisz?',
   o:[['Nie ruszam jej i wołam osobę z pracowni',1,'Tak.','Najpierw trzeba ocenić, jak ją bezpiecznie usunąć. Zatrzymajcie badanie i nie stawajcie między butlą a aparatem.'],['Wynoszę ją szybko, zanim coś się stanie',0,'Wystarczy krok w złą stronę.','Bliżej aparatu siła nagle rośnie i nie utrzymasz butli.'],['Przesuwam ją dalej i zostawiam do końca badania',0,'Nadal może polecieć.','Butla nie może zostać w pokoju, a przesuwać ją można dopiero po ocenie osoby z pracowni.']]},
  {q:'Badanie się skończyło, technik wyszedł na chwilę. Przychodzisz z butlą po pacjenta, który potrzebuje tlenu. Co robisz?',
-  o:[['Wchodzę po niego, bo aparat już skończył',0,'Tak właśnie doszło do jednego z wypadków.','Pacjent leżał jeszcze na stole, gdy wniesiono butlę. Miał ranę głowy.'],['Czekam z butlą za drzwiami i wołam osobę z pracowni',1,'Tak.','Pacjent wyjeżdża na butli dopuszczonej przez pracownię. Na twoją przechodzi dopiero za drzwiami, bez przerwy w tlenie.'],['Proszę pacjenta, żeby wyszedł do mnie bez tlenu',0,'Pacjent potrzebuje tlenu cały czas.','Wyjazd z pokoju też trzeba zaplanować razem z pracownią.']]}];
+  o:[['Wchodzę po niego, bo aparat już skończył',0,'Tak właśnie doszło do jednego z wypadków.','Pacjent leżał jeszcze na stole, gdy wniesiono butlę. Miał ranę głowy.'],['Czekam z butlą za drzwiami i wołam osobę z pracowni',1,'Tak.','Pacjent wyjeżdża na butli dopuszczonej przez pracownię. Na Twoją przechodzi dopiero za drzwiami, bez przerwy w tlenie.'],['Proszę pacjenta, żeby wyszedł do mnie bez tlenu',0,'Pacjent potrzebuje tlenu cały czas.','Wyjazd z pokoju też trzeba zaplanować razem z pracownią.']]}];
 const PM='kierownik pracowni rezonansu',SZ='osoba odpowiedzialna za szkolenia';
 const CH=[['Czy wiemy, gdzie dokładnie zamienia się butlę przed rezonansem?',PM],['Czy pracownia ma butlę dopuszczoną do pokoju z aparatem albo tlen ze ściany?',PM],['Czy każdy, kto wozi pacjentów na rezonans, miał podstawowe szkolenie?',SZ],['Czy wiadomo, kto wciska awaryjny wyłącznik magnesu, gdy nie ma osoby z pracowni?',PM],['Czy wejście do pokoju z aparatem jest zamknięte także między badaniami?',PM],['Czy w ostatnim roku ćwiczono wywiezienie nieprzytomnego pacjenta z rezonansu?',PM]];
 

@@ -206,8 +206,8 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     <h2><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg>Pacjent dostawał złą dawkę</h2>
     <dl class="kogo">
       <div><dt>Ma kołatanie serca, słabe mięśnie albo krytyczny wynik z&nbsp;laboratorium</dt><dd>Natychmiast wołaj lekarza i&nbsp;podłącz monitor, także gdy pacjent czuje się dobrze</dd></div>
-      <div><dt>Mdleje lub źle oddycha</dt><dd>Wezwij zespół resuscytacyjny</dd></div>
-      <div><dt>Nie reaguje i&nbsp;nie oddycha normalnie</dt><dd>Wołaj pomoc i&nbsp;zacznij resuscytację</dd></div>
+      <div><dt>Mdleje lub źle oddycha</dt><dd>Wezwij zespół resuscytacyjny, a&nbsp;gdy go nie ma, 112</dd></div>
+      <div><dt>Nie reaguje i&nbsp;nie oddycha normalnie</dt><dd>Wezwij zespół resuscytacyjny lub 112 i&nbsp;zacznij resuscytację</dd></div>
     </dl>
     <ol class="kroczki"><li><span><strong>Od razu powiedz lekarzowi:</strong> jaki lek, ile mg naprawdę, ile razy, od kiedy i&nbsp;czy pacjent ma chore nerki.</span></li><li><span><strong>Przy potasie zapytaj o&nbsp;EKG i&nbsp;pilne badanie krwi.</strong> Za mało i&nbsp;za dużo potasu może zatrzymać serce.</span></li><li><span><strong>Nie podawaj następnej dawki i&nbsp;nie nadrabiaj zaległych,</strong> dopóki lekarz nie zdecyduje.</span></li><li><span><strong>Zostaw butelkę i&nbsp;miarkę.</strong> Sprawdź, kto jeszcze dostaje ten lek.</span></li></ol>
     <p>To nasza rada, a&nbsp;nie treść opisu HAS.</p>
@@ -273,7 +273,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -321,7 +321,7 @@ Prosimy o pięć rzeczy:
 2. Przy każdej nowej butelce czytamy, ile mg jest w 1 ml, i liczymy od nowa.
 3. Liczymy i pytamy: czy to ma sens? Druga osoba liczy sama, od zlecenia i etykiety.
 4. Przy przeniesieniu pacjenta mówimy: lek zamienny, tyle mg, tyle ml.
-5. Pacjent dostawał złą dawkę? Od razu dzwonimy do lekarza. Do jego decyzji nie podajemy następnej dawki ani nie nadrabiamy. Przy potasie: pilne EKG i badanie krwi. Kołatanie serca, słabe mięśnie? Lekarz natychmiast i monitor. Mdleje lub źle oddycha? Zespół resuscytacyjny.
+5. Pacjent dostawał złą dawkę? Od razu dzwonimy do lekarza. Do jego decyzji nie podajemy następnej dawki ani nie nadrabiamy. Przy potasie: pilne EKG i badanie krwi. Kołatanie serca, słabe mięśnie? Lekarz natychmiast i monitor. Mdleje lub źle oddycha? Zespół resuscytacyjny, a gdy go nie ma, 112.
 
 Który lek na naszym oddziale jest teraz zastępczy?`};
 const QS=[
@@ -332,7 +332,7 @@ const QS=[
   o:[['3 ml',0,'Za mało.','W 5 ml jest 200 mg, więc w 1 ml jest 40 mg. 3 ml to tylko 120 mg.'],['15 ml',1,'Tak.','W 5 ml jest 200 mg, więc 600 mg to trzy takie porcje. Sprawdzenie: 15 ml razy 40 mg to 600 mg.'],['30 ml',0,'Dwa razy za dużo.','30 ml to sześć porcji po 200 mg, czyli 1200 mg.']]},
  {q:'Pacjent od trzech dni dostaje potas, a wynik jest coraz niższy. Dzwonisz do lekarza. Co sprawdzasz, zanim odbierze?',
   o:[['Ile mg potasu pacjent naprawdę dostaje',1,'Tak.','Weź do ręki butelkę i miarkę. Sprawdź też, jak pacjent się czuje. Naszym zdaniem tak można było wcześniej zauważyć tę pomyłkę.'],['Kiedy laboratorium powtórzy to badanie',0,'To nie wystarczy.','Powtórzone badanie nie pokaże, że dawka jest za mała.'],['Czy pacjent może wziąć podwójną dawkę',0,'Nie zwiększaj dawki bez lekarza.','Nie wiadomo jeszcze, ile pacjent dostaje. Za dużo potasu też jest groźne.']]},
- {q:'Ktoś ma sprawdzić twoje obliczenie. Jak zrobić to najlepiej?',
+ {q:'Ktoś ma sprawdzić Twoje obliczenie. Jak zrobić to najlepiej?',
   o:[['Pokazuję swój wynik i pytam, czy wszystko się zgadza',0,'Łatwo wtedy przytaknąć.','Druga osoba widzi gotową liczbę i może powtórzyć ten sam błąd.'],['Daję do sprawdzenia etykietę na strzykawce',0,'Etykieta pokazuje, co miało być w środku.','Błąd mógł powstać wcześniej, przy odmierzaniu.'],['Ta osoba liczy sama, od zlecenia i butelki',1,'Tak.','Dopiero potem porównujecie wyniki. Różnica? Nie podawajcie.']]}];
 const OR='lekarz kierujący oddziałem',KO='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',FA='farmaceuta szpitalny';
 const CH=[['Czy apteka zawiadamia oddział, gdy wydaje lek w innym stężeniu niż zlecony?',FA],['Czy lekarz zmienia wtedy zlecenie, tak żeby ekran i butelka się zgadzały?',OR],['Czy program pokazuje, ile mg leku jest w 1 ml lub w saszetce?',FA],['Czy wiemy, do kogo dzwonić w nocy, gdy lek jest inny niż na ekranie?',KO],['Czy przy trudnym obliczeniu druga osoba liczy osobno?',KO],['Czy przy przeniesieniu pacjenta porównujemy jego leki ze zleceniem?',KO]];

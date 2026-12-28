@@ -253,7 +253,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 </section>
 
 <section id="s4">
-  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
   <div class="blok" id="lis">
     <h2 class="m">Lista do wyjaśnienia</h2>
@@ -349,7 +349,7 @@ draw(s){
  if(f===0){w(1,'Godzina',GODZ[k]);w(2,'W powietrzu z wirusem',k?x?x+(x<5?' osoby':' osób'):'nikt więcej':'?',k?x?'b':'g':'')}
  else if(f===1){w(1,'Gotowe',n+' z 5',n===5?'g':'');w(2,'Do poprawy',brak?brak[4]:'nic',brak?'b':'g')}
  else{w(1,'Sytuacja',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':dob?'dobra':'do zmiany',s.o===null?'':dob?'g':'b')}
- $('kom').textContent=f===0?(k?MK[s.m][k-1]:'Wybierz miejsce, a potem przesuwaj zegar.'):f===1?(brak?ZK2[brak[0]]:'Dziecko idzie od drzwi prosto do osobnego pokoju, a po nim pokój stoi pusty. Jak długo, ustala u was zespół kontroli zakażeń.'):s.o===null?'Wybierz jedną odpowiedź.':R[3][s.o]+(dob&&s.n===2?' To koniec ćwiczenia.':'');
+ $('kom').textContent=f===0?(k?MK[s.m][k-1]:'Wybierz miejsce, a potem przesuwaj zegar.'):f===1?(brak?ZK2[brak[0]]:'Dziecko idzie od drzwi prosto do osobnego pokoju, a po nim pokój stoi pusty. Jak długo, ustala u Was zespół kontroli zakażeń.'):s.o===null?'Wybierz jedną odpowiedź.':R[3][s.o]+(dob&&s.n===2?' To koniec ćwiczenia.':'');
  pokaz('wyb',f===0?(k?k<3?B('cz',k===1?'Przesuń zegar na 11:00':'Przesuń zegar na 11:40','dal'):'':B('po','W poczekalni','cz')+B('p1','W pokoju 1, obok zajętego pokoju 2','cz')+B('os','W osobnym pokoju przy wejściu, w maseczce','cz')):f===2&&s.o===null?R[1].map((x,j)=>B('o'+j,x)).join(''):'');
  pokaz('ctl',f===1?ZM.map(([z,a,x,q])=>`<button data-t="${z}" aria-pressed="${!!s[z]}">${a}<span>${s[z]?q:x}</span></button>`).join(''):'');
  pokaz('dalej',f===0?(k===3?'<button class="go" data-t="dal">Urządź wejście na nowo</button><button class="link" data-t="od">Posadź dziecko w innym miejscu</button>':''):f===1?(n===5?'<button class="go" data-t="dal">Przejdź do trzech sytuacji</button>':''):s.o===null?'':!dob?'<button class="go" data-t="cof">Wybierz inną odpowiedź</button>':s.n<2?'<button class="go" data-t="nast">Następna sytuacja</button>':'');
