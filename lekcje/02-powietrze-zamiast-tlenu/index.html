@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lekcja o tlenie i sprężonym powietrzu</title>
 <meta name="robots" content="noindex">
-<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o pomyłkowym podłączeniu pacjenta do sprężonego powietrza zamiast tlenu. Uczestnik poznaje przypadek, podłącza przewód do rysunkowych przepływomierzy, czyta o przyczynach pomyłki, rozwiązuje krótki test i sprawdza własny oddział. Błękitne tło, rysunek dwóch gniazd w ścianie i pięć kroków u góry. Szkolenie, e-learning, bezpieczeństwo pacjenta.">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o pomyłkowym podłączeniu pacjenta do sprężonego powietrza zamiast tlenu. Uczestnik poznaje przypadek, podłącza przewód do rysunkowych rotametrów, czyta o przyczynach pomyłki, rozwiązuje krótki test i sprawdza własny oddział. Błękitne tło, rysunek dwóch gniazd w ścianie i pięć kroków u góry. Szkolenie, e-learning, bezpieczeństwo pacjenta.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--air:#66c9e2;--soft:#e2f4f9;--line:#08212b;--bad:#b92c0c;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
@@ -70,32 +70,26 @@ nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav but
 <section id="s0">
   <div class="air"><div class="in two">
     <div>
-      <h1>Dwa gniazda w&nbsp;ścianie, jedna pomyłka</h1>
-      <p>Pacjent jest po zatrzymaniu krążenia. Zespół wentyluje go gazem ze ściany. Dochodzi do kolejnego zatrzymania, tym razem z&nbsp;powodu niedotlenienia.</p>
-      <p>Na ścianie są obok siebie dwa gniazda: tlen i&nbsp;sprężone powietrze. W&nbsp;każdym tkwi przepływomierz (rotametr).</p>
+      <h1>Kiedy zamiast tlenu leci powietrze</h1>
+      <p>Pacjent przeszedł zatrzymanie krążenia i&nbsp;zespół wentyluje go gazem ze ściany. Przewód jest podłączony i&nbsp;gaz leci. A&nbsp;potem krążenie zatrzymuje się drugi raz, bo pacjentowi brakuje tlenu.</p>
+      <p>Na ścianie są obok siebie dwa gniazda, jedno z&nbsp;tlenem, drugie ze sprężonym powietrzem. W&nbsp;każdym siedzi rotametr, czyli przepływomierz.</p>
+      <p>Nie wiemy, co było z&nbsp;tym pacjentem dalej. Fragment zgłoszenia, który znamy, w&nbsp;tym miejscu się urywa.</p>
     </div>
     <div class="pic" id="pic0"></div>
   </div></div>
   <div class="in">
-    <h2 style="font-size:28px">Co sprawdzasz przy ścianie najpierw?</h2>
+    <h2 style="font-size:28px">Stoisz przy tej ścianie. Na co patrzysz najpierw?</h2>
     <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-    <button class="go" data-go="1">Wypróbuj przepływomierze</button>
-    <p class="note">To prawdziwe zdarzenie z&nbsp;alertu NHS z&nbsp;2016 roku. Przytoczony tam fragment zgłoszenia nie mówi, co stało się z&nbsp;pacjentem później. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz, farmaceuta lub specjalista do spraw gazów medycznych.</p>
+    <button class="go" data-go="1">Podejdź do ściany</button>
+    <p class="note">To zdarzyło się naprawdę. Opisał to NHS, czyli brytyjska publiczna służba zdrowia, w&nbsp;alercie z&nbsp;2016 roku. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz, farmaceuta lub specjalista do spraw gazów medycznych.</p>
   </div>
 </section>
 
-<style>
-.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
-.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl button[hidden]{display:none}.ctl span{font-weight:500;text-align:right}
-.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
-.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
-.tube{animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-26}}
-.link{background:none;border:0;text-decoration:underline;padding:0;margin-top:8px}
-</style>
+
 <section id="s1">
   <div class="air"><div class="in">
-    <h2>Podłącz pacjentowi tlen</h2>
-    <p>Dotykaj elementów na rysunku albo przycisków. Obserwuj, co pokazuje kulka w&nbsp;rurce, a&nbsp;co naprawdę płynie do pacjenta.</p>
+    <h2>Spróbuj podłączyć tlen</h2>
+    <p>Klikaj w&nbsp;rysunek albo w&nbsp;przyciski. Popatrz, co robi kulka w&nbsp;rurce, a&nbsp;potem sprawdź, co naprawdę leci do pacjenta.</p>
     <div class="two" style="margin-top:14px">
       <div class="pic" id="pic1"></div>
       <div>
@@ -106,8 +100,8 @@ nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav but
       </div>
     </div>
   </div></div>
-  <div class="in"><p style="margin:0">Rysunek jest uproszczony i&nbsp;oba przepływomierze mają na nim ten sam kolor. W&nbsp;Wielkiej Brytanii korpus jest zwykle biały dla tlenu i&nbsp;czarny dla powietrza. W&nbsp;Polsce kolory i&nbsp;oznaczenia mogą być inne, więc sprawdź je na swoim oddziale.</p>
-  <button class="go" data-go="2">Zobacz, skąd ta pomyłka</button></div>
+  <div class="in"><p style="margin:0">Rysunek jest uproszczony i&nbsp;oba rotametry mają na nim ten sam kolor. W&nbsp;Wielkiej Brytanii korpus jest zwykle biały dla tlenu i&nbsp;czarny dla powietrza. W&nbsp;Polsce kolory i&nbsp;oznaczenia mogą być inne, więc sprawdź je na swoim oddziale.</p>
+  <button class="go" data-go="2">Skąd się bierze ta pomyłka</button></div>
 </section>
 
 <style>
@@ -124,43 +118,37 @@ ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(m
 </style>
 <section id="s2">
   <div class="air"><div class="in">
-    <h2>Gniazda są różne, ale przewód pasuje do obu</h2>
-    <div class="cmp">
-      <div style="display:block;margin:0"><b>Przepływomierz wchodzi tylko do swojego gniazda</b><div><i>tlen do tlenu</i><i>powietrze do powietrza</i></div></div>
-      <div style="display:block;margin:0"><b>Przewód do pacjenta</b><div><i class="x">pasuje do obu przepływomierzy</i></div></div>
-    </div>
-    <p>W&nbsp;opisanym zdarzeniu oba gniazda były obok siebie i&nbsp;oba miały przepływomierze. W&nbsp;nagłej sytuacji bardzo trudno było je odróżnić. Pacjenta wentylowano sprężonym powietrzem do dziesięciu minut.</p>
+    <h2>Dlaczego tak łatwo się tu pomylić</h2>
+    <p>Rotametru od tlenu nie włożysz do gniazda z&nbsp;powietrzem, bo po prostu nie wejdzie. Z&nbsp;przewodem jest inaczej. Jego końcówka pasuje do obu rotametrów i&nbsp;nic cię nie zatrzyma, kiedy sięgniesz do złego.</p>
+    <p>A&nbsp;tam oba były tuż obok siebie i&nbsp;trwała nagła sytuacja. Alert mówi wprost, że bardzo trudno było je wtedy odróżnić. Pacjent dostawał powietrze do dziesięciu minut.</p>
   </div></div>
   <div class="in">
-    <h2 style="font-size:30px">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
-    <div class="traps">
-      <div><h3>Podobny wygląd</h3><p>Przepływomierze tlenu i&nbsp;powietrza wyglądają bardzo podobnie. Napisy są małe, a&nbsp;czasem starte.</p></div>
-      <div><h3>Uniesiona kulka</h3><p>Pokazuje, jak szybko płynie gaz. Nie mówi, jaki to gaz.</p></div>
-      <div><h3>Pomyłka, której nie widać</h3><p>Osoba podłączająca często nie wie, że się pomyliła. Błąd umyka też innym, nawet gdy reagują na pogorszenie albo przejmują opiekę.</p></div>
-      <div><h3>Zostawiony przepływomierz</h3><p>Powietrze ze ściany służy głównie do nebulizacji. Jeśli potem przepływomierz zostaje w&nbsp;gnieździe, czeka tuż obok tlenu. W&nbsp;jednym ze zdarzeń nie zdjęto go po wypisie pacjenta.</p></div>
-    </div>
+    <h2 style="font-size:30px">Takiej pomyłki zwykle nie widać</h2>
+    <p>Kto źle podłączy przewód, często w&nbsp;ogóle o&nbsp;tym nie wie. Nie widzą tego też inni, nawet kiedy ratują pacjenta, bo mu się pogorszyło, albo przejmują nad nim opiekę.</p>
+    <p>Trudno się dziwić. Rotametry są do siebie bardzo podobne, a&nbsp;napisy na nich małe i&nbsp;czasem już starte. Kulka w&nbsp;rurce też nie podpowie, bo pokazuje tylko, jak szybko gaz leci. Jaki to gaz, trzeba przeczytać.</p>
+    <p>Skąd w&nbsp;ogóle przy łóżku bierze się ten drugi rotametr? Najczęściej z&nbsp;nebulizacji. Kiedy się skończy, łatwo zostawić go w&nbsp;gnieździe, bo przecież zaraz się przyda. W&nbsp;jednym ze zdarzeń pacjenta już wypisano, a&nbsp;rotametr od powietrza dalej był w&nbsp;ścianie.</p>
   </div>
   <div class="soft"><div class="in num">
-    <div><b>108</b>takich pomyłek zgłoszono w&nbsp;NHS za okres od 1&nbsp;kwietnia 2018 do 31&nbsp;marca 2021. Ponad jedna trzecia zdarzyła się na oddziałach ratunkowych.</div>
-    <div><b>6</b>pacjentów zmarło. Pomyłka nastąpiła podczas ich reanimacji po zatrzymaniu krążenia. Nie wiadomo, czy udałoby się ich uratować, gdyby tlen był podłączony przez cały czas.</div>
+    <div><b>108</b>takich pomyłek zgłoszono w&nbsp;NHS w&nbsp;trzy lata, od kwietnia 2018 do marca 2021. Ponad jedna trzecia zdarzyła się na oddziałach ratunkowych.</div>
+    <div><b>6</b>pacjentów zmarło. Pomyłka zdarzyła się w&nbsp;czasie ich reanimacji po zatrzymaniu krążenia. Nie wiadomo, czy udałoby się ich uratować, gdyby od początku dostawali tlen.</div>
   </div></div>
   <div class="in">
-    <h2 style="font-size:30px">Uwaga to za mało</h2>
-    <p>Pomyłki zdarzały się mimo napisów, klapek ostrzegawczych i&nbsp;szkoleń. Ta lekcja też sama nie wystarczy. Lepiej działa usunięcie zbędnego sprzętu.</p>
-    <p>Dlatego w&nbsp;2021 roku szpitale NHS dostały polecenie: kupić nebulizatory z&nbsp;własnym napędem, potem usunąć przepływomierze powietrza, a&nbsp;zbędne gniazda zamknąć zdejmowanymi zaślepkami. Zostać mogły tylko te przepływomierze, których wyjątkowo nie da się zastąpić, i&nbsp;to przymocowane do sprzętu.</p>
-    <p>Kolejność jest ważna. W&nbsp;dwóch zdarzeniach zabrakło przepływomierzy lub gniazd powietrza i&nbsp;pacjenci zagrożeni zatrzymaniem dwutlenku węgla dostali nebulizację napędzaną tlenem.</p>
+    <h2 style="font-size:30px">Samo uważanie nie wystarczy</h2>
+    <p>Były napisy, były klapki ostrzegawcze i&nbsp;szkolenia, a&nbsp;ludzie i&nbsp;tak się mylili. Ta lekcja też sama niczego nie załatwi. Najlepiej, żeby tego drugiego rotametru po prostu nie było na ścianie.</p>
+    <p>W&nbsp;2021 roku NHS kazał więc szpitalom kupić nebulizatory z&nbsp;własnym napędem, a&nbsp;potem usunąć rotametry od powietrza i&nbsp;założyć na niepotrzebne gniazda zaślepki, które da się zdjąć. Zostać mogły tylko te rotametry, których wyjątkowo nie ma czym zastąpić, i&nbsp;to przymocowane do sprzętu.</p>
+    <p>Ważne, żeby zacząć od nebulizatorów. W&nbsp;dwóch zdarzeniach zabrakło rotametrów albo gniazd powietrza i&nbsp;pacjenci zagrożeni zatrzymaniem dwutlenku węgla dostali nebulizację napędzaną tlenem.</p>
     <h2 style="font-size:30px;margin-top:34px">Przewód był w&nbsp;powietrzu. Co teraz?</h2>
     <p>Od razu przełącz go do tlenu, zgodnie ze zleceniem, i&nbsp;wołaj pomoc. Patrz na pacjenta, nie tylko na przyrząd. Powiedz lekarzowi, jak długo mogło to trwać. Pacjent nie reaguje i&nbsp;nie oddycha prawidłowo? Zacznij resuscytację, a&nbsp;ktoś inny wzywa zespół reanimacyjny. Nie ma nikogo obok? Najpierw zadzwoń, włącz głośnik i&nbsp;od razu zacznij. To nasza rada, a&nbsp;nie treść alertu.</p>
   </div>
   <div class="air"><div class="in">
-    <h2 style="font-size:30px">Zapamiętaj cztery rzeczy</h2>
-    <ol class="four"><li><b>Napis</b>przeczytaj nazwę gazu na gnieździe</li><li><b>Przewód</b>sprawdź, dokąd prowadzi</li><li><b>Powietrze</b>zdejmij przepływomierz zaraz po użyciu</li><li><b>Pacjent</b>nie poprawia się? Sprawdź gaz jeszcze raz</li></ol>
+    <h2 style="font-size:30px">Na następny dyżur</h2>
+    <p>Zanim podłączysz tlen, przeczytaj napis na gnieździe i&nbsp;przejedź palcem po przewodzie, od pacjenta aż do ściany. Rotametr od powietrza zdejmij zaraz po użyciu. A&nbsp;jeśli pacjentowi się nie poprawia, wróć do ściany i&nbsp;sprawdź gaz jeszcze raz.</p>
     <button class="go" data-go="3">Przejdź do testu</button>
   </div></div>
 </section>
 
 <section id="s3">
-  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite">Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.</p></div></div>
+  <div class="air"><div class="in"><h2>Sprawdź, co zostało w&nbsp;głowie</h2><p id="score" aria-live="polite">Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.</p></div></div>
   <div class="in" id="quiz"></div>
   <div class="in" style="padding-top:0"><button class="go" style="margin:0" data-go="4">Sprawdź swój oddział</button></div>
 </section>
@@ -172,7 +160,7 @@ ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(m
 #out{white-space:pre-wrap;font:16px/1.5 Barlow,sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;user-select:all;overflow-wrap:anywhere}
 </style>
 <section id="s4">
-  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę dla osoby odpowiedzialnej za jakość.</p></div></div>
+  <div class="air"><div class="in"><h2>A&nbsp;jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj, a&nbsp;nie tak, jak powinno być. Z&nbsp;odpowiedzi „nie” i&nbsp;„nie wiem” powstanie lista, którą możesz dać osobie odpowiedzialnej za jakość.</p></div></div>
   <div class="in" id="chk" style="padding-top:10px"></div>
   <div class="soft"><div class="in">
     <h2 style="font-size:30px">Lista do wyjaśnienia</h2>
@@ -182,7 +170,7 @@ ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(m
   <div class="in note">
     <h3>Źródła i&nbsp;zastrzeżenia</h3>
     <p>Liczby i&nbsp;obecne zalecenia: <a href="https://www.england.nhs.uk/2021/06/eliminating-the-risk-of-inadvertent-connection-to-medical-air-via-a-flowmeter/">alert NatPSA/2021/003/NHSPS z&nbsp;16 czerwca 2021</a>. Przypadek: <a href="https://www.england.nhs.uk/wp-content/uploads/2019/12/Patient_Safety_Alert_-_Reducing_the_risk_of_oxygen_tubing_being_connected_to_a_bDUb2KY.pdf">wcześniejszy alert NHS/PSA/D/2016/009 z&nbsp;4 października 2016</a>. Przyczyny: <a href="https://www.england.nhs.uk/wp-content/uploads/2019/12/Supporting_information_for_air_flowmeter_PSA1.pdf">materiał uzupełniający do alertu z&nbsp;2016 roku</a>.</p>
-    <p>Dwie rady to nasze wnioski z&nbsp;opisanych zdarzeń, a&nbsp;nie zalecenia z&nbsp;alertu: sprawdź, dokąd prowadzi przewód, i&nbsp;sprawdź gaz jeszcze raz, gdy pacjent się nie poprawia. <a href="https://www.england.nhs.uk/2016/10/reducing-risk-oxygen-tubing-being-connected-air-flowmeters/">Aktualizacja alertu z&nbsp;2016 roku</a> dopuszcza wyjątek: przepływomierze powietrza w&nbsp;zestawach do resuscytacji noworodków.</p>
+    <p>Dwie rady to nasze wnioski z&nbsp;opisanych zdarzeń, a&nbsp;nie zalecenia z&nbsp;alertu: sprawdź, dokąd prowadzi przewód, i&nbsp;sprawdź gaz jeszcze raz, gdy pacjent się nie poprawia. <a href="https://www.england.nhs.uk/2016/10/reducing-risk-oxygen-tubing-being-connected-air-flowmeters/">Aktualizacja alertu z&nbsp;2016 roku</a> dopuszcza wyjątek: rotametry powietrza w&nbsp;zestawach do resuscytacji noworodków.</p>
     <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
     <p>Materiał nie zastępuje instrukcji dostawcy, procedur szpitala ani decyzji lekarza.</p>
     <p><a id="spis" href="../../index.html" style="font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px">Wszystkie lekcje</a></p>
@@ -194,20 +182,20 @@ ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(m
 {
 const $=i=>document.getElementById(i),N=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],H=['przypadek','sprobuj','dlaczego','test','u-nas'];
 const QS=[
- {o:[['Czy kulka w rurce się uniosła',0,'Na tym polega pułapka.','Kulka pokazuje, jak szybko płynie gaz. Nie pokazuje, czy to tlen.'],
-     ['Czy można jeszcze zwiększyć przepływ',0,'To nie pomoże.','Więcej powietrza to nadal powietrze. Ma 21% tlenu, tyle samo co powietrze w sali.'],
-     ['Do którego gniazda prowadzi przewód',1,'Tak.','Prowadził do sprężonego powietrza. Odkryto to dopiero po kolejnym zatrzymaniu krążenia.']]},
- {q:'Kulka w rurce przepływomierza jest uniesiona. Co wiesz na pewno?',
-  o:[['Pacjent dostaje tlen',0,'Nie.','Kulka unosi się tak samo przy tlenie i przy powietrzu.'],['Gaz płynie',1,'Tak, i tylko tyle.','Nazwę gazu trzeba przeczytać osobno, na gnieździe.'],['Przewód jest podłączony do właściwego gniazda',0,'Nie.','Przewód pasuje do obu przepływomierzy. To, że dał się podłączyć, niczego nie potwierdza.']]},
- {q:'Skończyła się nebulizacja napędzana powietrzem ze ściany. Co robisz z przepływomierzem powietrza?',
-  o:[['Zostawiam w gnieździe, bo za kilka godzin będzie następna nebulizacja',0,'Nie.','Pacjent, który potrzebuje nebulizacji, może nagle potrzebować tlenu. Wtedy łatwo o pomyłkę.'],['Zakręcam go i zostawiam na ścianie',0,'To za mało.','Zakręcony nadal wygląda podobnie do tego od tlenu i nadal pasuje do niego przewód.'],['Zdejmuję go i odkładam na stałe miejsce',1,'Tak.','Tak zalecał alert z 2016 roku. W 2021 roku NHS poszedł dalej i kazał prawie całkiem zrezygnować z tych przepływomierzy.']]},
+ {o:[['Czy kulka w rurce poszła w górę',0,'Wiele osób tak robi.','Tylko że kulka unosi się tak samo przy tlenie i przy powietrzu. Pokazuje, że gaz leci, a nie jaki.'],
+     ['Czy da się jeszcze zwiększyć przepływ',0,'To tutaj nie pomoże.','Z tego gniazda leci powietrze, a w nim jest 21% tlenu, tyle samo co w sali.'],
+     ['Do którego gniazda prowadzi przewód',1,'Tak.','Tutaj prowadził do sprężonego powietrza. Zauważono to dopiero po drugim zatrzymaniu krążenia.']]},
+ {q:'Kulka w rurce poszła w górę. Co już wiesz na pewno?',
+  o:[['Pacjent dostaje tlen',0,'Nie.','Kulka unosi się tak samo przy tlenie i przy powietrzu.'],['Gaz leci',1,'Tak, i na razie tylko tyle.','Jaki to gaz, przeczytasz na gnieździe.'],['Przewód jest podłączony do właściwego gniazda',0,'Nie.','Przewód pasuje do obu rotametrów, więc dałby się podłączyć także do złego.']]},
+ {q:'Skończyła się nebulizacja napędzana powietrzem ze ściany. Co robisz z rotametrem powietrza?',
+  o:[['Zostawiam w gnieździe, bo za kilka godzin będzie następna nebulizacja',0,'Nie.','Pacjent, który potrzebuje nebulizacji, może nagle potrzebować tlenu. Wtedy łatwo o pomyłkę.'],['Zakręcam go i zostawiam na ścianie',0,'To za mało.','Zakręcony wygląda prawie tak samo jak ten od tlenu i przewód dalej do niego pasuje.'],['Zdejmuję go i odkładam na stałe miejsce',1,'Tak.','Tak radził alert z 2016 roku. Pięć lat później NHS kazał prawie całkiem z nich zrezygnować.']]},
  {q:'Co najlepiej chroni przed tą pomyłką?',
-  o:[['Usunięcie przepływomierzy powietrza',1,'Tak.','Usunięcie zbędnego sprzętu działa lepiej niż same napisy i ostrzeżenia. Najpierw trzeba jednak zapewnić zamiennik.'],['Większe napisy i ostrzeżenia na sprzęcie',0,'Pomagają, ale nie same.','Pomyłki zdarzały się mimo napisów, klapek i tablic.'],['Przypominanie wszystkim, żeby uważali',0,'To nie wystarczy.','Ta pomyłka jest często nieświadoma. Zdarzała się także tam, gdzie prowadzono szkolenia.']]}];
-const CH=['Czy przepływomierze powietrza są zdejmowane ze ściany zaraz po użyciu i mają swoje stałe miejsce?','Czy przy każdym gnieździe tlenu czeka gotowy przepływomierz do tlenu?','Czy mamy dość nebulizatorów, które nie potrzebują powietrza ze ściany?','Czy nieużywane gniazda powietrza mają zdejmowane zaślepki?','Czy napisy na gniazdach i przepływomierzach są czytelne i niczym niezasłonięte?','Czy w zleceniu nebulizacji jest napisane, jakim gazem ma być napędzana?'];
+  o:[['Usunięcie rotametrów powietrza',1,'Tak.','Czego nie ma na ścianie, tego nikt nie pomyli z tlenem. Najpierw trzeba tylko mieć czym go zastąpić.'],['Większe napisy i ostrzeżenia na sprzęcie',0,'Pomagają, ale nie same.','Pomyłki zdarzały się mimo napisów, klapek i tablic.'],['Przypominanie wszystkim, żeby uważali',0,'To nie wystarczy.','Kto się tak myli, często o tym nie wie. Zdarzało się to także tam, gdzie były szkolenia.']]}];
+const CH=['Czy rotametry powietrza są zdejmowane ze ściany zaraz po użyciu i mają swoje stałe miejsce?','Czy przy każdym gnieździe tlenu czeka gotowy rotametr do tlenu?','Czy mamy dość nebulizatorów, które nie potrzebują powietrza ze ściany?','Czy nieużywane gniazda powietrza mają zdejmowane zaślepki?','Czy napisy na gniazdach i rotametrach są czytelne i niczym niezasłonięte?','Czy w zleceniu nebulizacji jest napisane, jakim gazem ma być napędzana?'];
 const A=['tak','nie','nie wiem'];
 let S={step:0,o2:1,tube:null,seen:0,off:0,cap:0,warn:0,q:[null,null,null,null],c:CH.map(()=>null)};
 
-// Rysunek ściany: o2 = strona tlenu (0 lewa, 1 prawa), tube = gdzie jest przewód, seen = napisy przeczytane, off = przepływomierz powietrza zdjęty, cap = zaślepka
+// Rysunek ściany: o2 = strona tlenu (0 lewa, 1 prawa), tube = gdzie jest przewód, seen = napisy przeczytane, off = rotametr powietrza zdjęty, cap = zaślepka
 const wall=(s,live)=>{const k='#08212b',X=[108,302],fl=s.tube!==null,g=n=>live?` data-t="${n}" style="cursor:pointer"`:'',nm=i=>i===s.o2?'tlen':'powietrze';
 const hose=fl?`M${X[s.tube]} 248C${X[s.tube]} 336 205 276 205 344`:'M205 344C205 316 216 308 205 282',col=!s.seen?'#5f7d88':s.tube===s.o2?'#0087a8':'#d1401d';
 const fm=i=>{const x=X[i],on=s.tube===i,gone=s.off&&i!==s.o2;
@@ -216,7 +204,7 @@ return `<g${g('seen')}><rect x="${x-64}" y="24" width="128" height="32" rx="6" f
 ${gone?(s.cap?`<circle cx="${x}" cy="190" r="33" fill="#d1401d" stroke="${k}" stroke-width="4"/><path d="M${x-14} 190h28" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`:`<circle cx="${x}" cy="190" r="15" fill="${k}"/>`)+`<text x="${x}" y="126" text-anchor="middle" fill="${k}">${s.cap?'zaślepka':'puste gniazdo'}</text>`
 :`<rect x="${x-15}" y="66" width="30" height="100" rx="11" fill="#f7fcfe" stroke="${k}" stroke-width="3"/><path d="M${x+4} 82h7M${x+4} 98h7M${x+4} 114h7M${x+4} 130h7M${x+4} 146h7" stroke="${k}" stroke-width="2"/><circle cx="${x-2}" cy="${on?100:153}" r="8" fill="${k}"/>
 <path d="M${x-9} 216h18l-3 12h3l-3 12h3l-4 18h-10l-4-18h3l-3-12h3Z" fill="#c9dde4" stroke="${k}" stroke-width="2.5"/><rect x="${x-36}" y="162" width="72" height="56" rx="13" fill="#8ea6ae" stroke="${k}" stroke-width="3"/><circle cx="${x}" cy="190" r="19" fill="#fff" stroke="${k}" stroke-width="3"/><path d="M${x} 190V176" stroke="${k}" stroke-width="5" stroke-linecap="round" transform="rotate(${on?60:-130} ${x} 190)"/>`}</g>`};
-return `<svg viewBox="0 0 410 440" role="img" aria-label="Dwa gniazda w ścianie. ${s.seen?`Lewe: ${nm(0)}, prawe: ${nm(1)}.`:'Napisy na gniazdach są drobne i trudne do odczytania.'} ${s.off?(s.cap?'Gniazdo powietrza ma zaślepkę.':'Przepływomierz powietrza jest zdjęty.'):'W obu są podobne przepływomierze.'} ${fl?`Przewód pacjenta jest podłączony do ${s.tube?'prawego':'lewego'}, kulka jest uniesiona.`:'Przewód pacjenta nie jest podłączony.'}">
+return `<svg viewBox="0 0 410 440" role="img" aria-label="Dwa gniazda w ścianie. ${s.seen?`Lewe: ${nm(0)}, prawe: ${nm(1)}.`:'Napisy na gniazdach są drobne i trudne do odczytania.'} ${s.off?(s.cap?'Gniazdo powietrza ma zaślepkę.':'Rotametr powietrza jest zdjęty.'):'W obu są podobne rotametry.'} ${fl?`Przewód pacjenta jest podłączony do ${s.tube?'prawego':'lewego'}, kulka jest uniesiona.`:'Przewód pacjenta nie jest podłączony.'}">
 <rect x="14" y="12" width="382" height="240" rx="14" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M205 26V238" stroke="#c9dde4" stroke-width="3"/>
 ${fm(0)}${fm(1)}
 <g style="pointer-events:none"><path d="${hose}" fill="none" stroke="${k}" stroke-width="15" stroke-linecap="round"/><path d="${hose}" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
@@ -230,12 +218,12 @@ document.querySelectorAll('.opt').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((
 $('ctl').innerHTML=['0','1','seen','off','cap'].map(k=>`<button data-t="${k}"></button>`).join('');
 $('chk').innerHTML=CH.map((t,i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${A.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
 
-const say=s=>s.warn===1?'Tu nie ma już do czego podłączyć przewodu. Pomyłkę zatrzymał sprzęt, a nie czyjaś uwaga.':s.warn===2?'Najpierw zdejmij zaślepkę.':
- s.cap?(s.tube===null?'Gniazdo powietrza jest zaślepione. Podłącz przewód do tlenu.':'Tlen płynie, a gniazdo powietrza jest zaślepione. Zaślepka ma być zdejmowana, bo powietrze bywa potrzebne, na przykład do respiratorów.'):
- s.off?(s.tube===null?'Przepływomierz powietrza jest odłożony. Spróbuj teraz podłączyć przewód do złego gniazda.':'Tlen płynie, a przewodu nie da się już podłączyć do powietrza. Możesz jeszcze zaślepić gniazdo.'):
- s.tube===null?(s.seen?'Teraz wiesz, który jest który. Podłącz przewód do tlenu.':'Pacjent potrzebuje tlenu. Podłącz przewód do jednego z przepływomierzy.'):
- !s.seen?'Kulka się uniosła, więc gaz płynie. Skąd wiesz, że to tlen? Przeczytaj napis na gnieździe.':
- s.tube===s.o2?'To tlen. Drugi przepływomierz wygląda podobnie i pasuje do niego ten sam przewód. Zdejmij go ze ściany.':'To sprężone powietrze, choć kulka uniosła się tak samo jak przy tlenie. Przełącz przewód na drugi przepływomierz.';
+const say=s=>s.warn===1?'Nie ma już do czego podłączyć przewodu. Teraz nie pomyli się tu nawet ktoś bardzo zmęczony.':s.warn===2?'Najpierw zdejmij zaślepkę.':
+ s.cap?(s.tube===null?'Gniazdo powietrza jest zaślepione. Podłącz przewód do tlenu.':'Tlen leci, a gniazdo powietrza jest zaślepione. Zaślepka ma być zdejmowana, bo powietrze bywa potrzebne, na przykład do respiratorów.'):
+ s.off?(s.tube===null?'Rotametr od powietrza jest odłożony. Spróbuj teraz podłączyć przewód do złego gniazda.':'Tlen leci, a przewodu nie da się już podłączyć do powietrza. Możesz jeszcze zaślepić gniazdo.'):
+ s.tube===null?(s.seen?'Teraz już wiesz, który jest który. Podłącz przewód do tlenu.':'Pacjent potrzebuje tlenu. Podłącz przewód do jednego z rotametrów.'):
+ !s.seen?'Kulka poszła w górę, więc gaz leci. Tylko czy to tlen? Przeczytaj napis na gnieździe.':
+ s.tube===s.o2?'To tlen. Drugi rotametr wygląda podobnie i pasuje do niego ten sam przewód. Zdejmij go ze ściany.':'To sprężone powietrze, a kulka wygląda dokładnie tak samo. Przełącz przewód na drugi rotametr.';
 const list=()=>{const f=S.c.map((v,i)=>v===1||v===2?`• ${CH[i]} (${A[v]})`:'').filter(Boolean),left=S.c.filter(v=>v===null).length;
  return f.length?'Tlen i sprężone powietrze: do wyjaśnienia na oddziale\n\n'+f.join('\n'):left?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze przy jednym łóżku na oddziale.'};
 const draw=()=>{
@@ -243,8 +231,8 @@ const draw=()=>{
  $('pic0').innerHTML=wall({o2:1,tube:0,seen:0,off:0,cap:0},0);$('pic1').innerHTML=wall(S,1);
  const fl=S.tube!==null,ok2=fl&&S.seen&&S.tube===S.o2;$('ball').textContent=fl?'uniesiona':'na dole';
  $('gas').textContent=!fl?'brak':!S.seen?'nie wiadomo':ok2?'tlen':'powietrze';$('gas').className=ok2?'g':'b';
- const side=i=>[S.seen?(i===S.o2?'Tlen':'Powietrze')+(i?' (prawy)':' (lewy)'):(i?'Prawy':'Lewy')+' przepływomierz',S.off&&i!==S.o2?'zdjęty':S.tube===i?'przewód podłączony':'podłącz przewód',S.tube===i];
- const L={0:side(0),1:side(1),seen:['Napisy na gniazdach',S.seen?'przeczytane':'przeczytaj',S.seen],off:['Przepływomierz powietrza',S.off?'odłożony na miejsce':'zdejmij ze ściany',S.off],cap:['Gniazdo powietrza',S.cap?'zaślepione':'załóż zaślepkę',S.cap]};
+ const side=i=>[S.seen?(i===S.o2?'Tlen':'Powietrze')+(i?' (prawy)':' (lewy)'):(i?'Prawy':'Lewy')+' rotametr',S.off&&i!==S.o2?'zdjęty':S.tube===i?'przewód podłączony':'podłącz przewód',S.tube===i];
+ const L={0:side(0),1:side(1),seen:['Napisy na gniazdach',S.seen?'przeczytane':'przeczytaj',S.seen],off:['Rotametr powietrza',S.off?'odłożony na miejsce':'zdejmij ze ściany',S.off],cap:['Gniazdo powietrza',S.cap?'zaślepione':'załóż zaślepkę',S.cap]};
  for(const b of $('ctl').children){const [n,t,p]=L[b.dataset.t];b.innerHTML=`${n}<span>${t}</span>`;b.setAttribute('aria-pressed',!!p);b.hidden=b.dataset.t==='off'?!S.seen:b.dataset.t==='cap'?!S.off:false}
  $('sim').textContent=say(S);
  document.querySelectorAll('.opt').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
@@ -273,5 +261,6 @@ draw();
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:'02'}));{const st=d=>start(d?.nr==='02'?d:null);hot?.ready?hot.ready(st):st(hot?.data)}
 }
 </script>
+<script data-goatcounter="https://ziemiaczarne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
