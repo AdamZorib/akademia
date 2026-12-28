@@ -8,7 +8,7 @@ Krótkie, darmowe lekcje po polsku dla personelu szpitali. Każda opiera się na
 
 Lekcje przygotowano z pomocą AI. Żadnej nie zatwierdził jeszcze specjalista. Nie używaj ich do szkolenia ani leczenia. Nie zastępują procedur szpitala ani decyzji lekarza.
 
-Pracujesz w ochronie zdrowia? Otwórz [stronę dla specjalistów](https://adamzorib.github.io/akademia/zatwierdzanie.html), wybierz zawód, przejdź lekcję i odpowiedz na kilka pytań. Na końcu skopiuj odpowiedzi i odeślij je osobie, od której masz ten adres. Nie wpisuj danych pacjentów.
+Pracujesz w ochronie zdrowia? Otwórz [stronę dla specjalistów](https://adamzorib.github.io/akademia/zatwierdzanie.html), wybierz zawód, przejdź lekcję i odpowiedz na kilka pytań. Na końcu skopiuj odpowiedzi i wyślij je w wiadomości na LinkedIn: [Adam Birosz](https://www.linkedin.com/in/adam-birosz-60613990/). Możesz też odesłać je osobie, od której masz ten adres. Nie wpisuj danych pacjentów.
 
 ## Źródła
 
