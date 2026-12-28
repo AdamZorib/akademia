@@ -237,7 +237,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     <ul class="ikony">
       <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6l1.500 1.500L8 5M4 12l1.500 1.500L8 11M4 18l1.500 1.500L8 17M12 6h8M12 12h8M12 18h8"/></svg><div><b>Podziel dawkę w&nbsp;mg przez „mg w&nbsp;1&nbsp;ml”</b><span>Potem sprawdź w&nbsp;drugą stronę: ml razy „mg w&nbsp;1&nbsp;ml” ma dać dawkę.</span></div></li>
       <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v13h-9l-5 4v-4H3z"/><path d="M9.800 8.500a2.300 2.300 0 1 1 3.200 2.300c-.7.3-1 .7-1 1.400M12 14.300v.1"/></svg><div><b>Czy wynik ma sens?</b><span>Porównaj z&nbsp;poprzednim opakowaniem. Było 30 ml, a&nbsp;teraz wychodzi 1&nbsp;ml?</span><strong>Przy dużej różnicy policz jeszcze raz i&nbsp;zapytaj.</strong></div></li>
-      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15.500 5a3.500 3.500 0 0 1 0 6.500M17 14.300c3 .6 5 2.500 5 5.700"/></svg><div><b>Druga osoba liczy sama</b><span>Zaczyna od zlecenia i&nbsp;etykiety, a&nbsp;na twój wynik nie patrzy.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15.500 5a3.500 3.500 0 0 1 0 6.500M17 14.300c3 .6 5 2.500 5 5.700"/></svg><div><b>Druga osoba liczy sama</b><span>Zaczyna od zlecenia i&nbsp;etykiety, a&nbsp;na Twój wynik nie patrzy.</span></div></li>
       <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h9l9 9-8 8-10-10zM8 8.500v.1"/></svg><div><b>Sprawdź, co podaje etykieta</b><span>„Mg jonów potasu”, „mg chlorku potasu” i&nbsp;„mmol” to trzy różne liczby. Porównuj zawsze to samo, na przykład jony z&nbsp;jonami.</span><strong>Nie wiesz? Zapytaj farmaceutę.</strong></div></li>
     </ul>
     <p class="note">To nasza rada. HAS każe sprawdzać we dwie osoby między innymi leki wysokiego ryzyka oraz każde obliczenie, które budzi wątpliwość. Zaleca też gotowe tabele przeliczeń i&nbsp;programy do liczenia dawek.</p>
@@ -325,7 +325,7 @@ Prosimy o pięć rzeczy:
 
 Który lek na naszym oddziale jest teraz zastępczy?`};
 const QS=[
- {o:[['Podaję tyle ml, ile było w saszetce',0,'Stara liczba ml może już nie pasować.','Liczy się, ile mg jest w 1 ml. W tym zdarzeniu saszetka i butelka miały różne stężenia.'],
+ {o:[['Podaję tyle ml, ile było dotąd w saszetce',0,'Stara liczba ml może już nie pasować.','Liczy się, ile mg jest w 1 ml. W tym zdarzeniu saszetka i butelka miały różne stężenia.'],
      ['Sprawdzam „mg w ml” i dzwonię do apteki',1,'Tak.','Lekarz poprawia też zlecenie, żeby następna zmiana widziała właściwy lek.'],
      ['Czekam na saszetki i pomijam dawkę',0,'Nie bez lekarza.','Pacjent ma za mało potasu. O opóźnieniu lub pominięciu dawki decyduje lekarz.']]},
  {q:'Zlecono 600 mg leku. Na butelce jest napis „200 mg w 5 ml”. Ile to ml?',
@@ -333,7 +333,7 @@ const QS=[
  {q:'Pacjent od trzech dni dostaje potas, a wynik jest coraz niższy. Dzwonisz do lekarza. Co sprawdzasz, zanim odbierze?',
   o:[['Ile mg potasu pacjent naprawdę dostaje',1,'Tak.','Weź do ręki butelkę i miarkę. Sprawdź też, jak pacjent się czuje. Naszym zdaniem tak można było wcześniej zauważyć tę pomyłkę.'],['Kiedy laboratorium powtórzy to badanie',0,'To nie wystarczy.','Powtórzone badanie nie pokaże, że dawka jest za mała.'],['Czy pacjent może wziąć podwójną dawkę',0,'Nie zwiększaj dawki bez lekarza.','Nie wiadomo jeszcze, ile pacjent dostaje. Za dużo potasu też jest groźne.']]},
  {q:'Ktoś ma sprawdzić twoje obliczenie. Jak zrobić to najlepiej?',
-  o:[['Pokazuję wynik i pytam, czy się zgadza',0,'Łatwo wtedy przytaknąć.','Druga osoba widzi gotową liczbę i może powtórzyć ten sam błąd.'],['Daję do sprawdzenia etykietę na strzykawce',0,'Etykieta pokazuje, co miało być w środku.','Błąd mógł powstać wcześniej, przy odmierzaniu.'],['Ta osoba liczy sama, od zlecenia i butelki',1,'Tak.','Dopiero potem porównujecie wyniki. Różnica? Nie podawajcie.']]}];
+  o:[['Pokazuję swój wynik i pytam, czy wszystko się zgadza',0,'Łatwo wtedy przytaknąć.','Druga osoba widzi gotową liczbę i może powtórzyć ten sam błąd.'],['Daję do sprawdzenia etykietę na strzykawce',0,'Etykieta pokazuje, co miało być w środku.','Błąd mógł powstać wcześniej, przy odmierzaniu.'],['Ta osoba liczy sama, od zlecenia i butelki',1,'Tak.','Dopiero potem porównujecie wyniki. Różnica? Nie podawajcie.']]}];
 const OR='lekarz kierujący oddziałem',KO='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',FA='farmaceuta szpitalny';
 const CH=[['Czy apteka zawiadamia oddział, gdy wydaje lek w innym stężeniu niż zlecony?',FA],['Czy lekarz zmienia wtedy zlecenie, tak żeby ekran i butelka się zgadzały?',OR],['Czy program pokazuje, ile mg leku jest w 1 ml lub w saszetce?',FA],['Czy wiemy, do kogo dzwonić w nocy, gdy lek jest inny niż na ekranie?',KO],['Czy przy trudnym obliczeniu druga osoba liczy osobno?',KO],['Czy przy przeniesieniu pacjenta porównujemy jego leki ze zleceniem?',KO]];
 

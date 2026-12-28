@@ -368,7 +368,7 @@ draw(s){
  const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
  const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
  $('tyt').textContent=f===0?W===1?'Pacjentka nie oddycha':W===2&&!sp?'Tym razem się udało':sp?'Obie nazwy są jasne':'Które pudełko?':f===1?'Zatrzymaj złą ampułkę':'Co robisz?';
- $('opis').textContent=f===0?W===1?'W ampułce był lek zwiotczający. Zatrzymuje wszystkie mięśnie, także te do oddychania. Nie usypia.':W===2&&!sp?'W pudełku był lek do testu, ale nikt tego nie sprawdził.':sp?'Farmaceuta mówi: tetrakozaktyd to międzynarodowa nazwa Synacthenu. Célocurine to lek zwiotczający mięśnie.':'To twój pierwszy dzień na tym oddziale. Masz podać Synacthen do testu. Na żadnym pudełku nie ma tej nazwy.'
+ $('opis').textContent=f===0?W===1?'W ampułce był lek zwiotczający. Zatrzymuje wszystkie mięśnie, także te do oddychania. Nie usypia.':W===2&&!sp?'W pudełku był lek do testu, ale nikt tego nie sprawdził.':sp?'Farmaceuta mówi: tetrakozaktyd to międzynarodowa nazwa Synacthenu. Célocurine to lek zwiotczający mięśnie.':'To Twój pierwszy dzień na tym oddziale. Masz podać Synacthen do testu. Na żadnym pudełku nie ma tej nazwy.'
   :f===1?'Ktoś odłożył lek zwiotczający do złego pudełka. Ustaw zapory tak, żeby ta ampułka nie dotarła do pacjenta.':R[0];
  if(f===0){w(1,'Szukasz','Synacthen');w(2,'Wiesz, co jest w pudełkach?',sp?'tak':'nie',sp?'g':'b')}
  else if(f===1){w(1,'Leki zwiotczające',s.os?'osobno':'obok innych',s.os?'g':'b');w(2,'Zła ampułka',s.cz?'zatrzymana':'przechodzi',s.cz?'g':'b')}
