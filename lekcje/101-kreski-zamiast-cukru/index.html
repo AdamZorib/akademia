@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o kreskach zamiast cukru</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o wyniku, który wyglądał jak nieudane badanie. Cukier był tak niski, że aparat do gazometrii pokazał kreski i strzałkę w dół, a przez kilka godzin nikt nie zareagował. Uczestnik czyta wydruk o trzeciej w nocy, układa trzy znaki pod napisami za dużo, za mało i aparat nie wie, a potem zmienia oddział. Krótki test i pytania o własny oddział. Szkolenie, e-learning, gazometria, gazometr, glukometr, Lo, Hi, hipoglikemia, niski cukier, POCT, wynik poza zakresem, bezpieczeństwo pacjenta.">
+<style>
+/* Na ekranie jedna myśl, reszta schodzi z drogi. */
+:root{color-scheme:light dark;--bg:#fff;--card:#fff;--ink:#0f2438;--text:#3a5063;--dim:#566b7d;--line:#8195a6;--faint:#e3e9ee;--soft:#f3f6f8;--focus:#1a62d8;--accent:#006f70;--btn:#007773;--btnt:#fff;--ok:#08614c;--okb:#e6f6ee;--bad:#a3301e;--badb:#fff1ec;--gora:64px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-.022em;line-height:1.16;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.5vw,56px);line-height:1.05;letter-spacing:-.035em}h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.03em}h2.m{font-size:clamp(25px,2.8vw,34px)}h3{font-size:19px}
+h1:focus,h2:focus,h3:focus{outline:0}
+p{margin:.8em 0 0;max-width:62ch;color:var(--text)}strong{color:var(--ink)}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+button{font-family:inherit;font-size:17px;font-weight:600;line-height:1.35;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+section[hidden],[hidden]{display:none!important}
+.ik{display:inline-block;flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+/* Jeden wiersz u góry: znak akademii i pięć kroków. Pozostałe strony portalu są na stronie startowej. */
+html .aka{position:absolute;left:0;right:0;z-index:6;background:none;color:var(--ink);pointer-events:none;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+html .aka div{width:min(1100px,100% - max(6vw,40px));max-width:none;padding:0}html .aka a{display:none}
+html .aka .dom{display:inline-flex;pointer-events:auto;color:var(--ink);font-size:17px;font-weight:650;letter-spacing:-.02em;gap:10px;border:0;min-height:var(--gora)}html .aka .dom:focus-visible{outline-color:var(--focus)}
+html .aka .dom::before{content:"";width:28px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23008581' d='M13 5Q13 2 16 2h8q3 0 3 3v8h8q3 0 3 3v8q0 3-3 3h-8v8q0 3-3 3h-8q-3 0-3-3v-8H5q-3 0-3-3v-8q0-3 3-3h8Z'/%3E%3Cpath d='M2 21H13l4-7 5 13 4-8 2 2h10' stroke='%23fff' stroke-linejoin='round' fill='none' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Pięć kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg)}
+nav div{width:min(1100px,100% - max(6vw,40px));margin:auto;display:flex;justify-content:flex-end;gap:26px}
+nav button{background:none;border:0;padding:0;min-height:var(--gora);font-size:15.5px;font-weight:500;color:var(--dim);box-shadow:inset 0 -2px transparent}
+nav button.byl{color:var(--ink)}nav button[aria-current]{color:var(--accent);font-weight:700;box-shadow:inset 0 -3px var(--btn)}
+@media(max-width:759px){html .aka{position:static}html .aka .dom{min-height:52px}nav div{gap:6px;padding-bottom:8px;display:grid;grid-template-columns:1.35fr 1.05fr 1.2fr .8fr .85fr;justify-content:stretch}nav button{min-height:44px;font-size:13.5px;letter-spacing:-.02em;text-align:center;border-top:3px solid var(--faint);box-shadow:none}nav button.byl{border-color:var(--line)}nav button[aria-current]{border-color:var(--btn);box-shadow:none}}
+/* Miejsce na treść */
+main{width:min(1100px,100% - max(6vw,40px));margin:18px auto 0}
+main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{from{opacity:0;transform:translateY(8px)}}
+.in{padding:0}.two{display:grid;gap:26px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center}.two.top{align-items:start}}
+.note{font-size:14.5px;color:var(--dim)}
+/* Krok 1: historia i jedno pytanie */
+.hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
+@media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
+@media(max-width:759px){.hist{margin:0 -8px}}
+.meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
+.dec h2{font-size:clamp(26px,2.8vw,36px)}.art{margin-top:28px}.art .pic svg{max-height:320px}@media(max-width:759px){.art .pic svg{max-height:270px}}
+.os{list-style:none;margin:20px 0 0;padding:0}.os li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 16px;padding-bottom:14px}.os b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* Przyciski */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:99px;padding:13px 26px;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px}
+#cta,#nast{scroll-margin:0 0 24px}
+.link{background:none;border:0;padding:0;color:var(--accent);text-align:left}
+.dal{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:28px}
+@media(max-width:759px){.go{width:100%}}
+@media(hover:hover){.link:hover{text-decoration:underline;text-underline-offset:4px}.go:hover{filter:brightness(.93)}}
+/* Odpowiedzi. Znaki ✓ i × są w stylu, żeby nie trafiały do tekstu przycisku. */
+.pic svg{display:block;width:100%;max-width:440px;max-height:460px;margin:auto}.pic text{font-size:17px;font-weight:600}.pic svg>rect:first-child{stroke:none;fill:var(--pole)}.art .pic svg>rect:first-child{fill:none}
+.opt{display:grid;gap:10px;margin-top:26px}
+.opt button{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;background:var(--soft);border:2px solid transparent;border-radius:16px;padding:16px 18px;min-height:64px;font-weight:550}
+.opt button.yes{background:var(--okb);color:var(--ok);border-color:var(--ok)}.opt button.yes::after{content:"✓"}.opt button.no{background:var(--badb);color:var(--bad);border-color:var(--bad)}.opt button.no::after{content:"×"}.opt button::after{font-size:21px;font-weight:700}
+@media(hover:hover){.opt button:not(.yes):not(.no):hover{border-color:var(--line)}}
+.fb{margin-top:22px;color:var(--text);scroll-margin:90px 0 20px}.fb:empty{display:none}.fb b{display:block;font-size:20px;letter-spacing:-.02em;color:var(--ink)}.fb.dobrze b{color:var(--ok)}.fb.zle b{color:var(--bad)}
+/* Krok 2: rysunek pierwszy, obok sterowanie */
+#s1 .air .in>h2{margin-bottom:22px}#s1>.in>p{max-width:70ch;margin-top:26px!important;font-size:14.5px;color:var(--dim)}
+#pic1.pic{background:var(--pole);border-radius:28px;padding:14px}
+.ctl,#s1 #wyb{display:grid;gap:9px}#s1 #wyb:not(:empty){margin:0 0 9px}
+.ctl button,#s1 #wyb button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--soft);border:2px solid transparent;border-radius:14px;padding:12px 16px;min-height:54px;text-align:left;font-weight:600}
+.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%;color:var(--accent)}.ctl button[aria-pressed=true],#s1 #wyb button[aria-pressed=true]{background:var(--okb);color:var(--ok);border-color:var(--ok)}.ctl button[aria-pressed=true] span{color:inherit}
+.fazy{display:flex;flex-wrap:wrap;gap:2px 20px;margin:-10px 0 20px;padding:0;list-style:none;font-size:15px;color:var(--dim)}.fazy li[aria-current]{color:var(--accent);font-weight:700}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:0 0 16px}.read dt{font-size:14.5px;color:var(--dim)}.read dd{margin:0;font-size:22px;font-weight:700;letter-spacing:-.03em;line-height:1.2}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+#s1 .fb{color:var(--ink);font-weight:550;margin-top:0}
+@media(max-width:759px){#s1 #pic1.pic{padding:10px;margin:0 -8px}#s1 #pic1.pic svg{max-height:42vh}}
+/* Krok 3: duże zdanie, wykres, stan nagły, cztery sytuacje */
+.hero{padding:clamp(14px,4vw,48px) 0 0}.hero{position:relative}.hero::before{content:"";position:absolute;z-index:-1;inset:-140px 0 -40px;background:radial-gradient(38% 50% at 40% 36%,var(--s1),transparent),radial-gradient(36% 46% at 63% 30%,var(--s2),transparent);opacity:.2;pointer-events:none}
+.hero h2{font-size:clamp(33px,5vw,58px);line-height:1.05;letter-spacing:-.036em;max-width:17ch}.hero p:not(.note){font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin-top:22px;max-width:56ch}
+.wykres{margin-top:34px}.wykres>.miara{margin-top:0}
+@media(min-width:960px){.hero.obok{display:grid;grid-template-columns:7fr 5fr;gap:0 72px;grid-template-rows:auto 1fr}.hero.obok>*{grid-column:1}.hero.obok .wykres{grid-column:2;grid-row:1/4;align-self:center;margin-top:0}.hero.obok .miara{margin:0}.hero.obok h2{font-size:52px}}
+.miara{margin:34px 0 0;display:grid;gap:20px;max-width:760px}.miara dt{font-weight:650}.miara dd{margin:7px 0 0;color:var(--text)}.miara i{display:block;height:26px;border-radius:8px;background:var(--btn);margin-bottom:5px}.miara .pusta{background:none;border:2.5px dashed var(--btn)}.miara .zle i{background:var(--bad)}.miara .zle i.pusta{background:none;border-color:var(--bad)}.miara .zle span{color:var(--bad);font-weight:700}
+.nagle{margin-top:clamp(44px,6vw,76px);border-radius:28px;background:var(--badb);padding:clamp(24px,4vw,48px)}.nagle h2{font-size:clamp(25px,2.8vw,34px);color:var(--bad);max-width:24ch}.nagle h2 .ik{display:block;width:34px;height:34px;margin-bottom:12px}.nagle h3{margin-top:30px}.nagle>p{font-size:15.5px;color:var(--ink)}
+@media(max-width:759px){.nagle{margin-left:-8px;margin-right:-8px}}
+.obj{list-style:none;margin:20px 0 0;padding:0;columns:2;column-gap:24px;font-weight:600}.obj li{break-inside:avoid;padding:4px 0;line-height:1.3}@media(min-width:900px){.obj{columns:3}}
+.kogo{margin:22px 0 0}.kogo div{display:grid;gap:2px 34px;padding:14px 0;border-top:1px solid var(--bad)}.kogo dt{color:var(--ink)}.kogo dd{margin:0;font-weight:700;color:var(--bad)}@media(min-width:760px){.kogo div{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.kroczki{margin:18px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:14px;max-width:66ch}.kroczki li{counter-increment:n;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}.kroczki li::before{content:counter(n);font-weight:700;font-size:20px;line-height:1.3;color:var(--bad)}
+.blok{margin-top:clamp(44px,6vw,76px)}
+.ikony{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:30px 52px}@media(min-width:680px){.ikony{grid-template-columns:1fr 1fr}}
+.ikony li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 16px;align-items:start}.ikony .ik{width:36px;height:36px;color:var(--accent);stroke-width:1.5}.ikony b{display:block;font-size:19px;line-height:1.3;letter-spacing:-.015em}.ikony span{display:block;color:var(--text)}.ikony strong{display:block;color:var(--accent);font-weight:650}
+.wiecej{border-bottom:1px solid var(--faint)}.zw{border-top:1px solid var(--faint)}.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:62px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font-size:28px;font-weight:300;color:var(--accent)}.zw[open] summary::after{content:"−"}.zw[open]{padding-bottom:22px}.zw summary+p{margin-top:0}
+.lista{margin:0;padding:0 0 0 1.1em;color:var(--text);max-width:66ch}.lista li{margin-top:.45em}.lista li:first-child{margin-top:0}
+/* Krok 4: jedno pytanie naraz */
+.quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ktore{display:flex;gap:8px;margin-bottom:26px}#ktore button{width:44px;border:0;border-radius:50%;background:var(--soft);padding:0;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
+.pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* Krok 5 */
+#chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
+.nastepna{display:flex;align-items:center;gap:20px;margin-top:clamp(44px,6vw,76px);color:var(--ink);text-decoration:none}.nastepna svg{width:112px;height:112px;border-radius:22px;flex:none}.nastepna small{display:block;font-size:15px;color:var(--dim)}.nastepna b{font-size:clamp(20px,2.4vw,27px);line-height:1.2;letter-spacing:-.022em}
+.konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+/* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
+.pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
+#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+@media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
+/* Stopka i okna */
+footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items:start;gap:4px 40px;font-size:14px}footer p{margin:0;color:var(--dim);max-width:78ch;padding-top:11px}footer .link{font-size:14.5px;flex:none}@media(max-width:759px){footer{flex-direction:column}}
+.gora{display:flex;justify-content:space-between;align-items:center;gap:14px}.gora h2{font-size:26px}dialog{background:var(--card);color:var(--ink);border:0;border-radius:28px;padding:28px;width:min(94%,620px);max-height:88vh;overflow:auto}dialog::backdrop{background:#071d32a6}dialog .gora button{background:none;border:0;width:44px;padding:0;display:grid;place-items:center}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis,footer,.licz{display:none!important}main,main>section{width:auto;margin:0;padding:0;border:0;box-shadow:none}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:12.6pt/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:10pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1,#karta h2{letter-spacing:-.02em}#karta p,#karta a{color:#000}#karta h1{font-size:28pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg[width]{width:auto;height:auto;max-width:100%;margin:auto}#karta svg text{font-size:17px;font-weight:600}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:16.5pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font-size:19pt;line-height:1;font-weight:700}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+/* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
+.kd #karta.gk{font-size:11.6pt;line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+:root{--hist0:#f5f7d1;--hist1:#ccdfb7;--hist2:#deead0;--pole:#f8fae1;--s1:#7fae4b;--s2:#f0f4bd}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#18332f;--hist1:#20483a;--hist2:#1c3d34}}
+:root[data-theme=dark]{--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#18332f;--hist1:#20483a;--hist2:#1c3d34}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+.oc{position:relative;z-index:7;background:#ffe9a8;color:#3b2a05;margin:0;max-width:none;padding:8px max(4vw,16px);font:500 14.5px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;text-align:center}.oc a{color:inherit;text-underline-offset:3px}@media print{.oc{display:none!important}}
+</style>
+<p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div></div>
+<script>
+{const N='101',K='akademia-postep';
+if(window.name==='podglad'){for(const e of document.querySelectorAll('.aka,.oc'))e.hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+ <div class="hist air">
+  <p class="meta">Lekcja 101 · 5 minut · wersja próbna</p>
+  <h1>Zamiast cukru były kreski</h1>
+<p>Anglia, 2022 rok. Kobieta z&nbsp;cukrzycą leży w&nbsp;szpitalu po operacjach. Cukier kilka razy spadł jej za nisko. Kolejny taki epizod udaje się opanować, ale następne badanie jest dopiero po trzeciej w&nbsp;nocy.</p>
+<p>Dwie gazometrie w&nbsp;odstępie kilku minut pokazują przy cukrze to samo: kreski i&nbsp;strzałkę w&nbsp;dół. Cukru jest tak mało, że aparat nie podaje liczby. Na te wyniki nikt nie reaguje. Niski cukier zauważono po kilku godzinach, gdy mózg był już uszkodzony. Trzy tygodnie później kobieta zmarła na zakażenie po operacji brzucha. Uszkodzenie mózgu się do tego przyczyniło.</p>
+  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy, wydruk jest wymyślony. Raport nie podaje innych wyników ani tego, kto zobaczył kreski.</p>
+ </div>
+ <div class="dec">
+  <h2>Trzecia w&nbsp;nocy. Na wydruku z&nbsp;gazometrii przy cukrze są kreski i&nbsp;strzałka w&nbsp;dół. Co robisz?</h2>
+  <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+  <div class="dal"><button class="go" data-go="1" id="cta">Weź wydruk do ręki <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+ </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Trzecia w&nbsp;nocy</li><li>Co mówi znak?</li><li>Trzy sytuacje</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Pacjenci, godziny i&nbsp;wyniki w&nbsp;ćwiczeniu są wymyślone. Twój gazometr i&nbsp;glukometr mogą mieć inne znaki.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
+</section>
+
+<section id="s2">
+  <div class="hero obok">
+    <h2>Kreski ze strzałką też są wynikiem</h2>
+    <p>Aparat podaje liczbę tylko w&nbsp;zakresie, w&nbsp;którym mierzy dokładnie. Poza nim pokazuje znak, a&nbsp;ten łatwo wziąć za nieudane badanie.</p>
+    <div class="wykres"><dl class="miara">
+      <div class="zle"><dt>Kreski, strzałka w&nbsp;dół</dt><dd><i style="width:16%"></i><span>za mało, żeby podać liczbę</span></dd></div>
+      <div><dt>Liczba</dt><dd><i style="width:60%;margin-left:16%"></i><span>wynik w&nbsp;zakresie aparatu</span></dd></div>
+      <div class="zle"><dt>Kreski, strzałka w&nbsp;górę</dt><dd><i style="width:24%;margin-left:76%"></i><span>za dużo, żeby podać liczbę</span></dd></div>
+      <div><dt>Kreski, znak zapytania</dt><dd><i class="pusta" style="width:100%"></i><span>aparat nie umie podać wyniku</span></dd></div>
+    </dl>
+    <p class="note">Schemat bez skali. Tak pisze jeden z&nbsp;gazometrów, Wasz może mieć inne znaki.</p></div>
+    <p>Koroner usłyszał, że większość personelu medycznego zna ten zapis, ale można go odczytać jako nieudaną próbkę. Raport nie mówi, dlaczego nikt wtedy nie zareagował ani czy szybsza pomoc uratowałaby tej kobiecie życie.</p>
+  </div>
+  <div class="nagle">
+    <h2><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg>Zamiast liczby przy cukrze są kreski, „Lo” albo „Hi”</h2>
+    <ol class="kroczki"><li><span><strong>Idź do pacjenta i&nbsp;od razu zmierz jeszcze raz,</strong> z&nbsp;innego miejsca, ale nie z&nbsp;ręki, do której płynie glukoza. We wstrząsie wynik z&nbsp;palca bywa błędny, więc weź też krew z&nbsp;żyły.</span></li><li><span><strong>Dzwoń do lekarza,</strong> także gdy drugi wynik jest inny. Robi to osoba, która zobaczyła znak.</span></li><li><span><strong>Jest „Lo” lub strzałka w&nbsp;dół, a&nbsp;do tego objawy albo ryzyko (insulina, niedawny niski cukier)? Lecz niski cukier od razu,</strong> według zasad oddziału. Nie czekaj na drugi wynik.</span></li><li><span><strong>Płynie przy tym insulina? Zatrzymaj ją i&nbsp;od razu powiedz lekarzowi.</strong> O&nbsp;ponownym włączeniu szybko decyduje lekarz. W&nbsp;cukrzycy typu 1, kwasicy ketonowej i&nbsp;przy leczeniu wysokiego potasu długa przerwa też jest groźna.</span></li></ol>
+    <h3>Objawy niskiego cukru</h3>
+    <ul class="obj"><li>głód</li><li>poty, drżenie</li><li>zawroty głowy</li><li>kołatanie serca</li><li>niepokój, osłabienie</li><li>gorsze widzenie</li><li>splątanie</li><li>drgawki</li><li>utrata przytomności</li></ul>
+    <p><strong>Pacjent uśpiony lub pod respiratorem ich nie pokaże.</strong> Wtedy samo „Lo” lub strzałka w&nbsp;dół wystarczy, żeby zacząć leczyć.</p>
+    <dl class="kogo">
+      <div><dt>Senny lub splątany, także przy „Hi”</dt><dd>Nic do ust. Natychmiast wezwij pomoc</dd></div>
+      <div><dt>Drgawki, nie da się obudzić, źle oddycha</dt><dd>Nic do ust. Zespół resuscytacyjny lub 112</dd></div>
+      <div><dt>Nie reaguje i&nbsp;nie oddycha prawidłowo</dt><dd>Zespół resuscytacyjny i&nbsp;od razu resuscytacja</dd></div>
+      <div><dt>„Hi” lub strzałka w&nbsp;górę: cukru jest groźnie dużo</dt><dd>Od razu lekarz i&nbsp;drugi pomiar. Insulina tylko na zlecenie</dd></div>
+      <div><dt>Znak zapytania albo nieznany znak</dt><dd>Cukier może być każdy. Zmierz od razu</dd></div>
+    </dl>
+    <p>Objawy podaje NHS, reszta to nasza rada.</p>
+  </div>
+  <div class="blok">
+    <h2 class="m">Gdzie taki wynik ginie</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><b>Kreski stoją wśród zwykłych liczb</b><span>Wzrok szuka złej liczby, a&nbsp;tu jej nie ma.</span><strong>Popatrz, co stoi obok kresek.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h9l9 9-8 8-10-10zM8 8.500v.1"/></svg><div><b>Każdy aparat pisze po swojemu</b><span>Gazometr może pokazać kreski, a&nbsp;glukometr „Lo”.</span><strong>Powieście przy aparacie ściągę: za mało, za dużo, nie wiem.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 10h5M6 14h8M17 9v4M15 11h4"/></svg><div><b>W&nbsp;karcie zostaje „brak danych”</b><span>Następna osoba nie wie, że cukru było tak mało.</span><strong>Wpisz: „cukier poniżej zakresu aparatu”, godzinę i&nbsp;kogo zawiadamiasz.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Epizod minął i&nbsp;nikt nie mierzy</b><span>Po niskim cukrze jeden dobry wynik nie kończy sprawy.</span><strong>Ustalcie z&nbsp;lekarzem, kto i&nbsp;o&nbsp;której mierzy następny.</strong></div></li>
+    </ul>
+    <p class="note">Raport pisze o&nbsp;przerwie w&nbsp;pomiarach i&nbsp;o&nbsp;mylącym znaku. Reszta to nasze wnioski i&nbsp;rady.</p>
+  </div>
+  <div class="blok wiecej">
+    <details class="zw"><summary><h3>Dlaczego aparat nie napisze „niski”</h3></summary>
+      <p>MHRA, brytyjski urząd od leków i&nbsp;sprzętu medycznego, odpowiada, że aparat ma kilka zakresów i&nbsp;to słowo też mogłoby mylić. Badanie trzeba według niego powtórzyć, żeby ustalić, czy cukru jest tak mało, czy zła była próbka. Znaki powinny być opisane w&nbsp;instrukcji, w&nbsp;procedurach i&nbsp;na szkoleniu.</p></details>
+    <details class="zw"><summary><h3>Czy inni też się mylą</h3></summary>
+      <p>W&nbsp;amerykańskiej symulacji 66 pielęgniarek i&nbsp;pielęgniarzy odczytywało z&nbsp;glukometru groźnie niski cukier. Gdy zamiast liczby był napis „poza zakresem krytycznym”, 11% źle go zrozumiało i&nbsp;wybrało złe leczenie. Przy liczbie nie pomylił się nikt.</p>
+      <p>MHRA nie znalazła u&nbsp;siebie innych zgłoszeń o&nbsp;złym odczytaniu wyniku poza zakresem. To nie znaczy, że takich pomyłek nie ma.</p></details>
+    <details class="zw"><summary><h3>Jak to jest w&nbsp;Polsce</h3></summary>
+      <p>Polskich zaleceń o&nbsp;takich znakach nie znaleźliśmy. Standardy dla szpitali, które starają się o&nbsp;akredytację, każą ustalić, jak wpisywać i&nbsp;przekazywać wyniki badań przy łóżku, oraz szkolić personel. O&nbsp;znakach zamiast liczby nie piszą.</p></details>
+  </div>
+  <div class="dal"><button class="go" data-go="3">Przejdź do testu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+</section>
+
+<section id="s3">
+  <div class="quiz">
+    <div id="ktore" role="group" aria-label="Pytania testu"></div>
+    <h2 class="cichy">Test</h2>
+    <div id="quiz"></div>
+    <p id="score" aria-live="polite"></p>
+    <div class="dal"><button class="go" id="nast"></button></div>
+  </div>
+</section>
+
+<section id="s4">
+  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div id="chk"></div>
+  <div class="blok" id="lis">
+    <h2 class="m">Lista do wyjaśnienia</h2>
+    <div class="txt" id="out" tabindex="0"></div>
+    <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+  </div>
+  <div class="blok">
+    <h2 class="m">Opowiedz o&nbsp;tym na odprawie</h2>
+    <p>Mamy gotowy tekst na minutę i&nbsp;kartę A4 na tablicę.</p>
+    <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę</button><span id="cp2" aria-live="polite"></span></div>
+    <details class="zw" id="dodp"><summary><h3>Zobacz tekst</h3></summary><div class="txt" id="odp" tabindex="0"></div></details>
+  </div>
+  <a class="nastepna" href="../01-butla-z-tlenem/index.html"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="o01a" gradientTransform="rotate(47.8 .5 .5)"><stop stop-color="#3da9cf"/><stop offset="1" stop-color="#135f8c"/></linearGradient><linearGradient id="o01b" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cdf0f5"/></linearGradient><radialGradient id="o01c" cx="0.8" cy="0" r=".9"><stop stop-color="#cdf0f5" stop-opacity=".75"/><stop offset="1" stop-color="#cdf0f5" stop-opacity="0"/></radialGradient></defs><rect width="400" height="400" fill="url(#o01a)"/><rect width="400" height="400" fill="url(#o01c)"/><path d="M-20 70L-20 92.1L0 101.5L20 108.1L40 111.4L60 110.9L80 106.5L100 99.2L120 88.7L140 77.2L160 64.5L180 53.3L200 41.7L220 34.6L240 29.4L260 28.4L280 31.2L300 36.9L320 47.3L340 58.2L360 70.9L380 81.7L400 94.3L420 102.6V420H-20Z" fill="#3da9cf" opacity="0.3"/><path d="M-20 136L-20 176.2L0 177.6L20 175.3L40 169.3L60 160.5L80 149.4L100 136.8L120 125.3L140 113L160 104.5L180 97.5L200 94.6L220 95.1L240 99.2L260 106.8L280 117.4L300 128.3L320 141.7L340 154.1L360 162.8L380 172L400 176.1L420 177.3V420H-20Z" fill="#cdf0f5" opacity="0.4"/><path d="M-20 202L-20 238.8L0 231.3L20 221.3L40 209.4L60 197L80 184.7L100 174.6L120 166.5L140 161.7L160 160.4L180 163L200 169.1L220 178L240 189.6L260 201.7L280 213.9L300 224.1L320 233.8L340 240.5L360 243.4L380 242.6L400 238.2L420 229.5V420H-20Z" fill="#3da9cf" opacity="0.5"/><path d="M-20 268L-20 281.6L0 269.3L20 257L40 245.5L60 236.3L80 229.7L100 226.6L120 227.2L140 231.3L160 238.8L180 249.1L200 261.3L220 273L240 286.5L260 296.2L280 304L300 308.4L320 309.4L340 306.7L360 299.7L380 292.3L400 281.1L420 268V420H-20Z" fill="#cdf0f5" opacity="0.6"/><path d="M-20 334L-20 317.2L0 306.6L20 298.6L40 293.7L60 292.4L80 295L100 300.9L120 309.7L140 321.1L160 333.5L180 346.4L200 357.4L220 366L240 372.6L260 375.4L280 374.5L300 370L320 362.8L340 352.8L360 341L380 326.8L400 314.4L420 305.7V420H-20Z" fill="#3da9cf" opacity="0.7"/><circle cx="267.6" cy="93.8" r="42.1" fill="#fff" opacity=".85"/></svg><span><small>Następna lekcja</small><b>Butla pełna, a&nbsp;pacjent bez tlenu</b></span></a>
+  <div class="dal konc"><a class="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" href="../../powtorka.html">Pięć pytań na dziś</a><button class="link" data-okno="ono">Zacznij tę lekcję od nowa</button></div>
+</section>
+
+<footer><div><p id="nota">Zdarzenie opisał w&nbsp;maju 2025 roku koroner, czyli osoba, która w&nbsp;Anglii bada nagłe i&nbsp;niewyjaśnione zgony. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog lub diabetolog oraz diagnosta laboratoryjny.</p><p id="notak" hidden>Wersja próbna. Przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista.</p><p>Pomysł i&nbsp;realizacja: Adam Birosz + AI</p></div><button class="link" data-okno="ozr">Źródła</button></footer>
+
+<dialog id="ozr" aria-labelledby="hzr"><div class="gora"><h2 id="hzr">Źródła i&nbsp;zastrzeżenia</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <div id="zrodla">
+    <p>Zdarzenie: angielski raport koronera nr 2025-0217 („Regulation 28 Report to Prevent Future Deaths”) z&nbsp;7 maja 2025. Zakresy aparatu i&nbsp;znaki: odpowiedź urzędu MHRA z&nbsp;12 września 2025, opisana własnymi słowami. Oba dokumenty są na <a href="https://www.judiciary.uk/prevention-of-future-death-reports/">liście raportów angielskiego sądownictwa</a>. Nie dajemy bezpośredniego linku, bo zawiera nazwisko zmarłej osoby. Odczyt 28 grudnia 2026.</p>
+    <p>Objawy niskiego cukru: <a href="https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/">NHS</a>, 3 sierpnia 2023. „Lo” (za mało) i&nbsp;„Hi” (za dużo): <a href="https://www.diabetes.ascensia.pl/siteassets/pdfs/imported-files/cntr-pls-one/qrg/mgdl/web90012063_cntrplsone_qrg_r01-24.pdf">polska instrukcja jednego z&nbsp;glukometrów</a>. Tekst zamiast liczby: <a href="https://www.patientsafety.va.gov/features/2018_ECRI_Award.asp">amerykański urząd do spraw weteranów (VA)</a>, 29 czerwca 2018.</p>
+    <p>Polska: <a href="https://dziennikmz.mz.gov.pl/DUM_MZ/2024/73/akt.pdf">standardy akredytacyjne</a>, LA4, Dz. Urz. MZ 2024 poz. 73.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: pytanie z&nbsp;pierwszego kroku, cała czerwona ramka oprócz objawów, opisy sytuacji i&nbsp;rady w&nbsp;kroku „Dlaczego”, całe ćwiczenie, sytuacje w&nbsp;teście i&nbsp;prośby na karcie. MHRA pisze o&nbsp;powtórzeniu badania, procedurze i&nbsp;szkoleniu.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. © Crown copyright. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. Autor raportu ani angielskie sądownictwo go nie zatwierdzili.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog lub diabetolog oraz diagnosta laboratoryjny. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+  </div>
+</dialog>
+<dialog id="ono" aria-labelledby="hno"><div class="gora"><h2 id="hno">Zacząć od nowa?</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p>Znikną odpowiedzi, wynik testu i&nbsp;lista z&nbsp;tej lekcji. Postęp w&nbsp;innych lekcjach zostanie.</p>
+  <div class="dal"><button class="go" id="nowa">Wyczyść i&nbsp;zacznij</button></div>
+</dialog>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="anestezjolog lub diabetolog oraz diagnosta laboratoryjny" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'101',lista:'Kreski, „Lo” i „Hi” zamiast cukru: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Możecie to od razu sprawdzić: niech każdy z pamięci narysuje, jak nasz gazometr pokazuje „za mało”, a potem porównajcie rysunki z instrukcją.',karta:'Karta do powieszenia przy gazometrze',
+odprawa:`W Anglii u kobiety z cukrzycą aparat do gazometrii dwa razy pokazał przy cukrze kreski i strzałkę w dół. Cukru było tak mało, że nie podał liczby. Nikt nie zareagował. Niski cukier zauważono po kilku godzinach, gdy mózg był już uszkodzony. Kobieta zmarła potem na zakażenie po operacji. Uszkodzenie mózgu się do tego przyczyniło.
+
+Prosimy o pięć rzeczy:
+1. Zamiast liczby są kreski, „Lo”, „Hi” albo nieznany znak? Idziemy do pacjenta, od razu mierzymy z innego miejsca i dzwonimy do lekarza. „Hi” też jest groźne. Insulinę zleca lekarz.
+2. Znak „za mało” (na przykład „Lo” lub strzałka w dół) i objawy albo ryzyko (insulina, niedawny niski cukier)? Leczymy od razu, według zasad oddziału. Nie czekamy na drugi wynik. Płynie insulina? Zatrzymujemy ją i mówimy lekarzowi. O ponownym włączeniu szybko decyduje lekarz, bo długa przerwa też jest groźna, zwłaszcza w cukrzycy typu 1.
+3. Poty, drżenie, głód, niepokój, splątanie? To może być niski cukier. Uśpiony pacjent nie pokaże objawów, wtedy wystarczy znak „za mało”. Senny lub splątany: nic do ust, natychmiast pomoc. Drgawki, nie da się obudzić, źle oddycha: zespół resuscytacyjny lub 112. Nie reaguje i nie oddycha prawidłowo: także resuscytacja.
+4. W karcie piszemy: „cukier poniżej zakresu aparatu”, godzinę i kogo zawiadomiono. Nie „brak danych”.
+5. Po niskim cukrze ustalamy z lekarzem, kto i o której mierzy następny.
+
+Jak nasz gazometr i nasz glukometr pokazują „za mało”?`};
+const QS=[
+ {o:[['Wpisuję „brak wyniku” i zlecam powtórkę na rano',0,'Tak łatwo pomyśleć.','Kreski wyglądają jak nieudane badanie. Strzałka w dół mówi jednak, że cukru jest za mało, żeby podać liczbę. Do rana mózg może się uszkodzić.'],
+     ['Idę do pacjentki, mierzę jeszcze raz i wołam lekarza',1,'Tak.','Drugi pomiar robisz od razu, z innego miejsca. Są objawy albo ryzyko niskiego cukru? Lecz od razu według zasad oddziału, nie czekaj na wynik.'],
+     ['Wkładam do aparatu drugą próbkę i czekam przy nim na wynik',0,'Druga próbka jest potrzebna, ale sama nie wystarczy.','W Anglii drugi wynik też miał kreski i nikt nie zareagował. Najpierw sprawdź pacjentkę i zawołaj lekarza.']]},
+ {q:'Pacjent pod respiratorem dostaje insulinę z pompy. Na wydruku przy cukrze są kreski i znak zapytania. Co robisz?',
+  o:[['Od razu mierzę cukier drugi raz i mówię lekarzowi',1,'Tak.','Aparat nie umiał podać wyniku, więc cukier może być każdy. Ten pacjent nie powie, że mu słabo, a insulina cały czas płynie. Zapytaj lekarza, co z nią zrobić do czasu wyniku.'],
+     ['Czekam na planowe badanie, bo nie ma strzałki w dół',0,'Znak zapytania nie uspokaja.','Mówi tylko, że wyniku nie ma. Nikt nie wie, czy cukier nie jest za niski.'],
+     ['Dzwonię do serwisu, bo aparat najwyraźniej się zepsuł',0,'Aparat może być sprawny, a zła była próbka.','Serwis może poczekać. Teraz ktoś musi zmierzyć cukier.']]},
+ {q:'Aparat pokazał kreski i strzałkę w dół. Pacjentka jest spocona. Dzwonisz do lekarza. Jak zaczynasz?',
+  o:[['„Gazometria nie podała cukru. Powtórzyć ją rano czy teraz?”',0,'Lekarz usłyszy, że nie udało się badanie.','Nie dowie się, że cukru jest bardzo mało i że pacjentka ma objawy.'],
+     ['„Aparat znowu pokazuje kreski, czy ktoś może go obejrzeć?”',0,'To brzmi jak usterka.','Kreski ze strzałką w dół mówią o pacjentce, a nie o aparacie.'],
+     ['„Cukier poniżej zakresu aparatu, jest spocona. Proszę przyjść”',1,'Tak.','Dodaj, że zaczynacie leczyć niski cukier według zasad oddziału i mierzycie drugi raz.']]},
+ {q:'Pacjent miał za niski cukier. Leczenie pomogło, ostatni wynik jest dobry. Co mówisz osobie, która przejmuje dyżur?',
+  o:[['„Miał spadek cukru, ale leczenie pomogło i jest dobrze”',0,'Z tego zdania nie wynika, że trzeba zmierzyć jeszcze raz.','W Anglii po opanowanym epizodzie następne badanie zrobiono dopiero po trzeciej w nocy.'],
+     ['„O 21 mierzysz mu cukier jeszcze raz, tak ustalił lekarz”',1,'Tak.','Wiadomo, kto i o której. Jeden dobry wynik nie kończy sprawy, bo cukier może znów spaść.'],
+     ['„Wszystko jest w karcie, zajrzyj, gdy będziesz mieć chwilę”',0,'Ta chwila może przyjść za kilka godzin.','Powiedz na głos, kto mierzy następny cukier i o której.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',LA='diagnosta laboratoryjny',LE='lekarz kierujący oddziałem';
+const CH=[['Czy każdy wie, jak nasz gazometr pokazuje „za mało”, „za dużo” i „nie umiem podać wyniku”?',OD],['Czy każdy wie, jak te trzy rzeczy pokazują nasze glukometry?',OD],['Czy przy każdym aparacie wisi krótka ściąga z jego znakami?',LA],['Czy po zmianie aparatu ktoś uczy nas nowych znaków?',LA],['Czy w komputerze wynik poza zakresem widać jako „za mało” lub „za dużo”, a nie jako puste pole?',LA],['Czy po niskim cukrze zawsze wiadomo, kto i o której mierzy następny?',LE]];
+
+// Ćwiczenie. f: 0 wydruk, 1 znaki i oddział, 2 sytuacje. k: 0 wydruk, 1 rano, 2 przy pacjentce, 3 czekanie na laboratorium, 4 leczenie; r = widziano już wersję „rano”, z = czekano na laboratorium
+// c = ile karteczek ułożono (KA), w = ostatnio wybrany zły napis, b = 1 to zmiany na oddziale (ZB); x = ostatnio włączona zmiana; n = numer, o = odpowiedź
+const KA=[['d','strzałka w dół','Tak. Cukru jest mniej, niż aparat umie podać. To jest wynik i trzeba działać od razu.','Strzałka mówi, w którą stronę cukier wyszedł poza zakres aparatu.'],['q','znak zapytania','Tak. Aparat nie umiał podać wyniku. Cukier może być każdy, więc badanie powtarzasz od razu.','Tu nie ma strzałki. Aparat nie mówi, czy cukru jest za dużo, czy za mało.'],['g','strzałka w górę','Tak. Cukru jest więcej, niż aparat umie podać. Tu też od razu wołasz lekarza.','Strzałka mówi, w którą stronę cukier wyszedł poza zakres aparatu.']];
+const POL=[['g','za dużo cukru'],['d','za mało cukru'],['q','aparat nie wie']];
+const ZB=[['sci','Ściąga przy aparacie','brak','wisi','Kto w nocy bierze wydruk, od razu widzi, co znaczy strzałka, a co znak zapytania.'],['wpi','Wpis w karcie','same kreski','słowami','„Poniżej zakresu” zrozumie też osoba, która nie widziała wydruku.'],['zas','Nie ma liczby','czekamy','wołamy','Nikt nie zgaduje, czy to awaria. Ktoś idzie do pacjenta, mierzy i dzwoni do lekarza.'],['nas','Następny pomiar','„później”','kto i o której','Osoba z następnego dyżuru wie, że ma zmierzyć cukier i o której. Jak często mierzyć, ustala lekarz.']];
+const ileZ=s=>ZB.filter(([z])=>s[z]).length;
+const RP=[
+ ['Oddział wewnętrzny. Pacjent dostał insulinę, ale nie zjadł kolacji. Rozmawia z Tobą normalnie, a glukometr pokazuje „Lo”.',['Skoro rozmawia, to błąd. Zmierzę przed snem','Leczę niski cukier, wołam lekarza i mierzę drugi raz'],1,['Może jeszcze nie mieć objawów. Kto długo choruje na cukrzycę, czasem ich nie czuje, a insulina dalej działa.','Dobrze. Insulina i brak kolacji to ryzyko, więc nie czekasz na drugi wynik. Potem ustalacie z lekarzem, kto i o której mierzy następny.'],['leczenie od razu','cukier dalej spada']],
+ ['SOR. Pacjentka jest splątana i bardzo chce jej się pić. Glukometr pokazuje „Hi”.',['Od razu wołam lekarza: „Cukier powyżej zakresu, jest splątana”','Zapisuję „Hi” i zmierzę jeszcze raz za godzinę'],0,['Dobrze. Od razu powtarzasz pomiar: umyty palec i nowy pasek albo krew z żyły. Insulinę zleca lekarz. Splątana pacjentka nie dostaje nic do ust.','Cukru jest więcej, niż glukometr umie pokazać, a pacjentka już jest splątana. Pomoc jest potrzebna natychmiast.'],['lekarz już jest','godzina czekania']],
+ ['Przejmujesz dyżur. Przy cukrze w karcie jest „bd.”, czyli brak danych. Pacjent śpi.',['Czekam na poranne badania, bo noc jest spokojna','Budzę pacjenta, mierzę cukier i szukam wydruku'],1,['„bd.” może znaczyć, że nikt nie mierzył, że próbka się nie udała albo że były kreski. Niski cukier u śpiącego łatwo przeoczyć.','Dobrze. Na wydruku były kreski i strzałka w dół, a nowy wynik też jest za niski. Od razu leczycie niski cukier, przychodzi lekarz, a w karcie piszesz słowami, co pokazał aparat.'],['to był niski cukier','nadal nikt nie wie']]];
+const sim={start:()=>({f:0,k:0,r:0,z:0,c:0,w:'',b:0,sci:0,wpi:0,zas:0,nas:0,x:'',n:0,o:null}),
+act(s,t){
+ if(s.f===0){if(t==='zle'&&!s.k){s.k=1;s.r=1}else if(t==='idz'&&!s.k)s.k=2;else if(t==='od'&&s.k===1)s.k=0;else if(t==='cze'&&s.k===2){s.k=3;s.z=1}else if(t==='lec'&&(s.k===2||s.k===3))s.k=4;else if(t==='bez'&&s.k===4){s.k=1;s.r=1;s.z=0}else if(t==='dal'&&s.k===4)s.f=1}
+ else if(s.f===1&&!s.b){if('tg td tq'.split(' ').includes(t)&&s.c<3){if(t[1]===KA[s.c][0]){s.c++;s.w=''}else s.w=t[1]}else if(t==='odd'&&s.c===3)s.b=1}
+ else if(s.f===1){if(ZB.some(([z])=>z===t)){s[t]=s[t]?0:1;s.x=s[t]?t:''}else if(t==='dal'&&ileZ(s)===4){s.f=2;s.n=0;s.o=null}}
+ else{const ok=s.o===RP[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ const f=s.f,k=s.k,c=s.c,R=RP[f===2?s.n:0],dob=s.o===R[2],n=ileZ(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q='')=>`<button data-t="${t}"${q}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ $('tyt').textContent=f===0?['Wydruk z trzeciej w nocy','Siódma rano','Pacjentka jest mokra od potu','Laboratorium jeszcze bada krew','Niski cukier jest leczony'][k]:f===1?s.b?'Co pomoże następnym razem?':c<3?'Co mówi ten znak?':'Wszystkie karteczki leżą na miejscu':'Co robisz?';
+ $('opis').textContent=f===0?['Pacjentka z cukrzycą miała wieczorem za niski cukier i dostała leczenie. Teraz z aparatu wychodzi nowa gazometria.','Pacjentki nie da się obudzić. Wołasz zespół resuscytacyjny i dopiero teraz zaczyna się leczenie.','Budzisz ją. Mówi niewyraźnie i nie wie, gdzie jest. Kłujesz palec, a glukometr pokazuje „Lo”.','Mija 20 minut. Liczby nadal nie ma, a pacjentka już nie daje się obudzić.',s.z?'Zespół i lekarz są przy łóżku. Leczycie niski cukier według zasad oddziału. Do ust pacjentka nic nie dostaje.':'Lekarz jest przy łóżku. Leczycie niski cukier według zasad oddziału. Do ust pacjentka nic nie dostaje.'][k]
+  :f===1?s.b?'Ten sam oddział i taki sam wydruk. Włącz cztery zmiany i sprawdź, co daje każda z nich.':c<3?'To przykład z jednego gazometru, Wasz może mieć inne znaki. Pod którym napisem położysz karteczkę z góry?':'Strzałka mówi, czy cukru jest za dużo, czy za mało. Znak zapytania mówi tylko, że aparat tego nie wie.':R[0];
+ if(f===0){const W=[['Godzina','3:10','','Cukier','bez liczby','b'],['Od wydruku','prawie 4 godz.','b','Pacjentka','nie budzi się','b'],['Drugi pomiar','„Lo”','b','Pacjentka','splątana','b'],['Od wydruku','30 min','b','Pacjentka','nie budzi się','b'],['Od wydruku',s.z?'30 min':'10 min',s.z?'b':'g','Lekarz','przy łóżku','g']][k];w(1,W[0],W[1],W[2]);w(2,W[3],W[4],W[5])}
+ else if(f===1&&!s.b){w(1,'Karteczki',c+' z 3',c===3?'g':'');w(2,'Na karteczce',c<3?KA[c][1]:'już wiesz',c===3?'g':'')}
+ else if(f===1){w(1,'Zmiany',n+' z 4',n===4?'g':n?'':'b');w(2,'Lekarz',s.zas?'wie od razu':'nic nie wie',s.zas?'g':'b')}
+ else{w(1,'Sytuacja',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':dob?'dobra':'do zmiany',s.o===null?'':dob?'g':'b')}
+ $('kom').textContent=f===0?['Przy pH, potasie i sodzie są liczby. Przy glukozie nie ma. Co robisz?','Aparat już o trzeciej mówił, że cukru jest za mało. W Anglii też zauważono to dopiero po kilku godzinach.','Dwa różne aparaty mówią to samo: za mało. Co teraz?','Znak „za mało” i objawy wystarczą, żeby zacząć leczenie. Nie trzeba czekać na liczbę.','W karcie piszesz: „cukier poniżej zakresu aparatu”, godzinę i kogo zawołano. Lekarz mówi, o której zmierzyć następny.'+(s.z?' Leczenie zaczęło się 20 minut później, niż mogło.':'')][k]
+  :f===1?s.b?(n===4?'Teraz znak jest zrozumiały, trafia do karty i do lekarza, a następny pomiar ma ustaloną godzinę.':s.x?ZB.find(([z])=>z===s.x)[4]:n?`Działają ${n} z 4 zmian. Co jeszcze dodasz?`.replace('Działają 1','Działa 1'):'Nikt nie wie, co znaczy strzałka, więc wszyscy czekają na następne badanie.'):s.w?KA[c][3]:c?KA[c-1][2]:'Kreski na wszystkich trzech są takie same. Popatrz, co stoi obok nich.'
+  :s.o===null?'Co robisz?':R[3][s.o]+(dob&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?(k===0?B('zle','Nieudana próbka, powtórzymy rano')+B('idz','Idę do pacjentki i mierzę jeszcze raz'):k===2?B('cze','Wysyłam krew do laboratorium i czekam na liczbę')+B('lec','Leczę niski cukier i wołam pomoc'):''):f===1&&!s.b&&c<3?POL.map(([z,t])=>B('t'+z,t[0].toUpperCase()+t.slice(1))).join(''):f===2&&s.o===null?R[1].map((x,j)=>B('o'+j,x)).join(''):'');
+ pokaz('ctl',f===1&&s.b?ZB.map(([t,a,x,q])=>`<button data-t="${t}" aria-pressed="${!!s[t]}">${a}<span>${s[t]?q:x}</span></button>`).join(''):'');
+ pokaz('dalej',f===0?(k===1?B('od','Wróć do trzeciej w nocy',' class="go"'):k===3?B('lec','Wołam zespół resuscytacyjny i leczę niski cukier',' class="go"'):k===4?B('dal','Sprawdź, co znaczą inne znaki',' class="go"')+(s.r?'':B('bez','Zobacz, co się dzieje, gdy czekasz do rana',' class="link"')):''):f===1?(s.b?n===4?B('dal','Przejdź do trzech sytuacji',' class="go"'):'':c===3?B('odd','Zobacz, co zmienić na oddziale',' class="go"'):''):s.o===null?'':!dob?B('cof','Wybierz inną odpowiedź',' class="go"'):s.n<2?B('nast','Następna sytuacja',' class="go"'):'');
+ $('reset').hidden=!f&&!k&&!s.r}};
+
+{const G=(a,b,k=0)=>`url(#~g${a.slice(1)}${b.slice(1)}${k})`;
+const BL=(a,o=90)=>`url(#~r${a.slice(1)}_${o})`;
+const scena=(P,w,h,opis,x,{tlo=['#fff4e8','#ffd9c4'],blask=[w*.3,h*.4,h*.55],podl}={})=>{const t=`<rect width="${w}" height="${h}" fill="${G(tlo[0],tlo[1],1)}"/>${blask?`<circle cx="${blask[0]}" cy="${blask[1]}" r="${blask[2]}" fill="${BL('#ffffff',90)}"/>`:''}${podl?`<path d="M0 ${podl[0]}Q${w/2} ${podl[0]-12} ${w} ${podl[0]}V${h}H0Z" fill="${G(podl[1],podl[2])}"/>`:''}`+x,d=[...new Set([...t.matchAll(/~(g[0-9a-f]{12}\d|r[0-9a-f]{6}_\d+)/g)].map(m=>m[1]))].map(i=>i[0]==='g'?`<linearGradient id="${P}${i}" x2="${[0,.35,1][i[13]]}" y2="${[1,1,0][i[13]]}"><stop stop-color="#${i.slice(1,7)}"/><stop offset="1" stop-color="#${i.slice(7,13)}"/></linearGradient>`:`<radialGradient id="${P}${i}"><stop stop-color="#${i.slice(1,7)}" stop-opacity="${i.split('_')[1]/100}"/><stop offset="1" stop-color="#${i.slice(1,7)}" stop-opacity="0"/></radialGradient>`).join('');return `<svg viewBox="0 0 ${w} ${h}" width="${w*3}" height="${h*3}" role="img" aria-label="${opis}"><defs>${d}</defs>${t.replaceAll('#~','#'+P).replaceAll('"~','"'+P)}</svg>`};
+const wst=(x,y,s,t,r=0)=>`<g transform="translate(${x} ${y})${r?` rotate(${r})`:''}${s!==1?` scale(${s})`:''}">${t}</g>`;
+const nap=(x,y,t,s=17,f='#0f2438',a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const cien=(x,y,rx,ry=rx*.15,o=.15)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#3b1730" opacity="${o}"/>`;
+const znak=(x,y,ok,r=13)=>`<circle cx="${x}" cy="${y}" r="${r+3}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${r}" fill="${ok?'#00807a':'#c22f3d'}"/><path d="${ok?`M${x-6} ${y+.5}l4 4.500 8-9`:`M${x-4.5} ${y-4.5}l9 9M${x+4.5} ${y-4.5}l-9 9`}" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+const pigula=(x,y,t,f='#00706c',w=t.length*9.2+34)=>`<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="${f}"/>${nap(x,y+6,t,17,'#fff')}`;
+const dymek=(x,y,t,c='#0f2438',{w=t.length*9+28,og=1,ox=0}={})=>`${og?`<path d="M${x+ox-9} ${y+15}L${x+ox} ${y+31}L${x+ox+9} ${y+15}Z" fill="#fff"/>`:''}<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="#fff"/>${nap(x,y+6,t,16.5,c)}`;
+const plytka=(x,y,w,h,t='',f='#ffffff')=>`<rect x="${x+2}" y="${y+5}" width="${w}" height="${h}" rx="${Math.min(22,h/3)}" fill="#3b1730" opacity=".1"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${Math.min(22,h/3)}" fill="${f}"/>${t}`;
+const SK={j:'#f6c6a0',s:'#e0a97e',c:'#a9714d',b:'#efcfba',z:'#dcd0cf'};
+const twarz=(oc='o',us='n',k='#5a3340',pol=.4)=>`<g fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round">${oc==='z'?'<path d="M-15 3q4 4 8 0M7 3q4 4 8 0"/>':`<circle cx="-11" cy="2" r="2.900" fill="${k}" stroke="none"/><circle cx="11" cy="2" r="2.900" fill="${k}" stroke="none"/>`}${us==='o'?'<ellipse cy="15" rx="6" ry="5" fill="#a5525f" stroke="none"/>':`<path d="${{n:'M-5 15H5',u:'M-7 12Q0 19 7 12',s:'M-7 17Q0 11 7 17'}[us]}"/>`}</g><circle cx="-18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/><circle cx="18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/>`;
+const WL={kr:'M-31-1Q-35-37 0-37Q35-37 31-1Q25-18 9-20Q-11-15-21-15Q-28-11-31-1Z',pr:'M-31 0Q-36-38 2-37Q35-36 31 0Q27-14 20-18Q0-10-22-18Q-28-12-31 0Z',ly:'M-31 4Q-34-8-29-14Q-28-4-27 4ZM31 4Q34-8 29-14Q28-4 27 4Z'};
+const glowa=(sk,wl,fr,tw)=>`<circle cx="-30" cy="4" r="6" fill="${sk}"/><circle cx="30" cy="4" r="6" fill="${sk}"/>${fr==='kok'?`<circle cx="4" cy="-39" r="13" fill="${wl}"/>`:''}<circle r="31" fill="${sk}"/><ellipse cx="-8" cy="-10" rx="20" ry="16" fill="#fff" opacity=".13"/><path d="${WL[fr]||WL.kr}" fill="${wl}"/>${tw}`;
+const buzia=({sk=SK.j,wl='#6b3b34',fr='kr',oc,us,pol,ms,ma,wa,cz}={})=>glowa(sk,wl,fr,twarz(oc,ms||ma?'n':us,undefined,pol))+(cz?'<path d="M-33-6Q-36-42 0-42Q36-42 33-6Q0-22-33-6Z" fill="#8fd0d6"/><path d="M-33-6Q0-22 33-6" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>':'')+(ms?'<path d="M-24 7Q0 1 24 7L20 24Q0 34-20 24Z" fill="#d9eff5"/><path d="M-24 8L-30 3M24 8L30 3M-15 14H15M-14 20H14" stroke="#a9d3df" stroke-width="2.200" stroke-linecap="round"/>':'')+(ma?'<path d="M-30 6Q0-2 30 6" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M-15 6Q0-6 15 6L17 20Q0 32-17 20Z" fill="#dff4f7" opacity=".9"/><path d="M-10 9Q-2 1 7 5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>':'')+(wa?'<path d="M-30 5Q-14 12-4 9M30 5Q14 12 4 9" fill="none" stroke="#9fd9e2" stroke-width="3.500" stroke-linecap="round"/>':'');
+const osoba=(x,y,s,o={})=>{const {sk=SK.j,wl='#6b3b34',fr='kr',ub='#5aa9c9',le}=o;return wst(x,y,s,`${fr==='dl'?`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L37 38Q0 54-37 38Z" fill="${wl}"/>`:''}<path d="M-58 200L-56 108Q-58 52-18 43H18Q58 52 56 108L58 200Z" fill="${le?'#fff':ub}"/><path d="M-11 20H11V44Q0 56-11 44Z" fill="${sk}"/><path d="M-11 30Q0 40 11 30V36Q0 46-11 36Z" fill="#8a3b3b" opacity=".16"/>${le?`<path d="M-18 43L-4 76L-10 200H10L4 76L18 43L8 49Q0 56-8 49Z" fill="${ub}"/><path d="M-20 45Q-26 78-8 84M20 45Q27 70 16 82" fill="none" stroke="#33495c" stroke-width="4" stroke-linecap="round"/><circle cx="15" cy="87" r="6" fill="#33495c"/>`:''}${buzia(o)}`)};
+const lozko=(x,y,s,o={})=>{const {ko=['#5fb3b8','#2f7f93'],pot,brzuch=0}=o;return wst(x,y,s,`${cien(176,2,172,9,.16)}<path d="M34-24V-4M318-24V-4" stroke="#b9c6d2" stroke-width="8" stroke-linecap="round"/><circle cx="34" cy="0" r="7" fill="#5b6b7c"/><circle cx="318" cy="0" r="7" fill="#5b6b7c"/><rect x="0" y="-128" width="13" height="108" rx="6.500" fill="#fff"/><rect x="336" y="-94" width="13" height="74" rx="6.500" fill="#fff"/><rect x="6" y="-50" width="338" height="27" rx="12" fill="${G('#ffffff','#dfe9f1')}"/><g transform="rotate(-9 52 -78)"><rect x="14" y="-100" width="82" height="46" rx="20" fill="#fff"/></g>${wst(64,-92,.8,buzia(o)+(pot?'<path d="M-26-22q-6 9 0 11q6-2 0-11ZM29-16q-5 8 0 10q5-2 0-10Z" fill="#7cc3e6"/>':''),-7)}<path d="M80-38Q74-70 104-76Q152-80 184-${90+brzuch}Q206-${100+brzuch*2} 232-${92+brzuch}Q262-82 278-74Q302-68 326-66Q340-62 340-48Q340-36 330-36H92Q82-36 80-38Z" fill="${G(ko[0],ko[1],1)}"/><path d="M104-76Q94-70 94-56Q142-58 178-72Q172-82 168-84Q146-79 104-76Z" fill="#fff" opacity=".85"/><path d="M196-${84+brzuch*1.6}Q214-${92+brzuch*1.6} 234-82M280-56Q302-58 320-52" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".25"/>`)};
+const stojak=(x,y1,y2,haki=[])=>{const a=Math.min(x,...haki),b=Math.max(x,...haki);return `${cien(x,y2+8,52,8,.18)}<path d="M${x-35} ${y2+8}Q${x} ${y2-14} ${x+35} ${y2+8}" fill="none" stroke="#a9b8c6" stroke-width="9" stroke-linecap="round"/><circle cx="${x-35}" cy="${y2+10}" r="7" fill="#5b6b7c"/><circle cx="${x+35}" cy="${y2+10}" r="7" fill="#5b6b7c"/><rect x="${x-4}" y="${y1}" width="8" height="${y2-y1}" rx="4" fill="${G('#f4f7fa','#a9b8c6',2)}"/>${haki.length?`<path d="M${a} ${y1+12}V${y1+10}Q${a} ${y1+4} ${a+6} ${y1+4}H${b-6}Q${b} ${y1+4} ${b} ${y1+10}V${y1+12}" fill="none" stroke="#b9c6d2" stroke-width="7" stroke-linecap="round"/>`:''}`};
+const worek=(x,y,s=1,{ety='',ek='#ffffff',pl=['#cfeafa','#8fc6e8'],ile=.8}={})=>{const t=20+118*(1-ile);return wst(x,y,s,`<path d="M0 0v16" stroke="#9fb0bd" stroke-width="4" stroke-linecap="round"/><rect x="-33" y="17" width="76" height="126" rx="20" fill="#3b1730" opacity=".1"/><path d="M-37 32q0-18 18-18h38q18 0 18 18v84q0 18-14 23l-13 5h-20l-13-5q-14-5-14-23Z" fill="${G('#ffffff','#e3f1fa')}"/>${ile>.12?`<path d="M-37 ${Math.max(32,t)}q18-7 37 0t37 0V116q0 18-14 23l-13 5h-20l-13-5q-14-5-14-23Z" fill="${G(pl[0],pl[1])}"/>`:''}<rect x="-10" y="21" width="20" height="7" rx="3.500" fill="#8fb9d2" opacity=".7"/><path d="M-28 34V106" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".75"/>${ety?`<rect x="${-Math.max(37,ety.length*5+8)}" y="64" width="${Math.max(74,ety.length*10+16)}" height="38" rx="11" fill="${ek}"/>${nap(0,89,ety,16,ek==='#ffffff'?'#0f2438':'#fff')}`:'<rect x="-22" y="64" width="46" height="42" rx="7" fill="#fff" opacity=".95"/><path d="M-14 74h29M-14 82h22M-14 90h27M-14 98h15" stroke="#9db0c0" stroke-width="3" stroke-linecap="round"/>'}<rect x="-5" y="142" width="10" height="13" rx="3" fill="#7fa9c4"/><rect x="-8" y="154" width="16" height="28" rx="7" fill="#fff" opacity=".9"/><path d="M-8 170h16v5a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7Z" fill="${pl[1]}"/>`)};
+const linia=(d,c='#4aa3d2',rusza=1)=>`<path d="${d}" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path${rusza?' class="plyn"':''} d="${d}" fill="none" stroke="${c}" stroke-width="3.500" stroke-dasharray="9 9" stroke-linejoin="round"/>`;
+const kropla=(x,y,s=1,c='#5cb3d9')=>wst(x,y,s,`<path d="M0-16C9-4 13 1 13 7A13 13 0 0 1-13 7C-13 1-9-4 0-16Z" fill="${c}"/><path d="M-6 6Q-6 12 0 14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>`);
+const kartka=(x,y,w,h,t='',{tyt='',kat=0,klips=0}={})=>`<g${kat?` transform="rotate(${kat} ${x+w/2} ${y+h/2})"`:''}><rect x="${x+3}" y="${y+6}" width="${w}" height="${h}" rx="12" fill="#3b1730" opacity=".13"/>${klips?`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+18}" rx="16" fill="${G('#c98f5c','#a56a3c')}"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${klips?6:12}" fill="#fff"/>${klips?`<rect x="${x+w/2-26}" y="${y-18}" width="52" height="18" rx="7" fill="#8fa1b3"/>`:''}${tyt?`${nap(x+16,y+28,tyt,16.5,'#0f2438','start')}<path d="M${x+16} ${y+39}H${x+w-16}" stroke="#dbe3ec" stroke-width="3" stroke-linecap="round"/>`:''}${t}</g>`;
+const okno=(x,y,w,h,pora=0)=>{const [a,b]=[['#a9ddf5','#e6f6fb'],['#2c2a63','#7d4b8c'],['#ffb98a','#ffe5b8'],['#1f2152','#553a7c']][pora],m=x+w/2;return `<rect x="${x-7}" y="${y-7}" width="${w+14}" height="${h+14}" rx="18" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${G(a,b)}"/>${pora%2?`<path d="M${x+w*.76} ${y+h*.24}a16 16 0 1 0 9 25a14 14 0 0 1-9-25Z" fill="#fff3cf"/><g fill="#fff"><circle cx="${x+w*.18}" cy="${y+h*.26}" r="1.800"/><circle cx="${x+w*.38}" cy="${y+h*.5}" r="1.500"/><circle cx="${x+w*.24}" cy="${y+h*.76}" r="1.800"/></g>`:pora===2?`<circle cx="${x+w*.7}" cy="${y+h*.62}" r="${h*.24}" fill="#fff6d8"/>`:`<circle cx="${x+w*.76}" cy="${y+h*.3}" r="${h*.18}" fill="#fff3b8"/><g fill="#fff"><circle cx="${x+w*.22}" cy="${y+h*.66}" r="${h*.14}"/><circle cx="${x+w*.36}" cy="${y+h*.58}" r="${h*.18}"/></g>`}<path d="M${m} ${y}V${y+h}" stroke="#fff" stroke-width="5"/>`};
+const zegar=(x,y,s=1,g=4,m=0)=>{const A=(t,r)=>`${(Math.sin(t)*r).toFixed(1)} ${(-Math.cos(t)*r).toFixed(1)}`;return wst(x,y,s,`<circle cy="4" r="34" fill="#3b1730" opacity=".12"/><circle r="34" fill="#fff"/><path d="M0-27V-23M27 0H23M0 27V23M-27 0H-23" stroke="#c3cfdd" stroke-width="3" stroke-linecap="round"/><path d="M0 0L${A((g%12+m/60)*Math.PI/6,13)}M0 0L${A(m*Math.PI/30,21)}" stroke="#5a3340" stroke-width="4.500" stroke-linecap="round"/>`)};
+const stol=(x,y,w,c=['#ffffff','#d5e0ea'],nogi=46)=>`${nogi?`<path d="M${x+22} ${y+14}V${y+nogi}M${x+w-22} ${y+14}V${y+nogi}" stroke="#b9c6d2" stroke-width="9" stroke-linecap="round"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="17" rx="8.500" fill="${G(c[0],c[1])}"/>`;
+const dzwoni=(x,y,s,o={})=>osoba(x,y,s,o)+wst(x,y,s,`<path d="M38 72L61 98L44 23" fill="none" stroke="#3b1730" stroke-width="29" stroke-linecap="round" stroke-linejoin="round" opacity=".06"/><path d="M38 72L61 98L44 23" fill="none" stroke="${o.le?'#fff':o.ub||'#5aa9c9'}" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><rect x="25" y="-18" width="17" height="38" rx="6" fill="#1b2440" transform="rotate(10 33 1)"/><circle cx="41" cy="10" r="11.500" fill="${o.sk||SK.j}"/>`);
+const stoper=(x,y,s,m)=>{const a=m*Math.PI/30,X=r=>(r*Math.sin(a)).toFixed(1),Y=r=>(-r*Math.cos(a)).toFixed(1);return wst(x,y,s,`<circle cy="4" r="36" fill="#3b1730" opacity=".12"/><circle r="36" fill="#fff"/>${m?`<path d="M0 0V-29A29 29 0 ${m>30?1:0} 1 ${X(29)} ${Y(29)}Z" fill="#f6a48c"/>`:''}<path d="M0-30V-26M30 0H26M0 30V26M-30 0H-26" stroke="#c3cfdd" stroke-width="3" stroke-linecap="round"/><path d="M0 0L${X(24)} ${Y(24)}" stroke="#33495c" stroke-width="5" stroke-linecap="round"/><circle r="4.500" fill="#33495c"/>`)};
+const belkot=(x,y,k=-1)=>`<path d="M${x+k*22} ${y+12}L${x+k*42} ${y+24}L${x+k*34} ${y+2}Z" fill="#ffffff"/><rect x="${x-38}" y="${y-19}" width="76" height="38" rx="19" fill="#ffffff"/><path d="M${x-24} ${y+1}q5-11 10 0t10 0t9-1q4 8 8-2t10 2" fill="none" stroke="#b8263c" stroke-width="4" stroke-linecap="round"/>`;
+// Lekcja 101: wydruk z gazometru w nocy, potem pacjentka przy łóżku, trzy karteczki ze znakami, cztery zmiany na oddziale i trzy sytuacje. Stan i teksty (KA, POL, ZB, RP) pochodzą z treści lekcji.
+{const DO='#00706c',ZLY='#b8263c',CIE='#0f2438',SZA='#5a6b7c',FAR='#2f8f97';
+const NOC={tlo:['#4f8f86','#1d4552'],podl:[286,'#2f6468','#173a46'],blask:[120,120,190]},RAN={tlo:['#fff3dc','#f6c9a0'],podl:[286,'#d9a877','#b87f58'],blask:[250,90,170]},DZI={tlo:['#f7fae0','#bcd69a'],podl:[262,'#9fc47e','#6b9c62'],blask:[130,120,180]};
+const PANI={fr:'kok',wl:'#8a7f86',ub:'#a9c4ea'},PIEL={ub:FAR,wl:'#3a2430',fr:'kr',sk:SK.s},LEK={le:1,ub:'#4f86c6',wl:'#6a4630',fr:'dl'};
+// trzy kreski i to, co stoi obok: d strzałka w dół, g strzałka w górę, q znak zapytania; środek w (x,y), szerokość około 92*s
+const kreski=(x,y,s,typ,c=CIE)=>wst(x,y,s,`<path d="M-44 0H-33M-22 0H-11M0 0H11${typ==='q'?'':typ==='d'?'M34-14V14M24 5L34 15L44 5':'M34 14V-14M24-5L34-15L44-5'}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>${typ==='q'?nap(34,12,'?',33,c):''}`);
+// wydruk: lewy górny róg (x,y), 180 na 252; zaz podświetla wiersz z cukrem
+const WY=[['pH','7,37'],['potas','4,1'],['sód','138'],['glukoza',''],['laktat','1,9'],['hemoglobina','10,4']];
+const wydruk=(x,y,s,kat,{typ='d',zaz=0,h=252}={})=>wst(x,y,s,`<path d="M4 8H184V${h+6}L172 ${h-2}L160 ${h+6}L148 ${h-2}L136 ${h+6}L124 ${h-2}L112 ${h+6}L100 ${h-2}L88 ${h+6}L76 ${h-2}L64 ${h+6}L52 ${h-2}L40 ${h+6}L28 ${h-2}L16 ${h+6}L4 ${h-2}Z" fill="#0d1c30" opacity=".18"/><path d="M0 0H180V${h}L168 ${h-8}L156 ${h}L144 ${h-8}L132 ${h}L120 ${h-8}L108 ${h}L96 ${h-8}L84 ${h}L72 ${h-8}L60 ${h}L48 ${h-8}L36 ${h}L24 ${h-8}L12 ${h}L0 ${h-8}Z" fill="${G('#ffffff','#eef2ee')}"/>${nap(14,30,'gazometria',16,SZA,'start')}${nap(166,30,'3:10',16,SZA,'end')}<path d="M14 42H166" stroke="#d3dcd8" stroke-width="2.500" stroke-dasharray="6 6"/>${WY.map(([a,b],i)=>{const v=69+i*32;return `${zaz&&!b?`<rect x="6" y="${v-22}" width="168" height="32" rx="9" fill="#ffe08a"/>`:''}${nap(14,v,a,17,CIE,'start')}${b?nap(166,v,b,17,CIE,'end'):kreski(134,v-6,.68,typ)}`}).join('')}`,kat);
+// gazometr: skrzynka z ekranem i miejscem na próbkę, z dołu wychodzi papier; (x,y) to lewy górny róg, 210 na 96
+const aparat=(x,y,s=1,t='')=>wst(x,y,s,`<rect x="4" y="8" width="210" height="96" rx="24" fill="#0d1c30" opacity=".2"/><rect width="210" height="96" rx="24" fill="${G('#ffffff','#c9d8dc')}"/><rect x="16" y="16" width="118" height="50" rx="12" fill="${G('#1b3350','#0d1c30')}"/>${t||`<path d="M28 34H92M28 48H74" stroke="#74e4ea" stroke-width="5" stroke-linecap="round" opacity=".85"/>`}<circle cx="172" cy="41" r="21" fill="#dbe6e8"/><circle cx="172" cy="41" r="11" fill="${FAR}"/><circle cx="172" cy="41" r="4.500" fill="#123a44"/><rect x="9" y="80" width="192" height="9" rx="4.500" fill="#33495c"/>`);
+// glukometr z paskiem i kroplą krwi; (x,y) to środek, wysokość około 200*s
+const gluk=(x,y,s,v,c=ZLY,kat=0)=>wst(x,y,s,`<rect x="-11" y="76" width="22" height="40" rx="4" fill="#ffffff"/><rect x="-11" y="102" width="22" height="14" rx="4" fill="#c9304a"/><rect x="-50" y="-80" width="108" height="172" rx="36" fill="#0d1c30" opacity=".18"/><rect x="-54" y="-86" width="108" height="172" rx="36" fill="${G('#ffffff','#bfd0d6')}"/><rect x="-41" y="-68" width="82" height="74" rx="16" fill="${G('#eef8e6','#cfe3c8')}"/>${nap(0,-15,v,46,c)}<circle cy="42" r="21" fill="${FAR}"/><circle cy="42" r="12" fill="none" stroke="#ffffff" stroke-width="3.500" opacity=".7"/>`,kat);
+// dłoń trzyma glukometr od dołu z prawej
+const reka=(x,y,ub=FAR,sk=SK.s)=>`<path d="M${x+110} ${y+140}Q${x+92} ${y+82} ${x+46} ${y+66}" fill="none" stroke="${ub}" stroke-width="40" stroke-linecap="round"/><circle cx="${x+42}" cy="${y+60}" r="21" fill="${sk}"/>`;
+const palce=(x,y,sk=SK.s)=>`<path d="M${x+42} ${y+48}H${x+22}M${x+42} ${y+63}H${x+20}M${x+40} ${y+78}H${x+24}" stroke="${sk}" stroke-width="14" stroke-linecap="round"/>`;
+const poty=(x,y,s)=>kropla(x-34*s,y-4*s,.55*s,'#7cc3e6')+kropla(x+36*s,y+8*s,.6*s,'#7cc3e6')+kropla(x+27*s,y-20*s,.42*s,'#7cc3e6');
+// osoba na poduszce, z kołdrą od dołu; (x,y) to środek głowy
+const wLozku=(x,y,s,o,Y,ko=['#8fc0a8','#4d8a78'],w=190)=>`<rect x="${x-w/2+2}" y="${y-54*s+6}" width="${w}" height="${132*s}" rx="${34*s}" fill="#0d1c30" opacity=".14"/><rect x="${x-w/2}" y="${y-54*s}" width="${w}" height="${132*s}" rx="${34*s}" fill="${G('#ffffff','#dbe6ea')}"/>${osoba(x,y,s,o)}${o.pot?poty(x,y,s):''}<path d="M${x-w/2-26} ${Y+10}Q${x} ${Y-10} ${x+w/2+6} ${Y+7}Q${x+w/2+26} ${Y+9} ${x+w/2+26} ${Y+30}V420H${x-w/2-26}Z" fill="${G(ko[0],ko[1])}"/><path d="M${x-w/2-26} ${Y+10}Q${x} ${Y-10} ${x+w/2+6} ${Y+7}Q${x+w/2+26} ${Y+9} ${x+w/2+26} ${Y+34}Q${x} ${Y+14} ${x-w/2-26} ${Y+34}Z" fill="#ffffff"/>`;
+// zegar z zaznaczonym czasem od godziny g1 do g2 (tarcza dwunastogodzinna)
+const odDo=(x,y,s,g1,g2,m)=>{const P=g=>{const a=g*Math.PI/6;return `${(Math.sin(a)*28).toFixed(1)} ${(-Math.cos(a)*28).toFixed(1)}`};return zegar(x,y,s,g2|0,m).replace('<path d="M0-27',`<path d="M0 0L${P(g1)}A28 28 0 0 1 ${P(g2)}Z" fill="#f6a48c"/><path d="M0-27`)};
+// --- krok 1: aparat w nocy, wydruk i śpiąca pacjentka
+const wstep=P=>scena(P,400,330,'Noc, zegar pokazuje 3:10. Z aparatu wychodzi wydruk z gazometrii. Przy pH, potasie, sodzie, laktacie i hemoglobinie są liczby, a przy glukozie trzy kreski i strzałka w dół. Obok w łóżku leży pacjentka.',
+`${okno(28,28,86,76,3)}${zegar(156,66,.92,3,10)}${wLozku(96,204,1.02,{...PANI,sk:SK.b,oc:'z',us:'n',pol:.1},274,undefined,158)}${wydruk(205,62,1,0,{zaz:1})}${aparat(190,-20)}`,{...NOC,podl:[292,'#2f6468','#173a46']});
+// --- ćwiczenie 1
+const noc0=P=>scena(P,400,340,'Noc, zegar pokazuje 3:10. Osoba z personelu trzyma wydruk z gazometrii. Przy glukozie zamiast liczby są trzy kreski i strzałka w dół.',
+`${zegar(56,54,.9,3,10)}${osoba(98,166,1.28,{...PIEL})}${wydruk(196,24,1.04,2)}<path d="M140 344Q176 336 196 308" fill="none" stroke="#1d4552" stroke-width="40" stroke-linecap="round" opacity=".18"/><path d="M140 340Q176 330 196 302" fill="none" stroke="${FAR}" stroke-width="34" stroke-linecap="round"/><circle cx="201" cy="292" r="16" fill="${SK.s}"/><path d="M200 283H219M202 294H218" stroke="${SK.s}" stroke-width="11" stroke-linecap="round"/>`,{...NOC,podl:[308,'#2f6468','#173a46']});
+const rano=P=>scena(P,400,340,'Rano, zegar pokazuje 7:00, od wydruku minęły prawie 4 godziny. Pacjentka leży blada, ma zamknięte oczy i nie budzi się. Na stoliku leży wydruk z kreskami i strzałką w dół.',
+`${okno(286,28,88,78,2)}${odDo(228,64,.92,3.17,7,0)}${wLozku(116,132,1.28,{...PANI,sk:SK.z,oc:'z',us:'s',pol:0},232)}<path d="M278 262V330M382 262V330" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><rect x="262" y="250" width="136" height="16" rx="8" fill="${G('#ffffff','#e3d3c4')}"/><g transform="rotate(-5 330 206)"><rect x="279" y="172" width="108" height="72" rx="8" fill="#5a2f1a" opacity=".16"/><rect x="276" y="168" width="108" height="72" rx="8" fill="#ffffff"/>${nap(330,193,'glukoza',16)}${kreski(332,218,.78,'d',ZLY)}</g>`,{...RAN,podl:[296,'#d9a877','#b87f58']});
+const lozkoN=P=>scena(P,400,340,'Noc. Pacjentka jest blada i mokra od potu, mówi niewyraźnie. Dłoń w turkusowym rękawie trzyma glukometr, na którym jest napis Lo.',
+`${wLozku(112,146,1.24,{...PANI,sk:SK.b,us:'s',pol:.05,pot:1},244)}${belkot(196,70,-1)}${reka(296,186)}${gluk(296,150,1.12,'Lo')}${palce(306,192)}`,{...NOC,podl:[312,'#2f6468','#173a46']});
+const lab=P=>scena(P,400,340,'Noc. Pacjentka ma zamknięte oczy i nie budzi się. Obok probówka z krwią, zegar odmierza 20 minut, a zamiast wyniku jest znak zapytania.',
+`${wLozku(112,146,1.24,{...PANI,sk:SK.z,oc:'z',us:'s',pol:0,pot:1},244)}${stoper(268,72,1,20)}${nap(268,128,'20 min',18,'#ffffff')}${wst(348,150,1.15,`<rect x="-16" y="-56" width="36" height="124" rx="16" fill="#0d1c30" opacity=".16"/><rect x="-18" y="-58" width="36" height="122" rx="16" fill="#ffffff" opacity=".85"/><path d="M-14 0H14V46a14 14 0 0 1-28 0Z" fill="${G('#e0566a','#a81f3c')}"/><rect x="-22" y="-70" width="44" height="20" rx="7" fill="#8d6fc0"/><path d="M-9-40V44" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".6"/>`)}${plytka(236,246,146,60,nap(256,282,'wynik:',17,SZA,'start')+nap(344,286,'?',30,ZLY))}`,{...NOC,podl:[312,'#2f6468','#173a46']});
+const lecza=(P,s)=>scena(P,400,340,'Noc. Przy łóżku stoją pielęgniarz i lekarka. Pacjentka ma kroplówkę. Na karcie jest napis: poniżej zakresu.',
+`${osoba(66,112,1.02,{...PIEL})}${osoba(334,108,1.02,{...LEK})}${stojak(120,8,360,[142])}${worek(142,14,.62)}${linia('M142 127C142 170 152 196 168 214')}${wLozku(206,164,1.02,{...PANI,sk:s.z?SK.b:SK.j,oc:s.z?'z':'o',us:'n',pol:s.z?.15:.35},242,undefined,150)}${kartka(246,226,138,92,`${nap(315,284,'poniżej',17.5,DO)}${nap(315,305,'zakresu',17.5,DO)}`,{tyt:'Cukier'})}${znak(378,230,1,12)}`,{...NOC,podl:[312,'#2f6468','#173a46']});
+// --- ćwiczenie 2a: trzy karteczki pod trzema napisami. W szklance widać, ile jest cukru
+const kostka=(x,y,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-10" y="-10" width="20" height="20" rx="4.500" fill="${G('#ffffff','#dfe6ea')}"/><path d="M-6-6H5" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/><path d="M-10 6a4.500 4.500 0 0 0 4.500 4.500H5.500A4.500 4.500 0 0 0 10 6" fill="none" stroke="#a9bac2" stroke-width="1.800"/></g>`;
+const szkl=(x,y,typ)=>{const K=typ==='g'?[[-22,84],[0,84],[22,84],[-22,62],[0,62],[22,62],[-22,40],[0,40],[22,40],[-20,18],[2,18,4],[23,18,-5],[-13,-4,-8],[11,-4,6],[0,-25,14]]:typ==='d'?[[-8,87],[14,88,9]]:[];return `<g transform="translate(${x} ${y})"><path d="M-37 0H37L33 90Q32 98 24 98H-24Q-32 98-33 90Z" fill="#ffffff" opacity=".45"/>${K.map(a=>kostka(...a)).join('')}${typ==='q'?`<path d="M-37 0H37L33 90Q32 98 24 98H-24Q-32 98-33 90Z" fill="${G('#c7d2d8','#8fa1ab')}"/>${nap(0,66,'?',46,'#ffffff')}`:''}<path d="M-37 0L-33 90Q-32 98-24 98H24Q32 98 33 90L37 0" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>`};
+const karteczka=(x,y,s,typ,kat=0,c=CIE)=>wst(x,y,s,`<rect x="-58" y="-28" width="122" height="66" rx="12" fill="#0d1c30" opacity=".14"/><rect x="-61" y="-33" width="122" height="66" rx="12" fill="#fffbe6"/>${kreski(3,0,1,typ,c)}`,kat);
+const TN=['za dużo','za mało','nie wie'];
+const znaki=(P,s)=>scena(P,400,404,`Trzy szklanki. Pod napisem za dużo cukier wysypuje się ponad brzeg, pod napisem za mało zostały dwie kostki, trzecia szklanka jest zamglona i ma znak zapytania. ${s.c<3?`Do położenia: karteczka, na której są trzy kreski i ${KA[s.c][1]}.`:'Wszystkie karteczki leżą na miejscu.'} Ułożono ${s.c} z 3.`,
+`${s.c<3?`${s.c<2?`<g transform="rotate(7 214 76)"><rect x="130" y="30" width="168" height="90" rx="17" fill="#0d1c30" opacity=".12"/><rect x="128" y="26" width="168" height="90" rx="17" fill="#f6edc2"/></g>`:''}${karteczka(200,68,1.42,KA[s.c][0],s.w?-6:-2)}`:`${pigula(200,64,'patrz, co stoi obok kresek',DO,250)}`}
+${POL.map(([z],i)=>{const x=12+i*129,ok=KA.findIndex(([q])=>q===z)<s.c,zle=s.w===z;return `<g ${s.c<3?`data-t="t${z}" style="cursor:pointer"`:''}><rect x="${x+2}" y="148" width="118" height="244" rx="22" fill="#2c4a2a" opacity=".14"/><rect x="${x}" y="142" width="118" height="244" rx="22" fill="${zle?G('#ffd9d6','#f0a8a6'):ok?G('#d9f3ea','#8fcdb9'):G('#dfeef0','#a6c8cc')}"/>${nap(x+59,172,TN[i],18.5,zle?ZLY:CIE)}${szkl(x+59,212,z)}${ok?karteczka(x+59,350,.84,z):`<rect x="${x+9}" y="323" width="100" height="54" rx="11" fill="none" stroke="${zle?ZLY:'#5f8288'}" stroke-width="2.500" stroke-dasharray="6 7"/>`}</g>${ok?znak(x+106,322,1,10):''}${zle?ok?znak(x+104,156,0,11):znak(x+59,350,0,13):''}`}).join('')}`,{...DZI,podl:0,blask:[200,70,150]});
+// --- ćwiczenie 2b: cztery zmiany na oddziale
+const zmianyO=(P,s)=>{const pok=(i,x,y,z,a,b,t)=>`<clipPath id="~p${i}"><rect x="${x}" y="${y}" width="186" height="190" rx="20"/></clipPath><g data-t="${z}" style="cursor:pointer" clip-path="url(#~p${i})"><rect x="${x}" y="${y}" width="186" height="190" fill="${G(a,b)}"/>${t}</g>${znak(x+168,y+172,s[z],11)}`,
+pas=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#ffffff" fill-opacity=".35" stroke="${ZLY}" stroke-width="2.500" stroke-dasharray="6 7"/>`;
+return scena(P,400,404,`Cztery obrazki z oddziału. Ściąga przy aparacie: ${s.sci?'wisi':'brak'}. W karcie: ${s.wpi?'cukier poniżej zakresu':'cukier i same kreski'}. ${s.zas?'Pielęgniarz dzwoni do lekarza.':'Pielęgniarz zastanawia się, co to znaczy.'} Następny pomiar: ${s.nas?'mierzy Ewa, godzina zaznaczona na zegarze':'później'}.`,
+`<rect x="2" y="2" width="396" height="400" rx="26" fill="#ffffff"/>
+${pok(0,9,9,'sci','#e3f1ee','#a9cfc8',`${aparat(14,22,.44)}<g transform="translate(20 61)"><rect width="78" height="58" rx="5" fill="#ffffff"/>${kreski(39,30,.62,'d')}</g>${s.sci?`<rect x="114" y="27" width="76" height="122" rx="10" fill="#0d1c30" opacity=".12"/><rect x="112" y="23" width="76" height="122" rx="10" fill="#fffbe6"/>${[['g','dużo'],['d','mało'],['q','nie wie']].map(([q,t],i)=>`${q==='q'?nap(125,56+i*36,'?',20,DO):`<path d="M124 ${40+i*36}V${58+i*36}M118 ${q==='d'?52+i*36:46+i*36}L124 ${q==='d'?58+i*36:40+i*36}L130 ${q==='d'?52+i*36:46+i*36}" fill="none" stroke="${DO}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`}${nap(135,55+i*36,t,q==='q'?14.500:16,CIE,'start')}`).join('')}`:pas(112,25,72,118)}<rect x="9" y="164" width="186" height="40" fill="#7fb3aa"/>`)}
+${pok(1,205,9,'wpi','#fdf3d6','#f0cf8c',`${kartka(224,38,148,136,`${nap(240,104,'3:10 cukier',17,CIE,'start')}${s.wpi?`${nap(240,130,'poniżej zakresu',16,DO,'start')}<path d="M240 146h74" stroke="${DO}" stroke-width="5" stroke-linecap="round" opacity=".45"/>`:kreski(276,128,.8,'x',ZLY).replace('M34 14V-14M24-5L34-15L44-5','')}`,{tyt:'Karta',klips:1})}`)}
+${pok(2,9,205,'zas','#dfe9f6','#a9c1e2',`${s.zas?`${dzwoni(74,300,.98,{...PIEL})}${dymek(143,244,'cukier!',CIE,{w:82,ox:-22})}`:`${osoba(80,304,.98,{...PIEL,us:'s'})}${dymek(140,240,'awaria?',ZLY,{w:88,ox:-26})}`}`)}
+${pok(3,205,205,'nas','#ece6f8','#c0b0e4',`${s.nas?`${zegar(298,268,1.2,3,0).replace('<path d="M0-27',`<path d="M0 0L28 0A28 28 0 0 1 14 24.200Z" fill="#8fd3c4"/><path d="M0-27`)}<rect x="238" y="326" width="120" height="38" rx="12" fill="#ffffff"/>${nap(298,351,'mierzy Ewa',17,DO)}`:`<g opacity=".55">${zegar(298,268,1.2,3,0)}</g>${dymek(298,345,'„później”',ZLY,{og:0})}`}`)}`,{tlo:['#ffffff','#e6f0e0'],blask:null})};
+// --- ćwiczenie 3: trzy sytuacje, przed decyzją (t 0), po dobrej (1) i po złej (2)
+const PAN={ub:'#a9c4ea',wl:'#a9adb8',fr:'pr'},SOR={ub:'#d98aa0',wl:'#6b3b34',fr:'dl'},SPI={ub:'#a9c4ea',wl:'#5a4a44',fr:'kr'};
+const talerz=(x,y)=>`${cien(x,y+12,56,7,.18)}<ellipse cx="${x}" cy="${y}" rx="56" ry="15" fill="#ffffff"/><ellipse cx="${x}" cy="${y+1}" rx="38" ry="9" fill="#e6ecee"/><path d="M${x-27} ${y-2}Q${x-16} ${y-22} ${x+2} ${y-10}Q${x+18} ${y-20} ${x+28} ${y-2}Q${x} ${y+8} ${x-27} ${y-2}Z" fill="#e8b45c"/><circle cx="${x+13}" cy="${y-8}" r="6" fill="#6fae5a"/><circle cx="${x+3}" cy="${y-12}" r="5" fill="#d9574a"/>`;
+const SC=[
+(P,t)=>`${t===2?stoper(48,48,.8,40):''}${osoba(116,142,1.26,{...PAN,sk:t===2?SK.b:SK.j,us:t===2?'s':'u',oc:t===2?'z':'o',pol:t===2?.05:.4})}${t===2?poty(116,142,1.26):t?'':dymek(140,42,'„Czuję się dobrze”',CIE,{ox:-18})}<path d="M-10 256H250V340H-10Z" fill="${G('#ffffff','#cfdcc6')}"/>${talerz(62,268)}${t===1?`${osoba(226,112,.92,{...LEK})}<path d="M-10 256H290V340H-10Z" fill="${G('#ffffff','#cfdcc6')}"/>${talerz(62,268)}`:''}${gluk(328,144,.98,'Lo')}`,
+(P,t)=>`${t===1?osoba(214,112,1,{...LEK}):''}${osoba(104,150,1.26,{...SOR,us:t===2?'s':'o',oc:t===2?'z':'o',pol:.2})}${t===2?stoper(224,70,1,59):belkot(t?52:190,t?44:70,t?1:-1)}${t===2?nap(224,128,'godzina',17,CIE):''}${t===1?'':`${stol(186,262,96)}<g transform="translate(234 262)"><path d="M-25-56H25L20 0H-20Z" fill="#ffffff" opacity=".7"/><path d="M-23-34H23L20 0H-20Z" fill="#8fc6e8"/><path d="M-25-56H25L20 0H-20Z" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/></g>`}${gluk(332,144,.98,'Hi')}`,
+(P,t)=>`${t===1?'':lozko(4,290,.6,{...SPI,oc:'z',us:t?'s':'n',sk:t?SK.z:SK.j,pol:t?.05:.3,pot:t>0,ko:['#8fc0a8','#4d8a78']})}${t===1?`${osoba(170,116,.9,{...PIEL})}<g transform="translate(20 34)"><rect x="3" y="5" width="104" height="76" rx="8" fill="#0d1c30" opacity=".14"/><rect width="104" height="76" rx="8" fill="#ffffff"/>${nap(52,28,'glukoza',16)}${kreski(54,54,.8,'d',ZLY)}</g>${lozko(4,290,.6,{...SPI,us:'s',sk:SK.b,pol:.05,pot:1,ko:['#8fc0a8','#4d8a78']})}`:t===2?`${okno(30,34,80,70,2)}<circle cx="164" cy="150" r="24" fill="#ffffff"/>${nap(164,162,'?',34,ZLY)}`:okno(30,34,80,70,3)}
+${kartka(236,40,148,188,`${nap(252,106,'ciśnienie',16,SZA,'start')}<path d="M330 101H366" stroke="#cfd9e4" stroke-width="6" stroke-linecap="round"/>${nap(252,136,'tętno',16,SZA,'start')}<path d="M330 131H366" stroke="#cfd9e4" stroke-width="6" stroke-linecap="round"/>${t===1?`${nap(252,168,'cukier',17,CIE,'start')}${nap(252,192,'poniżej zakresu',16,DO,'start')}`:`<rect x="244" y="150" width="132" height="38" rx="10" fill="#ffe9e4"/>${nap(252,175,'cukier',17,CIE,'start')}${nap(366,175,'bd.',20,ZLY,'end')}`}`,{tyt:'Karta',klips:1})}`];
+const syt=(P,s)=>{const R=RP[s.n],t=s.o===null?0:s.o===R[2]?1:2;return scena(P,400,330,`${['Pacjent rozmawia i mówi, że czuje się dobrze. Kolacja stoi nietknięta, a glukometr pokazuje Lo','Splątana pacjentka mówi niewyraźnie. Glukometr pokazuje Hi','Pacjent śpi. W karcie przy cukrze wpisano bd.'][s.n]}.${t?` Skutek decyzji: ${R[4][t-1]}.`:''}`,SC[s.n](P,t)+(t?pigula(200,300,R[4][t-1],t===1?DO:ZLY):''),{...DZI,podl:[s.n===2?282:270,'#9fc47e','#6b9c62']})};
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=s.f===0?[noc0,rano,lozkoN,lab,lecza][s.k]('b',s):s.f===1?(s.b?zmianyO:znaki)('b',s):syt('b',s)}}}
+
+// ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,pyt:1,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('ktore').innerHTML=[1,2,3].map(i=>`<button data-p="${i}">${i}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt" id="pyt${i}"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+// najbliższe pytanie bez odpowiedzi, najpierw dalsze, potem pominięte; 4 to krok „U nas”
+const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||4;
+// przewija tylko tyle, żeby było widać wyjaśnienie
+const pokaz=e=>{if(!e||!e.getClientRects().length)return;const r=e.getBoundingClientRect(),g=document.querySelector('nav').getBoundingClientRect().bottom;if(r.bottom>innerHeight-12||r.top<g)e.scrollIntoView({block:'nearest'})};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h;e.className='fb '+(a===null?'':QS[i].o[a][1]?'dobrze':'zle')}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Wróć do pytań oznaczonych ×.`;
+ // Test pokazuje jedno pytanie naraz. Pozostałe są ukryte, ale zostają na stronie (czyta je katalog i powtórka).
+ [1,2,3].forEach(i=>{const a=S.q[i],w=a===null?0:QS[i].o[a][1]?1:2,b=$('ktore').children[i-1];$('pyt'+i).hidden=i!==S.pyt;b.textContent=[i,'✓','×'][w];b.className=['','yes','no'][w];b.setAttribute('aria-label',`Pytanie ${i}, ${['bez odpowiedzi','poprawnie','do poprawy'][w]}`);i===S.pyt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ const cel=dokad();$('nast').innerHTML=(cel>3?'Jak jest u was?':cel<=S.pyt?'Wróć do pominiętego':'Dalej')+' <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';$('nast').hidden=S.q[S.pyt]===null;
+ // Przycisk „dalej” pokazuje się dopiero po odpowiedzi. Kto chce pominąć pytanie, ma kroki u góry i numery pytań.
+ $('cta').hidden=S.q[0]===null;$('lis').hidden=!S.c.some(v=>v>0)&&S.c.includes(null);$('nota').hidden=S.step>0;$('notak').hidden=!S.step||!!$('karta').dataset.zat;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{const o=$(id).closest('details');if(o)o.open=true;getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k],[data-p],[data-okno],[data-zamknij]');if(!b)return;const d=b.dataset;
+ if(d.okno)return $(d.okno).showModal();
+ if('zamknij'in d)return b.closest('dialog').close();
+ if(d.p)return pytanie(+d.p);
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw();if(d.a){const w=$('fb'+b.parentNode.dataset.q),n=$(b.parentNode.dataset.q==='0'?'cta':'nast');pokaz(n.getBoundingClientRect().bottom-w.getBoundingClientRect().top<innerHeight-170?n:w)}if(d.t)pokaz($('kom'))});
+const pytanie=i=>{S.pyt=i;draw();const h=$('q'+i);h.tabIndex=-1;h.focus({preventScroll:true});scrollTo(0,0)};
+$('nast').onclick=()=>{const i=dokad();i>3?go(4,1):pytanie(i)};
+document.querySelectorAll('dialog').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.close()}));
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{$('ono').close();S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+<script data-goatcounter="https://ziemiaczarne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
