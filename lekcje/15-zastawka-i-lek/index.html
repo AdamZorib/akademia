@@ -6,85 +6,124 @@
 <title>Lekcja o leku przy mechanicznej zastawce</title>
 <meta name="robots" content="noindex">
 <meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o lekach przeciwkrzepliwych u pacjentów z mechaniczną zastawką serca. Uczestnik przegląda trzy karty pacjentów, sprawdza, co dzieje się na zastawce po zmianie leku, i decyduje, co zrobić na dyżurze. Krótki test i pytania o własny oddział. Śliwkowe tło, rysunek zastawki i pięć kroków u góry. Szkolenie, e-learning, bezpieczeństwo pacjenta.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+/* Na ekranie jedna myśl, reszta schodzi z drogi. */
+:root{color-scheme:light dark;--bg:#fff;--card:#fff;--ink:#0f2438;--text:#3a5063;--dim:#566b7d;--line:#8195a6;--faint:#e3e9ee;--soft:#f3f6f8;--focus:#1a62d8;--accent:#006f70;--btn:#007773;--btnt:#fff;--ok:#08614c;--okb:#e6f6ee;--bad:#a3301e;--badb:#fff1ec;--gora:64px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
-h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
-h1:focus,h2:focus{outline:0}
-.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
-button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
-:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-.022em;line-height:1.16;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.5vw,56px);line-height:1.05;letter-spacing:-.035em}h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.03em}h2.m{font-size:clamp(25px,2.8vw,34px)}h3{font-size:19px}
+h1:focus,h2:focus,h3:focus{outline:0}
+p{margin:.8em 0 0;max-width:62ch;color:var(--text)}strong{color:var(--ink)}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+button{font-family:inherit;font-size:17px;font-weight:600;line-height:1.35;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 section[hidden],[hidden]{display:none!important}
-.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
-/* Przyciski dalej i wstecz */
-.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
-.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
-.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
-.note{font-size:15px}
-/* Pasek kroków */
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
-nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
-nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
-/* Pytania i wyjaśnienia */
-.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
-.opt{display:grid;gap:10px;margin-top:16px}
-.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
-.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
-.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
-.air .fb{background:var(--card)}
-.pyt{margin-bottom:34px}
-/* Ćwiczenie */
-.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
-.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
-.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
-/* Dlaczego */
-.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
-.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
-.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
-.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
-/* U nas */
-.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
-.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
-.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
-.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.ik{display:inline-block;flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+/* Jeden wiersz u góry: znak akademii i pięć kroków. Pozostałe strony portalu są na stronie startowej. */
+html .aka{position:absolute;left:0;right:0;z-index:6;background:none;color:var(--ink);pointer-events:none;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+html .aka div{width:min(1100px,100% - max(6vw,40px));max-width:none;padding:0}html .aka a{display:none}
+html .aka .dom{display:inline-flex;pointer-events:auto;color:var(--ink);font-size:17px;font-weight:650;letter-spacing:-.02em;gap:10px;border:0;min-height:var(--gora)}html .aka .dom:focus-visible{outline-color:var(--focus)}
+html .aka .dom::before{content:"";width:28px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23008581' d='M13 5Q13 2 16 2h8q3 0 3 3v8h8q3 0 3 3v8q0 3-3 3h-8v8q0 3-3 3h-8q-3 0-3-3v-8H5q-3 0-3-3v-8q0-3 3-3h8Z'/%3E%3Cpath d='M2 21H13l4-7 5 13 4-8 2 2h10' stroke='%23fff' stroke-linejoin='round' fill='none' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Pięć kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg)}
+nav div{width:min(1100px,100% - max(6vw,40px));margin:auto;display:flex;justify-content:flex-end;gap:26px}
+nav button{background:none;border:0;padding:0;min-height:var(--gora);font-size:15.5px;font-weight:500;color:var(--dim);box-shadow:inset 0 -2px transparent}
+nav button.byl{color:var(--ink)}nav button[aria-current]{color:var(--accent);font-weight:700;box-shadow:inset 0 -3px var(--btn)}
+@media(max-width:759px){html .aka{position:static}html .aka .dom{min-height:52px}nav div{gap:6px;padding-bottom:8px;display:grid;grid-template-columns:1.35fr 1.05fr 1.2fr .8fr .85fr;justify-content:stretch}nav button{min-height:44px;font-size:13.5px;letter-spacing:-.02em;text-align:center;border-top:3px solid var(--faint);box-shadow:none}nav button.byl{border-color:var(--line)}nav button[aria-current]{border-color:var(--btn);box-shadow:none}}
+/* Miejsce na treść */
+main{width:min(1100px,100% - max(6vw,40px));margin:18px auto 0}
+main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{from{opacity:0;transform:translateY(8px)}}
+.in{padding:0}.two{display:grid;gap:26px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center}.two.top{align-items:start}}
+.note{font-size:14.5px;color:var(--dim)}
+/* Krok 1: historia i jedno pytanie */
+.hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
+@media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
+@media(max-width:759px){.hist{margin:0 -8px}}
+.meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
+.dec h2{font-size:clamp(26px,2.8vw,36px)}.art{margin-top:28px}.art .pic svg{max-height:320px}@media(max-width:759px){.art .pic svg{max-height:270px}}
+.os{list-style:none;margin:20px 0 0;padding:0}.os li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 16px;padding-bottom:14px}.os b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* Przyciski */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:99px;padding:13px 26px;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px}
+#cta,#nast{scroll-margin:0 0 24px}
+.link{background:none;border:0;padding:0;color:var(--accent);text-align:left}
+.dal{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:28px}
+@media(max-width:759px){.go{width:100%}}
+@media(hover:hover){.link:hover{text-decoration:underline;text-underline-offset:4px}.go:hover{filter:brightness(.93)}}
+/* Odpowiedzi. Znaki ✓ i × są w stylu, żeby nie trafiały do tekstu przycisku. */
+.pic svg{display:block;width:100%;max-width:440px;max-height:460px;margin:auto}.pic text{font-size:17px;font-weight:600}.pic svg>rect:first-child{stroke:none;fill:var(--pole)}.art .pic svg>rect:first-child{fill:none}
+.opt{display:grid;gap:10px;margin-top:26px}
+.opt button{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;background:var(--soft);border:2px solid transparent;border-radius:16px;padding:16px 18px;min-height:64px;font-weight:550}
+.opt button.yes{background:var(--okb);color:var(--ok);border-color:var(--ok)}.opt button.yes::after{content:"✓"}.opt button.no{background:var(--badb);color:var(--bad);border-color:var(--bad)}.opt button.no::after{content:"×"}.opt button::after{font-size:21px;font-weight:700}
+@media(hover:hover){.opt button:not(.yes):not(.no):hover{border-color:var(--line)}}
+.fb{margin-top:22px;color:var(--text);scroll-margin:90px 0 20px}.fb:empty{display:none}.fb b{display:block;font-size:20px;letter-spacing:-.02em;color:var(--ink)}.fb.dobrze b{color:var(--ok)}.fb.zle b{color:var(--bad)}
+/* Krok 2: rysunek pierwszy, obok sterowanie */
+#s1 .air .in>h2{margin-bottom:22px}#s1>.in>p{max-width:70ch;margin-top:26px!important;font-size:14.5px;color:var(--dim)}
+#pic1.pic{background:var(--pole);border-radius:28px;padding:14px}
+.ctl,#s1 #wyb{display:grid;gap:9px}#s1 #wyb:not(:empty){margin:0 0 9px}
+.ctl button,#s1 #wyb button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--soft);border:2px solid transparent;border-radius:14px;padding:12px 16px;min-height:54px;text-align:left;font-weight:600}
+.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%;color:var(--accent)}.ctl button[aria-pressed=true],#s1 #wyb button[aria-pressed=true]{background:var(--okb);color:var(--ok);border-color:var(--ok)}.ctl button[aria-pressed=true] span{color:inherit}
+.fazy{display:flex;flex-wrap:wrap;gap:2px 20px;margin:-10px 0 20px;padding:0;list-style:none;font-size:15px;color:var(--dim)}.fazy li[aria-current]{color:var(--accent);font-weight:700}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:0 0 16px}.read dt{font-size:14.5px;color:var(--dim)}.read dd{margin:0;font-size:22px;font-weight:700;letter-spacing:-.03em;line-height:1.2}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+#s1 .fb{color:var(--ink);font-weight:550;margin-top:0}
+@media(max-width:759px){#s1 #pic1.pic{padding:10px;margin:0 -8px}#s1 #pic1.pic svg{max-height:42vh}}
+/* Krok 3: duże zdanie, wykres, stan nagły, cztery sytuacje */
+.hero{padding:clamp(14px,4vw,48px) 0 0}.hero{position:relative}.hero::before{content:"";position:absolute;z-index:-1;inset:-140px 0 -40px;background:radial-gradient(38% 50% at 40% 36%,var(--s1),transparent),radial-gradient(36% 46% at 63% 30%,var(--s2),transparent);opacity:.2;pointer-events:none}
+.hero h2{font-size:clamp(33px,5vw,58px);line-height:1.05;letter-spacing:-.036em;max-width:17ch}.hero p:not(.note){font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin-top:22px;max-width:56ch}
+.wykres{margin-top:34px}.wykres>.miara{margin-top:0}
+@media(min-width:960px){.hero.obok{display:grid;grid-template-columns:7fr 5fr;gap:0 72px;grid-template-rows:auto 1fr}.hero.obok>*{grid-column:1}.hero.obok .wykres{grid-column:2;grid-row:1/4;align-self:center;margin-top:0}.hero.obok .miara{margin:0}.hero.obok h2{font-size:52px}}
+.miara{margin:34px 0 0;display:grid;gap:20px;max-width:760px}.miara dt{font-weight:650}.miara dd{margin:7px 0 0;color:var(--text)}.miara i{display:block;height:26px;border-radius:8px;background:var(--btn);margin-bottom:5px}.miara .pusta{background:none;border:2.5px dashed var(--btn)}.miara .zle i{background:var(--bad)}.miara .zle span{color:var(--bad);font-weight:700}
+.nagle{margin-top:clamp(44px,6vw,76px);border-radius:28px;background:var(--badb);padding:clamp(24px,4vw,48px)}.nagle h2{font-size:clamp(25px,2.8vw,34px);color:var(--bad);max-width:24ch}.nagle h2 .ik{display:block;width:34px;height:34px;margin-bottom:12px}.nagle h3{margin-top:30px}.nagle>p{font-size:15.5px;color:var(--ink)}
+@media(max-width:759px){.nagle{margin-left:-8px;margin-right:-8px}}
+.obj{list-style:none;margin:20px 0 0;padding:0;columns:2;column-gap:24px;font-weight:600}.obj li{break-inside:avoid;padding:4px 0;line-height:1.3}@media(min-width:900px){.obj{columns:3}}
+.kogo{margin:22px 0 0}.kogo div{display:grid;gap:2px 34px;padding:14px 0;border-top:1px solid var(--bad)}.kogo dt{color:var(--ink)}.kogo dd{margin:0;font-weight:700;color:var(--bad)}@media(min-width:760px){.kogo div{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.kroczki{margin:18px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:14px;max-width:66ch}.kroczki li{counter-increment:n;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}.kroczki li::before{content:counter(n);font-weight:700;font-size:20px;line-height:1.3;color:var(--bad)}
+.blok{margin-top:clamp(44px,6vw,76px)}
+.ikony{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:30px 52px}@media(min-width:680px){.ikony{grid-template-columns:1fr 1fr}}
+.ikony li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 16px;align-items:start}.ikony .ik{width:36px;height:36px;color:var(--accent);stroke-width:1.5}.ikony b{display:block;font-size:19px;line-height:1.3;letter-spacing:-.015em}.ikony span{display:block;color:var(--text)}.ikony strong{display:block;color:var(--accent);font-weight:650}
+.wiecej{border-bottom:1px solid var(--faint)}.zw{border-top:1px solid var(--faint)}.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:62px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font-size:28px;font-weight:300;color:var(--accent)}.zw[open] summary::after{content:"−"}.zw[open]{padding-bottom:22px}.zw summary+p{margin-top:0}
+.lista{margin:0;padding:0 0 0 1.1em;color:var(--text);max-width:66ch}.lista li{margin-top:.45em}.lista li:first-child{margin-top:0}
+/* Krok 4: jedno pytanie naraz */
+.quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ktore{display:flex;gap:8px;margin-bottom:26px}#ktore button{width:44px;border:0;border-radius:50%;background:var(--soft);padding:0;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
+.pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* Krok 5 */
+#chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
+.nastepna{display:flex;align-items:center;gap:20px;margin-top:clamp(44px,6vw,76px);color:var(--ink);text-decoration:none}.nastepna svg{width:112px;height:112px;border-radius:22px;flex:none}.nastepna small{display:block;font-size:15px;color:var(--dim)}.nastepna b{font-size:clamp(20px,2.4vw,27px);line-height:1.2;letter-spacing:-.022em}
+.konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+/* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
+.pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
+#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+@media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
+/* Stopka i okna */
+footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items:start;gap:4px 40px;font-size:14px}footer p{margin:0;color:var(--dim);max-width:78ch;padding-top:11px}footer .link{font-size:14.5px;flex:none}@media(max-width:759px){footer{flex-direction:column}}
+.gora{display:flex;justify-content:space-between;align-items:center;gap:14px}.gora h2{font-size:26px}dialog{background:var(--card);color:var(--ink);border:0;border-radius:28px;padding:28px;width:min(94%,620px);max-height:88vh;overflow:auto}dialog::backdrop{background:#071d32a6}dialog .gora button{background:none;border:0;width:44px;padding:0;display:grid;place-items:center}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @page{size:A4;margin:13mm 14mm}
 #karta{display:none}
-@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+@media print{nav,button,.seg,.spis,footer,.licz{display:none!important}main,main>section{width:auto;margin:0;padding:0;border:0;box-shadow:none}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
 /* Karta na tablicę: klasa kd na czas druku */
-.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
-#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
-#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
-#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
-#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:12.6pt/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:10pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1,#karta h2{letter-spacing:-.02em}#karta p,#karta a{color:#000}#karta h1{font-size:28pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg[width]{width:auto;height:auto;max-width:100%;margin:auto}#karta svg text{font-size:17px;font-weight:600}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:16.5pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font-size:19pt;line-height:1;font-weight:700}
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
-.kd #karta.gk{font-size:12.4pt;line-height:1.3}#karta.gk h1{font-size:28pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+.kd #karta.gk{font-size:11.6pt;line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
 #karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
-/* Odczyty i porównania */
-.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
-.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
-.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
-.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
-.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
-.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
 /* Tylko ta lekcja */
 :root{--air:#dfb9d3}
 #wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
-:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+:root{--hist0:#dcf3f5;--hist1:#b1d2df;--hist2:#cce2ea;--pole:#e9f7f8;--s1:#3b8fb0;--s2:#cdeef0}
+.leki{margin:0;display:grid;gap:26px}.leki div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:0 18px;align-items:center}.leki svg{width:76px;height:76px;grid-row:1/3}.leki dt{font-weight:650;line-height:1.3;align-self:end}.leki dd{margin:4px 0 0;color:var(--text);line-height:1.4;align-self:start}.leki dd b{display:block;color:var(--ok)}.leki .zle dd b{color:var(--bad)}
 /* Ciemny motyw */
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#4e2443;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
-:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#4e2443;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--air:#4e2443;--hist0:#10253d;--hist1:#133050;--hist2:#112a46}}
+:root[data-theme=dark]{--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--air:#4e2443;--hist0:#10253d;--hist1:#133050;--hist2:#112a46}
 </style>
 </head>
 <body>
@@ -115,21 +154,18 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 <main>
 
 <section id="s0">
-  <div class="air"><div class="in two">
-    <div>
-      <h1>Nowszy lek nie pasował do tej zastawki</h1>
-      <p>Pacjent ma mechaniczną zastawkę serca. Bierze warfarynę i&nbsp;regularnie bada krew.</p>
-      <p>Ktoś zamienia mu warfarynę na inny lek przeciwkrzepliwy, przy którym nie trzeba tak często przychodzić na badania. Dla wielu osób to dobra zmiana. Przy tej zastawce grozi skrzepliną.</p>
-      <p><strong>W&nbsp;zgłoszeniach do brytyjskiej NHS opisano 14 zamian warfaryny u&nbsp;osób z&nbsp;taką zastawką, w&nbsp;tym 13 na nowszy lek doustny.</strong></p>
-    </div>
-    <div class="pic" id="pic0"></div>
-  </div></div>
-  <div class="in">
-    <h2 class="m">Pacjent bierze warfarynę i&nbsp;pyta o&nbsp;nowszy lek, bez częstych badań krwi. Co sprawdzasz najpierw?</h2>
-    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-    <div class="dal"><button class="go" data-go="1">Przejrzyj trzy karty</button></div>
-    <p class="note">Liczby pochodzą z&nbsp;alertu NHS z&nbsp;2021 roku. Alert nie opisuje historii jednego pacjenta, więc tę scenę ułożyliśmy z&nbsp;tego, co podaje. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić kardiolog lub farmaceuta kliniczny.</p>
-  </div>
+ <div class="hist air">
+  <p class="meta">Lekcja 15 · 5 minut · wersja próbna</p>
+  <h1>Nowszy lek przy mechanicznej zastawce</h1>
+<p>Pacjent ma mechaniczną zastawkę serca. Bierze warfarynę i&nbsp;regularnie bada krew. Ktoś zamienia mu ją na inny lek przeciwkrzepliwy, przy którym nie trzeba tak często przychodzić na badania. Dla wielu osób to dobra zmiana, ale przy takiej zastawce grozi skrzepliną.</p>
+<p>W&nbsp;zgłoszeniach do brytyjskiej NHS opisano 14 zamian warfaryny u&nbsp;osób z&nbsp;mechaniczną zastawką, w&nbsp;tym 13 na nowszy lek doustny. Trzy osoby trafiły do szpitala.</p>
+  <div class="art"><div class="pic" id="pic0"></div></div>
+ </div>
+ <div class="dec">
+  <h2>Pacjent bierze warfarynę i&nbsp;pyta o&nbsp;nowszy lek, bez częstych badań krwi. Co sprawdzasz najpierw?</h2>
+  <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+  <div class="dal"><button class="go" data-go="1" id="cta">Przejrzyj trzy karty <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+ </div>
 </section>
 
 <section id="s1">
@@ -150,84 +186,100 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     </div>
   </div></div>
   <div class="in"><p style="margin:0">Pacjenci są wymyśleni, a&nbsp;rysunek zastawki uproszczony. O&nbsp;wyborze i&nbsp;zmianie leku zawsze decyduje lekarz.</p>
-  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
 </section>
 
 <section id="s2">
-  <div class="air"><div class="in">
-    <h2>Podobny cel, ale nie te same leki</h2>
-    <div class="cmp">
-      <div><b>Warfaryna, acenokumarol</b><div><i>regularne badanie krwi</i><i>do końca życia przy mechanicznej zastawce</i></div></div>
-      <div><b>Dabigatran, apiksaban, rywaroksaban, edoksaban</b><div><i>bez rutynowej kontroli krzepnięcia, ale z&nbsp;okresowymi badaniami</i><i class="x">nie przy mechanicznej zastawce</i></div></div>
-    </div>
-    <p>Drugą grupę nazywa się w&nbsp;skrócie NOAC albo DOAC. To te same leki.</p>
-  </div></div>
-  <div class="in">
-    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
-    <div class="traps">
-      <div><h3>„Nowszy, czyli lepszy”</h3><p>U&nbsp;wielu pacjentów, na przykład z&nbsp;migotaniem przedsionków, nowsze leki są dobrym wyborem. Mechaniczna zastawka to wyjątek.</p></div>
-      <div><h3>Zmiana u&nbsp;wielu osób naraz</h3><p>Na początku pandemii przeglądano leczenie wielu osób. Wytyczne wymieniały mechaniczną zastawkę jako wyjątek. W&nbsp;dwóch z&nbsp;14 zgłoszeń powodem zmiany mogły być rzadsze wizyty, w&nbsp;siedmiu zgadzała się data, a&nbsp;w&nbsp;pięciu powód był niejasny lub inny.</p></div>
-      <div><h3>Lek i&nbsp;zastawka zapisane osobno</h3><p>W&nbsp;systemach lekarzy rodzinnych znaleziono około 750 osób z&nbsp;kodem mechanicznej zastawki i&nbsp;nowszym lekiem. To osoby do pilnego sprawdzenia, a&nbsp;nie 750 potwierdzonych błędów.</p></div>
-      <div><h3>„To sprawa poradni”</h3><p>Dziesięć z&nbsp;14 zmian zrobiono w&nbsp;szpitalach i&nbsp;opiece specjalistycznej, a&nbsp;cztery w&nbsp;podstawowej opiece zdrowotnej.</p></div>
-    </div>
+  <div class="hero obok">
+    <h2>Na mechanicznej zastawce łatwiej powstaje skrzeplina</h2>
+    <p>Może zablokować zastawkę i&nbsp;nagle doprowadzić do ostrej niewydolności serca. Może też oderwać się i&nbsp;zatkać naczynie w&nbsp;innym miejscu. To może zagrażać życiu. Ryzyko zależy między innymi od rodzaju i&nbsp;położenia zastawki.</p>
+    <div class="wykres"><dl class="leki">
+      <div><svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="33" style="fill:none;stroke:var(--btn);stroke-width:7"/><path d="M29 14V62M47 14V62" style="fill:none;stroke:var(--btn);stroke-width:6;stroke-linecap:round"/></svg><dt>Warfaryna, acenokumarol</dt><dd>regularne badanie krwi<b>do końca życia przy mechanicznej zastawce</b></dd></div>
+      <div class="zle"><svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="33" style="fill:none;stroke:var(--bad);stroke-width:7"/><path d="M29 14V62" style="fill:none;stroke:var(--bad);stroke-width:6;stroke-linecap:round"/><path d="M42 13A25 25 0 0 1 42 63Z" style="fill:var(--bad)"/></svg><dt>Dabigatran, apiksaban, rywaroksaban, edoksaban</dt><dd>bez rutynowej kontroli krzepnięcia, ale z&nbsp;okresowymi badaniami<b>nie przy mechanicznej zastawce</b></dd></div>
+    </dl>
+    <p class="note">Druga grupa ma dwa skróty: NOAC i&nbsp;DOAC.</p></div>
   </div>
-  <div class="soft"><div class="in num">
-    <div><b>14</b>zgłoszonych zmian leku u&nbsp;osób z&nbsp;mechaniczną zastawką w&nbsp;ciągu 14 miesięcy. W&nbsp;13 był to nowszy lek doustny, w&nbsp;jednej heparyna w&nbsp;zastrzykach.</div>
-    <div><b>3</b>osoby trafiły do szpitala. Dwie z&nbsp;zakrzepicą zastawki lub na pilną operację, jedna z&nbsp;ciężką niedokrwistością. Alert nie podaje, który lek brały.</div>
-  </div></div>
-  <div class="in two top">
-    <div><h2 class="m">Dlaczego to groźne</h2>
-    <p>Na mechanicznej zastawce łatwiej powstaje skrzeplina. Może zablokować zastawkę i&nbsp;nagle doprowadzić do ostrej niewydolności serca. Może też oderwać się i&nbsp;zatkać naczynie w&nbsp;innym miejscu. Ryzyko zależy między innymi od rodzaju i&nbsp;położenia zastawki. To może zagrażać życiu.</p></div>
-    <div><h2 class="m">Kiedy heparyna nie jest błędem</h2>
-    <p>Czasem lekarz świadomie zamienia warfarynę na heparynę w&nbsp;zastrzykach na określony czas. Tak bywa przed planową operacją albo w&nbsp;ciąży. Nie przerywaj tego bez lekarza. Upewnij się, kto prowadzi takie leczenie i&nbsp;do kiedy ma trwać.</p></div>
+  <div class="nagle">
+    <h2><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg>Kiedy natychmiast wołać pomoc</h2>
+    <ul class="obj"><li>nagła duszność</li><li>silny ból w&nbsp;klatce piersiowej</li><li>opadnięty kącik ust</li><li>kłopot z&nbsp;mówieniem</li><li>słaba ręka lub noga</li></ul>
+    <p><strong>Nie czekaj na oddzwonienie.</strong> Postępuj jak przy stanie zagrożenia życia.</p>
+    <h3>Mechaniczna zastawka i&nbsp;nowszy lek doustny</h3>
+    <ol class="kroczki"><li><span><strong>Od razu zadzwoń do lekarza,</strong> przed następną dawką. Nie odbiera? Dzwoń do kolejnego.</span></li><li><span><strong>Nie odstawiaj i&nbsp;nie zamieniaj leku w&nbsp;pojedynkę.</strong></span></li><li><span><strong>Pacjent krwawi, miał uraz głowy albo zaraz ma zabieg?</strong> Od razu zapytaj lekarza, zanim podasz lek.</span></li></ol>
+    <p>Postępowanie z&nbsp;lekiem to nasza rada, a&nbsp;nie treść alertu.</p>
   </div>
-  <div class="in" style="padding-top:0"><div class="pl"><h3>Kiedy natychmiast wołać pomoc</h3><p>Nagła duszność, silny ból w&nbsp;klatce piersiowej, opadnięty kącik ust, kłopot z&nbsp;mówieniem albo słaba ręka lub noga. <strong>Nie czekaj wtedy na oddzwonienie.</strong> Postępuj jak przy stanie zagrożenia życia.</p></div></div>
-  <div class="in" style="padding-top:0">
-    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Oprócz warfaryny używa się u&nbsp;nas acenokumarolu z&nbsp;tej samej grupy. Polski artykuł dla lekarzy rodzinnych wymienia mechaniczną zastawkę wśród przeciwwskazań do nowszych leków. Tak samo podaje omówienie europejskich wytycznych z&nbsp;2025 roku.</p><p>Są też zastawki biologiczne. Dla nich zasady są inne i&nbsp;ta lekcja ich nie opisuje.</p></div>
+  <div class="blok">
+    <h2 class="m">Skąd biorą się takie zamiany</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><rect x="2.500" y="8" width="19" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M9 9l6 6"/></svg><div><b>Nowszy lek uchodzi za lepszy</b><span>Dla wielu pacjentów, na przykład z&nbsp;migotaniem przedsionków, to dobry wybór.</span><strong>Najpierw sprawdź powód leczenia.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15.500 5a3.500 3.500 0 0 1 0 6.500M17 14.300c3 .6 5 2.500 5 5.700"/></svg><div><b>Leki przegląda się u&nbsp;wielu osób naraz</b><span>Tak było na początku pandemii. Wytyczne wymieniały mechaniczną zastawkę jako wyjątek.</span><strong>Zapytaj o&nbsp;zastawkę, zanim lekarz zmieni lek.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 10h5M6 14h8M17 9v4M15 11h4"/></svg><div><b>Lek i&nbsp;zastawka są zapisane osobno</b><span>W&nbsp;systemach lekarzy rodzinnych znaleziono około 750 osób z&nbsp;kodem mechanicznej zastawki i&nbsp;nowszym lekiem. Trzeba je było pilnie sprawdzić, ale to nie były potwierdzone błędy.</span><strong>Zapisz zastawkę i&nbsp;jej rodzaj przy leku.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3H4v5a5 5 0 0 0 10 0V3h-2M9 13v3a5 5 0 0 0 10 0v-2"/><circle cx="19" cy="12" r="2"/></svg><div><b>„To sprawa poradni”</b><span>Dziesięć z&nbsp;14 zmian zrobiono w&nbsp;szpitalach i&nbsp;opiece specjalistycznej, cztery w&nbsp;podstawowej opiece zdrowotnej.</span><strong>Przed wypisem porównaj lek z&nbsp;rozpoznaniami.</strong></div></li>
+    </ul>
   </div>
-  <div class="air"><div class="in">
-    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
-    <ol class="four"><li><b>Powód</b>po co pacjent bierze lek przeciwkrzepliwy?</li><li><b>Zastawka</b>czy jest sztuczna i&nbsp;jakiego rodzaju?</li><li><b>Telefon</b>mechaniczna zastawka i&nbsp;nowszy lek to pilna sprawa</li><li><b>Razem z&nbsp;lekarzem</b>nie odstawiaj i&nbsp;nie zamieniaj leku w&nbsp;pojedynkę</li></ol>
-    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
-  </div></div>
+  <div class="blok">
+    <h2 class="m">A&nbsp;co, jeśli…</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Jest heparyna zamiast warfaryny</b><span>Lekarz może tak zdecydować na pewien czas, na przykład przed planową operacją albo w&nbsp;ciąży.</span><strong>Nie przerywaj tego bez lekarza. Sprawdź, kto prowadzi leczenie i&nbsp;do kiedy.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v13h-9l-5 4v-4H3z"/><path d="M9.800 8.500a2.300 2.300 0 1 1 3.200 2.300c-.7.3-1 .7-1 1.400M12 14.300v.1"/></svg><div><b>Nie wiadomo, jaka to zastawka</b><span>Dla biologicznych zasady są inne i&nbsp;ta lekcja ich nie opisuje.</span><strong>Ustal rodzaj, zanim ktoś zmieni lek.</strong></div></li>
+    </ul>
+  </div>
+  <div class="blok wiecej">
+    <details class="zw"><summary><h3>Co wiadomo o&nbsp;tych 14 osobach</h3></summary>
+      <p>Zmiany zgłoszono w&nbsp;ciągu 14 miesięcy. Jedna z&nbsp;nich to zamiana na heparynę w&nbsp;zastrzykach. Dwie osoby trafiły do szpitala z&nbsp;zakrzepicą zastawki lub na pilną operację, trzecia z&nbsp;ciężką niedokrwistością. Alert nie podaje, który lek brały.</p>
+      <p>W&nbsp;dwóch zgłoszeniach powodem zmiany mogły być rzadsze wizyty, w&nbsp;siedmiu z&nbsp;początkiem pandemii zgadzała się data, a&nbsp;w&nbsp;pięciu powód był niejasny lub inny.</p></details>
+    <details class="zw"><summary><h3>Jak to wygląda w&nbsp;Polsce</h3></summary>
+      <p>Używa się u&nbsp;nas także acenokumarolu. Polski artykuł dla lekarzy rodzinnych i&nbsp;omówienie europejskich wytycznych z&nbsp;2025 roku wymieniają mechaniczną zastawkę wśród przeciwwskazań do nowszych leków.</p></details>
+  </div>
+  <div class="dal"><button class="go" data-go="3">Przejdź do testu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
 </section>
 
 <section id="s3">
-  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
-  <div class="in" id="quiz" style="padding-bottom:0"></div>
-  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+  <div class="quiz">
+    <div id="ktore" role="group" aria-label="Pytania testu"></div>
+    <h2 class="cichy">Test</h2>
+    <div id="quiz"></div>
+    <p id="score" aria-live="polite"></p>
+    <div class="dal"><button class="go" id="nast"></button></div>
+  </div>
 </section>
 
 <section id="s4">
-  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
-  <div class="in" id="chk" style="padding-top:10px"></div>
-  <div class="soft"><div class="in two top">
-    <div>
-      <h2 class="m">Lista do wyjaśnienia</h2>
-      <div class="txt" id="out" tabindex="0"></div>
-      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
-    </div>
-    <div>
-      <h2 class="m">Minuta na odprawie lub raporcie</h2>
-      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
-      <div class="txt" id="odp" tabindex="0"></div>
-      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
-    </div>
-  </div></div>
-  <div class="in note" id="zrodla">
-    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div id="chk"></div>
+  <div class="blok" id="lis">
+    <h2 class="m">Lista do wyjaśnienia</h2>
+    <div class="txt" id="out" tabindex="0"></div>
+    <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+  </div>
+  <div class="blok">
+    <h2 class="m">Opowiedz o&nbsp;tym na odprawie</h2>
+    <p>Mamy gotowy tekst na minutę i&nbsp;kartę A4 na tablicę.</p>
+    <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę</button><span id="cp2" aria-live="polite"></span></div>
+    <details class="zw" id="dodp"><summary><h3>Zobacz tekst</h3></summary><div class="txt" id="odp" tabindex="0"></div></details>
+  </div>
+  <a class="nastepna" href="../16-lek-w-kaniuli/index.html"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="o16a" gradientTransform="rotate(30.1 .5 .5)"><stop stop-color="#4c9f7a"/><stop offset="1" stop-color="#135257"/></linearGradient><linearGradient id="o16b" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dcf4cf"/></linearGradient><radialGradient id="o16c" cx="0.27" cy="0" r=".9"><stop stop-color="#dcf4cf" stop-opacity=".75"/><stop offset="1" stop-color="#dcf4cf" stop-opacity="0"/></radialGradient></defs><rect width="400" height="400" fill="url(#o16a)"/><rect width="400" height="400" fill="url(#o16c)"/><circle cx="90.7" cy="42.3" r="330" fill="#4c9f7a" opacity="0.3"/><circle cx="90.7" cy="42.3" r="262" fill="#dcf4cf" opacity="0.4"/><circle cx="90.7" cy="42.3" r="196" fill="#4c9f7a" opacity="0.5"/><circle cx="90.7" cy="42.3" r="132" fill="#dcf4cf" opacity="0.7"/><circle cx="90.7" cy="42.3" r="72" fill="#4c9f7a" opacity="0.8"/><path d="M-109.3 420L44.7 42.3H136.7L290.7 420Z" fill="#fff" opacity=".22"/><rect x="88.8" y="300.7" width="210.3" height="26" rx="13" fill="#dcf4cf"/></svg><span><small>Następna lekcja</small><b>Po znieczuleniu lek został w&nbsp;kaniuli</b></span></a>
+  <div class="dal konc"><a class="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" href="../../powtorka.html">Pięć pytań na dziś</a><button class="link" data-okno="ono">Zacznij tę lekcję od nowa</button></div>
+</section>
+
+<footer><p id="nota">Liczby pochodzą z&nbsp;alertu NHS z&nbsp;2021 roku. Alert nie opisuje historii jednego pacjenta, więc tę scenę ułożyliśmy z&nbsp;tego, co podaje. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić kardiolog lub farmaceuta kliniczny.</p><p id="notak" hidden>Wersja próbna. Przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista.</p><button class="link" data-okno="ozr">Źródła</button></footer>
+
+<dialog id="ozr" aria-labelledby="hzr"><div class="gora"><h2 id="hzr">Źródła i&nbsp;zastrzeżenia</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <div id="zrodla">
     <p>Liczby, przyczyny i&nbsp;zalecenia: <a href="https://www.england.nhs.uk/2021/07/inappropriate-anticoagulation-of-patients-with-a-mechanical-heart-valve/">alert NatPSA/2021/006/NHSPS z&nbsp;14 lipca 2021</a> (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=103822">PDF</a>). Alert był pilnym poleceniem przeglądu pacjentów dla lekarzy rodzinnych i&nbsp;poradni w&nbsp;Anglii, a&nbsp;nie poradnikiem dla oddziałów.</p>
     <p>Nazwy leków i&nbsp;wyjątki dla heparyny: <a href="https://britishcardiovascularsociety.org.uk/wp-content/uploads/2024/10/Mechanical-Valves-and-NOACs_Aug-2021_FINAL.pdf">wspólne stanowisko brytyjskich towarzystw kardiologicznych</a> z&nbsp;2021 roku, wydane po alercie. Powołujemy się na nie, ale go nie tłumaczymy.</p>
     <p>Objawy, przy których trzeba wołać pomoc: <a href="https://www.nhs.uk/tests-and-treatments/heart-valve-replacement/complications/">strona NHS o&nbsp;powikłaniach po wymianie zastawki</a>. Listę musi zatwierdzić kardiolog.</p>
     <p>Aktualne wytyczne: <a href="https://www.escardio.org/communities/working-groups/cardiovascular-pharmacotherapy/scientific-documents-and-publications/Commented-articles/a-spotlight-on-antithrombotic-aspects-of-the-2025-esc-eacts-guidelines-on-valvular-heart-disease/">omówienie wytycznych ESC/EACTS z&nbsp;2025 roku</a>. Samych wytycznych nie czytaliśmy w&nbsp;całości.</p>
     <p>Polski kontekst: <a href="https://journals.viamedica.pl/forum_medycyny_rodzinnej/article/view/61752/46823">„Bezpieczne leczenie przeciwzakrzepowe – uwagi lekarza praktyka”</a>, Forum Medycyny Rodzinnej.</p>
-    <p>Nasze wnioski, a&nbsp;nie treść alertu: trzy karty pacjentów, trzy z&nbsp;czterech nagłówków pułapek, postępowanie na dyżurze, zdanie do lekarza, zasada „nie wiesz, jaka zastawka, więc pytaj przed zmianą”, rada, żeby nie odstawiać leku w&nbsp;pojedynkę, i&nbsp;wyjątki przy krwawieniu, urazie głowy i&nbsp;zabiegu.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: trzy karty pacjentów, nagłówki czterech sytuacji i&nbsp;rady przy nich, postępowanie na dyżurze, zdanie do lekarza, zasada „nie wiesz, jaka zastawka, więc pytaj przed zmianą”, rada, żeby nie odstawiać leku w&nbsp;pojedynkę, i&nbsp;wyjątki przy krwawieniu, urazie głowy i&nbsp;zabiegu.</p>
     <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
     <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić kardiolog lub farmaceuta kliniczny. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
     <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
-    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
   </div>
-</section>
+</dialog>
+<dialog id="ono" aria-labelledby="hno"><div class="gora"><h2 id="hno">Zacząć od nowa?</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p>Znikną odpowiedzi, wynik testu i&nbsp;lista z&nbsp;tej lekcji. Postęp w&nbsp;innych lekcjach zostanie.</p>
+  <div class="dal"><button class="go" id="nowa">Wyczyść i&nbsp;zacznij</button></div>
+</dialog>
 
 <!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
 <div id="karta" data-kto="kardiolog lub farmaceuta kliniczny" data-zat=""></div>
@@ -255,7 +307,7 @@ const QS=[
  {q:'Pacjent mówi: „Mam sztuczną zastawkę”. Nie wie jaką i nie ma dokumentów. Lekarz planuje zmianę warfaryny na nowszy lek. Co robisz?',
   o:[['Mówię lekarzowi o zastawce, zanim zmieni lek',1,'Tak.','Najpierw trzeba ustalić jej rodzaj. Pomogą stare wypisy, karta implantu lub ośrodek, który operował.'],['Zapisuję „wada serca” i wracam do pracy',0,'To za mało.','Z takiego wpisu nikt nie dowie się o zastawce. Napisz wprost: sztuczna zastawka, rodzaj nieznany.'],['Zakładam, że jest biologiczna, bo pacjent czuje się dobrze',0,'Tego nie wiesz.','Samopoczucie nie mówi nic o rodzaju zastawki.']]},
  {q:'Pacjent z mechaniczną zastawką czeka na operację. Zamiast warfaryny ma zleconą heparynę w zastrzykach. Co o tym myślisz?',
-  o:[['To na pewno błąd, więc nie podaję zastrzyku',0,'Nie decyduj o tym w pojedynkę.','Taka zamiana bywa zaplanowana. Porę ostatniego zastrzyku przed operacją ustala lekarz.'],['To zawsze w porządku, więc nie muszę o nic pytać',0,'Nie zawsze.','Zamiana bywa celowa, ale musi mieć autora i datę końca. W jednym z 14 zgłoszeń chodziło właśnie o heparynę.'],['To może być plan. Pytam, kto zlecił i do kiedy',1,'Tak.','Zapytaj też, kiedy ma być ostatni zastrzyk przed operacją i kto wróci potem do warfaryny.']]}];
+  o:[['To na pewno błąd, więc nie podaję zastrzyku',0,'Nie decyduj o tym w pojedynkę.','Taka zamiana bywa zaplanowana. Porę ostatniego zastrzyku przed operacją ustala lekarz.'],['To zawsze w porządku, więc nie muszę o nic pytać',0,'Niestety nie zawsze.','Zamiana bywa celowa, ale musi być wiadomo, kto ją zlecił i do kiedy ma trwać. W jednym z 14 zgłoszeń chodziło właśnie o heparynę.'],['To może być plan. Pytam, kto zlecił i do kiedy',1,'Tak.','Zapytaj też, kiedy ma być ostatni zastrzyk przed operacją i kto potem znowu włączy warfarynę.']]}];
 const OR='ordynator lub kierownik oddziału',OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',AP='apteka szpitalna',IT='osoba odpowiedzialna za system komputerowy';
 const CH=[['Czy przy każdym leku przeciwkrzepliwym zapisujemy powód leczenia?',OR],['Czy przy przyjęciu pytamy o sztuczną zastawkę i jej rodzaj?',OD],['Czy wiemy, do kogo zadzwonić po pilną poradę kardiologa, także w nocy?',OR],['Czy przy zamianie na heparynę wpisujemy, do kiedy ma trwać?',OR],['Czy ktoś porównuje leki przeciwkrzepliwe z rozpoznaniami przed wypisem?',AP],['Czy system ostrzega przed nowszym lekiem przy mechanicznej zastawce?',IT]];
 
@@ -304,54 +356,138 @@ draw(s){
  $('pic1').innerHTML=f===0?karta(p,ot):f===1?zastawka(s.lk,s.cz):dyzur(s.d);
  [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
  $('tyt').textContent=['Komu lekarz może rozważyć nowszy lek?','Co może się stać na zastawce?','Nocny dyżur: co robisz?'][f];
- $('opis').textContent=f===0?(oc?'':'Lekarz prosi o listę pacjentów do rozmowy o zmianie warfaryny na nowszy lek.'):f===1?'To mechaniczna zastawka. Wybierz lek i przesuń czas.':'Pacjent z mechaniczną zastawką dostaje nowszy lek. Zauważasz to przed kolejną dawką.';$('opis').hidden=!$('opis').textContent;
+ $('opis').textContent=f===0?(oc?'':'Lekarz prosi o listę pacjentów do rozmowy o zmianie warfaryny na nowszy lek.'):f===1?'To mechaniczna zastawka. Wybierz lek i sprawdź, co będzie z nią po pewnym czasie.':'Pacjent z mechaniczną zastawką dostaje nowszy lek. Zauważasz to przed kolejną dawką.';$('opis').hidden=!$('opis').textContent;
  const r=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
  if(f===0){r(1,'Karty',n+' z 3',n===3?'g':'');r(2,'Trafne decyzje',String(tr),n&&tr===n?'g':'')}
- else if(f===1){r(1,'Lek',LK[s.lk][1],s.lk==='w'?'g':'b');r(2,'Płatki',s.cz&&s.lk!=='w'?'jeden stoi':'otwarte',s.cz?(s.lk==='w'?'g':'b'):'')}
+ else if(f===1){r(1,'Lek',LK[s.lk][1],s.lk==='w'?'g':'b');r(2,'Płatki',s.cz&&s.lk!=='w'?'jeden zablokowany':'otwarte',s.cz?(s.lk==='w'?'g':'b'):'')}
  else{r(1,'Sytuacja',{'':'niewłaściwy lek',o:'brak ochrony',z:'ryzyko krwawienia',w:'niewłaściwy lek',t:'lekarz decyduje'}[s.d],s.d==='t'?'g':'b');r(2,'Sprawdzone decyzje',s.bd.length+' z 4',s.bd.length===4?'g':'')}
- const W={a:'W wypisach nie ma mowy o zastawce. Zapytaj o nią jeszcze pacjenta. Na liście do rozmowy lekarz sprawdzi też inne przeciwwskazania.',b:'Ten pacjent ma mechaniczną zastawkę. Nowszy lek byłby niebezpieczny. Karta na wierzchu o zastawce nie mówi, więc trzeba ją tam dopisać.',c:'Pacjent ma sztuczną zastawkę, ale nie wiadomo jaką. Bez tej informacji nie wolno planować zmiany.'};
- $('kom').textContent=f===0?(oc?(dob(p)?'Dobrze. ':oc.endsWith('0')?'Za wcześnie na decyzję, najpierw stare wypisy. ':p==='a'?'Ostrożnie, ale można go wpisać. To dopiero lista do rozmowy. ':'Niestety nie. ')+W[p]:ot?W[p].split('. ')[0]+'. Co wpisujesz?':'Na wierzchu widać tylko lek i krótki powód.')
+ const W={a:'W wypisach nie ma mowy o zastawce. Zapytaj o nią jeszcze pacjenta. Na liście do rozmowy lekarz sprawdzi też inne przeciwwskazania.',b:'Ten pacjent ma mechaniczną zastawkę. Nowszy lek byłby niebezpieczny. Na karcie nie ma o niej słowa, więc trzeba ją tam dopisać.',c:'Pacjent ma sztuczną zastawkę, ale nie wiadomo jaką. Bez tej informacji nie wolno planować zmiany.'};
+ $('kom').textContent=f===0?(oc?(dob(p)?'Dobrze. ':oc.endsWith('0')?'Za wcześnie na decyzję, najpierw stare wypisy. ':p==='a'?'Ostrożność nie szkodzi, ale tego pacjenta można wpisać. To dopiero lista do rozmowy. ':'Niestety nie. ')+W[p]:ot?W[p].split('. ')[0]+'. Co wpisujesz?':'Na wierzchu widać tylko lek i krótki powód.')
   :f===1?(!s.cz?'Na mechanicznej zastawce łatwiej powstaje skrzeplina.':s.lk==='w'?'Płatki się ruszają. Ryzyko nie znika, ale ten lek jest właściwy dla tej zastawki.'+(s.bl.includes('n')?'':' Sprawdź teraz nowszy lek.'):s.lk==='n'?'Tak może się skończyć zamiana, choć nie musi. Dwie z 14 opisanych osób trafiły do szpitala z zakrzepicą zastawki lub na pilną operację.':'Bez leku skrzeplina też może powstać. Dlatego niewłaściwego leku nie odstawia się bez planu.'+(s.bl.includes('n')?'':' Sprawdź teraz nowszy lek.'))
   :s.d?KD[s.d]:'Zbliża się pora kolejnej dawki. Lekarz dyżurny jest pod telefonem.';
  const b=(t,x)=>`<button data-t="${t}">${x}</button>`;
  const w=f===0&&!oc?(ot?'':b('wypis','Zaglądam do starych wypisów'))+b('tak','Wpisuję na listę do rozmowy')+b('nie',ot&&p==='c'?'Nie wpisuję, najpierw ustalam rodzaj':'Nie wpisuję'):'';
  $('wyb').innerHTML=w;$('wyb').hidden=!w;
  $('ctl').innerHTML=f===1?Object.entries(LK).map(([i,[a]])=>`<button data-t="l${i}" aria-pressed="${s.lk===i}">${a}<span>${s.bl.includes(i)?'sprawdzone':'wybierz'}</span></button>`).join(''):f===2?Object.entries(DE).map(([i,a])=>`<button data-t="d${i}" aria-pressed="${s.d===i}">${a}</button>`).join(''):'';$('ctl').hidden=!f;
- $('dalej').innerHTML=f===0?(!oc?'':n===3?'<button class="go" data-t="zast">Zobacz zastawkę</button>':'<button class="go" data-t="nast">Następna karta</button>'):f===1?(!s.cz?'<button class="go" data-t="czas">Mija czas</button>':s.bl.includes('n')?'<button class="go" data-t="dyz">Przejdź na nocny dyżur</button>':''):'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!s.wy.length&&!n}};
+ $('dalej').innerHTML=f===0?(!oc?'':n===3?'<button class="go" data-t="zast">Zobacz zastawkę</button>':'<button class="go" data-t="nast">Następna karta</button>'):f===1?(!s.cz?'<button class="go" data-t="czas">Przesuń czas</button>':s.bl.includes('n')?'<button class="go" data-t="dyz">Przejdź na nocny dyżur</button>':''):'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!s.wy.length&&!n}};
 
-// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+{const G=(a,b,k=0)=>`url(#~g${a.slice(1)}${b.slice(1)}${k})`;
+const BL=(a,o=90)=>`url(#~r${a.slice(1)}_${o})`;
+const scena=(P,w,h,opis,x,{tlo=['#fff4e8','#ffd9c4'],blask=[w*.3,h*.4,h*.55],podl}={})=>{const t=`<rect width="${w}" height="${h}" fill="${G(tlo[0],tlo[1],1)}"/>${blask?`<circle cx="${blask[0]}" cy="${blask[1]}" r="${blask[2]}" fill="${BL('#ffffff',90)}"/>`:''}${podl?`<path d="M0 ${podl[0]}Q${w/2} ${podl[0]-12} ${w} ${podl[0]}V${h}H0Z" fill="${G(podl[1],podl[2])}"/>`:''}`+x,d=[...new Set([...t.matchAll(/~(g[0-9a-f]{12}\d|r[0-9a-f]{6}_\d+)/g)].map(m=>m[1]))].map(i=>i[0]==='g'?`<linearGradient id="${P}${i}" x2="${[0,.35,1][i[13]]}" y2="${[1,1,0][i[13]]}"><stop stop-color="#${i.slice(1,7)}"/><stop offset="1" stop-color="#${i.slice(7,13)}"/></linearGradient>`:`<radialGradient id="${P}${i}"><stop stop-color="#${i.slice(1,7)}" stop-opacity="${i.split('_')[1]/100}"/><stop offset="1" stop-color="#${i.slice(1,7)}" stop-opacity="0"/></radialGradient>`).join('');return `<svg viewBox="0 0 ${w} ${h}" width="${w*3}" height="${h*3}" role="img" aria-label="${opis}"><defs>${d}</defs>${t.replaceAll('#~','#'+P).replaceAll('"~','"'+P)}</svg>`};
+const wst=(x,y,s,t,r=0)=>`<g transform="translate(${x} ${y})${r?` rotate(${r})`:''}${s!==1?` scale(${s})`:''}">${t}</g>`;
+const nap=(x,y,t,s=17,f='#0f2438',a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const cien=(x,y,rx,ry=rx*.15,o=.15)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#3b1730" opacity="${o}"/>`;
+const znak=(x,y,ok,r=13)=>`<circle cx="${x}" cy="${y}" r="${r+3}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${r}" fill="${ok?'#00807a':'#c22f3d'}"/><path d="${ok?`M${x-6} ${y+.5}l4 4.500 8-9`:`M${x-4.5} ${y-4.5}l9 9M${x+4.5} ${y-4.5}l-9 9`}" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+const pigula=(x,y,t,f='#00706c',w=t.length*9.2+34)=>`<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="${f}"/>${nap(x,y+6,t,17,'#fff')}`;
+const strzalka=(d,c='#00807a',id='s')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 11"/>`;
+const SK={j:'#f6c6a0',s:'#e0a97e',c:'#a9714d',b:'#efcfba',z:'#dcd0cf'};
+const twarz=(oc='o',us='n',k='#5a3340',pol=.4)=>`<g fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round">${oc==='z'?'<path d="M-15 3q4 4 8 0M7 3q4 4 8 0"/>':`<circle cx="-11" cy="2" r="2.900" fill="${k}" stroke="none"/><circle cx="11" cy="2" r="2.900" fill="${k}" stroke="none"/>`}${us==='o'?'<ellipse cy="15" rx="6" ry="5" fill="#a5525f" stroke="none"/>':`<path d="${{n:'M-5 15H5',u:'M-7 12Q0 19 7 12',s:'M-7 17Q0 11 7 17'}[us]}"/>`}</g><circle cx="-18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/><circle cx="18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/>`;
+const WL={kr:'M-31-1Q-35-37 0-37Q35-37 31-1Q25-18 9-20Q-11-15-21-15Q-28-11-31-1Z',pr:'M-31 0Q-36-38 2-37Q35-36 31 0Q27-14 20-18Q0-10-22-18Q-28-12-31 0Z',ly:'M-31 4Q-34-8-29-14Q-28-4-27 4ZM31 4Q34-8 29-14Q28-4 27 4Z'};
+const glowa=(sk,wl,fr,tw)=>`<circle cx="-30" cy="4" r="6" fill="${sk}"/><circle cx="30" cy="4" r="6" fill="${sk}"/>${fr==='kok'?`<circle cx="4" cy="-39" r="13" fill="${wl}"/>`:''}<circle r="31" fill="${sk}"/><ellipse cx="-8" cy="-10" rx="20" ry="16" fill="#fff" opacity=".13"/><path d="${WL[fr]||WL.kr}" fill="${wl}"/>${tw}`;
+const buzia=({sk=SK.j,wl='#6b3b34',fr='kr',oc,us,pol,ms,ma,wa,cz}={})=>glowa(sk,wl,fr,twarz(oc,ms||ma?'n':us,undefined,pol))+(cz?'<path d="M-33-6Q-36-42 0-42Q36-42 33-6Q0-22-33-6Z" fill="#8fd0d6"/><path d="M-33-6Q0-22 33-6" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>':'')+(ms?'<path d="M-24 7Q0 1 24 7L20 24Q0 34-20 24Z" fill="#d9eff5"/><path d="M-24 8L-30 3M24 8L30 3M-15 14H15M-14 20H14" stroke="#a9d3df" stroke-width="2.200" stroke-linecap="round"/>':'')+(ma?'<path d="M-30 6Q0-2 30 6" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M-15 6Q0-6 15 6L17 20Q0 32-17 20Z" fill="#dff4f7" opacity=".9"/><path d="M-10 9Q-2 1 7 5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>':'')+(wa?'<path d="M-30 5Q-14 12-4 9M30 5Q14 12 4 9" fill="none" stroke="#9fd9e2" stroke-width="3.500" stroke-linecap="round"/>':'');
+const osoba=(x,y,s,o={})=>{const {sk=SK.j,wl='#6b3b34',fr='kr',ub='#5aa9c9',le}=o;return wst(x,y,s,`${fr==='dl'?`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L37 38Q0 54-37 38Z" fill="${wl}"/>`:''}<path d="M-58 200L-56 108Q-58 52-18 43H18Q58 52 56 108L58 200Z" fill="${le?'#fff':ub}"/><path d="M-11 20H11V44Q0 56-11 44Z" fill="${sk}"/><path d="M-11 30Q0 40 11 30V36Q0 46-11 36Z" fill="#8a3b3b" opacity=".16"/>${le?`<path d="M-18 43L-4 76L-10 200H10L4 76L18 43L8 49Q0 56-8 49Z" fill="${ub}"/><path d="M-20 45Q-26 78-8 84M20 45Q27 70 16 82" fill="none" stroke="#33495c" stroke-width="4" stroke-linecap="round"/><circle cx="15" cy="87" r="6" fill="#33495c"/>`:''}${buzia(o)}`)};
+const lozko=(x,y,s,o={})=>{const {ko=['#5fb3b8','#2f7f93'],pot,brzuch=0}=o;return wst(x,y,s,`${cien(176,2,172,9,.16)}<path d="M34-24V-4M318-24V-4" stroke="#b9c6d2" stroke-width="8" stroke-linecap="round"/><circle cx="34" cy="0" r="7" fill="#5b6b7c"/><circle cx="318" cy="0" r="7" fill="#5b6b7c"/><rect x="0" y="-128" width="13" height="108" rx="6.500" fill="#fff"/><rect x="336" y="-94" width="13" height="74" rx="6.500" fill="#fff"/><rect x="6" y="-50" width="338" height="27" rx="12" fill="${G('#ffffff','#dfe9f1')}"/><g transform="rotate(-9 52 -78)"><rect x="14" y="-100" width="82" height="46" rx="20" fill="#fff"/></g>${wst(64,-92,.8,buzia(o)+(pot?'<path d="M-26-22q-6 9 0 11q6-2 0-11ZM29-16q-5 8 0 10q5-2 0-10Z" fill="#7cc3e6"/>':''),-7)}<path d="M80-38Q74-70 104-76Q152-80 184-${90+brzuch}Q206-${100+brzuch*2} 232-${92+brzuch}Q262-82 278-74Q302-68 326-66Q340-62 340-48Q340-36 330-36H92Q82-36 80-38Z" fill="${G(ko[0],ko[1],1)}"/><path d="M104-76Q94-70 94-56Q142-58 178-72Q172-82 168-84Q146-79 104-76Z" fill="#fff" opacity=".85"/><path d="M196-${84+brzuch*1.6}Q214-${92+brzuch*1.6} 234-82M280-56Q302-58 320-52" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".25"/>`)};
+const serce=(x,y,s=1,c='#d63a56')=>wst(x,y,s,`<path d="M0 26C-40 0-34-34-14-32C-6-31-2-24 0-18C2-24 6-31 14-32C34-34 40 0 0 26Z" fill="${c}"/><path d="M-22-14Q-20-24-12-24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>`);
+const pudelko=(x,y,s=1,{ko=['#ffffff','#e9eef6'],pas='#5b8fd0',ety='',e2='',w=112,h=72}={})=>wst(x,y,s,`${cien(0,h/2+2,w*.5,6,.18)}<path d="M${-w/2} ${-h/2}L${-w/2+12} ${-h/2-14}H${w/2+12}L${w/2} ${-h/2}Z" fill="${ko[1]}"/><path d="M${w/2} ${-h/2}L${w/2+12} ${-h/2-14}V${h/2-14}L${w/2} ${h/2}Z" fill="#3b1730" opacity=".16"/><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="4" fill="${G(ko[0],ko[1])}"/><rect x="${-w/2}" y="${h/2-15}" width="${w}" height="15" fill="${pas}"/>${ety?nap(0,e2?-10:0,ety,16.5)+(e2?nap(0,10,e2,14.5,'#3a5063'):''):''}`);
+const tabletka=(x,y,s=1,{c='#ffffff',kr='#ec7f8b'}={})=>wst(x,y,s,`${cien(0,13,20,4,.18)}<rect x="-22" y="-11" width="44" height="22" rx="11" fill="${c}"/><rect x="-22" y="0" width="44" height="11" rx="5.500" fill="#3b1730" opacity=".07"/><path d="M0-8V8" stroke="${kr}" stroke-width="2.500"/>`);
+const kropla=(x,y,s=1,c='#5cb3d9')=>wst(x,y,s,`<path d="M0-16C9-4 13 1 13 7A13 13 0 0 1-13 7C-13 1-9-4 0-16Z" fill="${c}"/><path d="M-6 6Q-6 12 0 14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>`);
+const kartka=(x,y,w,h,t='',{tyt='',kat=0,klips=0}={})=>`<g${kat?` transform="rotate(${kat} ${x+w/2} ${y+h/2})"`:''}><rect x="${x+3}" y="${y+6}" width="${w}" height="${h}" rx="12" fill="#3b1730" opacity=".13"/>${klips?`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+18}" rx="16" fill="${G('#c98f5c','#a56a3c')}"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${klips?6:12}" fill="#fff"/>${klips?`<rect x="${x+w/2-26}" y="${y-18}" width="52" height="18" rx="7" fill="#8fa1b3"/>`:''}${tyt?`${nap(x+16,y+28,tyt,16.5,'#0f2438','start')}<path d="M${x+16} ${y+39}H${x+w-16}" stroke="#dbe3ec" stroke-width="3" stroke-linecap="round"/>`:''}${t}</g>`;
+const okno=(x,y,w,h,pora=0)=>{const [a,b]=[['#a9ddf5','#e6f6fb'],['#2c2a63','#7d4b8c'],['#ffb98a','#ffe5b8'],['#1f2152','#553a7c']][pora],m=x+w/2;return `<rect x="${x-7}" y="${y-7}" width="${w+14}" height="${h+14}" rx="18" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${G(a,b)}"/>${pora%2?`<path d="M${x+w*.76} ${y+h*.24}a16 16 0 1 0 9 25a14 14 0 0 1-9-25Z" fill="#fff3cf"/><g fill="#fff"><circle cx="${x+w*.18}" cy="${y+h*.26}" r="1.800"/><circle cx="${x+w*.38}" cy="${y+h*.5}" r="1.500"/><circle cx="${x+w*.24}" cy="${y+h*.76}" r="1.800"/></g>`:pora===2?`<circle cx="${x+w*.7}" cy="${y+h*.62}" r="${h*.24}" fill="#fff6d8"/>`:`<circle cx="${x+w*.76}" cy="${y+h*.3}" r="${h*.18}" fill="#fff3b8"/><g fill="#fff"><circle cx="${x+w*.22}" cy="${y+h*.66}" r="${h*.14}"/><circle cx="${x+w*.36}" cy="${y+h*.58}" r="${h*.18}"/></g>`}<path d="M${m} ${y}V${y+h}" stroke="#fff" stroke-width="5"/>`};
+const zegar=(x,y,s=1,g=4,m=0)=>{const A=(t,r)=>`${(Math.sin(t)*r).toFixed(1)} ${(-Math.cos(t)*r).toFixed(1)}`;return wst(x,y,s,`<circle cy="4" r="34" fill="#3b1730" opacity=".12"/><circle r="34" fill="#fff"/><path d="M0-27V-23M27 0H23M0 27V23M-27 0H-23" stroke="#c3cfdd" stroke-width="3" stroke-linecap="round"/><path d="M0 0L${A((g%12+m/60)*Math.PI/6,13)}M0 0L${A(m*Math.PI/30,21)}" stroke="#5a3340" stroke-width="4.500" stroke-linecap="round"/>`)};
+const dzwoni=(x,y,s,o={})=>osoba(x,y,s,o)+wst(x,y,s,`<path d="M38 72L61 98L44 23" fill="none" stroke="#3b1730" stroke-width="29" stroke-linecap="round" stroke-linejoin="round" opacity=".06"/><path d="M38 72L61 98L44 23" fill="none" stroke="${o.le?'#fff':o.ub||'#5aa9c9'}" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><rect x="25" y="-18" width="17" height="38" rx="6" fill="#1b2440" transform="rotate(10 33 1)"/><circle cx="41" cy="10" r="11.500" fill="${o.sk||SK.j}"/>`);
+const chmura=(x,y,w,l,ox=60)=>{const h=l.length*23+24;return `<path d="M${x+ox-12} ${y+h-4}L${x+ox-6} ${y+h+20}L${x+ox+16} ${y+h-4}Z" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="22" fill="#fff"/>${l.map((t,i)=>nap(x+w/2,y+29+i*23,t,17)).join('')}`};
+const krople=(x,y,n,w,c,s=.8)=>Array.from({length:n},(_,i)=>kropla(x+(i+.5)*w/n,y,s,c)).join('');
+const grot=(x,y,r,c,s=1)=>`<path d="M-8-8L2 0L-8 8" transform="translate(${x} ${y}) rotate(${r}) scale(${s})" fill="none" stroke="${c}" stroke-width="6.500" stroke-linecap="round" stroke-linejoin="round"/>`;
+// Lekcja 15: mechaniczna zastawka z bliska (otwarta albo zablokowana skrzepliną), trzy karty pacjentów z listą do rozmowy i nocny dyżur.
+{const ZLY='#b8263c',DOB='#00706c',CIE='#0f2438',TLO={tlo:['#eefafa','#a9d6e2']},POD=['#8cc4d3','#4f8ea8'];
+// zastawka widziana z przodu, promień 100*s: zl 1 to skrzeplina na prawym płatku; id musi być inne dla każdej zastawki na rysunku
+const KR=[[-46,-22],[-50,14],[-38,40],[-40,-48],[0,-52],[1,-26],[-1,4],[2,32],[0,56]],KP=[[42,-42],[50,-12],[46,20],[36,46]];
+const zast=(x,y,s,zl,id)=>wst(x,y,s,`<circle cx="3" cy="9" r="101" fill="#3b1730" opacity=".16"/><circle r="100" fill="${G('#ffffff','#e3d3c9',1)}"/><circle r="90" fill="none" stroke="#c9b2a5" stroke-width="5" stroke-dasharray="1 11.850" stroke-linecap="round"/><circle r="80" fill="${G('#f4f8fb','#7f93a6',1)}"/><circle r="69" fill="#54687c"/>
+<clipPath id="~z${id}"><circle r="65"/></clipPath><circle r="65" fill="${G('#f0697a','#b3243f',1)}"/><g clip-path="url(#~z${id})">${[...KR,...(zl?[]:KP)].map(([a,b])=>`<ellipse cx="${a}" cy="${b}" rx="7.500" ry="5.500" fill="#ffa3a8" opacity=".85"/><ellipse cx="${a}" cy="${b}" rx="3.500" ry="2" fill="#e0566a" opacity=".6"/>`).join('')}
+${zl?`<path d="M16-70H70V70H16Q24 0 16-70Z" fill="${G('#a9bac9','#5d7387',1)}"/><path d="M27-50Q32-10 28 30" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".45"/>`:''}
+<rect x="-25" y="-68" width="11" height="136" rx="5" fill="${G('#7e93a6','#33475b',2)}"/>${zl?'':`<rect x="14" y="-68" width="11" height="136" rx="5" fill="${G('#7e93a6','#33475b',2)}"/>`}</g>
+${zl?`<g transform="translate(9 -1) scale(.8)"><path d="M18-54Q34-70 48-54Q66-50 62-32Q76-18 66-2Q74 16 58 26Q58 46 40 46Q28 60 16 46Q0 44 6 28Q-6 14 6 2Q-4-14 8-24Q2-44 18-54Z" fill="${G('#a3223f','#4f0d22',1)}"/><path d="M22-40Q34-48 42-38M14-10Q26-18 36-8M30 20Q42 12 52 20" fill="none" stroke="#e07a8a" stroke-width="5" stroke-linecap="round" opacity=".65"/></g>`:''}<path d="M-72-34Q-60-66-28-74" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity=".8"/>`);
+const lek=(x,y,t,o={})=>pudelko(x,y,1,{ety:t,w:116,h:52,pas:t==='warfaryna'?'#3b8fb0':'#e8a13c',...o});
+// --- krok 1: warfaryna zamieniona na nowszy lek, a na zastawce skrzeplina
+const PA15=[{wl:'#5a3b24',ub:'#6aa58f'},{wl:'#d3d6dd',fr:'pr',ub:'#5b8fd0',sk:SK.b,pol:.3},{wl:'#33242c',ub:'#8d7fc0',sk:SK.s}];
+const wstep=P=>scena(P,400,330,'Pacjent z mechaniczną zastawką serca. Zastawka w powiększeniu: skrzeplina zablokowała jeden z dwóch płatków. Niżej warfaryna odsunięta na bok, a przed pacjentem nowszy lek.',
+ `${osoba(92,92,1.18,{...PA15[1],us:'s'})}<path d="M112 176L214 62V198Z" fill="#ffffff" opacity=".5"/>${serce(104,182,.86)}${zast(286,120,1.02,1,'a')}
+ <path d="M0 262Q200 254 400 262V330H0Z" fill="${G(...POD)}"/>${lek(82,276,'warfaryna',{ko:['#e6edf1','#d3dde4'],pas:'#b4c3ce'})}${strzalka('M160 278H214',CIE)}${grot(222,278,0,CIE,.9)}${lek(306,276,'nowszy lek')}`,{...TLO,blask:[250,120,190]});
+// --- ćwiczenie 1: karta, stare wypisy i lista do rozmowy
+const karty=(P,s,live)=>{const nr=KO.indexOf(s.p),[n,pow,wyp]=PA[s.p],ot=s.wy.includes(s.p),kl=live&&!ot&&!s.oc[s.p]?' data-t="wypis" style="cursor:pointer"':'';
+ return scena(P,400,410,`Karta: ${n}. Lek: warfaryna. Powód: ${pow}. ${ot?'Stary wypis: '+wyp.join(' ')+'.':'Teczka ze starymi wypisami jest zamknięta.'} Lista do rozmowy: ${KO.filter(x=>s.oc[x]).map(x=>PA[x][0]+(s.oc[x][0]==='t'?' wpisany':' niewpisany')).join(', ')||'pusta'}.`,
+ `${kartka(20,32,224,150,`${wst(212,62,.62,buzia(PA15[nr]))}${nap(36,99,'lek: warfaryna',17,CIE,'start')}${nap(36,132,'powód:',16,'#566b7d','start')}${nap(36,156,pow,16.5,CIE,'start')}`,{tyt:n,klips:1})}
+ ${kartka(260,24,124,170,KO.map((x,i)=>{const o=s.oc[x],y=84+i*40;return `${nap(276,y+6,i+1+'.',16,'#566b7d','start')}${!o?`<circle cx="318" cy="${y}" r="15" fill="#f3f5f8"/>`:o[0]==='t'?`${wst(318,y,.48,buzia(PA15[i]))}${znak(356,y,x==='a',11)}`:nap(304,y+6,'nie',16,'#566b7d','start')}`}).join(''),{tyt:'Do rozmowy'})}
+ <g${kl}>${cien(200,396,180,7,.2)}<path d="M22 238a10 10 0 0 1 10-10H128l18 20H368a10 10 0 0 1 10 10V390H22Z" fill="${G('#f0b85c','#d08f35')}"/>
+ ${ot?`<g transform="rotate(-1.500 200 290)"><rect x="47" y="219" width="312" height="150" rx="12" fill="#3b1730" opacity=".13"/><rect x="44" y="212" width="312" height="150" rx="12" fill="#ffffff"/>${nap(62,240,'stary wypis',16,'#7a4a12','start')}<path d="M62 251H338" stroke="#dbe3ec" stroke-width="3" stroke-linecap="round"/>${nap(62,284,wyp[0],18.5,s.p==='a'?CIE:ZLY,'start')}${nap(62,310,wyp[1],18.5,s.p==='a'?CIE:ZLY,'start')}${s.p==='b'?zast(302,296,.36,0,'k'):s.p==='c'?`<circle cx="302" cy="296" r="33" fill="none" stroke="${ZLY}" stroke-width="4" stroke-dasharray="7 8" stroke-linecap="round"/>${nap(302,307,'?',32,ZLY)}`:serce(302,296,.95)}</g>`:''}
+ <path d="M14 ${ot?338:268}H386L378 392a10 10 0 0 1-10 9H32a10 10 0 0 1-10-9Z" fill="${G('#ffd583','#eda947')}"/>${ot?'':`<rect x="122" y="306" width="156" height="46" rx="12" fill="#ffffff"/>${nap(200,335,'stare wypisy',18)}`}</g>`,{...TLO,podl:[372,...POD],blask:[130,110,200]})};
+// --- ćwiczenie 2: zastawka po wybraniu leku i po czasie
+const czas=(P,s)=>{const zl=s.cz&&s.lk!=='w',ok=s.cz&&s.lk==='w';return scena(P,400,376,`Mechaniczna zastawka widziana z przodu. ${s.lk==='b'?'Bez leku.':'Lek: '+(s.lk==='w'?'warfaryna.':'nowszy lek doustny.')} ${zl?'Skrzeplina zablokowała jeden płatek i przejście dla krwi jest mniejsze.':'Oba płatki są otwarte i krew przepływa.'}`,
+ `${zast(200,136,1.2,zl?1:0,'c')}${zl?znak(296,54,0,17):ok?znak(296,54,1,17):''}<path d="M0 306Q200 297 400 306V376H0Z" fill="${G(...POD)}"/>
+ ${s.lk==='b'?`<g transform="translate(78 300)"><rect x="-56" y="-30" width="116" height="60" rx="10" fill="#ffffff" opacity=".45"/><rect x="-56" y="-30" width="116" height="60" rx="10" fill="none" stroke="${ZLY}" stroke-width="3.500" stroke-dasharray="7 8" stroke-linecap="round"/>${nap(2,6,'bez leku',17,ZLY)}</g>`:lek(76,306,s.lk==='w'?'warfaryna':'nowszy lek')}
+ ${s.lk==='w'?`${wst(168,304,1,`${cien(0,31,16,4,.2)}<path d="M-11-30H11V16a11 11 0 0 1-22 0Z" fill="#ffffff" opacity=".92"/><path d="M-8-6H8V15a8 8 0 0 1-16 0Z" fill="#c22f4a"/><rect x="-14" y="-38" width="28" height="13" rx="5" fill="#3b8fb0"/>`)}`:''}
+ ${s.cz?pigula(286,316,zl?'skrzeplina':'płatki się ruszają',zl?ZLY:DOB):''}`,{...TLO,blask:[200,136,200]})};
+// --- ćwiczenie 3: nocny dyżur. Osoba na dyżurze przy blacie z lekami, za nią pacjent
+const NAP={o:'traci ochronę przed skrzepliną',z:'dwa leki, ryzyko krwawienia',w:'dostaje zły lek aż do wizyty',t:'lekarz decyduje, co podać'};
+const noc=(P,s)=>{const d=s.d,N={ub:'#26a6a0',fr:'kok',wl:'#4a2f28',us:'n'};return scena(P,400,410,`Nocny dyżur. Pacjent z mechaniczną zastawką leży w łóżku, na blacie stoi nowszy lek. ${d?'Decyzja: '+DE[d]+'. Skutek: '+NAP[d]+'.':'Zbliża się pora dawki.'}`,
+ `${okno(26,28,78,62,d==='o'?2:3)}${d==='o'?zegar(148,60,.8,7,0):d==='w'||d==='t'?'':zegar(148,60,.8,9,50)}${lozko(8,300,.7,{...PA15[1],oc:'z',ko:['#6fb1cf','#2f6f95']})}<path d="M84 230L98 176H168Z" fill="#ffffff" opacity=".45"/>${zast(150,154,.4,0,'n')}
+ ${d==='t'?dzwoni(318,176,1.12,N):osoba(318,176,1.12,N)}
+ ${d==='t'?chmura(150,14,236,['„Mechaniczna zastawka','i nowszy lek. Co podać?”'],158):''}
+ ${d==='w'?kartka(126,24,122,70,nap(142,76,'zastawka?',16,'#566b7d','start'),{tyt:'Na wizytę',kat:-3}):''}
+ <path d="M0 330Q200 322 400 330V410H0Z" fill="${G('#f3f8fb','#a9c4d6')}"/>
+ ${d==='o'?`${lek(86,330,'nowszy lek',{ko:['#e6edf1','#cfdae2'],pas:'#b4c3ce'})}${znak(146,304,0,14)}`:lek(86,330,'nowszy lek')+(d==='z'?lek(226,330,'warfaryna')+krople(292,322,3,84,'#c22f3d',.8):tabletka(176,346,.9))}
+ ${d?pigula(200,386,NAP[d],d==='t'?DOB:ZLY):''}`,{tlo:['#d5e6f4','#7fa6c9'],blask:[250,150,190]})};
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=[karty,czas,noc][s.f]('b',s,1)}}}
+
+// ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
-const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+const nowy=()=>({step:0,pyt:1,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
 let S=nowy();
 $('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
-$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+$('ktore').innerHTML=[1,2,3].map(i=>`<button data-p="${i}">${i}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt" id="pyt${i}"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
 document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
 $('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
 $('odp').textContent=INFO.odprawa;
 // Lista z kroku 5, pogrupowana według tego, kogo zapytać
 const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
  return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+// najbliższe pytanie bez odpowiedzi, najpierw dalsze, potem pominięte; 4 to krok „U nas”
+const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||4;
+// przewija tylko tyle, żeby było widać wyjaśnienie
+const pokaz=e=>{if(!e||!e.getClientRects().length)return;const r=e.getBoundingClientRect(),g=document.querySelector('nav').getBoundingClientRect().bottom;if(r.bottom>innerHeight-12||r.top<g)e.scrollIntoView({block:'nearest'})};
 const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
  KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
  sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
  document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
-  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h;e.className='fb '+(a===null?'':QS[i].o[a][1]?'dobrze':'zle')}});
  const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
- $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ $('score').textContent=an.length<3?'':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Wróć do pytań oznaczonych ×.`;
+ // Test pokazuje jedno pytanie naraz. Pozostałe są ukryte, ale zostają na stronie (czyta je katalog i powtórka).
+ [1,2,3].forEach(i=>{const a=S.q[i],w=a===null?0:QS[i].o[a][1]?1:2,b=$('ktore').children[i-1];$('pyt'+i).hidden=i!==S.pyt;b.textContent=[i,'✓','×'][w];b.className=['','yes','no'][w];b.setAttribute('aria-label',`Pytanie ${i}, ${['bez odpowiedzi','poprawnie','do poprawy'][w]}`);i===S.pyt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ const cel=dokad();$('nast').innerHTML=(cel>3?'Jak jest u was?':cel<=S.pyt?'Wróć do pominiętego':'Dalej')+' <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';$('nast').hidden=S.q[S.pyt]===null;
+ // Przycisk „dalej” pokazuje się dopiero po odpowiedzi. Kto chce pominąć pytanie, ma kroki u góry i numery pytań.
+ $('cta').hidden=S.q[0]===null;$('lis').hidden=!S.c.some(v=>v>0)&&S.c.includes(null);$('nota').hidden=S.step>0;$('notak').hidden=!S.step||!!$('karta').dataset.zat;
  document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
  $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
  try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
 const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
-const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{const o=$(id).closest('details');if(o)o.open=true;getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k],[data-p],[data-okno],[data-zamknij]');if(!b)return;const d=b.dataset;
+ if(d.okno)return $(d.okno).showModal();
+ if('zamknij'in d)return b.closest('dialog').close();
+ if(d.p)return pytanie(+d.p);
  if(d.go)return go(+d.go,1);
  if(d.k)return kopiuj(...d.k.split(' '));
  if(d.t)sim.act(S.s,d.t);
  if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
  if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
- draw()});
+ draw();if(d.a){const w=$('fb'+b.parentNode.dataset.q),n=$(b.parentNode.dataset.q==='0'?'cta':'nast');pokaz(n.getBoundingClientRect().bottom-w.getBoundingClientRect().top<innerHeight-170?n:w)}if(d.t)pokaz($('kom'))});
+const pytanie=i=>{S.pyt=i;draw();const h=$('q'+i);h.tabIndex=-1;h.focus({preventScroll:true});scrollTo(0,0)};
+$('nast').onclick=()=>{const i=dokad();i>3?go(4,1):pytanie(i)};
+document.querySelectorAll('dialog').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.close()}));
 $('reset').onclick=()=>{S.s=sim.start();draw()};
-$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+$('nowa').onclick=()=>{$('ono').close();S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
 addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
 const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
 const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
@@ -362,9 +498,6 @@ const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 $('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
 addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
-// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
-if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
- for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
 draw();
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
 }
