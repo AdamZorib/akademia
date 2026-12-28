@@ -10,7 +10,7 @@
 <meta property="og:description" content="Krótkie, darmowe lekcje o prawdziwych pomyłkach w szpitalach. Wersja do oceny przez personel medyczny.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://adamzorib.github.io/akademia/podglad.png">
-<meta name="claude:search" content="Portal z krótkimi, interaktywnymi lekcjami po polsku o prawdziwych zdarzeniach w szpitalach. Czytelnik wybiera miejsce pracy, temat albo słowo, otwiera pięciominutową lekcję, widzi swój postęp i codziennie odpowiada na pięć pytań. Jest też strona dla specjalistów, którzy sprawdzają lekcje. Kolorowe kafle z rysunkami, ciemny pasek u góry. Szkolenia, e-learning, bezpieczeństwo pacjenta.">
+<meta name="claude:search" content="Portal z krótkimi, interaktywnymi lekcjami po polsku o prawdziwych zdarzeniach w szpitalach. Czytelnik wybiera miejsce pracy, temat albo słowo, otwiera pięciominutową lekcję, widzi swój postęp i codziennie odpowiada na pięć pytań. Jest też strona dla specjalistów, którzy sprawdzają lekcje. Mapa w kształcie szpitala, kafelki tematów z ikonami, ciemny pasek u góry. Szkolenia, e-learning, bezpieczeństwo pacjenta.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--btn:#08212b;--btnt:#fff}
@@ -45,21 +45,44 @@ header>div{padding:34px max(4vw,16px)}header p{font-size:19px}
 #postep .dz{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}.go{display:inline-flex;align-items:center;min-height:48px;background:var(--btn);color:var(--btnt);border-radius:10px;padding:10px 20px;font-weight:600;text-decoration:none}.go:hover{text-decoration:underline;text-underline-offset:4px}
 .link{border:0;padding:0;text-decoration:underline;text-underline-offset:4px}
 /* Wybór */
-#gdzie{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px;background:none;border:2px solid var(--line);border-radius:10px;padding:9px 16px}
 button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
-.szuk{display:grid;gap:6px;font-weight:600;align-content:start}.wyb{display:grid;gap:18px 24px;margin-top:20px;max-width:880px}@media(min-width:760px){.wyb{grid-template-columns:1fr 1fr}}
+.szuk{display:grid;gap:6px;font-weight:600;align-content:start;margin-top:22px;max-width:560px}
 .dz2{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-input,select{font:17px Barlow,sans-serif;color:inherit;background:var(--bg);border:2px solid var(--line);border-radius:10px;min-height:48px;padding:8px 14px;width:100%}
-#ile{margin-top:18px;font-weight:600}
+input{font:17px Barlow,sans-serif;color:inherit;background:var(--bg);border:2px solid var(--line);border-radius:10px;min-height:48px;padding:8px 14px;width:100%}
+#ile{font-weight:600}
 .soft{background:var(--soft)}.kroki{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:22px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
 .kroki b{display:block;font:700 23px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif;margin-bottom:4px}
 footer{font-size:16px}footer .in{display:grid;gap:8px 44px}@media(min-width:760px){footer .in{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){#lista svg{height:170px}#lista .lek{padding:16px}}
+@media(max-width:600px){#lista{gap:10px}#lista .lek,#dzis{grid-template-columns:104px minmax(0,1fr);gap:4px 14px;padding:12px;align-items:center}#lista .lek svg,#lista .lek .ram,#dzis svg,#dzis .ram{height:92px}#lista .lek>span:first-child{grid-row:1/span 2}#lista .lek>div:last-child{grid-column:2}#lista h3,#dzis h3{font-size:20px}#lista p{display:none}#dzis p{font-size:15px;line-height:1.35}#lista small{margin-top:.3em}.zr{padding:2px 10px;font-size:14px}#dzis{padding:14px max(4vw,16px)}}
+/* Co to jest */
+.ik{display:block;width:28px;height:28px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+header h1{font-size:clamp(33px,4.6vw,50px)}
+.co{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:16px}.co li{display:flex;gap:14px;align-items:center;line-height:1.35}.co b{display:block;font-size:19px}
+.co .kol{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:#ffd75e;color:#08212b}.co li:nth-child(2) .kol{background:#8fdcef}.co li:nth-child(3) .kol{background:#a9e5b8}
+.fakty{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;font-size:15px;font-weight:600}.fakty li{border:2px solid #86a9b5;border-radius:999px;padding:3px 12px}
+.akcje{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-top:24px}.akcje .powt{margin:0}.akcje a:not(.powt),.akcje button{color:#fff;min-height:48px;display:inline-flex;align-items:center}
+/* Mapa szpitala */
+.plan{display:grid;gap:30px 44px;margin-top:20px}@media(min-width:900px){.plan{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.plan h3{margin-bottom:4px}.plan p{margin:0 0 12px;font-size:16px}
+.dach{display:block;width:100%;height:auto;color:var(--line)}
+#gdzie{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px;margin:0;background:var(--line);border:3px solid var(--line)}
+#gdzie button{--p:var(--bg);display:flex;align-items:center;gap:10px;min-height:76px;text-align:left;border:0;border-radius:0;background:var(--p);padding:8px 12px;font-size:16px;line-height:1.15;grid-column:span 3}
+#gdzie [data-m=por]{--p:var(--ld0)}#gdzie [data-m=dzieci]{--p:var(--ld1)}#gdzie [data-m=odd]{--p:var(--ld2)}#gdzie [data-m=blok]{--p:var(--ld3)}#gdzie [data-m=zab]{--p:var(--ld4)}#gdzie [data-m=apt]{--p:var(--ld5)}#gdzie [data-m=sor]{--p:var(--ld6)}
+#gdzie [data-m=zab]{grid-column:span 4}#gdzie [data-m=apt]{grid-column:span 2}#gdzie [data-m=sor]{grid-column:span 6}
+#gdzie small,#temat small{display:block;font-weight:500;font-size:14px;margin-top:2px}
+#gdzie button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}#gdzie button:focus-visible{position:relative;z-index:1}
+#temat{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}#temat button{display:flex;align-items:center;gap:10px;text-align:left;min-height:66px;padding:8px 12px;font-size:16px;line-height:1.15}#temat button:disabled{border-style:dashed;cursor:default}
+.wynik{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:28px;scroll-margin-top:16px}.wynik h2{flex:1 1 100%}.wynik #ile{margin:0}
+#wiecej{margin-top:20px}
+.kroki .ik{margin-bottom:8px}
+@media(max-width:600px){#gdzie button,#temat button{padding:8px 9px;gap:8px;font-size:15px}#gdzie .ik,#temat .ik{width:25px;height:25px}}
+@media(max-width:350px){#temat{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:root{--ld0:#f8cfe2;--ld1:#ffe699;--ld2:#c4e9f4;--ld3:#c8ecd1;--ld4:#e4d9f8;--ld5:#ffd9c2;--ld6:#ffc4b5}
 /* Ciemny motyw */
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--btn:#eaf6fa;--btnt:#0d1a20}}
-:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--btn:#eaf6fa;--btnt:#0d1a20}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--btn:#eaf6fa;--btnt:#0d1a20;--ld0:#4a2338;--ld1:#4a3b0c;--ld2:#123f4d;--ld3:#17432a;--ld4:#372852;--ld5:#50301c;--ld6:#571f12}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--btn:#eaf6fa;--btnt:#0d1a20;--ld0:#4a2338;--ld1:#4a3b0c;--ld2:#123f4d;--ld3:#17432a;--ld4:#372852;--ld5:#50301c;--ld6:#571f12}
 </style>
 </head>
 <body>
@@ -83,34 +106,43 @@ footer{font-size:16px}footer .in{display:grid;gap:8px 44px}@media(min-width:760p
 <header>
   <div>
     <h1>Pięć minut o&nbsp;pomyłce, która już się komuś zdarzyła</h1>
-    <p>Każda lekcja wychodzi od prawdziwych zdarzeń z&nbsp;zagranicznych alertów bezpieczeństwa. Najpierw próbujesz, potem widzisz, dlaczego uważni ludzie wpadli w&nbsp;tę pułapkę. Na końcu sprawdzasz własny oddział.</p>
-    <p>Działa na telefonie. Bez logowania i&nbsp;bez zbierania danych: postęp zostaje tylko w&nbsp;tej przeglądarce.</p>
-    <a class="powt" href="powtorka.html">Masz dwie minuty? Pięć pytań na dziś</a>
+    <ul class="co" id="co">
+      <li><span class="kol" data-ik="zdarz"></span><span><b>Poznajesz prawdziwe zdarzenie</b>z&nbsp;alertów z&nbsp;Wielkiej Brytanii, Francji i&nbsp;USA</span></li>
+      <li><span class="kol" data-ik="dotk"></span><span><b>Próbujesz na rysunku</b>tu możesz się pomylić i&nbsp;nikomu nic się nie stanie</span></li>
+      <li><span class="kol" data-ik="lista"></span><span><b>Sprawdzasz swój oddział</b>kilka pytań i&nbsp;gotowa lista, co wyjaśnić</span></li>
+    </ul>
+    <ul class="fakty" id="fakty"><li>5 minut</li><li>za darmo</li><li>bez logowania</li><li>na telefon</li></ul>
+    <div class="akcje"><a class="powt" href="#mapa">Znajdź lekcję dla siebie</a><a href="powtorka.html">Pięć pytań na dziś</a><button class="link" id="jak" hidden>Co to jest?</button></div>
   </div>
   <a class="lek" id="dzis"></a>
 </header>
 <main>
   <div class="in">
-    <h2>Gdzie pracujesz?</h2>
-    <div id="gdzie" role="group" aria-label="Miejsce pracy"></div>
-    <div class="wyb"><label class="szuk" for="temat">O czym?<select id="temat"></select></label>
-    <label class="szuk" for="szukaj">Albo wpisz słowo, na przykład „tlen”<input id="szukaj" type="search" autocomplete="off"></label></div>
-    <p id="ile" aria-live="polite"></p>
-    <div class="dz2"><button id="bezz" aria-pressed="false" hidden>Ukryj zrobione</button><button id="czysc" hidden>Pokaż wszystkie lekcje</button></div>
+    <h2 id="mapa" tabindex="-1">Mapa lekcji</h2>
+    <div class="plan">
+      <div><h3 id="hg">Gdzie pracujesz?</h3><p>Wybierz miejsce w&nbsp;szpitalu.</p>
+        <svg class="dach" viewBox="0 0 400 44" aria-hidden="true"><path d="M8 44V30H392V44" fill="none" stroke="currentColor" stroke-width="3"/><path d="M150 30V22H250V30" fill="none" stroke="currentColor" stroke-width="3"/><path d="M192 5V17M208 5V17M192 11H208" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M330 30V8M330 9l22 6-22 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
+        <div id="gdzie" role="group" aria-labelledby="hg"></div></div>
+      <div><h3 id="ht">O&nbsp;czym?</h3><p id="tuile"></p>
+        <div id="temat" role="group" aria-labelledby="ht"></div>
+        <label class="szuk" for="szukaj">Albo wpisz słowo, na przykład „tlen”<input id="szukaj" type="search" autocomplete="off"></label></div>
+    </div>
+    <div class="wynik" id="wynik"><h2 id="hw"></h2><p id="ile" aria-live="polite"></p><button id="bezz" aria-pressed="false" hidden>Ukryj zrobione</button><button id="czysc" hidden>Pokaż całą mapę</button></div>
     <div id="lista"></div>
+    <button id="wiecej" hidden></button>
   </div>
   <div class="soft" id="raport"><div class="in">
     <h2>Jak poprowadzić lekcję na raporcie</h2>
     <ol class="kroki">
-      <li><b>Dzień wcześniej</b>Wybierz lekcję i&nbsp;przejdź ją samodzielnie. Zajmuje około pięciu minut.</li>
-      <li><b>Na raporcie</b>Otwórz krok „U&nbsp;nas” i&nbsp;przeczytaj „Minutę na odprawie”. Zapytaj, czy coś takiego już się u&nbsp;Was zdarzyło.</li>
-      <li><b>Po raporcie</b>Odpowiedzcie razem na sześć pytań o&nbsp;oddział. „Nie” i&nbsp;„nie wiem” złożą się w&nbsp;listę do skopiowania, z&nbsp;podpowiedzią, kogo zapytać.</li>
-      <li><b>Przez następne dni</b>Wydrukuj z&nbsp;lekcji kartę na tablicę, gdy sprawdzi ją specjalista. Wracaj do <a href="powtorka.html">pięciu pytań na dziś</a>.</li>
+      <li><span data-ik="zegar"></span><b>Dzień wcześniej</b>Przejdź lekcję samodzielnie. To około pięciu minut.</li>
+      <li><span data-ik="rozm"></span><b>Na raporcie</b>Przeczytaj „Minutę na odprawie” z&nbsp;kroku „U&nbsp;nas” i&nbsp;zapytaj, czy u&nbsp;Was też tak było.</li>
+      <li><span data-ik="lista"></span><b>Po raporcie</b>Odpowiedzcie razem na pytania o&nbsp;oddział. Lista spraw do wyjaśnienia zrobi się sama.</li>
+      <li><span data-ik="druk"></span><b>Potem</b>Gdy lekcję sprawdzi specjalista, wydrukuj z&nbsp;niej kartę na tablicę.</li>
     </ol>
   </div></div>
 </main>
 <footer><div class="in">
-  <div><h3>Wersje próbne</h3><p>Lekcje przygotowano z&nbsp;pomocą AI. Żadnej nie zatwierdził jeszcze specjalista. Przy każdej jest napisane, kto powinien ją sprawdzić przed użyciem w&nbsp;szkoleniu. To możesz być Ty: <a href="zatwierdzanie.html">sprawdź lekcję</a>. Lekcje nie zastępują procedur szpitala ani decyzji lekarza. Liczymy odwiedziny stron narzędziem <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>, które nie używa ciasteczek.</p></div>
+  <div><h3>Wersje próbne</h3><p>Lekcje przygotowano z&nbsp;pomocą AI. Żadnej nie zatwierdził jeszcze specjalista. Przy każdej jest napisane, kto powinien ją sprawdzić przed użyciem w&nbsp;szkoleniu. To możesz być Ty: <a href="zatwierdzanie.html">sprawdź lekcję</a>. Lekcje nie zastępują procedur szpitala ani decyzji lekarza. Twój postęp zapisuje się tylko w&nbsp;tej przeglądarce. Liczymy odwiedziny stron narzędziem <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>, które nie używa ciasteczek.</p></div>
   <div><h3>Źródła</h3><p>Alerty i&nbsp;materiały NHS England, MHRA i&nbsp;innych urzędów z&nbsp;Wielkiej Brytanii, HAS z&nbsp;Francji oraz CDC i&nbsp;FDA z&nbsp;USA. Brytyjskie informacje sektora publicznego są na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>, a&nbsp;opisy zdarzeń HAS na <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie. Żadna z&nbsp;tych instytucji go nie zatwierdziła. Dokładne źródło i&nbsp;data są na końcu każdej lekcji.</p></div>
 </div></footer>
 <script>
@@ -199,6 +231,10 @@ const L=[
 {"f":"80-zapalenie-opon-i-grypa","t":"Zapalenie opon wzięte za grypę","o":"Mężczyzna dostał gorączki w czasie epidemii grypy, a o wysypkę nikt nie zapytał. Lekcja uczy, jak obejrzeć skórę i co zrobić, gdy plamki nie bledną.","m":"sor dzieci odd zab","g":"zak rozm obj","s":"zapalenie opon mózgowo-rdzeniowych meningokoki sepsa plamica wybroczyny wysypka gorączka grypa ból głowy sztywny kark światłowstręt test szklanki niemowlę ciemiączko nakłucie lędźwiowe posiew antybiotyk ceftriakson dyspozytor karetka pogotowie ratownik nocna pomoc maseczka","k":"lekarz medycyny ratunkowej, pediatra lub specjalista chorób zakaźnych oraz ratownik lub dyspozytor medyczny","c":["rgb(246, 195, 221)","rgb(102, 35, 74)"],"a":"lekcje/80-zapalenie-opon-i-grypa/index.html","r":"<svg viewBox=\"0 0 410 306\"><rect x=\"4\" y=\"4\" width=\"402\" height=\"298\" rx=\"14\" fill=\"#fffef4\" stroke=\"#08212b\" stroke-width=\"4\"><\/rect><rect x=\"24\" y=\"22\" width=\"362\" height=\"206\" rx=\"12\" fill=\"#16243f\"><\/rect><text x=\"302\" y=\"96\" text-anchor=\"middle\" fill=\"#fff\" style=\"font-size:46px\">3:00<\/text><text x=\"302\" y=\"132\" text-anchor=\"middle\" fill=\"#fff\" style=\"font-size:19px\">drugi telefon<\/text><text x=\"302\" y=\"160\" text-anchor=\"middle\" fill=\"#ffb3a1\" style=\"font-size:19px\">„ma plamy”<\/text><g transform=\"translate(8 8) scale(.94)\"><g stroke=\"#050d18\" stroke-width=\"4.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M80 84L54 132M140 84L166 132\" stroke=\"#050d18\" stroke-width=\"25\" fill=\"none\"><\/path><path d=\"M80 84L54 132M140 84L166 132\" stroke=\"#f2c9a6\" stroke-width=\"16\" fill=\"none\"><\/path><circle cx=\"51\" cy=\"139\" r=\"8\" fill=\"#f2c9a6\"><\/circle><circle cx=\"169\" cy=\"139\" r=\"8\" fill=\"#f2c9a6\"><\/circle><path d=\"M74 146H146V218H115V160H105V218H74Z\" fill=\"#f2c9a6\"><\/path><path d=\"M74 146H146V160H74Z\" fill=\"#dfe7ea\"><\/path><path d=\"M74 76Q74 66 86 66H134Q146 66 146 76V146H74Z\" fill=\"#f2c9a6\"><\/path><path d=\"M72 218H106V226H66Q64 218 72 218ZM114 218H148Q156 218 154 226H114Z\" fill=\"#f2c9a6\"><\/path><circle cx=\"110\" cy=\"42\" r=\"21\" fill=\"#f2c9a6\"><\/circle><\/g><path d=\"M102 40h1M117 40h1\" stroke=\"#050d18\" stroke-width=\"5\" stroke-linecap=\"round\"><\/path><path d=\"M103 52q7-5 14 0\" fill=\"none\" stroke=\"#050d18\" stroke-width=\"3.5\" stroke-linecap=\"round\"><\/path><path d=\"M92 38q4 3 4 7M128 38q-4 3-4 7\" stroke=\"#d9674f\" stroke-width=\"3\" fill=\"none\"><\/path><path d=\"M103 118q7 5 14 0\" fill=\"none\" stroke=\"#c99a74\" stroke-width=\"3\"><\/path><circle cx=\"86\" cy=\"176\" r=\"3\" fill=\"#a3123a\"><\/circle><circle cx=\"94\" cy=\"190\" r=\"4\" fill=\"#a3123a\"><\/circle><circle cx=\"84\" cy=\"204\" r=\"3\" fill=\"#a3123a\"><\/circle><circle cx=\"92\" cy=\"214\" r=\"3\" fill=\"#a3123a\"><\/circle><circle cx=\"128\" cy=\"172\" r=\"3\" fill=\"#a3123a\"><\/circle><circle cx=\"134\" cy=\"186\" r=\"4\" fill=\"#a3123a\"><\/circle><circle cx=\"126\" cy=\"198\" r=\"3\" fill=\"#a3123a\"><\/circle><circle cx=\"136\" cy=\"210\" r=\"4\" fill=\"#a3123a\"><\/circle><circle cx=\"90\" cy=\"162\" r=\"2.5\" fill=\"#a3123a\"><\/circle><circle cx=\"90\" cy=\"90\" r=\"4\" fill=\"#a3123a\"><\/circle><circle cx=\"104\" cy=\"82\" r=\"3\" fill=\"#a3123a\"><\/circle><circle cx=\"122\" cy=\"96\" r=\"5\" fill=\"#a3123a\"><\/circle><circle cx=\"134\" cy=\"84\" r=\"3\" fill=\"#a3123a\"><\/circle><circle cx=\"96\" cy=\"108\" r=\"4\" fill=\"#a3123a\"><\/circle><circle cx=\"112\" cy=\"126\" r=\"4\" fill=\"#a3123a\"><\/circle><circle cx=\"130\" cy=\"116\" r=\"3\" fill=\"#a3123a\"><\/circle><circle cx=\"86\" cy=\"130\" r=\"3\" fill=\"#a3123a\"><\/circle><circle cx=\"60\" cy=\"114\" r=\"3\" fill=\"#a3123a\"><\/circle><circle cx=\"158\" cy=\"112\" r=\"3\" fill=\"#a3123a\"><\/circle><\/g><rect x=\"35\" y=\"246\" width=\"340\" height=\"44\" rx=\"10\" fill=\"#b3270a\"><\/rect><text x=\"205\" y=\"275\" text-anchor=\"middle\" fill=\"#fff\" style=\"font-size:19px\">pięć godzin później<\/text><\/svg>"},
 {"f":"81-cudzy-oddzial","t":"Pacjent na oddziale, który nie leczy jego choroby","o":"Mężczyzna z czarnymi wymiotami trafił na urologię, bo na gastrologii nie było łóżka. Lekcja uczy, co ustalić przed przyjęciem i kogo wołać, gdy jest gorzej.","m":"odd sor dzieci","g":"rozm obj opieka","s":"pacjent z innego oddziału brak łóżek wolne łóżko dostawka przeniesienie lekarz prowadzący gastrolog urologia ortopedia krwotok z przewodu pokarmowego czarne wymioty fusowate czarny stolec niedrożność hemoglobina wyniki zlecenie ustne dieta migdałek myśli samobójcze psychiatria lekarz dyżurny","k":"lekarz chorób wewnętrznych lub gastrolog, psychiatra, pielęgniarka lub pielęgniarz oddziału oraz osoba, która zarządza łóżkami","c":["rgb(230, 213, 148)","rgb(78, 67, 14)"],"a":"lekcje/81-cudzy-oddzial/index.html","r":"<svg viewBox=\"0 0 410 306\"><rect x=\"4\" y=\"4\" width=\"402\" height=\"298\" rx=\"14\" fill=\"#fffef4\" stroke=\"#08212b\" stroke-width=\"4\"><\/rect><path d=\"M26 24H384V230H26Z\" fill=\"#fff\" stroke=\"#08212b\" stroke-width=\"5\" stroke-linejoin=\"round\"><\/path><rect x=\"29\" y=\"27\" width=\"352\" height=\"96\" fill=\"#f3f0e6\"><\/rect><path d=\"M26 126H384\" stroke=\"#08212b\" stroke-width=\"5\"><\/path><text x=\"42\" y=\"49\" text-anchor=\"start\" fill=\"#08212b\" style=\"font-size:17px\">gastrologia<\/text><text x=\"368\" y=\"49\" text-anchor=\"end\" fill=\"#b3270a\" style=\"font-size:16px\">brak łóżek<\/text><text x=\"42\" y=\"151\" text-anchor=\"start\" fill=\"#08212b\" style=\"font-size:17px\">urologia<\/text><rect x=\"35\" y=\"75\" width=\"80\" height=\"30\" rx=\"15\" fill=\"#fff\" stroke=\"#b3270a\" stroke-width=\"3.5\"><\/rect><text x=\"75\" y=\"95\" text-anchor=\"middle\" fill=\"#b3270a\" style=\"font-size:15px\">obchód<\/text><rect x=\"122\" y=\"75\" width=\"80\" height=\"30\" rx=\"15\" fill=\"#fff\" stroke=\"#b3270a\" stroke-width=\"3.5\"><\/rect><text x=\"162\" y=\"95\" text-anchor=\"middle\" fill=\"#b3270a\" style=\"font-size:15px\">wyniki<\/text><rect x=\"209\" y=\"75\" width=\"80\" height=\"30\" rx=\"15\" fill=\"#fff\" stroke=\"#b3270a\" stroke-width=\"3.5\"><\/rect><text x=\"249\" y=\"95\" text-anchor=\"middle\" fill=\"#b3270a\" style=\"font-size:15px\">numer<\/text><rect x=\"296\" y=\"75\" width=\"80\" height=\"30\" rx=\"15\" fill=\"#fff\" stroke=\"#b3270a\" stroke-width=\"3.5\"><\/rect><text x=\"336\" y=\"95\" text-anchor=\"middle\" fill=\"#b3270a\" style=\"font-size:15px\">dieta<\/text><path d=\"M48 218V174M152 218V194\" stroke=\"#08212b\" stroke-width=\"5\" stroke-linecap=\"round\"><\/path><rect x=\"48\" y=\"196\" width=\"104\" height=\"14\" rx=\"4\" fill=\"#fff\" stroke=\"#08212b\" stroke-width=\"4\"><\/rect><path d=\"M86 196Q88 176 108 176H140Q150 176 150 196Z\" fill=\"#8fb0dc\" stroke=\"#08212b\" stroke-width=\"4\"><\/path><circle cx=\"70\" cy=\"181\" r=\"13\" fill=\"#f2c9a6\" stroke=\"#08212b\" stroke-width=\"4\"><\/circle><path d=\"M64 179h1M74 179h1\" stroke=\"#08212b\" stroke-width=\"4.5\" stroke-linecap=\"round\"><\/path><path d=\"M65 188q4-3 8 0\" fill=\"none\" stroke=\"#08212b\" stroke-width=\"3\" stroke-linecap=\"round\"><\/path><rect x=\"188\" y=\"148\" width=\"80\" height=\"30\" rx=\"15\" fill=\"none\" stroke=\"#a9b7bd\" stroke-width=\"3\" stroke-dasharray=\"6 6\"><\/rect><rect x=\"280\" y=\"148\" width=\"80\" height=\"30\" rx=\"15\" fill=\"none\" stroke=\"#a9b7bd\" stroke-width=\"3\" stroke-dasharray=\"6 6\"><\/rect><rect x=\"188\" y=\"188\" width=\"80\" height=\"30\" rx=\"15\" fill=\"none\" stroke=\"#a9b7bd\" stroke-width=\"3\" stroke-dasharray=\"6 6\"><\/rect><rect x=\"280\" y=\"188\" width=\"80\" height=\"30\" rx=\"15\" fill=\"none\" stroke=\"#a9b7bd\" stroke-width=\"3\" stroke-dasharray=\"6 6\"><\/rect><rect x=\"35\" y=\"246\" width=\"340\" height=\"44\" rx=\"10\" fill=\"#b3270a\"><\/rect><text x=\"205\" y=\"275\" text-anchor=\"middle\" fill=\"#fff\" style=\"font-size:19px\">wszystko zostało na gastrologii<\/text><\/svg>"}
 ];
+const IK={zdarz:'<path d="M6 3h9l4 4v14H6zM15 3v4h4M12 10v5M12 18v.01"/>',dotk:'<path d="M9 13V5a2 2 0 0 1 4 0v6l5 1.4a2 2 0 0 1 1.4 2.4L18 21h-7l-5-6a1.8 1.8 0 0 1 3-2z"/>',lista:'<path d="M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M12 6h8M12 12h8M12 18h8"/>',zegar:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>',druk:'<path d="M7 9V3h10v6M7 17H4V9h16v8h-3M7 14h10v7H7z"/>',
+sor:'<path d="M4 17H2V6h11v11H9M13 9h4l5 4v4h-2M15 17h-2M5 11h5M7.500 8.500v5"/><circle cx="6.500" cy="17.500" r="2"/><circle cx="17.500" cy="17.500" r="2"/>',odd:'<path d="M3 5v14M3 16h18v3M21 16v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="12" r="1.800"/>',blok:'<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M6 11h3l2-4 3 7 1.500-3H18M9 21h6"/>',por:'<circle cx="12" cy="12" r="9"/><path d="M9 11v.01M15 11v.01M9 15c1.800 1.600 4.200 1.600 6 0M12 3c-2 1.500-.5 3.500 1.500 3"/>',dzieci:'<circle cx="5.500" cy="6.500" r="2.500"/><circle cx="18.500" cy="6.500" r="2.500"/><circle cx="12" cy="13" r="8"/><path d="M9 12v.01M15 12v.01M10.500 16h3"/>',zab:'<path d="M6 3H4v5a5 5 0 0 0 10 0V3h-2M9 13v3a5 5 0 0 0 10 0v-2"/><circle cx="19" cy="12" r="2"/>',apt:'<path d="M7 3h10v4H7zM8 7v13a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V7M12 11v6M9.500 14h5"/>',
+leki:'<rect x="2.500" y="8" width="19" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M9 9l6 6"/>',tlen:'<path d="M3 9h11a3 3 0 1 0-3-3M3 13h15a3 3 0 1 1-3 3M3 17h7"/>',sprz:'<path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/>',zak:'<circle cx="12" cy="12" r="5"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.600 5.600l2.900 2.900M15.500 15.500l2.900 2.900M18.400 5.600l-2.900 2.900M8.500 15.500l-2.900 2.900"/>',oper:'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.500 7.800L20 17M8.500 16.200L20 7"/>',rozm:'<path d="M3 4h12v9H8l-3 3v-3H3zM19 9h2v9h-2v3l-3-3h-5"/>',obj:'<circle cx="10.500" cy="10.500" r="7"/><path d="M15.700 15.700L21 21M7 10.500h2l1-2 1.500 4 1-2H14"/>',opieka:'<path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2.600A4.500 4.500 0 0 1 20 9c0 6-8 11-8 11z"/>'};
+const ik=n=>`<svg class="ik" viewBox="0 0 24 24" aria-hidden="true">${IK[n]}</svg>`;for(const e of document.querySelectorAll('[data-ik]'))e.innerHTML=ik(e.dataset.ik);
 const $=i=>document.getElementById(i),nic=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ł/g,'l');
 const dzis=new Date(),dzien=Math.floor(new Date(dzis.getFullYear(),dzis.getMonth(),dzis.getDate()).getTime()/864e5);
 // adres portalu z dopiskiem #lekcja-37, #pytania albo #sprawdz od razu otwiera właściwą stronę
@@ -206,18 +242,26 @@ const skok=()=>{const h=location.hash.slice(1),l=L.find(l=>'lekcja-'+l.f.slice(0
 // postęp zapisują lekcje (pasek.mjs): {numer: {k: ostatni krok, d: dzień ukończenia}}
 const PAM='akademia-postep',KROK=['przypadek','sprobuj','dlaczego','test','u-nas'];let W={};const wczytaj=()=>{W={};try{const z=JSON.parse(localStorage.getItem(PAM)||'{}');if(z&&typeof z==='object')W=z}catch{}};wczytaj();
 const st=l=>W[l.f.slice(0,2)]||{},data=d=>/^\d{4}-\d\d-\d\d$/.test(d)?`${+d.slice(8)}.${d.slice(5,7)}.${d.slice(0,4)}`:'';
-let gdzie='',temat='',slowo='',bez=0;try{const z=JSON.parse(sessionStorage.katalog||'{}');if(M[z.gdzie])gdzie=z.gdzie;if(T[z.temat])temat=z.temat}catch{}
-const pamietaj=()=>{try{sessionStorage.katalog=JSON.stringify({gdzie,temat})}catch{}},tu=l=>!gdzie||l.m.split(' ').includes(gdzie),oTym=(l,t)=>!t||l.g.split(' ').includes(t);
+// na raz widać najwyżej PO lekcji, dalsze dochodzą po naciśnięciu „Pokaż więcej”
+const PO=6;let gdzie='',temat='',slowo='',bez=0,limit=PO;try{const z=JSON.parse(sessionStorage.katalog||'{}');if(M[z.gdzie])gdzie=z.gdzie;if(T[z.temat])temat=z.temat;if(z.limit>PO)limit=+z.limit}catch{}
+const pamietaj=()=>{try{sessionStorage.katalog=JSON.stringify({gdzie,temat,limit})}catch{}},tu=l=>!gdzie||l.m.split(' ').includes(gdzie),oTym=(l,t)=>!t||l.g.split(' ').includes(t);
+const odm=n=>n===1?'lekcja':n%10>1&&n%10<5&&(n%100<12||n%100>14)?'lekcje':'lekcji';
+// Codziennie inne lekcje na początku, żeby nikt nie widział wciąż tych samych. Najpierw zaczęte, na końcu zrobione.
+const KOL=L.map((_,i)=>L[(dzien*PO+i)%L.length]),waga=l=>st(l).d?2:st(l).k?0:1;
+const nb=x=>x.replace(/ ([aiowuz]) /g,' $1\u00a0');
 const rys=l=>`<span aria-hidden="true">${l.r}</span>`;
 const pasuje=l=>tu(l)&&oTym(l,temat)&&!(bez&&st(l).d)&&nic(slowo).split(/\s+/).every(x=>nic(l.t+' '+l.o+' '+l.s).includes(x));
 function draw(){
- const w=L.filter(pasuje);
- $('gdzie').innerHTML=[['','Wszystkie'],...Object.entries(M)].map(([i,n])=>`<button data-m="${i}" aria-pressed="${gdzie===i}">${n}</button>`).join('');
- $('temat').innerHTML=[['','Wszystkie tematy'],...Object.entries(T)].map(([i,n])=>`<option value="${i}"${temat===i?' selected':''}>${n} (${L.filter(l=>tu(l)&&oTym(l,i)).length})</option>`).join('');
- $('lista').innerHTML=w.map(l=>`<a class="lek" href="${l.a}" style="--j:${l.c[0]};--c:${l.c[1]}">${rys(l)}${st(l).d?`<span class="zr">Zrobiona ${data(st(l).d)}</span>`:st(l).k?'<span class="zr">Zaczęta</span>':''}<div><h3>${l.t}</h3><p>${l.o}</p><small>Czeka na sprawdzenie: ${l.k}</small></div></a>`).join('');
- const n=w.length,odm=n===1?'lekcja':n%10>1&&n%10<5&&(n%100<12||n%100>14)?'lekcje':'lekcji';
- $('ile').textContent=n?`${n} ${odm}${gdzie?' · '+M[gdzie]:''}${temat?' · '+T[temat]:''}`:'Nie ma takiej lekcji. Zmień słowo, temat albo miejsce pracy.';
- $('czysc').hidden=!(gdzie||temat||slowo||bez);
+ const w=KOL.filter(pasuje).sort((a,b)=>waga(a)-waga(b)),n=w.length,cos=gdzie||temat||slowo||bez;
+ const licz=a=>{const z=a.filter(l=>st(l).d).length;return `<small>${z?z+' z '+a.length+' zrobione':a.length+' '+odm(a.length)}</small>`};
+ $('gdzie').innerHTML=['por','dzieci','odd','blok','zab','apt','sor'].map(i=>`<button data-m="${i}" aria-pressed="${gdzie===i}">${ik(i)}<span>${nb(M[i])}${licz(L.filter(l=>l.m.split(' ').includes(i)))}</span></button>`).join('');
+ $('tuile').textContent=gdzie?'Tylko lekcje z miejsca: '+M[gdzie]+'.':'Wybierz temat albo zostaw wszystkie.';
+ $('temat').innerHTML=Object.entries(T).map(([i,n])=>{const a=L.filter(l=>tu(l)&&oTym(l,i));return `<button data-t="${i}" data-n="${a.length}" aria-pressed="${temat===i}"${a.length||temat===i?'':' disabled'}>${ik(i)}<span>${nb(n)}${licz(a)}</span></button>`}).join('');
+ $('lista').innerHTML=w.slice(0,limit).map(l=>`<a class="lek" href="${l.a}" style="--j:${l.c[0]};--c:${l.c[1]}">${rys(l)}${st(l).d?`<span class="zr">Zrobiona ${data(st(l).d)}</span>`:st(l).k?'<span class="zr">Zaczęta</span>':''}<div><h3>${l.t}</h3><p>${l.o}</p><small>Wersja próbna</small></div></a>`).join('');
+ $('hw').textContent=cos?[gdzie&&M[gdzie],temat&&T[temat],slowo&&'„'+slowo+'”'].filter(Boolean).join(' · ')||'Lekcje do zrobienia':'Kilka lekcji na dziś';
+ $('ile').textContent=n?cos?`${n} ${odm(n)}`:`Jutro będą tu inne. Wszystkich jest ${n}.`:'Nie ma takiej lekcji. Zmień słowo, temat albo miejsce pracy.';
+ $('wiecej').hidden=n<=limit;$('wiecej').textContent=`Pokaż więcej (jeszcze ${n-limit})`;
+ $('czysc').hidden=!cos;
  // postęp: ile zrobionych i co dalej (najpierw lekcja zaczęta, potem pierwsza niezrobiona z wybranego miejsca)
  const zr=L.filter(l=>st(l).d).length,za=L.find(l=>st(l).k&&!st(l).d),nas=za||L.find(l=>!st(l).d&&tu(l)&&oTym(l,temat))||L.find(l=>!st(l).d);
  $('postep').hidden=!zr&&!za;$('zrob').textContent=`Zrobione lekcje: ${zr} z ${L.length}`;$('postep').querySelector('i').style.width=zr/L.length*100+'%';
@@ -225,15 +269,20 @@ function draw(){
  $('bezz').hidden=!zr;$('bezz').setAttribute('aria-pressed',!!bez);
 }
 const d=L.map((_,i)=>L[(dzien+i)%L.length]).find(l=>!st(l).d)||L[dzien%L.length];$('dzis').href=d.a;$('dzis').style.setProperty('--j',d.c[0]);$('dzis').style.setProperty('--c',d.c[1]);$('dzis').innerHTML=`${rys(d)}<div><b>Lekcja na dziś</b><h3>${d.t}</h3><p>${d.o}</p></div>`;
-$('gdzie').onclick=e=>{const b=e.target.closest('[data-m]');if(!b)return;gdzie=b.dataset.m;pamietaj();draw();$('gdzie').querySelector(`[data-m="${gdzie}"]`).focus()};
-$('temat').onchange=e=>{temat=e.target.value;pamietaj();draw()};
-$('bezz').onclick=()=>{bez=!bez;draw()};
+// drugie naciśnięcie tego samego pola cofa wybór
+const doListy=()=>{const r=$('wynik').getBoundingClientRect();if(r.top>innerHeight*.6)$('wynik').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('gdzie').onclick=e=>{const b=e.target.closest('[data-m]');if(!b)return;const m=b.dataset.m;gdzie=gdzie===m?'':m;limit=PO;pamietaj();draw();$('gdzie').querySelector(`[data-m="${m}"]`).focus({preventScroll:true})};
+$('temat').onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;const t=b.dataset.t;temat=temat===t?'':t;limit=PO;pamietaj();draw();$('temat').querySelector(`[data-t="${t}"]`).focus({preventScroll:true});if(temat)doListy()};
+$('wiecej').onclick=()=>{const i=limit;limit+=12;pamietaj();draw();$('lista').children[i]?.focus()};
+$('jak').onclick=()=>{$('co').hidden=$('fakty').hidden=false;$('jak').hidden=true};
+if(L.some(l=>st(l).k||st(l).d)){$('co').hidden=$('fakty').hidden=true;$('jak').hidden=false}
+$('bezz').onclick=()=>{bez=!bez;limit=PO;draw()};
 let pewne=0;$('zeruj').onclick=()=>{if(!pewne){pewne=setTimeout(()=>{pewne=0;$('zeruj').textContent='Wyczyść mój postęp'},5000);$('zeruj').textContent='Na pewno wyczyścić?';return}
  clearTimeout(pewne);pewne=0;$('zeruj').textContent='Wyczyść mój postęp';try{localStorage.removeItem(PAM)}catch{}W={};bez=0;draw();$('gdzie').querySelector('button').focus()};
 // powrót przyciskiem „wstecz” pokazuje stronę z pamięci, więc postęp trzeba wczytać jeszcze raz
 addEventListener('pageshow',e=>{if(e.persisted){wczytaj();draw()}});
-$('czysc').onclick=()=>{gdzie=temat=slowo='';bez=0;$('szukaj').value='';pamietaj();draw();$('gdzie').querySelector('[data-m=""]').focus()};
-$('szukaj').oninput=e=>{slowo=e.target.value.trim();draw()};
+$('czysc').onclick=()=>{gdzie=temat=slowo='';bez=0;limit=PO;$('szukaj').value='';pamietaj();draw();$('mapa').focus()};
+$('szukaj').oninput=e=>{slowo=e.target.value.trim();limit=PO;draw()};
 draw();
 }
 </script>
