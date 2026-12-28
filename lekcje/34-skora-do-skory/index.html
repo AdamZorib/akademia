@@ -6,87 +6,125 @@
 <title>Lekcja o noworodku na piersi mamy</title>
 <meta name="robots" content="noindex">
 <meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o obserwacji noworodka w kontakcie skóra do skóry i przy karmieniu. Uczestnik układa dziecko tak, żeby nos i usta były odsłonięte, odróżnia spokojny sen od pogorszenia w pięciu sytuacjach i zmienia zasady na oddziale. Krótki test i pytania o własny oddział. Jasnozielone tło, pięć kroków u góry. Szkolenie, e-learning, położnictwo, neonatologia, bezpieczeństwo pacjenta.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+/* Na ekranie jedna myśl, reszta schodzi z drogi. */
+:root{color-scheme:light dark;--bg:#fff;--card:#fff;--ink:#0f2438;--text:#3a5063;--dim:#566b7d;--line:#8195a6;--faint:#e3e9ee;--soft:#f3f6f8;--focus:#1a62d8;--accent:#006f70;--btn:#007773;--btnt:#fff;--ok:#08614c;--okb:#e6f6ee;--bad:#a3301e;--badb:#fff1ec;--gora:64px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
-h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
-h1:focus,h2:focus{outline:0}
-.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
-button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
-:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-.022em;line-height:1.16;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.5vw,56px);line-height:1.05;letter-spacing:-.035em}h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.03em}h2.m{font-size:clamp(25px,2.8vw,34px)}h3{font-size:19px}
+h1:focus,h2:focus,h3:focus{outline:0}
+p{margin:.8em 0 0;max-width:62ch;color:var(--text)}strong{color:var(--ink)}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+button{font-family:inherit;font-size:17px;font-weight:600;line-height:1.35;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 section[hidden],[hidden]{display:none!important}
-.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
-/* Przyciski dalej i wstecz */
-.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
-.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
-.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
-.note{font-size:15px}
-/* Pasek kroków */
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
-nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
-nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
-/* Pytania i wyjaśnienia */
-.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
-.opt{display:grid;gap:10px;margin-top:16px}
-.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
-.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
-.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
-.air .fb{background:var(--card)}
-.pyt{margin-bottom:34px}
-/* Ćwiczenie */
-.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
-.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
-.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
-/* Dlaczego */
-.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
-.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
-.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
-.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
-/* U nas */
-.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
-.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
-.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
-.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.ik{display:inline-block;flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+/* Jeden wiersz u góry: znak akademii i pięć kroków. Pozostałe strony portalu są na stronie startowej. */
+html .aka{position:absolute;left:0;right:0;z-index:6;background:none;color:var(--ink);pointer-events:none;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+html .aka div{width:min(1100px,100% - max(6vw,40px));max-width:none;padding:0}html .aka a{display:none}
+html .aka .dom{display:inline-flex;pointer-events:auto;color:var(--ink);font-size:17px;font-weight:650;letter-spacing:-.02em;gap:10px;border:0;min-height:var(--gora)}html .aka .dom:focus-visible{outline-color:var(--focus)}
+html .aka .dom::before{content:"";width:28px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23008581' d='M13 5Q13 2 16 2h8q3 0 3 3v8h8q3 0 3 3v8q0 3-3 3h-8v8q0 3-3 3h-8q-3 0-3-3v-8H5q-3 0-3-3v-8q0-3 3-3h8Z'/%3E%3Cpath d='M2 21H13l4-7 5 13 4-8 2 2h10' stroke='%23fff' stroke-linejoin='round' fill='none' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Pięć kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg)}
+nav div{width:min(1100px,100% - max(6vw,40px));margin:auto;display:flex;justify-content:flex-end;gap:26px}
+nav button{background:none;border:0;padding:0;min-height:var(--gora);font-size:15.5px;font-weight:500;color:var(--dim);box-shadow:inset 0 -2px transparent}
+nav button.byl{color:var(--ink)}nav button[aria-current]{color:var(--accent);font-weight:700;box-shadow:inset 0 -3px var(--btn)}
+@media(max-width:759px){html .aka{position:static}html .aka .dom{min-height:52px}nav div{gap:6px;padding-bottom:8px;display:grid;grid-template-columns:1.35fr 1.05fr 1.2fr .8fr .85fr;justify-content:stretch}nav button{min-height:44px;font-size:13.5px;letter-spacing:-.02em;text-align:center;border-top:3px solid var(--faint);box-shadow:none}nav button.byl{border-color:var(--line)}nav button[aria-current]{border-color:var(--btn);box-shadow:none}}
+/* Miejsce na treść */
+main{width:min(1100px,100% - max(6vw,40px));margin:18px auto 0}
+main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{from{opacity:0;transform:translateY(8px)}}
+.in{padding:0}.two{display:grid;gap:26px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center}.two.top{align-items:start}}
+.note{font-size:14.5px;color:var(--dim)}
+/* Krok 1: historia i jedno pytanie */
+.hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
+@media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
+@media(max-width:759px){.hist{margin:0 -8px}}
+.meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
+.dec h2{font-size:clamp(26px,2.8vw,36px)}.art{margin-top:28px}.art .pic svg{max-height:320px}@media(max-width:759px){.art .pic svg{max-height:270px}}
+.os{list-style:none;margin:20px 0 0;padding:0}.os li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 16px;padding-bottom:14px}.os b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* Przyciski */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:99px;padding:13px 26px;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px}
+#cta,#nast{scroll-margin:0 0 24px}
+.link{background:none;border:0;padding:0;color:var(--accent);text-align:left}
+.dal{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:28px}
+@media(max-width:759px){.go{width:100%}}
+@media(hover:hover){.link:hover{text-decoration:underline;text-underline-offset:4px}.go:hover{filter:brightness(.93)}}
+/* Odpowiedzi. Znaki ✓ i × są w stylu, żeby nie trafiały do tekstu przycisku. */
+.pic svg{display:block;width:100%;max-width:440px;max-height:460px;margin:auto}.pic text{font-size:17px;font-weight:600}.pic svg>rect:first-child{stroke:none;fill:var(--pole)}.art .pic svg>rect:first-child{fill:none}
+.opt{display:grid;gap:10px;margin-top:26px}
+.opt button{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;background:var(--soft);border:2px solid transparent;border-radius:16px;padding:16px 18px;min-height:64px;font-weight:550}
+.opt button.yes{background:var(--okb);color:var(--ok);border-color:var(--ok)}.opt button.yes::after{content:"✓"}.opt button.no{background:var(--badb);color:var(--bad);border-color:var(--bad)}.opt button.no::after{content:"×"}.opt button::after{font-size:21px;font-weight:700}
+@media(hover:hover){.opt button:not(.yes):not(.no):hover{border-color:var(--line)}}
+.fb{margin-top:22px;color:var(--text);scroll-margin:90px 0 20px}.fb:empty{display:none}.fb b{display:block;font-size:20px;letter-spacing:-.02em;color:var(--ink)}.fb.dobrze b{color:var(--ok)}.fb.zle b{color:var(--bad)}
+/* Krok 2: rysunek pierwszy, obok sterowanie */
+#s1 .air .in>h2{margin-bottom:22px}#s1>.in>p{max-width:70ch;margin-top:26px!important;font-size:14.5px;color:var(--dim)}
+#pic1.pic{background:var(--pole);border-radius:28px;padding:14px}
+.ctl,#s1 #wyb{display:grid;gap:9px}#s1 #wyb:not(:empty){margin:0 0 9px}
+.ctl button,#s1 #wyb button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--soft);border:2px solid transparent;border-radius:14px;padding:12px 16px;min-height:54px;text-align:left;font-weight:600}
+.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%;color:var(--accent)}.ctl button[aria-pressed=true],#s1 #wyb button[aria-pressed=true]{background:var(--okb);color:var(--ok);border-color:var(--ok)}.ctl button[aria-pressed=true] span{color:inherit}
+.fazy{display:flex;flex-wrap:wrap;gap:2px 20px;margin:-10px 0 20px;padding:0;list-style:none;font-size:15px;color:var(--dim)}.fazy li[aria-current]{color:var(--accent);font-weight:700}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:0 0 16px}.read dt{font-size:14.5px;color:var(--dim)}.read dd{margin:0;font-size:22px;font-weight:700;letter-spacing:-.03em;line-height:1.2}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+#s1 .fb{color:var(--ink);font-weight:550;margin-top:0}
+@media(max-width:759px){#s1 #pic1.pic{padding:10px;margin:0 -8px}#s1 #pic1.pic svg{max-height:42vh}}
+/* Krok 3: duże zdanie, wykres, stan nagły, cztery sytuacje */
+.hero{padding:clamp(14px,4vw,48px) 0 0}.hero{position:relative}.hero::before{content:"";position:absolute;z-index:-1;inset:-140px 0 -40px;background:radial-gradient(38% 50% at 40% 36%,var(--s1),transparent),radial-gradient(36% 46% at 63% 30%,var(--s2),transparent);opacity:.2;pointer-events:none}
+.hero h2{font-size:clamp(33px,5vw,58px);line-height:1.05;letter-spacing:-.036em;max-width:17ch}.hero p:not(.note){font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin-top:22px;max-width:56ch}
+.wykres{margin-top:34px}.wykres>.miara{margin-top:0}
+@media(min-width:960px){.hero.obok{display:grid;grid-template-columns:7fr 5fr;gap:0 72px;grid-template-rows:auto 1fr}.hero.obok>*{grid-column:1}.hero.obok .wykres{grid-column:2;grid-row:1/4;align-self:center;margin-top:0}.hero.obok .miara{margin:0}.hero.obok h2{font-size:52px}}
+.miara{margin:34px 0 0;display:grid;gap:20px;max-width:760px}.miara dt{font-weight:650}.miara dd{margin:7px 0 0;color:var(--text)}.miara i{display:block;height:26px;border-radius:8px;background:var(--btn);margin-bottom:5px}.miara .pusta{background:none;border:2.5px dashed var(--btn)}.miara .zle i{background:var(--bad)}.miara .zle i.pusta{background:none;border-color:var(--bad)}.miara .zle span{color:var(--bad);font-weight:700}
+.nagle{margin-top:clamp(44px,6vw,76px);border-radius:28px;background:var(--badb);padding:clamp(24px,4vw,48px)}.nagle h2{font-size:clamp(25px,2.8vw,34px);color:var(--bad);max-width:24ch}.nagle h2 .ik{display:block;width:34px;height:34px;margin-bottom:12px}.nagle h3{margin-top:30px}.nagle>p{font-size:15.5px;color:var(--ink)}
+@media(max-width:759px){.nagle{margin-left:-8px;margin-right:-8px}}
+.obj{list-style:none;margin:20px 0 0;padding:0;columns:2;column-gap:24px;font-weight:600}.obj li{break-inside:avoid;padding:4px 0;line-height:1.3}@media(min-width:900px){.obj{columns:3}}
+.kogo{margin:22px 0 0}.kogo div{display:grid;gap:2px 34px;padding:14px 0;border-top:1px solid var(--bad)}.kogo dt{color:var(--ink)}.kogo dd{margin:0;font-weight:700;color:var(--bad)}@media(min-width:760px){.kogo div{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.kroczki{margin:18px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:14px;max-width:66ch}.kroczki li{counter-increment:n;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}.kroczki li::before{content:counter(n);font-weight:700;font-size:20px;line-height:1.3;color:var(--bad)}
+.blok{margin-top:clamp(44px,6vw,76px)}
+.ikony{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:30px 52px}@media(min-width:680px){.ikony{grid-template-columns:1fr 1fr}}
+.ikony li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 16px;align-items:start}.ikony .ik{width:36px;height:36px;color:var(--accent);stroke-width:1.5}.ikony b{display:block;font-size:19px;line-height:1.3;letter-spacing:-.015em}.ikony span{display:block;color:var(--text)}.ikony strong{display:block;color:var(--accent);font-weight:650}
+.wiecej{border-bottom:1px solid var(--faint)}.zw{border-top:1px solid var(--faint)}.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:62px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font-size:28px;font-weight:300;color:var(--accent)}.zw[open] summary::after{content:"−"}.zw[open]{padding-bottom:22px}.zw summary+p{margin-top:0}
+.lista{margin:0;padding:0 0 0 1.1em;color:var(--text);max-width:66ch}.lista li{margin-top:.45em}.lista li:first-child{margin-top:0}
+/* Krok 4: jedno pytanie naraz */
+.quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ktore{display:flex;gap:8px;margin-bottom:26px}#ktore button{width:44px;border:0;border-radius:50%;background:var(--soft);padding:0;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
+.pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* Krok 5 */
+#chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
+.nastepna{display:flex;align-items:center;gap:20px;margin-top:clamp(44px,6vw,76px);color:var(--ink);text-decoration:none}.nastepna svg{width:112px;height:112px;border-radius:22px;flex:none}.nastepna small{display:block;font-size:15px;color:var(--dim)}.nastepna b{font-size:clamp(20px,2.4vw,27px);line-height:1.2;letter-spacing:-.022em}
+.konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+/* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
+.pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
+#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+@media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
+/* Stopka i okna */
+footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items:start;gap:4px 40px;font-size:14px}footer p{margin:0;color:var(--dim);max-width:78ch;padding-top:11px}footer .link{font-size:14.5px;flex:none}@media(max-width:759px){footer{flex-direction:column}}
+.gora{display:flex;justify-content:space-between;align-items:center;gap:14px}.gora h2{font-size:26px}dialog{background:var(--card);color:var(--ink);border:0;border-radius:28px;padding:28px;width:min(94%,620px);max-height:88vh;overflow:auto}dialog::backdrop{background:#071d32a6}dialog .gora button{background:none;border:0;width:44px;padding:0;display:grid;place-items:center}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @page{size:A4;margin:13mm 14mm}
 #karta{display:none}
-@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+@media print{nav,button,.seg,.spis,footer,.licz{display:none!important}main,main>section{width:auto;margin:0;padding:0;border:0;box-shadow:none}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
 /* Karta na tablicę: klasa kd na czas druku */
-.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
-#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
-#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
-#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
-#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:12.6pt/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:10pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1,#karta h2{letter-spacing:-.02em}#karta p,#karta a{color:#000}#karta h1{font-size:28pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg[width]{width:auto;height:auto;max-width:100%;margin:auto}#karta svg text{font-size:17px;font-weight:600}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:16.5pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font-size:19pt;line-height:1;font-weight:700}
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
-.kd #karta.gk{font-size:12.4pt;line-height:1.3}#karta.gk h1{font-size:28pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+.kd #karta.gk{font-size:11.6pt;line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
 #karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
-/* Odczyty i porównania */
-.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
-.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
-.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
-.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
-.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
-.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
 /* Tylko ta lekcja */
 :root{--air:#bfe9c9}
 #wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 #wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
 .lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
-:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+:root{--hist0:#e4f9f0;--hist1:#b9e2e3;--hist2:#d1eced;--pole:#eefbf6;--s1:#4fb7b9;--s2:#d9f6ea}
 /* Ciemny motyw */
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#1c4f2c;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
-:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#1c4f2c;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--air:#1c4f2c;--hist0:#113147;--hist1:#154461;--hist2:#133a53}}
+:root[data-theme=dark]{--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--air:#1c4f2c;--hist0:#113147;--hist1:#154461;--hist2:#133a53}
 </style>
 </head>
 <body>
@@ -117,21 +155,18 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 <main>
 
 <section id="s0">
-  <div class="air"><div class="in two">
-    <div>
-      <h1>Wyglądało, że noworodek śpi. Potrzebował ratunku</h1>
-      <p>Zdrowy noworodek leży na mamie, skóra do skóry. Przez pierwsze pół godziny jest przy nich położna.</p>
-      <p>Potem zagląda. Mama mówi, że dziecko zjadło i&nbsp;zasnęło. Około 20&nbsp;minut później położna wraca sprawdzić krwawienie u&nbsp;mamy. Po następnych 20&nbsp;minutach noworodek nie daje oznak życia. Mimo resuscytacji umiera.</p>
-      <p><strong>Zabrakło trzech rzeczy: zasad obserwacji po porodzie naturalnym, drugiej osoby do pomocy i&nbsp;rozmowy z&nbsp;mamą o&nbsp;tym, na co patrzeć.</strong></p>
-    </div>
-    <div class="pic" id="pic0"></div>
-  </div></div>
-  <div class="in">
-    <h2 class="m">Mama mówi: „Zasnęło przy piersi”. Czekają na ciebie dwie inne rodzące. Co robisz?</h2>
-    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-    <div class="dal"><button class="go" data-go="1">Ułóż dziecko bezpiecznie</button></div>
-    <p class="note">Zdarzenie z&nbsp;francuskiej porodówki opisał w&nbsp;kwietniu 2026 roku HAS, urząd do spraw jakości opieki zdrowotnej. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić neonatolog i&nbsp;położna.</p>
-  </div>
+ <div class="hist air">
+  <p class="meta">Lekcja 34 · 5 minut · wersja próbna</p>
+  <h1>Wyglądało, że noworodek śpi</h1>
+<p>Francja, porodówka. Zdrowy noworodek leży na mamie, skóra do skóry. Przez pierwsze pół godziny jest przy nich położna. Potem zagląda i&nbsp;słyszy od mamy, że dziecko zjadło i&nbsp;zasnęło.</p>
+<p>Około 20&nbsp;minut później położna wraca, żeby sprawdzić krwawienie u&nbsp;mamy. Po następnych 20&nbsp;minutach noworodek nie daje oznak życia. Mimo resuscytacji umiera.</p>
+  <div class="art"><div class="pic" id="pic0"></div></div>
+ </div>
+ <div class="dec">
+  <h2>Mama mówi: „Zasnęło przy piersi”. Czekają na ciebie dwie inne rodzące. Co robisz?</h2>
+  <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+  <div class="dal"><button class="go" data-go="1" id="cta">Ułóż dziecko bezpiecznie <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+ </div>
 </section>
 
 <section id="s1">
@@ -152,88 +187,108 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     </div>
   </div></div>
   <div class="in"><p style="margin:0">Rysunek jest uproszczony. Kontakt skóra do skóry jest dobry dla dziecka i&nbsp;mamy. Chodzi o&nbsp;to, żeby był bezpieczny, a&nbsp;nie o&nbsp;to, żeby go unikać. HAS nie podaje, jak ułożona była twarz dziecka ani dlaczego doszło do pogorszenia.</p>
-  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
 </section>
 
 <section id="s2">
-  <div class="air"><div class="in two">
-    <div><h2>Spokojne dziecko i&nbsp;dziecko w&nbsp;niebezpieczeństwie mogą wyglądać podobnie</h2>
-    <p>Oba leżą cicho. Różnicę widać dopiero z&nbsp;bliska: po twarzy, oddechu, kolorze, napięciu mięśni i&nbsp;ruchach.</p>
-    <p>HAS zaleca, żeby w&nbsp;pierwszej godzinie sprawdzać dziecko co najmniej co 15&nbsp;minut i&nbsp;to zapisywać, a&nbsp;uważną obserwację prowadzić przez dwie godziny.</p><p>W&nbsp;opisanym zdarzeniu dziecko znaleziono już w&nbsp;drugiej godzinie. Dla niej HAS nie podaje odstępu. Nasza rada: ustalcie go sami, na przykład też co 15&nbsp;minut.</p></div>
-    <div class="pic" id="os"></div>
-  </div></div>
-  <div class="in">
-    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
-    <div class="traps">
-      <div><h3>„Zjadło i&nbsp;zasnęło”</h3><p>To brzmi jak dobra wiadomość. Według HAS zabrakło jednak rozmowy z&nbsp;mamą o&nbsp;tym, na co patrzeć. Za obserwację odpowiada personel, a&nbsp;nie rodzice.</p></div>
-      <div><h3>„Mamy na to procedurę”</h3><p>Procedura na tym oddziale dotyczyła tylko cięcia cesarskiego. Dla porodu naturalnego takiej zasady nie było.</p></div>
-      <div><h3>„Przed chwilą ktoś tam był”</h3><p>Położna przyszła sprawdzić krwawienie u&nbsp;mamy. HAS nie pisze, czy wtedy oceniono dziecko. Pilnowała obojga sama, bo druga osoba zajmowała się inną pacjentką.</p></div>
-      <div><h3>„Tata zna się na tym”</h3><p>W&nbsp;innym zdarzeniu ojciec był pielęgniarzem. Według HAS mogło to uspokoić personel. Dziecko, urodzone trochę za wcześnie, znaleziono bez oznak życia dwie godziny po porodzie. Po resuscytacji trafiło na intensywną terapię noworodka.</p></div>
-    </div>
+  <div class="hero obok">
+    <h2>Z&nbsp;daleka nie widać, czy dziecko tylko śpi</h2>
+    <p>Dziecko, które śpi, i&nbsp;dziecko w&nbsp;niebezpieczeństwie mogą wyglądać podobnie, bo oba leżą cicho. Różnicę widać dopiero z&nbsp;bliska: po twarzy, oddechu, kolorze, napięciu mięśni i&nbsp;ruchach.</p>
+    <p>Francuski urząd HAS zaleca, żeby w&nbsp;pierwszej godzinie sprawdzać dziecko co najmniej co 15&nbsp;minut i&nbsp;to zapisywać, a&nbsp;uważnie obserwować je przez dwie godziny. Mama rodzi pierwszy raz, jest sama lub zmęczona? Potrzebna jest ciągła czujność.</p>
+    <div class="wykres"><svg viewBox="0 0 340 236" width="340" style="display:block;width:100%;max-width:420px;height:auto;font-size:15px;font-weight:600" role="img" aria-label="Oś czasu od porodu do końca drugiej godziny. W zdarzeniu położna była przy dziecku przez pierwsze 30 minut, a potem zaglądała po około 25, 20 i 20 minutach. HAS zaleca kontrolę co najmniej co 15 minut w pierwszej godzinie i uważną obserwację także w drugiej."><g style="fill:var(--ink)"><text x="8" y="16" style="font-size:16px">W opisanym zdarzeniu</text><text x="8" y="126" style="font-size:16px">Zalecenie HAS</text></g><path d="M16 46H328M16 158H172" style="stroke:var(--line);stroke-width:3;stroke-linecap:round"/><path d="M18 46H94" style="stroke:var(--btn);stroke-width:18;stroke-linecap:round"/><g style="fill:var(--btn)"><circle cx="159" cy="46" r="9"/><circle cx="211" cy="46" r="9"/><circle cx="16" cy="158" r="9"/><circle cx="55" cy="158" r="9"/><circle cx="94" cy="158" r="9"/><circle cx="133" cy="158" r="9"/><circle cx="172" cy="158" r="9"/></g><path d="M194 158H322" style="stroke:var(--btn);stroke-width:18;stroke-linecap:round;opacity:.45"/><circle cx="263" cy="46" r="12" style="fill:var(--bad)"/><path d="M258.500 41.500l9 9M267.500 41.500l-9 9" style="stroke:var(--bg);stroke-width:3;stroke-linecap:round"/><g text-anchor="middle" style="fill:var(--bad)"><text x="128" y="78">25 min</text><text x="185" y="78">20 min</text><text x="241" y="78">20 min</text></g><text x="258" y="188" text-anchor="middle" style="fill:var(--text)">uważna obserwacja</text><g text-anchor="middle" style="fill:var(--dim)"><text x="16" y="226">0</text><text x="94" y="226">30 min</text><text x="172" y="226">1 h</text><text x="318" y="226">2 h</text></g></svg>
+    <p class="note">Dziecko znaleziono już w&nbsp;drugiej godzinie, a&nbsp;dla niej HAS nie podaje odstępu. Nasza rada: ustalcie go sami, na przykład też co 15&nbsp;minut.</p></div>
   </div>
-  <div class="soft"><div class="in num">
-    <div><b>15 minut</b>to najdłuższa przerwa między kontrolami, jaką HAS dopuszcza w&nbsp;pierwszej godzinie. Mama rodzi pierwszy raz, jest sama lub zmęczona? Potrzebna jest ciągła czujność.</div>
-    <div><b>3 do 74</b>przypadków na 100&nbsp;000 rocznie: tak różnie badania szacują nagłe pogorszenia w&nbsp;pierwszych dwóch godzinach życia.</div>
-  </div></div>
-  <div class="in" style="padding-bottom:0"><p style="margin:0">To rzadkie zdarzenia. HAS podkreśla, że mogą być ciężkie i&nbsp;że da się im zapobiec.</p></div>
-  <div class="in two top">
-    <div><h2 class="m">Zanim zaczniecie</h2>
-    <p>HAS każe sprawdzić, czy kontakt będzie bezpieczny: czy ktoś może regularnie zaglądać, czy mama jest w&nbsp;stanie pilnować dziecka, czy pozwala na to stan dziecka i&nbsp;czy rodzice tego chcą. Nie masz jak zaglądać? Od razu wezwij zastępstwo.</p>
-    <h2 class="m" style="margin-top:28px">Gdy zaglądasz do mamy i&nbsp;dziecka</h2>
-    <ul class="lista"><li><strong>Twarz:</strong> widać nos i&nbsp;usta, nic ich nie zasłania.</li><li><strong>Oddech:</strong> spokojny i&nbsp;bez wysiłku.</li><li><strong>Kolor:</strong> usta i&nbsp;język są różowe, przy każdym kolorze skóry.</li><li><strong>Napięcie:</strong> po dotknięciu dziecko zgina rączkę lub się porusza. Rączka opada, a&nbsp;dziecko nie reaguje? To alarm.</li><li><strong>Ułożenie:</strong> mama półsiedzi. Dziecko leży na jej mostku, powyżej piersi, na brzuchu z&nbsp;twarzą na bok albo na boku. Przy karmieniu nos jest odsłonięty.</li><li><strong>Zapisz godzinę</strong> i&nbsp;to, co widzisz.</li></ul>
-    <h2 class="m" style="margin-top:28px">Gdy mama zasypia</h2>
-    <ul class="lista"><li><strong>W&nbsp;pierwszych dwóch godzinach</strong> niech najpierw ktoś z&nbsp;personelu zostanie i&nbsp;czuwa. Nie da się? Za zgodą mamy dziecko przejmuje bliska osoba albo odkładacie je na plecach do łóżeczka obok. Zapisz powód.</li><li><strong>Później, na oddziale:</strong> łóżeczko obok mamy, na plecach.</li></ul>
-    <p>Od HAS pochodzą: ułożenie, kolor, napięcie, ruchy, zapis i&nbsp;osobne łóżeczko, gdy mama jest senna. Reszta to nasze rady.</p></div>
-    <div><h2 class="m">Gdy coś jest nie tak</h2>
-    <ul class="lista"><li><strong>Dziecko jest wiotkie, blade lub sine, nie reaguje albo źle oddycha?</strong> Odsłoń twarz, głośno wołaj pomoc i&nbsp;nie odchodź od dziecka.</li><li><strong>Od razu przenieś je</strong> na stanowisko do resuscytacji noworodka. Po drodze pocieraj plecy. Stanowisko jest daleko? Zacznij na płaskim podłożu, a&nbsp;ktoś niech przyniesie sprzęt.</li><li><strong>Połóż na plecach,</strong> głowę ustaw prosto: nie odginaj jej do tyłu i&nbsp;nie przyginaj do klatki.</li><li><strong>Nie oddycha prawidłowo?</strong> Nie czekaj. Zacznij resuscytację według algorytmu, który zna wasz zespół. Najpierw wentylacja, na przykład workiem z&nbsp;maską.</li><li>Jedna osoba zostaje z&nbsp;rodzicami i&nbsp;mówi im, co się dzieje.</li></ul>
-    <h2 class="m" style="margin-top:28px">Gdy dziecko upadło</h2>
-    <ul class="lista"><li>Najpierw sprawdź oddech i&nbsp;napięcie. Podnieś je ostrożnie, podtrzymując głowę.</li><li>Od razu wezwij lekarza, także gdy płacze i&nbsp;wygląda dobrze.</li></ul>
-    <p>Te listy to nasza rada. HAS opisuje, co zrobiono w&nbsp;tych zdarzeniach, ale nie daje tu zaleceń. Pierwszeństwo ma procedura oddziału.</p></div>
+  <div class="nagle">
+    <h2><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg>Widzisz choć jeden taki objaw</h2>
+    <ul class="obj"><li>dziecko jest wiotkie</li><li>jest blade lub sine</li><li>nie reaguje</li><li>źle oddycha</li></ul>
+    <ol class="kroczki"><li><span><strong>Odsłoń twarz i&nbsp;głośno wołaj pomoc.</strong> Nie odchodź od dziecka.</span></li><li><span><strong>Od razu przenieś je</strong> na stanowisko do resuscytacji noworodka. Po drodze pocieraj plecy. Stanowisko jest daleko? Zacznij na płaskim podłożu, a&nbsp;ktoś niech przyniesie sprzęt.</span></li><li><span><strong>Połóż na plecach i&nbsp;ustaw głowę prosto.</strong> Nie odginaj jej do tyłu i&nbsp;nie przyginaj do klatki.</span></li><li><span><strong>Nie oddycha prawidłowo? Nie czekaj.</strong> Zacznij resuscytację według algorytmu, który zna wasz zespół. Najpierw wentylacja, na przykład workiem z&nbsp;maską.</span></li><li><span><strong>Jedna osoba zostaje z&nbsp;rodzicami</strong> i&nbsp;mówi im, co się dzieje.</span></li></ol>
+    <h3>Dziecko upadło</h3>
+    <ol class="kroczki"><li><span><strong>Najpierw sprawdź oddech i&nbsp;napięcie.</strong> Podnieś je ostrożnie, podtrzymując głowę.</span></li><li><span><strong>Od razu wezwij lekarza,</strong> także gdy dziecko płacze i&nbsp;wygląda dobrze.</span></li></ol>
+    <p>To nasza rada. HAS opisuje, co zrobiono w&nbsp;tych zdarzeniach, ale nie daje tu zaleceń. Pierwszeństwo ma procedura oddziału.</p>
   </div>
-  <div class="in" style="padding-top:0">
-    <div class="pl"><h3 data-zwin>Inne ryzyko: upadek przy karmieniu</h3><p>Dwa dni po trudnym cięciu cesarskim mama karmiła bez pomocy i&nbsp;zasnęła z&nbsp;wyczerpania. Dziecko spadło z&nbsp;około 80&nbsp;cm. Tomografia następnego dnia pokazała pękniętą kość czaszki, z&nbsp;dobrym rokowaniem. Barierki łóżka nie działały. Mama słabo mówiła po francusku, a&nbsp;ulotka była tylko w&nbsp;tym języku.</p></div>
-    <div class="pl" style="margin-top:16px"><h3>W&nbsp;Polsce</h3><p>Standard opieki okołoporodowej mówi o&nbsp;nieprzerwanym kontakcie skóra do skóry przez co najmniej dwie godziny, jeśli zdrowie mamy i&nbsp;dziecka na to pozwala. Przerwać go można tylko na życzenie mamy albo gdy zagrożone jest życie lub zdrowie jej lub dziecka, i&nbsp;trzeba to zapisać. Standard każe też obserwować mamę i&nbsp;dziecko, ale mówi głównie o&nbsp;pozycji przy piersi. Nie znaleźliśmy w&nbsp;nim, co ile minut to robić. Ustalcie to u&nbsp;siebie.</p></div>
+  <div class="blok">
+    <h2 class="m">Podejdź i&nbsp;sprawdź</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><b>Twarz i&nbsp;kolor</b><span>Widać nos i&nbsp;usta, nic ich nie zasłania. Usta i&nbsp;język są różowe, przy każdym kolorze skóry.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 11v.1M15 11v.1M9 15c1.800 1.600 4.200 1.600 6 0M12 3c-2 1.500-.5 3.500 1.500 3"/></svg><div><b>Oddech i&nbsp;napięcie</b><span>Dziecko oddycha spokojnie i&nbsp;bez wysiłku. Po dotknięciu zgina rączkę lub się porusza.</span><strong>Rączka opada, a&nbsp;dziecko nie reaguje? To alarm.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5v14M3 16h18v3M21 16v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="12" r="1.800"/></svg><div><b>Ułożenie</b><span>Mama półsiedzi. Dziecko leży na jej mostku, powyżej piersi, na brzuchu z&nbsp;twarzą na bok albo na boku. Przy karmieniu nos jest odsłonięty.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7l-5-5v5h5M8 12h8M8 16h6"/></svg><div><b>Na koniec</b><span>Zapisz godzinę i&nbsp;to, co widzisz.</span></div></li>
+    </ul>
   </div>
-  <div class="air"><div class="in">
-    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
-    <ol class="four"><li><b>„Śpi” to nie wynik badania</b>podejdź i&nbsp;zobacz</li><li><b>Twarz, oddech, kolor, napięcie</b>także gdy przychodzisz do mamy</li><li><b>Dwie godziny uważnej obserwacji</b>w&nbsp;pierwszej co najmniej co 15&nbsp;minut</li><li><b>Mama zasypia?</b>ktoś zostaje i&nbsp;czuwa</li></ol>
-    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
-  </div></div>
+  <div class="blok">
+    <h2 class="m">Co utrudniło obserwację</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v13h-9l-5 4v-4H3zM8 9h8M8 12.500h5"/></svg><div><b>„Zjadło i&nbsp;zasnęło” brzmi dobrze</b><span>Według HAS zabrakło rozmowy z&nbsp;mamą o&nbsp;tym, na co patrzeć.</span><strong>Pokaż jej to. Za obserwację nadal odpowiada personel, a&nbsp;nie rodzice.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6l1.500 1.500L8 5M4 12l1.500 1.500L8 11M4 18l1.500 1.500L8 17M12 6h8M12 12h8M12 18h8"/></svg><div><b>Procedura dotyczyła tylko cięcia cesarskiego</b><span>Dla porodu naturalnego takiej zasady nie było.</span><strong>Spiszcie, jak obserwować dziecko po każdym porodzie.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Położna pilnowała obojga sama</b><span>Druga osoba zajmowała się inną pacjentką. HAS nie pisze, czy położna oceniła też dziecko, gdy przyszła sprawdzić krwawienie u&nbsp;mamy.</span><strong>Przychodzisz do mamy? Popatrz też na dziecko.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15.500 5a3.500 3.500 0 0 1 0 6.500M17 14.300c3 .6 5 2.500 5 5.700"/></svg><div><b>Tata był pielęgniarzem</b><span>To inne zdarzenie. Według HAS mogło to uspokoić personel. Dziecko, urodzone trochę za wcześnie, znaleziono bez oznak życia dwie godziny po porodzie. Po resuscytacji trafiło na intensywną terapię noworodka.</span><strong>Zaglądaj także wtedy, gdy czuwa ktoś bliski.</strong></div></li>
+    </ul>
+  </div>
+  <div class="blok">
+    <h2 class="m">Co robić, gdy…</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v13h-9l-5 4v-4H3z"/><path d="M9.800 8.500a2.300 2.300 0 1 1 3.200 2.300c-.7.3-1 .7-1 1.400M12 14.300v.1"/></svg><div><b>Dopiero zaczynacie</b><span>Sprawdź, czy ktoś może regularnie zaglądać, czy mama jest w&nbsp;stanie pilnować dziecka, czy pozwala na to stan dziecka i&nbsp;czy rodzice tego chcą.</span><strong>Nie masz jak zaglądać? Od razu wezwij zastępstwo.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><div><b>Mama zasypia w&nbsp;pierwszych dwóch godzinach</b><strong>Najpierw niech ktoś z&nbsp;personelu zostanie i&nbsp;czuwa.</strong><span>Nie da się? Za zgodą mamy dziecko przejmuje bliska osoba albo odkładacie je na plecach do łóżeczka obok. Zapisz powód.</span></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5v14M3 16h18v3M21 16v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="12" r="1.800"/></svg><div><b>Mama zasypia później, na oddziale</b><span>W&nbsp;innym zdarzeniu mama karmiła bez pomocy dwa dni po trudnym cięciu cesarskim i&nbsp;zasnęła z&nbsp;wyczerpania. Dziecko spadło z&nbsp;około 80&nbsp;cm.</span><strong>Połóż dziecko na plecach w&nbsp;łóżeczku obok mamy.</strong></div></li>
+    </ul>
+    <p class="note">Od HAS pochodzą: rozmowa z&nbsp;rodzicami, spisane zasady obserwacji, odpowiedzialność personelu, pytania na początku, ułożenie, kolor, napięcie, ruchy, zapis i&nbsp;osobne łóżeczko, gdy mama jest senna. Reszta rad z&nbsp;tych trzech list jest nasza.</p>
+  </div>
+  <div class="blok wiecej">
+    <details class="zw"><summary><h3>Jak często to się zdarza</h3></summary>
+      <p>Rzadko. Nagłe pogorszenia w&nbsp;pierwszych dwóch godzinach życia badania szacują bardzo różnie: <strong>od 3 do 74&nbsp;przypadków na 100&nbsp;000 rocznie</strong>. HAS podkreśla, że mogą być ciężkie i&nbsp;że da się im zapobiec.</p></details>
+    <details class="zw"><summary><h3>Więcej o&nbsp;upadku przy karmieniu</h3></summary>
+      <p>Barierki łóżka nie działały. Mama słabo mówiła po francusku, a&nbsp;ulotka była tylko w&nbsp;tym języku. Tomografia następnego dnia pokazała pękniętą kość czaszki, z&nbsp;dobrym rokowaniem.</p></details>
+    <details class="zw"><summary><h3>Co mówi polski standard</h3></summary>
+      <p>Standard opieki okołoporodowej mówi o&nbsp;nieprzerwanym kontakcie skóra do skóry przez co najmniej dwie godziny, jeśli zdrowie mamy i&nbsp;dziecka na to pozwala. Przerwać go można tylko na życzenie mamy albo gdy zagrożone jest życie lub zdrowie jej lub dziecka. Trzeba to zapisać.</p>
+      <p>Każe też obserwować oboje, ale mówi głównie o&nbsp;pozycji przy piersi. Nie znaleźliśmy w&nbsp;nim, co ile minut to robić.</p></details>
+  </div>
+  <div class="dal"><button class="go" data-go="3">Przejdź do testu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
 </section>
 
 <section id="s3">
-  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
-  <div class="in" id="quiz" style="padding-bottom:0"></div>
-  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+  <div class="quiz">
+    <div id="ktore" role="group" aria-label="Pytania testu"></div>
+    <h2 class="cichy">Test</h2>
+    <div id="quiz"></div>
+    <p id="score" aria-live="polite"></p>
+    <div class="dal"><button class="go" id="nast"></button></div>
+  </div>
 </section>
 
 <section id="s4">
-  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
-  <div class="in" id="chk" style="padding-top:10px"></div>
-  <div class="soft"><div class="in two top">
-    <div>
-      <h2 class="m">Lista do wyjaśnienia</h2>
-      <div class="txt" id="out" tabindex="0"></div>
-      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
-    </div>
-    <div>
-      <h2 class="m">Minuta na odprawie lub raporcie</h2>
-      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
-      <div class="txt" id="odp" tabindex="0"></div>
-      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
-    </div>
-  </div></div>
-  <div class="in note" id="zrodla">
-    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div id="chk"></div>
+  <div class="blok" id="lis">
+    <h2 class="m">Lista do wyjaśnienia</h2>
+    <div class="txt" id="out" tabindex="0"></div>
+    <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+  </div>
+  <div class="blok">
+    <h2 class="m">Opowiedz o&nbsp;tym na odprawie</h2>
+    <p>Mamy gotowy tekst na minutę i&nbsp;kartę A4 na tablicę.</p>
+    <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę</button><span id="cp2" aria-live="polite"></span></div>
+    <details class="zw" id="dodp"><summary><h3>Zobacz tekst</h3></summary><div class="txt" id="odp" tabindex="0"></div></details>
+  </div>
+  <a class="nastepna" href="../35-zel-do-usg/index.html"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="o35a" gradientTransform="rotate(52.4 .5 .5)"><stop stop-color="#d65f8f"/><stop offset="1" stop-color="#742a68"/></linearGradient><linearGradient id="o35b" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#ffd8cf"/></linearGradient><radialGradient id="o35c" cx="0.6599999999999999" cy="0" r=".9"><stop stop-color="#ffd8cf" stop-opacity=".75"/><stop offset="1" stop-color="#ffd8cf" stop-opacity="0"/></radialGradient></defs><rect width="400" height="400" fill="url(#o35a)"/><rect width="400" height="400" fill="url(#o35c)"/><g transform="translate(290.6 159)"><circle r="35.2" fill="#ffd8cf" opacity="0.62"/><circle cx="-8.8" cy="-8.8" r="13.4" fill="#d65f8f" opacity=".5"/></g><g transform="translate(318.6 156.7)"><circle r="20.6" fill="#ffd8cf" opacity="0.62"/><circle cx="-5.2" cy="-5.2" r="7.8" fill="#d65f8f" opacity=".5"/></g><g transform="translate(254.6 133.3)"><circle r="23.3" fill="url(#o35b)" opacity="0.62"/><circle cx="-5.8" cy="-5.8" r="8.8" fill="#fff" opacity=".5"/></g><g transform="translate(132.1 59.6)"><circle r="44.9" fill="#ffd8cf" opacity="0.62"/><circle cx="-11.2" cy="-11.2" r="17.1" fill="#d65f8f" opacity=".5"/></g><g transform="translate(323.6 65.2)"><circle r="46.7" fill="#ffd8cf" opacity="0.62"/><circle cx="-11.7" cy="-11.7" r="17.7" fill="#d65f8f" opacity=".5"/></g><g transform="translate(178.1 42.4)"><circle r="34.9" fill="url(#o35b)" opacity="0.62"/><circle cx="-8.7" cy="-8.7" r="13.3" fill="#fff" opacity=".5"/></g><g transform="translate(46.5 225.2)"><circle r="46.1" fill="#ffd8cf" opacity="0.62"/><circle cx="-11.5" cy="-11.5" r="17.5" fill="#d65f8f" opacity=".5"/></g><g transform="translate(344.5 231)"><circle r="20.7" fill="#ffd8cf" opacity="0.62"/><circle cx="-5.2" cy="-5.2" r="7.9" fill="#d65f8f" opacity=".5"/></g><g transform="translate(165.6 171.7)"><circle r="98.5" fill="url(#o35b)" opacity="1"/><circle cx="-24.6" cy="-24.6" r="37.4" fill="#fff" opacity=".5"/></g></svg><span><small>Następna lekcja</small><b>Butelka żelu była nowa. W&nbsp;środku były już bakterie</b></span></a>
+  <div class="dal konc"><a class="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" href="../../powtorka.html">Pięć pytań na dziś</a><button class="link" data-okno="ono">Zacznij tę lekcję od nowa</button></div>
+</section>
+
+<footer><p id="nota">Zdarzenie z&nbsp;francuskiej porodówki opisał w&nbsp;kwietniu 2026 roku HAS, urząd do spraw jakości opieki zdrowotnej. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić neonatolog i&nbsp;położna.</p><p id="notak" hidden>Wersja próbna. Przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista.</p><button class="link" data-okno="ozr">Źródła</button></footer>
+
+<dialog id="ozr" aria-labelledby="hzr"><div class="gora"><h2 id="hzr">Źródła i&nbsp;zastrzeżenia</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <div id="zrodla">
     <p>Zdarzenia, przyczyny i&nbsp;zalecenia: <a href="https://www.has-sante.fr/jcms/p_3895285">HAS, Flash sécurité patient: „Peau à peau et allaitement du nouveau-né à la maternité. La douceur n’exclut pas la vigilance”</a>, kwiecień 2026.</p>
     <p>Polskie przepisy: <a href="https://eli.gov.pl/api/acts/DU/2026/1140/text/I/D20261140.pdf">standard organizacyjny opieki okołoporodowej, Dz.U. 2026 poz. 1140</a>, części XI i&nbsp;XIII.</p>
-    <p>Nasze wnioski, a&nbsp;nie treść HAS: słowa w&nbsp;cudzysłowach przy pułapkach, porównanie wyglądu dziecka śpiącego i&nbsp;chorego, rysunki, sytuacje w&nbsp;ćwiczeniu i&nbsp;teście, odstęp w&nbsp;drugiej godzinie oraz listy „Gdy coś jest nie tak” i&nbsp;„Gdy dziecko upadło”.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść HAS: porównanie wyglądu dziecka śpiącego i&nbsp;chorego, rysunki, sytuacje w&nbsp;ćwiczeniu i&nbsp;teście, odstęp w&nbsp;drugiej godzinie, części „Widzisz choć jeden taki objaw” i&nbsp;„Dziecko upadło” oraz rady oznaczone jako nasze.</p>
     <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
     <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić neonatolog i&nbsp;położna. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
     <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
-    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
   </div>
-</section>
+</dialog>
+<dialog id="ono" aria-labelledby="hno"><div class="gora"><h2 id="hno">Zacząć od nowa?</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p>Znikną odpowiedzi, wynik testu i&nbsp;lista z&nbsp;tej lekcji. Postęp w&nbsp;innych lekcjach zostanie.</p>
+  <div class="dal"><button class="go" id="nowa">Wyczyść i&nbsp;zacznij</button></div>
+</dialog>
 
 <!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
 <div id="karta" data-kto="neonatolog i&nbsp;położna" data-zat=""></div>
@@ -247,9 +302,9 @@ odprawa:`Na francuskiej porodówce zdrowy noworodek leżał na mamie, skóra do 
 Prosimy o pięć rzeczy:
 1. Mama mówi „śpi”? Podchodzimy i patrzymy na twarz, oddech, kolor ust i reakcję na dotyk.
 2. Uważnie obserwujemy dwie godziny, w pierwszej co najmniej co 15 minut. Mama jest sama, zmęczona albo to jej pierwsze dziecko? Czuwamy bez przerwy.
-3. Pokazujemy rodzicom, na co patrzeć. Prosimy, żeby to powtórzyli.
-4. Mama zasypia w pierwszych dwóch godzinach? Ktoś zostaje i czuwa. Później dziecko śpi w łóżeczku obok.
-5. Dziecko jest wiotkie, blade, sine albo źle oddycha? Odsłaniamy twarz, wołamy pomoc i od razu niesiemy je na stanowisko do resuscytacji.
+3. Pokazujemy rodzicom, na co patrzeć. Prosimy, żeby powtórzyli.
+4. Mama zasypia w pierwszych dwóch godzinach? Ktoś zostaje i czuwa. Później dziecko śpi na plecach w łóżeczku obok.
+5. Dziecko jest wiotkie, blade, sine, nie reaguje albo źle oddycha? Odsłaniamy twarz, wołamy pomoc i od razu niesiemy je na stanowisko do resuscytacji.
 
 Kto dziś zastępuje położną, gdy trwają dwa porody naraz?`};
 const QS=[
@@ -320,7 +375,7 @@ act(s,t){
  else if(s.f===1){if((t==='o0'||t==='o1')&&s.o===null){s.o=+t[1];if(s.o===PR[s.n][2])s.ok++}else if(t==='nast'&&s.o!==null&&s.n<4){s.n++;s.o=null}else if(t==='zas1'&&s.o!==null&&s.n===4)s.f=2}
  else if(s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
 draw(s){
- $('os').innerHTML=czas;
+ if($('os'))$('os').innerHTML=czas;
  $('pic0').innerHTML=rama(350,'Przykładowy rysunek. Noworodek leży na brzuchu mamy, z twarzą wtuloną w jej ciało. Mama mówi: zasnęło. Obok pytanie: śpi?',mama({tw:0,po:0})+dymek('„Zasnęło”')+lupa(0,0,'śpi?'));
  const f=s.f,z=s.z,ile=Object.values(z).filter(x=>!x).length,P=PR[s.n],w=s.tw&&s.ko,do4=4-s.tw-s.ko-s.po-s.ma;
  $('pic1').innerHTML=f===0?uloz(s):f===1?syt(s):oddz(z);
@@ -330,7 +385,7 @@ draw(s){
  const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
  const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
  $('tyt').textContent=f===0?(do4?'Ułóż dziecko':'Teraz widać twarz'):f===1?'Co robisz?':'Ułatw dobrą obserwację';
- $('opis').textContent=f===0?'Zmień ułożenie tak, żeby nos i usta były odsłonięte, a mama widziała twarz dziecka.':f===1?P[0]+'.':'Włączaj zmiany i patrz, gdzie jeszcze łatwo coś przeoczyć.';
+ $('opis').textContent=f===0?'Zmień ułożenie tak, żeby nos i usta były odsłonięte, a mama widziała twarz dziecka.':f===1?P[0]+'.':'Wprowadzaj zmiany i patrz, gdzie jeszcze łatwo coś przeoczyć.';
  if(f===0){W(1,'Nos i usta',w?'odsłonięte':'zasłonięte',w?'g':'b');W(2,'Mama widzi twarz',!w?'nie':s.ma&&s.po?'tak':'z trudem',!w?'b':s.ma&&s.po?'g':'')}
  else if(f===1){W(1,'Sytuacja',s.n+1+' z 5');W(2,'Trafnie',s.ok+' z '+(s.n+(s.o===null?0:1)))}
  else{W(1,'Gotowe',4-ile+' z 4',ile?'':'g');W(2,'Luki',ile?''+ile:'brak znanych',ile?'b':'g')}
@@ -341,8 +396,8 @@ draw(s){
    :!s.ma?'Mama leży płasko i słabo widzi dziecko. Podnieś oparcie łóżka.'
    :'Dziecko leży nisko i może się zsunąć. Przełóż je na mostek, powyżej piersi.')
   :f===1?(s.o===null?'Wybierz, co zrobisz.':(s.o===P[2]?'Dobrze. ':s.n===1?'Nie czekaj. ':'Lepiej inaczej. ')+P[3])
-  :ile===4?'Dziś wszystko zależy od tego, czy ktoś akurat zdąży zajrzeć.'
-  :ile===0?'Dziecko widzą teraz przygotowani rodzice i personel, który ma na to czas.'
+  :ile===4?'Na razie wszystko zależy od tego, czy ktoś akurat zdąży zajrzeć.'
+  :ile===0?'Rodzice wiedzą, na co patrzeć, a personel ma czas zaglądać do dziecka.'
   :!z.obs?'Przerwa między kontrolami nadal może być za długa.'
   :!z.zas?'Gdy zaczną się dwa porody naraz, kontrole znowu wypadną.'
   :!z.inf?'Rodzice nadal nie wiedzą, na co patrzeć między wizytami.'
@@ -351,39 +406,139 @@ draw(s){
  if(f===2)zmiany(ZAB,z);else if(f===0)zmiany({tw:['Twarz dziecka','w piersi mamy','na bok'],ko:['Kocyk','zakrywa głowę','do ramion'],po:['Miejsce','nisko, na brzuchu','na mostku, powyżej piersi'],ma:['Mama','leży płasko','półsiedzi']},s);else pokaz('ctl','');
  pokaz('dalej',f===0&&!do4?'<button class="go" data-t="syt">Oceń pięć sytuacji</button>':f===1&&s.o!==null?(s.n<4?'<button class="go" data-t="nast">Następna sytuacja</button>':'<button class="go" data-t="zas1">Zmień zasady na oddziale</button>'):'');$('reset').hidden=!f&&do4===4}};
 
-// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+{const G=(a,b,k=0)=>`url(#~g${a.slice(1)}${b.slice(1)}${k})`;
+const BL=(a,o=90)=>`url(#~r${a.slice(1)}_${o})`;
+const scena=(P,w,h,opis,x,{tlo=['#fff4e8','#ffd9c4'],blask=[w*.3,h*.4,h*.55],podl}={})=>{const t=`<rect width="${w}" height="${h}" fill="${G(tlo[0],tlo[1],1)}"/>${blask?`<circle cx="${blask[0]}" cy="${blask[1]}" r="${blask[2]}" fill="${BL('#ffffff',90)}"/>`:''}${podl?`<path d="M0 ${podl[0]}Q${w/2} ${podl[0]-12} ${w} ${podl[0]}V${h}H0Z" fill="${G(podl[1],podl[2])}"/>`:''}`+x,d=[...new Set([...t.matchAll(/~(g[0-9a-f]{12}\d|r[0-9a-f]{6}_\d+)/g)].map(m=>m[1]))].map(i=>i[0]==='g'?`<linearGradient id="${P}${i}" x2="${[0,.35,1][i[13]]}" y2="${[1,1,0][i[13]]}"><stop stop-color="#${i.slice(1,7)}"/><stop offset="1" stop-color="#${i.slice(7,13)}"/></linearGradient>`:`<radialGradient id="${P}${i}"><stop stop-color="#${i.slice(1,7)}" stop-opacity="${i.split('_')[1]/100}"/><stop offset="1" stop-color="#${i.slice(1,7)}" stop-opacity="0"/></radialGradient>`).join('');return `<svg viewBox="0 0 ${w} ${h}" width="${w*3}" height="${h*3}" role="img" aria-label="${opis}"><defs>${d}</defs>${t.replaceAll('#~','#'+P).replaceAll('"~','"'+P)}</svg>`};
+const wst=(x,y,s,t,r=0)=>`<g transform="translate(${x} ${y})${r?` rotate(${r})`:''}${s!==1?` scale(${s})`:''}">${t}</g>`;
+const nap=(x,y,t,s=17,f='#0f2438',a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const cien=(x,y,rx,ry=rx*.15,o=.15)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#3b1730" opacity="${o}"/>`;
+const znak=(x,y,ok,r=13)=>`<circle cx="${x}" cy="${y}" r="${r+3}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${r}" fill="${ok?'#00807a':'#c22f3d'}"/><path d="${ok?`M${x-6} ${y+.5}l4 4.500 8-9`:`M${x-4.5} ${y-4.5}l9 9M${x+4.5} ${y-4.5}l-9 9`}" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+const pigula=(x,y,t,f='#00706c',w=t.length*9.2+34)=>`<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="${f}"/>${nap(x,y+6,t,17,'#fff')}`;
+const dymek=(x,y,t,c='#0f2438',{w=t.length*9+28,og=1,ox=0}={})=>`${og?`<path d="M${x+ox-9} ${y+15}L${x+ox} ${y+31}L${x+ox+9} ${y+15}Z" fill="#fff"/>`:''}<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="#fff"/>${nap(x,y+6,t,16.5,c)}`;
+const plytka=(x,y,w,h,t='',f='#ffffff')=>`<rect x="${x+2}" y="${y+5}" width="${w}" height="${h}" rx="${Math.min(22,h/3)}" fill="#3b1730" opacity=".1"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${Math.min(22,h/3)}" fill="${f}"/>${t}`;
+const SK={j:'#f6c6a0',s:'#e0a97e',c:'#a9714d',b:'#efcfba',z:'#dcd0cf'};
+const twarz=(oc='o',us='n',k='#5a3340',pol=.4)=>`<g fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round">${oc==='z'?'<path d="M-15 3q4 4 8 0M7 3q4 4 8 0"/>':`<circle cx="-11" cy="2" r="2.900" fill="${k}" stroke="none"/><circle cx="11" cy="2" r="2.900" fill="${k}" stroke="none"/>`}${us==='o'?'<ellipse cy="15" rx="6" ry="5" fill="#a5525f" stroke="none"/>':`<path d="${{n:'M-5 15H5',u:'M-7 12Q0 19 7 12',s:'M-7 17Q0 11 7 17'}[us]}"/>`}</g><circle cx="-18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/><circle cx="18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/>`;
+const WL={kr:'M-31-1Q-35-37 0-37Q35-37 31-1Q25-18 9-20Q-11-15-21-15Q-28-11-31-1Z',pr:'M-31 0Q-36-38 2-37Q35-36 31 0Q27-14 20-18Q0-10-22-18Q-28-12-31 0Z',ly:'M-31 4Q-34-8-29-14Q-28-4-27 4ZM31 4Q34-8 29-14Q28-4 27 4Z'};
+const glowa=(sk,wl,fr,tw)=>`<circle cx="-30" cy="4" r="6" fill="${sk}"/><circle cx="30" cy="4" r="6" fill="${sk}"/>${fr==='kok'?`<circle cx="4" cy="-39" r="13" fill="${wl}"/>`:''}<circle r="31" fill="${sk}"/><ellipse cx="-8" cy="-10" rx="20" ry="16" fill="#fff" opacity=".13"/><path d="${WL[fr]||WL.kr}" fill="${wl}"/>${tw}`;
+const buzia=({sk=SK.j,wl='#6b3b34',fr='kr',oc,us,pol,ms,ma,wa,cz}={})=>glowa(sk,wl,fr,twarz(oc,ms||ma?'n':us,undefined,pol))+(cz?'<path d="M-33-6Q-36-42 0-42Q36-42 33-6Q0-22-33-6Z" fill="#8fd0d6"/><path d="M-33-6Q0-22 33-6" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>':'')+(ms?'<path d="M-24 7Q0 1 24 7L20 24Q0 34-20 24Z" fill="#d9eff5"/><path d="M-24 8L-30 3M24 8L30 3M-15 14H15M-14 20H14" stroke="#a9d3df" stroke-width="2.200" stroke-linecap="round"/>':'')+(ma?'<path d="M-30 6Q0-2 30 6" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M-15 6Q0-6 15 6L17 20Q0 32-17 20Z" fill="#dff4f7" opacity=".9"/><path d="M-10 9Q-2 1 7 5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>':'')+(wa?'<path d="M-30 5Q-14 12-4 9M30 5Q14 12 4 9" fill="none" stroke="#9fd9e2" stroke-width="3.500" stroke-linecap="round"/>':'');
+const osoba=(x,y,s,o={})=>{const {sk=SK.j,wl='#6b3b34',fr='kr',ub='#5aa9c9',le}=o;return wst(x,y,s,`${fr==='dl'?`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L37 38Q0 54-37 38Z" fill="${wl}"/>`:''}<path d="M-58 200L-56 108Q-58 52-18 43H18Q58 52 56 108L58 200Z" fill="${le?'#fff':ub}"/><path d="M-11 20H11V44Q0 56-11 44Z" fill="${sk}"/><path d="M-11 30Q0 40 11 30V36Q0 46-11 36Z" fill="#8a3b3b" opacity=".16"/>${le?`<path d="M-18 43L-4 76L-10 200H10L4 76L18 43L8 49Q0 56-8 49Z" fill="${ub}"/><path d="M-20 45Q-26 78-8 84M20 45Q27 70 16 82" fill="none" stroke="#33495c" stroke-width="4" stroke-linecap="round"/><circle cx="15" cy="87" r="6" fill="#33495c"/>`:''}${buzia(o)}`)};
+const postac=(x,y,s,o={})=>{const {sk=SK.j,ub='#7b8fe0',sp='#4b578c',le,wg}=o;return wst(x,y,s,`${o.fr==='dl'?wst(0,-222,.74,`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L38 46Q0 56-38 46Z" fill="${o.wl||'#6b3b34'}"/>`):''}${cien(0,0,46,7,.2)}<path d="M-11-98L-14-18M11-98L14-18" stroke="${sp}" stroke-width="27" stroke-linecap="round"/><path d="M-20-6H-9M9-6H20" stroke="#fff" stroke-width="15" stroke-linecap="round"/><path d="M-20-168L-42-134L-49-110M20-168L${wg?'48-146L74-160':'42-134L49-110'}" fill="none" stroke="${le?'#fff':ub}" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-51" cy="-102" r="9" fill="${sk}"/><circle cx="${wg?80:51}" cy="${wg?-164:-102}" r="9" fill="${sk}"/><path d="M-32-170Q-30-190-11-192H11Q30-190 32-170L31-${le?62:102}Q30-${le?54:94} 20-${le?54:94}H-20Q-30-${le?54:94}-31-${le?62:102}Z" fill="${le?'#fff':ub}"/>${le?`<path d="M-11-192L0-160L11-192Z" fill="${ub}"/><path d="M-13-190Q-17-164-4-160" fill="none" stroke="#33495c" stroke-width="3.500" stroke-linecap="round"/>`:''}<path d="M-9-208H9V-190Q0-181-9-190Z" fill="${sk}"/>${wst(0,-222,.74,buzia(o))}`)};
+const kartka=(x,y,w,h,t='',{tyt='',kat=0,klips=0}={})=>`<g${kat?` transform="rotate(${kat} ${x+w/2} ${y+h/2})"`:''}><rect x="${x+3}" y="${y+6}" width="${w}" height="${h}" rx="12" fill="#3b1730" opacity=".13"/>${klips?`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+18}" rx="16" fill="${G('#c98f5c','#a56a3c')}"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${klips?6:12}" fill="#fff"/>${klips?`<rect x="${x+w/2-26}" y="${y-18}" width="52" height="18" rx="7" fill="#8fa1b3"/>`:''}${tyt?`${nap(x+16,y+28,tyt,16.5,'#0f2438','start')}<path d="M${x+16} ${y+39}H${x+w-16}" stroke="#dbe3ec" stroke-width="3" stroke-linecap="round"/>`:''}${t}</g>`;
+const linijki=(x,y,ws,c='#cfd9e4',o=17)=>ws.map((w,i)=>`<path d="M${x} ${y+i*o}h${w}" stroke="${c}" stroke-width="6" stroke-linecap="round"/>`).join('');
+const okno=(x,y,w,h,pora=0)=>{const [a,b]=[['#a9ddf5','#e6f6fb'],['#2c2a63','#7d4b8c'],['#ffb98a','#ffe5b8'],['#1f2152','#553a7c']][pora],m=x+w/2;return `<rect x="${x-7}" y="${y-7}" width="${w+14}" height="${h+14}" rx="18" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${G(a,b)}"/>${pora%2?`<path d="M${x+w*.76} ${y+h*.24}a16 16 0 1 0 9 25a14 14 0 0 1-9-25Z" fill="#fff3cf"/><g fill="#fff"><circle cx="${x+w*.18}" cy="${y+h*.26}" r="1.800"/><circle cx="${x+w*.38}" cy="${y+h*.5}" r="1.500"/><circle cx="${x+w*.24}" cy="${y+h*.76}" r="1.800"/></g>`:pora===2?`<circle cx="${x+w*.7}" cy="${y+h*.62}" r="${h*.24}" fill="#fff6d8"/>`:`<circle cx="${x+w*.76}" cy="${y+h*.3}" r="${h*.18}" fill="#fff3b8"/><g fill="#fff"><circle cx="${x+w*.22}" cy="${y+h*.66}" r="${h*.14}"/><circle cx="${x+w*.36}" cy="${y+h*.58}" r="${h*.18}"/></g>`}<path d="M${m} ${y}V${y+h}" stroke="#fff" stroke-width="5"/>`};
+const zegar=(x,y,s=1,g=4,m=0)=>{const A=(t,r)=>`${(Math.sin(t)*r).toFixed(1)} ${(-Math.cos(t)*r).toFixed(1)}`;return wst(x,y,s,`<circle cy="4" r="34" fill="#3b1730" opacity=".12"/><circle r="34" fill="#fff"/><path d="M0-27V-23M27 0H23M0 27V23M-27 0H-23" stroke="#c3cfdd" stroke-width="3" stroke-linecap="round"/><path d="M0 0L${A((g%12+m/60)*Math.PI/6,13)}M0 0L${A(m*Math.PI/30,21)}" stroke="#5a3340" stroke-width="4.500" stroke-linecap="round"/>`)};
+const drzwi=(x,y,w,h,{ot=0,noc=0,szyld='',c=['#d9b48c','#b98a5e']}={})=>`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+9}" rx="10" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="5" fill="${ot?noc?G('#241c4e','#7d3f86'):G('#fff6e2','#ffe0b0'):G(c[0],c[1])}"/>${ot?`<path d="M${x} ${y}L${x+w*.34} ${y+14}V${y+h-8}L${x} ${y+h}Z" fill="${c[1]}"/>`:`<circle cx="${x+w-14}" cy="${y+h*.55}" r="5" fill="#fff"/>`}${szyld?`<rect x="${x+w/2-szyld.length*5-12}" y="${y-38}" width="${szyld.length*10+24}" height="28" rx="10" fill="#00706c"/>${nap(x+w/2,y-18,szyld,16,'#fff')}`:''}`;
+const dzwonek=(x,y,s=1,c='#ffffff')=>wst(x,y,s,`<path d="M-14 9Q-10 5-10-3Q-10-14 0-14Q10-14 10-3Q10 5 14 9Z" fill="${c}"/><circle cy="13" r="4" fill="${c}"/>`);
+const stoper=(x,y,s,m)=>{const a=m*Math.PI/30,X=r=>(r*Math.sin(a)).toFixed(1),Y=r=>(-r*Math.cos(a)).toFixed(1);return wst(x,y,s,`<circle cy="4" r="36" fill="#3b1730" opacity=".12"/><circle r="36" fill="#fff"/>${m?`<path d="M0 0V-29A29 29 0 ${m>30?1:0} 1 ${X(29)} ${Y(29)}Z" fill="#f6a48c"/>`:''}<path d="M0-30V-26M30 0H26M0 30V26M-30 0H-26" stroke="#c3cfdd" stroke-width="3" stroke-linecap="round"/><path d="M0 0L${X(24)} ${Y(24)}" stroke="#33495c" stroke-width="5" stroke-linecap="round"/><circle r="4.500" fill="#33495c"/>`)};
+const siedzi=(x,y,s,o={})=>{const {sk='#efcfba',wl='#d9d6dc',ub='#8fa7d8',sp='#5d6a9c'}=o;return wst(x,y,s,`${cien(0,0,56,7,.2)}<rect x="-44" y="-176" width="88" height="110" rx="18" fill="#c78a5c"/><path d="M-38-60V-4M38-60V-4" stroke="#a86a40" stroke-width="9" stroke-linecap="round"/><path d="M-32-170Q-30-190-11-192H11Q30-190 32-170L31-70H-31Z" fill="${ub}"/><rect x="-48" y="-72" width="96" height="16" rx="8" fill="#a86a40"/><path d="M-17-70V-52M17-70V-52M-19-50L-20-18M19-50L20-18" stroke="${sp}" stroke-width="27" stroke-linecap="round"/><path d="M-26-6H-15M15-6H26" stroke="#ffffff" stroke-width="15" stroke-linecap="round"/><path d="M-21-169L-37-126L-26-84M21-169L37-126L26-84" fill="none" stroke="${ub}" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/><path d="M-19-152L-26-124L-17-90M19-152L26-124L17-90" fill="none" stroke="#3b1730" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" opacity=".16"/><circle cx="-23" cy="-72" r="9" fill="${sk}"/><circle cx="23" cy="-72" r="9" fill="${sk}"/><path d="M-9-208H9V-190Q0-181-9-190Z" fill="${sk}"/>${wst(0,-222,.74,buzia({sk,wl,fr:'pr',pol:.3,...o}))}`)};
+const grot=(x,y,r,c,s=1)=>`<path d="M-8-8L2 0L-8 8" transform="translate(${x} ${y}) rotate(${r}) scale(${s})" fill="none" stroke="${c}" stroke-width="6.500" stroke-linecap="round" stroke-linejoin="round"/>`;
+// Lekcja 34: mama w łóżku z noworodkiem na piersi, widok z boku, i zbliżenie na twarz dziecka. Potem pięć sytuacji (każda decyzja ma swój skutek) i porodówka z czterema zmianami.
+{const DO='#00706c',ZL='#b8263c',CI='#0f2438',MS=SK.j,WM='#6b3b34',BS='#fbcdb0',CZA=['#ffdf7e','#f3b64a'],KOC=['#a9d6f2','#6fb0dc'],KOL=['#f6a594','#d9697e'],KOSZ=['#d9c6ee','#b397d6'];
+const TLO={tlo:['#eefaf4','#bfe5dd'],podl:[300,'#8fd0c4','#4c9f9b']},NOC={tlo:['#dfe0f8','#a7a9dc'],podl:[300,'#8287c6','#575b9e'],blask:[120,150,150]};
+const obr=(x,y,r,t)=>`<g transform="translate(${x} ${y}) rotate(${r})">${t}</g>`;
+// noworodek na brzuchu, z boku: główka w (0,0), ciało w prawo. tw twarz na bok, ko kocyk do ramion, bl blady, wi rączka zwisa
+const dziecko=({tw=1,ko=1,bl=0,wi=0}={})=>{const c=bl?'#dcd3d6':BS;return `<path d="M8-6Q34-26 62-14Q88-2 86 14Q84 22 70 22H10Z" fill="${c}"/>${ko?`<path d="M20-15Q44-28 68-14Q93 0 91 16Q90 25 76 25H18Q12 4 20-15Z" fill="${G(...KOC)}"/><path d="M21-15Q14 4 19 25" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".85"/>`:''}
+<circle r="21" fill="${c}"/>${tw?`<circle cx="15" cy="7" r="4.500" fill="${c}"/><path d="M-13 3q3.500 3 7 0M2 3q3.500 3 7 0" fill="none" stroke="#5a3340" stroke-width="2.400" stroke-linecap="round"/><path d="M-5 12q3.500 ${bl?0:3} 7 0" fill="none" stroke="${bl?'#7f86a8':'#cf4f62'}" stroke-width="3" stroke-linecap="round"/><circle cx="-14" cy="9" r="4" fill="#f0606c" opacity="${bl?0:.4}"/><circle cx="11" cy="10" r="4" fill="#f0606c" opacity="${bl?0:.4}"/><path d="M-21-4Q-20-24 1-24Q21-23 21-4Q0-14-21-4Z" fill="${G(...CZA)}"/>`:`<path d="M10 7a6 6 0 1 1 1 9" fill="${c}" stroke="#d99a7e" stroke-width="2.200" stroke-linecap="round"/><path d="M-21 6Q-24-24 1-24Q24-23 21 2Q14-8 4 0T-21 6Z" fill="${G(...CZA)}"/>`}
+${ko?'':`<path d="M-24 14Q-31-28 2-30Q40-32 70-15Q94 0 91 17Q90 25 76 25H-14Q-22 24-24 14Z" fill="${G(...KOC)}"/><path d="M-13-13Q4-24 26-20M40-14Q60-10 74 4" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity=".55"/>`}
+${wi?`<path d="M24 12Q22 30 25 45" fill="none" stroke="${c}" stroke-width="11" stroke-linecap="round"/><circle cx="25" cy="49" r="7" fill="${c}"/>`:ko?`<path d="M26 10Q12 16 2 24" fill="none" stroke="${c}" stroke-width="10" stroke-linecap="round"/>`:''}`};
+// mama w łóżku z boku. ma półsiedzi, po dziecko na mostku, oc oczy otwarte, lo bez dziecka, us usta, reka: 'dz' na plecach dziecka, 'lu' luźno, 'po' wskazuje twarz dziecka
+const HX=212,HY=262;
+const lozeM=({ma=1,po=1,oc=1,lo=0,us='n',reka='dz',...d}={})=>{const k=ma?40:6,a=k*Math.PI/180,p=(x,y)=>[HX+x*Math.cos(a)-y*Math.sin(a),HY+x*Math.sin(a)+y*Math.cos(a)],[gx,gy]=p(-161,ma?-34:-38),dx=po?-108:-56;
+return `${cien(206,334,176,9,.2)}<path d="M58 292V322M352 292V322" stroke="#b9c6d2" stroke-width="9" stroke-linecap="round"/><circle cx="58" cy="327" r="8" fill="#5b6b7c"/><circle cx="352" cy="327" r="8" fill="#5b6b7c"/><rect x="24" y="284" width="356" height="14" rx="7" fill="#c9d6e2"/><rect x="368" y="214" width="13" height="82" rx="6.500" fill="#ffffff"/>
+${ma?`<path d="M96 288L${p(-120,18).join(' ')}" stroke="#b9c6d2" stroke-width="8" stroke-linecap="round"/>`:''}<rect x="196" y="262" width="178" height="26" rx="12" fill="${G('#ffffff','#dfe9f1')}"/>
+${obr(HX,HY,k,`<rect x="-204" y="0" width="214" height="25" rx="12" fill="${G('#ffffff','#dfe9f1')}"/><rect x="-200" y="-24" width="84" height="32" rx="15" fill="#ffffff"/><path d="M-138-30Q-126-46-100-50Q-60-56-22-46Q8-40 16-20V2H-132Q-144-10-138-30Z" fill="${MS}"/><path d="M-140-24Q-120-22-96-18Q-50-10 16-22V2H-130Q-144-4-140-24Z" fill="${G(...KOSZ)}"/>`)}
+<path d="M192 280Q186 236 208 226Q232 216 262 222Q312 232 350 236Q372 240 372 262Q372 280 360 280Z" fill="${G(KOL[0],KOL[1],1)}"/><path d="M214 238Q250 232 296 242" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".3"/>
+${wst(gx,gy,.9,`<path d="M-26-20Q-40 8-28 34Q-6 40 4 26Z" fill="${WM}"/>`+buzia({sk:MS,wl:WM,fr:'kok',oc:oc?'o':'z',us}),ma?8:-22)}
+${lo?'':obr(HX,HY,k,wst(dx,po?-68:-62,1,dziecko(d)))}
+${obr(HX,HY,k,reka==='lu'||lo?`<path d="M-116-20Q-92 0-62-6T-22-16" fill="none" stroke="${KOSZ[1]}" stroke-width="21" stroke-linecap="round"/><path d="M-56-7Q-36-10-14-20" fill="none" stroke="${MS}" stroke-width="15" stroke-linecap="round"/>`:reka==='po'?`<path d="M-122-20Q-108 4-92-14" fill="none" stroke="${KOSZ[1]}" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/><path d="M-92-14Q-88-30-92-42" fill="none" stroke="${MS}" stroke-width="14" stroke-linecap="round"/><path d="M-92-42L-96-56" stroke="${MS}" stroke-width="7" stroke-linecap="round"/>`:`<path d="M-118-20Q-88 6-52-14" fill="none" stroke="${KOSZ[1]}" stroke-width="21" stroke-linecap="round"/><path d="M-54-13Q-34-26 ${dx+66}-70" fill="none" stroke="${MS}" stroke-width="14" stroke-linecap="round"/><path d="M${dx+66}-72Q${dx+58}-86 ${dx+44}-88" fill="none" stroke="${MS}" stroke-width="12" stroke-linecap="round"/>`)}`};
+// środek główki dziecka na dużym rysunku
+const glowka=({ma=1,po=1}={})=>{const a=(ma?40:6)*Math.PI/180,x=po?-108:-56,y=po?-68:-62;return [HX+x*Math.cos(a)-y*Math.sin(a),HY+x*Math.sin(a)+y*Math.cos(a)]};
+// zbliżenie na główkę: koło o środku (x,y) i promieniu r, dwie linie prowadzą do dziecka
+const zbl=(x,y,r,{tw=1,ko=1,bl=0,wi=0}={},cel)=>{const c=bl?'#dcd3d6':BS,[cx,cy]=cel,q=r/60;return `<path d="M${cx+8} ${cy-20}L${x-r*.55} ${y-r*.86}M${cx+14} ${cy+16}L${x-r*.4} ${y+r*.94}" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 9"/><circle cx="${x+3}" cy="${y+6}" r="${r+7}" fill="#3b1730" opacity=".13"/><circle cx="${x}" cy="${y}" r="${r+7}" fill="#ffffff"/><clipPath id="~zb"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath><g clip-path="url(#~zb)"><rect x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" fill="${G('#f8d3b4','#e9ab86',1)}"/>${wst(x,y,q,!ko?`<path d="M-70 40Q-66-40-10-44Q50-46 70 10V70H-70Z" fill="${G(...KOC)}"/><path d="M-44 6Q-34-24-4-26M22-22Q42-14 50 8M-30 40Q0 28 34 40" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".6"/>${nap(2,24,'?',50,'#ffffff')}`:tw?`<path d="M-70 70V40Q-20 26 30 36Q60 42 70 60V70Z" fill="${G(...KOC)}"/><path d="M-64 42Q-20 28 30 38Q54 42 66 56" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".8"/><g transform="rotate(-8)"><circle cx="37" cy="2" r="8" fill="${c}"/><circle r="38" cy="-2" fill="${c}"/><path d="M-22 2q6 5 12 0M8 2q6 5 12 0" fill="none" stroke="#5a3340" stroke-width="3.500" stroke-linecap="round"/><path d="M-4 9q3 4 6 0" fill="none" stroke="#c98a68" stroke-width="3" stroke-linecap="round"/><path d="M-10 20Q-1 ${bl?19:16} 8 20Q-1 ${bl?25:29}-10 20Z" fill="${bl?'#8a90b3':'#d8566a'}" stroke="${bl?'#8a90b3':'#d8566a'}" stroke-width="3" stroke-linejoin="round"/><circle cx="-24" cy="13" r="7" fill="#f0606c" opacity="${bl?0:.35}"/><circle cx="22" cy="13" r="7" fill="#f0606c" opacity="${bl?0:.35}"/><path d="M-39-8Q-38-46 1-46Q39-45 39-8Q0-26-39-8Z" fill="${G(...CZA)}"/><path d="M-39-8Q0-26 39-8" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity=".6"/></g>${wi?'':`<path d="M44 34Q34 30 30 22" fill="none" stroke="${c}" stroke-width="13" stroke-linecap="round"/>`}`:`<g transform="rotate(-10)"><circle r="38" cy="-4" fill="${c}"/><path d="M18 4a9 9 0 1 1 2 15" fill="${c}" stroke="#d99a7e" stroke-width="3" stroke-linecap="round"/><path d="M-39 6Q-42-48 1-48Q42-47 39-4Q24-14 8-2T-39 6Z" fill="${G(...CZA)}"/></g><path d="M-70 26Q-44 8-16 20Q10 34 70 22V70H-70Z" fill="${G('#f3c09d','#e3a07c')}"/><path d="M-60 24Q-42 12-16 21" fill="none" stroke="#c98a68" stroke-width="3" stroke-linecap="round" opacity=".6"/><path d="M10 34Q40 30 70 40V70H4Z" fill="${G(...KOC)}"/>`)}</g>`};
+// łóżeczko obok łóżka mamy: dziecko na plecach
+const lozeczko=(x,y,s=1)=>wst(x,y,s,`${cien(0,0,58,7,.22)}<path d="M-38-66V-10M38-66V-10M-38-34H38" stroke="#b9c6d2" stroke-width="7" stroke-linecap="round"/><circle cx="-38" cy="-6" r="7" fill="#5b6b7c"/><circle cx="38" cy="-6" r="7" fill="#5b6b7c"/><rect x="-54" y="-86" width="108" height="16" rx="7" fill="#ffffff"/><circle cx="-29" cy="-100" r="17" fill="${BS}"/><path d="M-39-98q3 3 6 0M-27-98q3 3 6 0M-34-90q4 3 8 0" fill="none" stroke="#5a3340" stroke-width="2.200" stroke-linecap="round"/><path d="M-46-103Q-45-119-28-119Q-12-118-12-103Q-28-111-46-103Z" fill="${G(...CZA)}"/><path d="M-12-86Q-12-108 8-108Q38-106 46-86Z" fill="${G(...KOC)}"/><path d="M-60-128H-54L-50-72H50L54-128H60" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-54-124L-50-74H50L54-124Z" fill="#ffffff" opacity=".28"/>`);
+const poloz=(x,y,s,o={})=>postac(x,y,s,{ub:'#3a9aa0',sp:'#2f7f8a',wl:'#33242c',fr:'dl',sk:SK.s,...o});
+const pis=(H,t,c)=>pigula(200,H-26,t,c);
+const tak=(s,x)=>s?x:'';
+// --- krok 1: położna patrzy od drzwi, dziecko jest daleko i nie widać, jak się czuje
+const wstep=P=>scena(P,400,330,'Przykładowy rysunek. Noworodek leży na mamie, przykryty kocykiem. Mama mówi: zasnęło. Położna patrzy od drzwi. Z tego miejsca nie widać twarzy dziecka, więc przy nim jest znak zapytania.',
+`${drzwi(300,72,84,232,{ot:1})}<path d="M300 304L276 330H400V304Z" fill="#fff6dc" opacity=".5"/>${poloz(338,316,.98,{us:'u'})}${wst(-14,32,.86,lozeM({tw:0,oc:1,us:'u'}))}${dymek(96,40,'„zasnęło”',CI,{ox:-6})}<path d="M306 110Q250 98 196 130" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 11"/><circle cx="178" cy="112" r="21" fill="#ffffff"/>${nap(178,122,'?',29,ZL)}`,{...TLO,podl:[290,'#8fd0c4','#4c9f9b'],blask:[120,130,170]});
+// --- ćwiczenie 1: ułożenie
+const uloz=(P,s)=>{const w=s.tw&&s.ko;return scena(P,400,346,`Mama ${s.ma?'półsiedzi':'leży płasko'}, noworodek leży ${s.po?'na jej mostku':'nisko na brzuchu'}. Twarz ${s.tw?'na bok':'w piersi mamy'}, kocyk ${s.ko?'do ramion':'zakrywa głowę'}. Nos i usta ${w?'widać':'są zasłonięte'}.`,
+`${lozeM({...s,us:w&&s.ma&&s.po?'u':'n'})}${zbl(314,92,66,s,glowka(s))}${znak(362,42,w,15)}`,{...TLO,blask:[130,130,170]})};
+// --- ćwiczenie 2: pięć sytuacji. t: 0 przed decyzją, 1 trafna, 2 nietrafna
+const karta34=(x,y,t,ok)=>kartka(x,y,120,92,`${nap(x+60,y+56,t,16,ok?DO:ZL)}${linijki(x+18,y+74,[84])}`,{klips:1})+znak(x+116,y+8,ok,13);
+// dwie strzałki w górę i w dół: mama kiwa głową
+const kiwa=(x,y)=>`<path d="M${x} ${y-15}V${y+15}M${x-6} ${y-9}L${x} ${y-16}L${x+6} ${y-9}M${x-6} ${y+9}L${x} ${y+16}L${x+6} ${y+9}" fill="none" stroke="${CI}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>`;
+// stanowisko do resuscytacji: promiennik, blat, dziecko na plecach z głową prosto
+const stan=(x,y)=>`<circle cx="${x}" cy="${y-120}" r="110" fill="${BL('#ffcf8a',75)}"/>${cien(x,y+92,94,9,.2)}<path d="M${x+84} ${y+84}V${y-168}H${x+10}" fill="none" stroke="#c3d2de" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><rect x="${x-52}" y="${y-180}" width="104" height="22" rx="11" fill="#ffffff"/><rect x="${x-42}" y="${y-162}" width="84" height="8" rx="4" fill="#ff9c5c"/><path d="M${x-36} ${y-150}L${x-70} ${y-26}H${x+70}L${x+36} ${y-150}Z" fill="#fff1c4" opacity=".55"/><rect x="${x-74}" y="${y+14}" width="150" height="74" rx="12" fill="${G('#ffffff','#d3e0e8')}"/><path d="M${x-52} ${y+38}H${x+54}M${x-52} ${y+62}H${x+54}" stroke="#b9c6d2" stroke-width="5" stroke-linecap="round"/><rect x="${x-92}" y="${y-8}" width="186" height="24" rx="12" fill="#ffffff"/>
+<circle cx="${x-46}" cy="${y-28}" r="22" fill="#dcd3d6"/><path d="M${x-59} ${y-27}q3.500 3 7 0M${x-43} ${y-27}q3.500 3 7 0" fill="none" stroke="#5a3340" stroke-width="2.600" stroke-linecap="round"/><path d="M${x-52} ${y-17}h8" stroke="#7f86a8" stroke-width="3.200" stroke-linecap="round"/><path d="M${x-68} ${y-34}Q${x-66} ${y-52} ${x-46} ${y-52}Q${x-25} ${y-51} ${x-24} ${y-34}Q${x-46} ${y-44} ${x-68} ${y-34}Z" fill="${G(...CZA)}"/><path d="M${x-24} ${y-10}Q${x-26} ${y-36} ${x+4} ${y-34}Q${x+34} ${y-32} ${x+40} ${y-14}L${x+62} ${y-20}" fill="none" stroke="#dcd3d6" stroke-width="4"/><path d="M${x-25} ${y-9}Q${x-27} ${y-37} ${x+4} ${y-35}Q${x+32} ${y-32} ${x+38} ${y-9}Z" fill="#dcd3d6"/><path d="M${x+30} ${y-18}Q${x+50} ${y-30} ${x+62} ${y-14}" fill="none" stroke="#dcd3d6" stroke-width="12" stroke-linecap="round"/>`;
+const SY=[
+ t=>t===2?`${okno(170,40,84,66,0)}${lozeM({lo:1,us:'s'})}${lozeczko(338,336,.98)}`:`${lozeM({us:'u'})}${t?karta34(262,40,'spokojne',1)+stoper(330,186,.92,15):zbl(314,92,66,{},glowka())}`,
+ t=>t===1?`${stan(268,226)}${poloz(116,334,1.04,{us:'o',wg:1})}${dymek(92,40,'„Pomocy!”',ZL,{ox:14})}`:`${lozeM({bl:1,wi:1,us:t?'s':'n'})}${t?karta34(262,40,'„śpi”',0)+stoper(330,186,.92,15):zbl(314,92,66,{bl:1,wi:1},glowka())+dymek(98,54,'„śpi”',CI,{ox:-4})}`,
+ t=>`${lozeM({ko:t===1?1:0,us:t===1?'u':'n'})}${zbl(314,92,66,{ko:t===1?1:0},glowka())}${t===2?stoper(316,199,.76,15):''}${t?znak(362,42,t===1,15):dymek(98,54,'„śpi”',CI,{ox:-4})}`,
+ t=>t===1?`${okno(196,40,84,66,3)}${lozeM({lo:1,oc:0,us:'n'})}${lozeczko(338,336,.98)}`:t===2?`${okno(262,40,100,76,3)}${lozeM({lo:1,oc:0,us:'n'})}${obr(222,254,38,dziecko({}))}<path d="M318 298V322" stroke="${ZL}" stroke-width="6.500" stroke-linecap="round"/>${grot(318,328,90,ZL,.9)}`:`${okno(262,40,100,76,3)}${lozeM({oc:0,us:'n',reka:'lu'})}`,
+ t=>`${t===2?drzwi(306,112,72,184):poloz(330,314,1.02,{us:t?'u':'n',wg:0})}${lozeM({us:t===1?'u':'n',reka:t===1?'po':'dz'})}${t===1?dymek(126,46,'„nos, usta, kolor”',DO,{ox:-22}):t?`<circle cx="58" cy="62" r="24" fill="#ffffff"/><circle cx="74" cy="93" r="5" fill="#ffffff"/>${nap(58,73,'?',32,ZL)}`:dymek(268,46,'„nos, usta, kolor”',CI,{ox:44})+kiwa(58,128)}`];
+const WYN=[['zostaje na mamie','niepotrzebnie przerwany kontakt'],['pomoc od razu','nikt nie pomaga dziecku'],['widać nos i usta','dalej nie wiesz, jak się czuje'],['dziecko śpi bezpiecznie obok','dziecko może spaść'],['mama wie, na co patrzeć','nie wiadomo, co zrozumiała']];
+const SK5=[['Mama nie śpi i patrzy na dziecko. Z bliska widać spokojną twarz i różowe usta.','Dziecko dalej leży na mamie. Na kartce jest zapis, a zegar pokazuje 15 minut do następnej wizyty.','Dziecko leży w łóżeczku, a mama patrzy na nie ze smutkiem.'],['Rączka dziecka zwisa, twarz i usta są blade.','Dziecko leży na plecach na stanowisku do resuscytacji. Obok ktoś woła: pomocy.','Blade dziecko z wiotką rączką nadal leży na mamie. Na kartce ktoś zapisał: śpi, a zegar pokazuje, że mija 15 minut.'],['Kocyk zakrywa całą głowę dziecka.','Kocyk jest zsunięty do ramion, widać nos i usta.','Kocyk nadal zakrywa głowę dziecka, a zegar pokazuje, że minęło 15 minut.'],['Jest noc. Mama ma zamknięte oczy i ręka zsuwa jej się z dziecka.','Mama śpi, a dziecko leży na plecach w łóżeczku obok.','Mama zasnęła, a dziecko zsuwa się do krawędzi łóżka.'],['Ktoś z personelu mówi: nos, usta, kolor. Mama kiwa głową.','Mama wskazuje twarz dziecka i mówi: nos, usta, kolor.','Mama została sama, nad nią jest znak zapytania.']];
+const syt=(P,s)=>{const p=PR[s.n],t=s.o===null?0:s.o===p[2]?1:2,H=t?384:346;return scena(P,400,H,`Sytuacja ${s.n+1} z 5. ${p[0]}. ${SK5[s.n][t]}`,SY[s.n](t)+(t?pis(H,WYN[s.n][t-1],t===1?DO:ZL):''),s.n===3?NOC:{...TLO,blask:[130,130,170]})};
+// --- ćwiczenie 3: porodówka. Każda zmiana ma swoje miejsce: kontrole, ulotka, druga osoba, barierka z dzwonkiem
+const oddzial=(P,z)=>{const g=n=>` data-t="${n}" style="cursor:pointer"`,m=Object.values(z).filter(x=>x).length,X=q=>40+q*2.4;return scena(P,400,404,`Porodówka i cztery zasady. Zrobione zmiany: ${m} z 4. Kontrole: ${z.obs?'co 15 minut':'raz częściej, raz rzadziej'}. Ulotka dla rodziców: ${z.inf?'jest':'brak'}. Zastępstwo: ${z.zas?'jest druga osoba':'nie ma nikogo'}. Barierka i dzwonek: ${z.spr?'sprawne':'zepsute'}.`,
+`<g${g('obs')}>${plytka(18,18,176,92)}${nap(34,45,z.obs?'co 15 minut':'jak się uda',16.5,z.obs?DO:ZL,'start')}<path d="M${X(0)} 78H${X(56)}" stroke="#cfd9e4" stroke-width="6" stroke-linecap="round"/>${(z.obs?[0,14,28,42,56]:[0,45]).map(q=>`<circle cx="${X(q)}" cy="78" r="9" fill="${z.obs?DO:ZL}"/>`).join('')}${z.obs?'':`<path d="M${X(9)} 92V97H${X(36)}V92" fill="none" stroke="${ZL}" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>`}${znak(186,26,z.obs)}</g>
+<g${g('zas')}>${poloz(258,330,.86,{us:z.zas?'u':'s'})}${z.zas?poloz(346,332,.86,{us:'u',fr:'pr',wl:'#c9ccd6',sk:SK.j,ub:'#5f8fd0',sp:'#4a6fae'}):`<g fill="#ffffff" fill-opacity=".35" stroke="${ZL}" stroke-width="3.500" stroke-dasharray="7 8" stroke-linecap="round"><circle cx="346" cy="141" r="21"/><path d="M318 190Q320 167 338 166H354Q372 167 374 190L384 242H371L365 216L363 322H329L327 216L321 242H308Z"/></g>${nap(346,234,'?',34,ZL)}`}${znak(382,120,z.zas)}</g>
+<g${g('inf')}>${z.inf?kartka(214,20,88,82,`<circle cx="258" cy="50" r="17" fill="${BS}"/><path d="M249 50q3 3 6 0M261 50q3 3 6 0M254 59q4 3 8 0" fill="none" stroke="#5a3340" stroke-width="2.200" stroke-linecap="round"/><path d="M241 46Q242 31 258 31Q274 31 275 46Q258 39 241 46Z" fill="${G(...CZA)}"/>${linijki(230,80,[56,40],'#cfd9e4',12)}`):`<rect x="214" y="20" width="88" height="82" rx="12" fill="#ffffff" fill-opacity=".35" stroke="${ZL}" stroke-width="3.500" stroke-dasharray="7 8" stroke-linecap="round"/>${nap(258,72,'?',34,ZL)}`}${znak(300,26,z.inf)}</g>
+<g${g('spr')}>${wst(-8,62,.94,lozeM({us:z.inf?'u':'n'}))}${z.spr?`<g fill="none" stroke="${DO}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M122 334V282Q122 274 130 274H282Q290 274 290 282V334M122 305H290"/></g>`:`<g fill="none" stroke="${ZL}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M156 330L148 368Q147 376 156 376L268 362Q276 361 274 353L268 330M152 352L272 344"/></g>`}<rect x="16" y="222" width="30" height="42" rx="10" fill="#ffffff"/>${dzwonek(31,242,.85,z.spr?DO:'#a9b8c6')}${z.spr?'':`<path d="M20 228L42 258" stroke="${ZL}" stroke-width="4" stroke-linecap="round"/>`}${znak(z.spr?290:280,z.spr?276:372,z.spr)}</g>`,{...TLO,podl:[330,'#8fd0c4','#4c9f9b'],blask:[120,190,180]})};
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=s.f===0?uloz('b',s):s.f===1?syt('b',s):oddzial('b',s.z)}}}
+
+// ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
-const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+const nowy=()=>({step:0,pyt:1,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
 let S=nowy();
 $('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
-$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+$('ktore').innerHTML=[1,2,3].map(i=>`<button data-p="${i}">${i}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt" id="pyt${i}"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
 document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
 $('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
 $('odp').textContent=INFO.odprawa;
 // Lista z kroku 5, pogrupowana według tego, kogo zapytać
 const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
  return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+// najbliższe pytanie bez odpowiedzi, najpierw dalsze, potem pominięte; 4 to krok „U nas”
+const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||4;
+// przewija tylko tyle, żeby było widać wyjaśnienie
+const pokaz=e=>{if(!e||!e.getClientRects().length)return;const r=e.getBoundingClientRect(),g=document.querySelector('nav').getBoundingClientRect().bottom;if(r.bottom>innerHeight-12||r.top<g)e.scrollIntoView({block:'nearest'})};
 const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
  KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
  sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
  document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
-  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h;e.className='fb '+(a===null?'':QS[i].o[a][1]?'dobrze':'zle')}});
  const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
- $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ $('score').textContent=an.length<3?'':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Wróć do pytań oznaczonych ×.`;
+ // Test pokazuje jedno pytanie naraz. Pozostałe są ukryte, ale zostają na stronie (czyta je katalog i powtórka).
+ [1,2,3].forEach(i=>{const a=S.q[i],w=a===null?0:QS[i].o[a][1]?1:2,b=$('ktore').children[i-1];$('pyt'+i).hidden=i!==S.pyt;b.textContent=[i,'✓','×'][w];b.className=['','yes','no'][w];b.setAttribute('aria-label',`Pytanie ${i}, ${['bez odpowiedzi','poprawnie','do poprawy'][w]}`);i===S.pyt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ const cel=dokad();$('nast').innerHTML=(cel>3?'Jak jest u was?':cel<=S.pyt?'Wróć do pominiętego':'Dalej')+' <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';$('nast').hidden=S.q[S.pyt]===null;
+ // Przycisk „dalej” pokazuje się dopiero po odpowiedzi. Kto chce pominąć pytanie, ma kroki u góry i numery pytań.
+ $('cta').hidden=S.q[0]===null;$('lis').hidden=!S.c.some(v=>v>0)&&S.c.includes(null);$('nota').hidden=S.step>0;$('notak').hidden=!S.step||!!$('karta').dataset.zat;
  document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
  $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
  try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
 const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
-const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{const o=$(id).closest('details');if(o)o.open=true;getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k],[data-p],[data-okno],[data-zamknij]');if(!b)return;const d=b.dataset;
+ if(d.okno)return $(d.okno).showModal();
+ if('zamknij'in d)return b.closest('dialog').close();
+ if(d.p)return pytanie(+d.p);
  if(d.go)return go(+d.go,1);
  if(d.k)return kopiuj(...d.k.split(' '));
  if(d.t)sim.act(S.s,d.t);
  if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
  if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
- draw()});
+ draw();if(d.a){const w=$('fb'+b.parentNode.dataset.q),n=$(b.parentNode.dataset.q==='0'?'cta':'nast');pokaz(n.getBoundingClientRect().bottom-w.getBoundingClientRect().top<innerHeight-170?n:w)}if(d.t)pokaz($('kom'))});
+const pytanie=i=>{S.pyt=i;draw();const h=$('q'+i);h.tabIndex=-1;h.focus({preventScroll:true});scrollTo(0,0)};
+$('nast').onclick=()=>{const i=dokad();i>3?go(4,1):pytanie(i)};
+document.querySelectorAll('dialog').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.close()}));
 $('reset').onclick=()=>{S.s=sim.start();draw()};
-$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+$('nowa').onclick=()=>{$('ono').close();S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
 addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
 const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
 const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
@@ -394,9 +549,6 @@ const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 $('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
 addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
-// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
-if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
- for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
 draw();
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
 }

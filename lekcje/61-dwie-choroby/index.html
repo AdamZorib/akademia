@@ -6,87 +6,126 @@
 <title>Lekcja o zatorze, który wyglądał jak zapalenie płuc</title>
 <meta name="robots" content="noindex">
 <meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku dla SOR, izb przyjęć i oddziałów o nierozpoznanej zatorowości płucnej. Uczestnik porównuje objawy dwóch chorób, pyta rodzinę, układa plan obserwacji pacjentki czekającej na łóżko i ćwiczy trzy sytuacje. Krótki test i pytania o własny oddział. Fioletowe tło, pięć kroków u góry. Szkolenie, e-learning, zatorowość płucna, zapalenie płuc, SOR, wywiad, rodzina, bezpieczeństwo pacjenta.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+/* Na ekranie jedna myśl, reszta schodzi z drogi. */
+:root{color-scheme:light dark;--bg:#fff;--card:#fff;--ink:#0f2438;--text:#3a5063;--dim:#566b7d;--line:#8195a6;--faint:#e3e9ee;--soft:#f3f6f8;--focus:#1a62d8;--accent:#006f70;--btn:#007773;--btnt:#fff;--ok:#08614c;--okb:#e6f6ee;--bad:#a3301e;--badb:#fff1ec;--gora:64px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
-h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
-h1:focus,h2:focus{outline:0}
-.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
-button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
-:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-.022em;line-height:1.16;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.5vw,56px);line-height:1.05;letter-spacing:-.035em}h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.03em}h2.m{font-size:clamp(25px,2.8vw,34px)}h3{font-size:19px}
+h1:focus,h2:focus,h3:focus{outline:0}
+p{margin:.8em 0 0;max-width:62ch;color:var(--text)}strong{color:var(--ink)}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+button{font-family:inherit;font-size:17px;font-weight:600;line-height:1.35;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 section[hidden],[hidden]{display:none!important}
-.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
-/* Przyciski dalej i wstecz */
-.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
-.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
-.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
-.note{font-size:15px}
-/* Pasek kroków */
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
-nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
-nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
-/* Pytania i wyjaśnienia */
-.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
-.opt{display:grid;gap:10px;margin-top:16px}
-.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
-.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
-.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
-.air .fb{background:var(--card)}
-.pyt{margin-bottom:34px}
-/* Ćwiczenie */
-.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
-.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
-.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
-/* Dlaczego */
-.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
-.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
-.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
-.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
-/* U nas */
-.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
-.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
-.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
-.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.ik{display:inline-block;flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+/* Jeden wiersz u góry: znak akademii i pięć kroków. Pozostałe strony portalu są na stronie startowej. */
+html .aka{position:absolute;left:0;right:0;z-index:6;background:none;color:var(--ink);pointer-events:none;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+html .aka div{width:min(1100px,100% - max(6vw,40px));max-width:none;padding:0}html .aka a{display:none}
+html .aka .dom{display:inline-flex;pointer-events:auto;color:var(--ink);font-size:17px;font-weight:650;letter-spacing:-.02em;gap:10px;border:0;min-height:var(--gora)}html .aka .dom:focus-visible{outline-color:var(--focus)}
+html .aka .dom::before{content:"";width:28px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23008581' d='M13 5Q13 2 16 2h8q3 0 3 3v8h8q3 0 3 3v8q0 3-3 3h-8v8q0 3-3 3h-8q-3 0-3-3v-8H5q-3 0-3-3v-8q0-3 3-3h8Z'/%3E%3Cpath d='M2 21H13l4-7 5 13 4-8 2 2h10' stroke='%23fff' stroke-linejoin='round' fill='none' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Pięć kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg)}
+nav div{width:min(1100px,100% - max(6vw,40px));margin:auto;display:flex;justify-content:flex-end;gap:26px}
+nav button{background:none;border:0;padding:0;min-height:var(--gora);font-size:15.5px;font-weight:500;color:var(--dim);box-shadow:inset 0 -2px transparent}
+nav button.byl{color:var(--ink)}nav button[aria-current]{color:var(--accent);font-weight:700;box-shadow:inset 0 -3px var(--btn)}
+@media(max-width:759px){html .aka{position:static}html .aka .dom{min-height:52px}nav div{gap:6px;padding-bottom:8px;display:grid;grid-template-columns:1.35fr 1.05fr 1.2fr .8fr .85fr;justify-content:stretch}nav button{min-height:44px;font-size:13.5px;letter-spacing:-.02em;text-align:center;border-top:3px solid var(--faint);box-shadow:none}nav button.byl{border-color:var(--line)}nav button[aria-current]{border-color:var(--btn);box-shadow:none}}
+/* Miejsce na treść */
+main{width:min(1100px,100% - max(6vw,40px));margin:18px auto 0}
+main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{from{opacity:0;transform:translateY(8px)}}
+.in{padding:0}.two{display:grid;gap:26px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center}.two.top{align-items:start}}
+.note{font-size:14.5px;color:var(--dim)}
+/* Krok 1: historia i jedno pytanie */
+.hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
+@media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
+@media(max-width:759px){.hist{margin:0 -8px}}
+.meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
+.dec h2{font-size:clamp(26px,2.8vw,36px)}.art{margin-top:28px}.art .pic svg{max-height:320px}@media(max-width:759px){.art .pic svg{max-height:270px}}
+.os{list-style:none;margin:20px 0 0;padding:0}.os li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 16px;padding-bottom:14px}.os b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* Przyciski */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:99px;padding:13px 26px;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px}
+#cta,#nast{scroll-margin:0 0 24px}
+.link{background:none;border:0;padding:0;color:var(--accent);text-align:left}
+.dal{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:28px}
+@media(max-width:759px){.go{width:100%}}
+@media(hover:hover){.link:hover{text-decoration:underline;text-underline-offset:4px}.go:hover{filter:brightness(.93)}}
+/* Odpowiedzi. Znaki ✓ i × są w stylu, żeby nie trafiały do tekstu przycisku. */
+.pic svg{display:block;width:100%;max-width:440px;max-height:460px;margin:auto}.pic text{font-size:17px;font-weight:600}.pic svg>rect:first-child{stroke:none;fill:var(--pole)}.art .pic svg>rect:first-child{fill:none}
+.opt{display:grid;gap:10px;margin-top:26px}
+.opt button{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;background:var(--soft);border:2px solid transparent;border-radius:16px;padding:16px 18px;min-height:64px;font-weight:550}
+.opt button.yes{background:var(--okb);color:var(--ok);border-color:var(--ok)}.opt button.yes::after{content:"✓"}.opt button.no{background:var(--badb);color:var(--bad);border-color:var(--bad)}.opt button.no::after{content:"×"}.opt button::after{font-size:21px;font-weight:700}
+@media(hover:hover){.opt button:not(.yes):not(.no):hover{border-color:var(--line)}}
+.fb{margin-top:22px;color:var(--text);scroll-margin:90px 0 20px}.fb:empty{display:none}.fb b{display:block;font-size:20px;letter-spacing:-.02em;color:var(--ink)}.fb.dobrze b{color:var(--ok)}.fb.zle b{color:var(--bad)}
+/* Krok 2: rysunek pierwszy, obok sterowanie */
+#s1 .air .in>h2{margin-bottom:22px}#s1>.in>p{max-width:70ch;margin-top:26px!important;font-size:14.5px;color:var(--dim)}
+#pic1.pic{background:var(--pole);border-radius:28px;padding:14px}
+.ctl,#s1 #wyb{display:grid;gap:9px}#s1 #wyb:not(:empty){margin:0 0 9px}
+.ctl button,#s1 #wyb button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--soft);border:2px solid transparent;border-radius:14px;padding:12px 16px;min-height:54px;text-align:left;font-weight:600}
+.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%;color:var(--accent)}.ctl button[aria-pressed=true],#s1 #wyb button[aria-pressed=true]{background:var(--okb);color:var(--ok);border-color:var(--ok)}.ctl button[aria-pressed=true] span{color:inherit}
+.fazy{display:flex;flex-wrap:wrap;gap:2px 20px;margin:-10px 0 20px;padding:0;list-style:none;font-size:15px;color:var(--dim)}.fazy li[aria-current]{color:var(--accent);font-weight:700}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:0 0 16px}.read dt{font-size:14.5px;color:var(--dim)}.read dd{margin:0;font-size:22px;font-weight:700;letter-spacing:-.03em;line-height:1.2}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+#s1 .fb{color:var(--ink);font-weight:550;margin-top:0}
+@media(max-width:759px){#s1 #pic1.pic{padding:10px;margin:0 -8px}#s1 #pic1.pic svg{max-height:42vh}}
+/* Krok 3: duże zdanie, wykres, stan nagły, cztery sytuacje */
+.hero{padding:clamp(14px,4vw,48px) 0 0}.hero{position:relative}.hero::before{content:"";position:absolute;z-index:-1;inset:-140px 0 -40px;background:radial-gradient(38% 50% at 40% 36%,var(--s1),transparent),radial-gradient(36% 46% at 63% 30%,var(--s2),transparent);opacity:.2;pointer-events:none}
+.hero h2{font-size:clamp(33px,5vw,58px);line-height:1.05;letter-spacing:-.036em;max-width:17ch}.hero p:not(.note){font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin-top:22px;max-width:56ch}
+.wykres{margin-top:34px}.wykres>.miara{margin-top:0}
+@media(min-width:960px){.hero.obok{display:grid;grid-template-columns:7fr 5fr;gap:0 72px;grid-template-rows:auto 1fr}.hero.obok>*{grid-column:1}.hero.obok .wykres{grid-column:2;grid-row:1/4;align-self:center;margin-top:0}.hero.obok .miara{margin:0}.hero.obok h2{font-size:52px}}
+.miara{margin:34px 0 0;display:grid;gap:20px;max-width:760px}.miara dt{font-weight:650}.miara dd{margin:7px 0 0;color:var(--text)}.miara i{display:block;height:26px;border-radius:8px;background:var(--btn);margin-bottom:5px}.miara .pusta{background:none;border:2.5px dashed var(--btn)}.miara .zle i{background:var(--bad)}.miara .zle i.pusta{background:none;border-color:var(--bad)}.miara .zle span{color:var(--bad);font-weight:700}
+.nagle{margin-top:clamp(44px,6vw,76px);border-radius:28px;background:var(--badb);padding:clamp(24px,4vw,48px)}.nagle h2{font-size:clamp(25px,2.8vw,34px);color:var(--bad);max-width:24ch}.nagle h2 .ik{display:block;width:34px;height:34px;margin-bottom:12px}.nagle h3{margin-top:30px}.nagle>p{font-size:15.5px;color:var(--ink)}
+@media(max-width:759px){.nagle{margin-left:-8px;margin-right:-8px}}
+.obj{list-style:none;margin:20px 0 0;padding:0;columns:2;column-gap:24px;font-weight:600}.obj li{break-inside:avoid;padding:4px 0;line-height:1.3}@media(min-width:900px){.obj{columns:3}}
+.kogo{margin:22px 0 0}.kogo div{display:grid;gap:2px 34px;padding:14px 0;border-top:1px solid var(--bad)}.kogo dt{color:var(--ink)}.kogo dd{margin:0;font-weight:700;color:var(--bad)}@media(min-width:760px){.kogo div{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.kroczki{margin:18px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:14px;max-width:66ch}.kroczki li{counter-increment:n;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}.kroczki li::before{content:counter(n);font-weight:700;font-size:20px;line-height:1.3;color:var(--bad)}
+.blok{margin-top:clamp(44px,6vw,76px)}
+.ikony{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:30px 52px}@media(min-width:680px){.ikony{grid-template-columns:1fr 1fr}}
+.ikony li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 16px;align-items:start}.ikony .ik{width:36px;height:36px;color:var(--accent);stroke-width:1.5}.ikony b{display:block;font-size:19px;line-height:1.3;letter-spacing:-.015em}.ikony span{display:block;color:var(--text)}.ikony strong{display:block;color:var(--accent);font-weight:650}
+.wiecej{border-bottom:1px solid var(--faint)}.zw{border-top:1px solid var(--faint)}.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:62px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font-size:28px;font-weight:300;color:var(--accent)}.zw[open] summary::after{content:"−"}.zw[open]{padding-bottom:22px}.zw summary+p{margin-top:0}
+.lista{margin:0;padding:0 0 0 1.1em;color:var(--text);max-width:66ch}.lista li{margin-top:.45em}.lista li:first-child{margin-top:0}
+/* Krok 4: jedno pytanie naraz */
+.quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ktore{display:flex;gap:8px;margin-bottom:26px}#ktore button{width:44px;border:0;border-radius:50%;background:var(--soft);padding:0;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
+.pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* Krok 5 */
+#chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
+.nastepna{display:flex;align-items:center;gap:20px;margin-top:clamp(44px,6vw,76px);color:var(--ink);text-decoration:none}.nastepna svg{width:112px;height:112px;border-radius:22px;flex:none}.nastepna small{display:block;font-size:15px;color:var(--dim)}.nastepna b{font-size:clamp(20px,2.4vw,27px);line-height:1.2;letter-spacing:-.022em}
+.konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+/* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
+.pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
+#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+@media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
+/* Stopka i okna */
+footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items:start;gap:4px 40px;font-size:14px}footer p{margin:0;color:var(--dim);max-width:78ch;padding-top:11px}footer .link{font-size:14.5px;flex:none}@media(max-width:759px){footer{flex-direction:column}}
+.gora{display:flex;justify-content:space-between;align-items:center;gap:14px}.gora h2{font-size:26px}dialog{background:var(--card);color:var(--ink);border:0;border-radius:28px;padding:28px;width:min(94%,620px);max-height:88vh;overflow:auto}dialog::backdrop{background:#071d32a6}dialog .gora button{background:none;border:0;width:44px;padding:0;display:grid;place-items:center}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @page{size:A4;margin:13mm 14mm}
 #karta{display:none}
-@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+@media print{nav,button,.seg,.spis,footer,.licz{display:none!important}main,main>section{width:auto;margin:0;padding:0;border:0;box-shadow:none}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
 /* Karta na tablicę: klasa kd na czas druku */
-.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
-#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
-#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
-#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
-#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:12.6pt/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:10pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1,#karta h2{letter-spacing:-.02em}#karta p,#karta a{color:#000}#karta h1{font-size:28pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg[width]{width:auto;height:auto;max-width:100%;margin:auto}#karta svg text{font-size:17px;font-weight:600}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:16.5pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font-size:19pt;line-height:1;font-weight:700}
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
-.kd #karta.gk{font-size:12.4pt;line-height:1.3}#karta.gk h1{font-size:28pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+.kd #karta.gk{font-size:11.6pt;line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
 #karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
-/* Odczyty i porównania */
-.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
-.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
-.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
-.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
-.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
-.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
 /* Tylko ta lekcja */
 :root{--air:#b9aee6}
 #wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 #wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
 .lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
-:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+:root{--hist0:#e0e0ff;--hist1:#c2c6f1;--hist2:#d7daf6;--pole:#ebebff;--s1:#6670dc;--s2:#d3d3ff}
+.kolach text{font-size:16px;font-weight:600;fill:var(--ink)}
 /* Ciemny motyw */
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#382d66;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
-:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#382d66;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--air:#382d66;--hist0:#181d47;--hist1:#212261;--hist2:#1c2053}}
+:root[data-theme=dark]{--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--air:#382d66;--hist0:#181d47;--hist1:#212261;--hist2:#1c2053}
 </style>
 </head>
 <body>
@@ -117,21 +156,18 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 <main>
 
 <section id="s0">
-  <div class="air"><div class="in two">
-    <div>
-      <h1>Zapalenie płuc pasowało. Zatoru nie rozpoznano</h1>
-      <p>Francja, SOR w&nbsp;czasie pandemii. Kobieta po siedemdziesiątce od pięciu dni kaszle, gorączkuje i&nbsp;ma duszność. Dostaje tlen. Lekarz bada ją po kilku godzinach i&nbsp;rozpoznaje zapalenie płuc.</p>
-      <p>Pacjentka miała już kiedyś zator płuca. Na SOR ta informacja nie waży tyle, ile powinna. Zespół za mało rozmawia z&nbsp;córką.</p>
-      <p><strong>Stan jest stabilny, więc pacjentka trafia do boksu na obserwację i&nbsp;czeka na łóżko na oddziale. Tego samego dnia przychodzi córka i&nbsp;znajduje mamę bez oddechu i&nbsp;tętna. Mimo natychmiastowej pomocy pacjentka umiera. Miała zator płuca.</strong></p>
-    </div>
-    <div class="pic" id="pic0"></div>
-  </div></div>
-  <div class="in">
-    <h2 class="m">Kaszel, gorączka, duszność, mało tlenu. Zapalenie płuc pasuje. Co robisz, zanim zamkniesz sprawę?</h2>
-    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-    <div class="dal"><button class="go" data-go="1">Porównaj dwie choroby</button></div>
-    <p class="note">Zdarzenie opisał w&nbsp;kwietniu 2025 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. Zaznacza, że opis nie jest pełny. Pisze, że nierozpoznany zator doprowadził do śmierci. Nie podaje, czy pacjentka miała też zapalenie płuc ani czy szybsze rozpoznanie by ją uratowało. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz medycyny ratunkowej oraz kardiolog lub internista.</p>
-  </div>
+ <div class="hist air">
+  <p class="meta">Lekcja 61 · 5 minut · wersja próbna</p>
+  <h1>Nierozpoznany zator płuca</h1>
+<p>Francja, SOR w&nbsp;czasie pandemii. Kobieta po siedemdziesiątce od pięciu dni kaszle, gorączkuje i&nbsp;ma duszność. Dostaje tlen. Po kilku godzinach bada ją lekarz i&nbsp;rozpoznaje zapalenie płuc. Pacjentka miała już kiedyś zator płuca, ale ta informacja za mało wpływa na ocenę.</p>
+<p>Jej stan jest stabilny, więc czeka w&nbsp;boksie na łóżko na oddziale. Tego samego dnia przychodzi córka i&nbsp;znajduje mamę bez oddechu i&nbsp;tętna. Mimo natychmiastowej pomocy pacjentka umiera. Miała zator płuca, którego nie rozpoznano.</p>
+  <div class="art"><div class="pic" id="pic0"></div></div>
+ </div>
+ <div class="dec">
+  <h2>Kaszel, gorączka, duszność i&nbsp;mało tlenu pasują do zapalenia płuc. Co robisz, zanim uznasz sprawę za wyjaśnioną?</h2>
+  <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+  <div class="dal"><button class="go" data-go="1" id="cta">Porównaj dwie choroby <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+ </div>
 </section>
 
 <section id="s1">
@@ -151,94 +187,107 @@ else addEventListener('click',()=>setTimeout(()=>{try{
       </div>
     </div>
   </div></div>
-  <div class="in"><p style="margin:0">Rozmowy, wyniki i&nbsp;godziny w&nbsp;ćwiczeniu są wymyślone.</p>
-  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+  <div class="in"><p style="margin:0">Rozmowy, wyniki, próg 90% i&nbsp;godziny w&nbsp;ćwiczeniu są wymyślone.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
 </section>
 
 <section id="s2">
-  <div class="air"><div class="in">
-    <h2>Gdy rozpoznanie pasuje, przestajemy szukać</h2>
-    <div class="cmp">
-      <div><b>W&nbsp;zdarzeniu</b><div><i>objawy pasują</i><i>zator w&nbsp;przeszłości</i><i>za mało rozmowy z&nbsp;córką</i><i class="x">nikt nie zajrzał do boksu</i></div></div>
-      <div><b>Bezpieczniej</b><div><i>„co jeszcze to może być?”</i><i>pytanie do rodziny</i><i>plan obserwacji z&nbsp;nazwiskiem</i></div></div>
-    </div>
-    <p>HAS pisze o&nbsp;błędzie poznawczym: „zatrzymaniu myślenia”. Naszym zdaniem może się to zdarzyć każdemu, zwłaszcza w&nbsp;tłoku i&nbsp;pośpiechu.</p>
-  </div></div>
-  <div class="in">
-    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
-    <div class="traps">
-      <div><h3>„Wszystko pasuje do zapalenia płuc”</h3><p>Pasowało. Ale te same objawy daje też zator. Przebyty zator i&nbsp;ryzyko sercowo-naczyniowe za mało wpłynęły na ocenę.</p></div>
-      <div><h3>„Rodzinę zapytamy później”</h3><p>Była pandemia. Zespół i&nbsp;córka nie porozmawiali wystarczająco o&nbsp;przebytych chorobach i&nbsp;lekach.</p></div>
-      <div><h3>„Na echo i&nbsp;tak trzeba długo czekać”</h3><p>Nie zrobiono USG serca ani opłucnej. Na badanie trzeba było czekać zbyt długo, bo brakowało zasobów.</p></div>
-      <div><h3>„Jest stabilna, czeka tylko na łóżko”</h3><p>Na dyżurze był jeden lekarz na wszystkich pacjentów. Przed przeniesieniem nikt nie zdołał zajrzeć do jej boksu.</p></div>
-    </div>
+  <div class="hero obok">
+    <h2>Zator może dać te same objawy</h2>
+    <p>Gdy zapalenie płuc tłumaczy wszystkie objawy, łatwo przestać szukać. HAS nazywa ten błąd „zatrzymaniem myślenia”. Naszym zdaniem może się zdarzyć każdemu, zwłaszcza w&nbsp;tłoku i&nbsp;pośpiechu.</p>
+    <div class="wykres"><svg class="kolach" viewBox="0 0 360 236" width="360" style="display:block;width:100%;max-width:420px;height:auto" role="img" aria-label="Dwa zachodzące na siebie koła: zapalenie płuc i zator płuca. W części wspólnej są kaszel, gorączka, duszność i mało tlenu. Tylko po stronie zatoru: był już zator."><circle cx="128" cy="134" r="100" style="fill:var(--s1);opacity:.3"/><circle cx="232" cy="134" r="100" style="fill:var(--bad);opacity:.2"/><g text-anchor="middle"><text x="92" y="20">zapalenie płuc</text><text x="268" y="20">zator płuca</text><text x="180" y="102">kaszel</text><text x="180" y="126">gorączka</text><text x="180" y="150">duszność</text><text x="180" y="174">mało tlenu</text><text x="284" y="128">był już</text><text x="284" y="150">zator</text></g></svg>
+    <p class="note">Schemat bez skali, na przykładzie opisanej pacjentki.</p></div>
   </div>
-  <div class="soft"><div class="in num">
-    <div><b>2. miejsce</b>mają błędy w&nbsp;rozpoznaniu wśród bezpośrednich przyczyn ciężkich zdarzeń zgłoszonych przez francuskie SOR-y.</div>
-    <div><b>1 lekarz</b>odpowiadał tego dnia za wszystkich pacjentów na SOR.</div>
-  </div></div>
-  <div class="in two top">
-    <div><h2 class="m">Zanim zamkniesz rozpoznanie</h2>
-    <ol class="lista"><li><strong>Co jeszcze to może być?</strong> Wypowiedz na głos co najmniej jedną inną groźną chorobę.</li><li><strong>Czy pacjent miał już zakrzep lub zator?</strong> Zapytaj wprost.</li><li><strong>Jakie leki bierze na stałe?</strong> Czy ostatnio któregoś nie wziął?</li><li><strong>Kto jeszcze może wiedzieć?</strong> Sprawdź stare wypisy. Zapytaj pacjenta, czy możesz zadzwonić do bliskich. Nie może odpowiedzieć, a&nbsp;sprawa jest pilna? Zdecyduj z&nbsp;lekarzem.</li><li><strong>Zapisz,</strong> czego jeszcze nie wykluczono. Następna osoba musi to widzieć.</li></ol>
-    <p><strong>Szukanie zatoru nie opóźnia leczenia zapalenia płuc ani sepsy.</strong> Pacjent może mieć obie choroby naraz.</p>
-    <p>Rodzina dzwoni sama? Możesz jej wysłuchać także wtedy, gdy nie wolno Ci nic powiedzieć o&nbsp;stanie pacjenta.</p>
-    <p>To nasza rada. Każdy w&nbsp;zespole może zadać pierwsze pytanie.</p>
-    <h2 class="m" style="margin-top:28px">Pacjent czeka na łóżko</h2>
-    <ul class="lista"><li><strong>Kto</strong> do niego zagląda? Jedna osoba, z&nbsp;nazwiska.</li><li><strong>Co</strong> mierzy i&nbsp;jak często? Oddech, saturacja, tętno, ciśnienie, przytomność.</li><li><strong>Kiedy</strong> woła lekarza? Konkretne wartości ustala lekarz dla tego pacjenta. Przy POChP mogą być inne. Wołaj też, gdy pacjent potrzebuje coraz więcej tlenu.</li><li>Zmierz wszystko jeszcze raz tuż przed przewiezieniem.</li></ul>
-    <p>To nasza rada.</p></div>
-    <div><h2 class="m">Co może wskazywać na zator</h2>
-    <ul class="lista"><li><strong>Najczęściej:</strong> duszność, ból w&nbsp;klatce, szybki oddech.</li><li><strong>Rzadziej:</strong> kaszel, krew w&nbsp;plwocinie, omdlenie, szybkie tętno, a&nbsp;także gorączka.</li><li><strong>Noga:</strong> obrzęk lub ból jednej nogi.</li><li><strong>Większe ryzyko:</strong> przebyty zakrzep lub zator, niedawna operacja albo uraz, leżenie, nowotwór, ciąża i&nbsp;połóg, leki hormonalne.</li></ul>
-    <p>Zator zdarza się też bez żadnego z&nbsp;tych czynników. <strong>Prawidłowe zdjęcie płuc go nie wyklucza.</strong> Tak podaje polski przegląd z&nbsp;2018 roku, skąd pochodzi ta lista.</p>
-    <p>Prawidłowa saturacja też nie uspokaja. Pacjent bierze lek przeciwkrzepliwy? Zator jest mniej prawdopodobny, ale nadal możliwy, zwłaszcza gdy opuścił dawki. To dodajemy od siebie.</p>
-    <h2 class="m" style="margin-top:28px">Podejrzewasz zator?</h2>
-    <ol class="lista"><li><strong>Od razu lekarz.</strong> Powiedz: „Podejrzewam zator płuca”. Nie może przyjść? Dzwoń do następnego dyżurnego. Poza szpitalem 112 lub 999.</li><li>Nie zostawiaj pacjenta samego. Niech nie chodzi. Podłącz monitor.</li><li>Mało tlenu? Podaj tlen według zasad oddziału.</li><li>Pacjent mdleje, ma niskie ciśnienie albo coraz gorzej oddycha? Zespół resuscytacyjny.</li><li><strong>Nie reaguje i&nbsp;nie oddycha normalnie?</strong> Wołaj zespół, zacznij resuscytację i&nbsp;powiedz o&nbsp;podejrzeniu zatoru. To może zmienić leczenie.</li></ol>
-    <p><strong>Nie ma tomografii?</strong> Nie czekajcie do rana. Lekarz od razu dzwoni do szpitala, który ją ma, i&nbsp;decyduje, czy zacząć leczenie przed badaniem. Przy niskim ciśnieniu pomaga USG serca przy łóżku.</p>
-    <p>To nasza rada. Lekarz sprawdzi też inne przyczyny, na przykład zawał, sepsę lub odmę.</p></div>
+  <div class="nagle">
+    <h2><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg>Te objawy mogą oznaczać zator</h2>
+    <ul class="obj"><li>duszność</li><li>ból w&nbsp;klatce</li><li>szybki oddech</li><li>kaszel</li><li>krew w&nbsp;plwocinie</li><li>omdlenie</li><li>szybkie tętno</li><li>gorączka</li><li>obrzęk lub ból jednej nogi</li></ul>
+    <p>Duszność, ból w&nbsp;klatce i&nbsp;szybki oddech są najczęstsze. <strong>Ryzyko rośnie</strong> po przebytym zakrzepie lub zatorze, niedawnej operacji albo urazie, przy leżeniu, nowotworze, w&nbsp;ciąży i&nbsp;połogu oraz przy lekach hormonalnych. Zator zdarza się też bez żadnego z&nbsp;tych czynników.</p>
+    <p><strong>Prawidłowe zdjęcie płuc nie wyklucza zatoru.</strong> Tak podaje polski przegląd z&nbsp;2018 roku, skąd pochodzi ta lista. Od siebie dodajemy: dobra saturacja też nie uspokaja. Przy leku przeciwkrzepliwym zator jest mniej prawdopodobny, ale nadal możliwy, zwłaszcza po opuszczonych dawkach.</p>
+    <dl class="kogo">
+      <div><dt>Podejrzewasz zator</dt><dd>Od razu wołaj lekarza i&nbsp;powiedz: „Podejrzewam zator płuca”. Poza szpitalem 112 lub 999</dd></div>
+      <div><dt>Pacjent mdleje, ma niskie ciśnienie albo coraz gorzej oddycha</dt><dd>Wezwij zespół resuscytacyjny</dd></div>
+      <div><dt>Nie reaguje i&nbsp;nie oddycha prawidłowo</dt><dd>Wołaj zespół, zacznij resuscytację i&nbsp;powiedz o&nbsp;podejrzeniu zatoru. To może zmienić leczenie</dd></div>
+    </dl>
+    <h3>Zanim przyjdzie lekarz</h3>
+    <ol class="kroczki"><li><span><strong>Lekarz nie może przyjść?</strong> Dzwoń do następnego dyżurnego.</span></li><li><span><strong>Nie zostawiaj pacjenta samego.</strong> Niech nie chodzi. Podłącz monitor.</span></li><li><span><strong>Mało tlenu?</strong> Podaj tlen według zasad oddziału.</span></li></ol>
+    <p><strong>Nie ma tomografii? Nie czekajcie do rana.</strong> Lekarz od razu dzwoni do szpitala, który ją ma, i&nbsp;decyduje, czy zacząć leczenie przed badaniem. Przy niskim ciśnieniu pomaga USG serca przy łóżku.</p>
+    <p><strong>Szukanie zatoru nie opóźnia leczenia zapalenia płuc ani sepsy.</strong> Pacjent może mieć obie choroby naraz. Lekarz sprawdzi też inne przyczyny, na przykład zawał, sepsę lub odmę.</p>
+    <p>Postępowanie przy podejrzeniu zatoru to nasza rada.</p>
   </div>
-  <div class="in two top" style="padding-top:0">
-    <div class="pl"><h3>D-dimer nie rozstrzyga sam</h3><ul class="lista"><li>Najpierw lekarz ocenia, jak prawdopodobny jest zator, na przykład w&nbsp;skali Wellsa.</li><li>Prawidłowy wynik czułego testu wyklucza zator tylko u&nbsp;stabilnego pacjenta, gdy prawdopodobieństwo jest małe lub pośrednie.</li><li>Podwyższony wynik daje też wiele innych stanów, na przykład sepsa lub nowotwór. U&nbsp;pacjentów leżących w&nbsp;szpitalu badanie zwykle mało wnosi.</li><li>Gdy prawdopodobieństwo jest duże, trzeba od razu badania obrazowego, najczęściej tomografii.</li></ul></div>
-    <div class="pl"><h3 data-zwin>Co zaleca HAS</h3><ul class="lista"><li>Zawsze pytać rodzinę i&nbsp;opiekunów.</li><li>Rozważać rozpoznanie wspólnie, na przykład w&nbsp;parach.</li><li>Zapewnić stały dostęp do doświadczonego lekarza.</li><li>Ustalić, kiedy trzeba poprosić specjalistę.</li><li>Powiedzieć pacjentowi i&nbsp;bliskim, przy jakich objawach mają wrócić. Ustnie i&nbsp;na piśmie.</li></ul></div>
+  <div class="blok">
+    <h2 class="m">Jak ten zator umknął</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6l1.500 1.500L8 5M4 12l1.500 1.500L8 11M4 18l1.500 1.500L8 17M12 6h8M12 12h8M12 18h8"/></svg><div><b>Wszystko pasowało do zapalenia płuc</b><span>Przebyty zator i&nbsp;ryzyko sercowo-naczyniowe za mało wpłynęły na ocenę.</span><strong>Powiedz na głos, jaka inna groźna choroba może dawać takie objawy.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15.500 5a3.500 3.500 0 0 1 0 6.500M17 14.300c3 .6 5 2.500 5 5.700"/></svg><div><b>Z&nbsp;córką rozmawiano za mało</b><span>Była pandemia. Zespół i&nbsp;córka nie porozmawiali wystarczająco o&nbsp;przebytych chorobach i&nbsp;lekach.</span><strong>Pytaj wprost o&nbsp;przebyty zakrzep lub zator, stałe leki i&nbsp;pominięte dawki.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Na badanie czekało się za długo</b><span>Nie zrobiono USG serca ani opłucnej, bo brakowało zasobów.</span><strong>Zapisz, czego jeszcze nie wykluczono. Następna osoba musi to widzieć.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5v14M3 16h18v3M21 16v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="12" r="1.800"/></svg><div><b>Stan był stabilny, brakowało tylko łóżka</b><span>Na dyżurze był jeden lekarz na wszystkich pacjentów. Przed przeniesieniem nikt nie zdołał zajrzeć do jej boksu.</span><strong>Wyznaczcie z&nbsp;nazwiska jedną osobę, która zagląda do pacjenta.</strong></div></li>
+    </ul>
   </div>
-  <div class="air"><div class="in">
-    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
-    <ol class="four"><li><b>„Co jeszcze to może być?”</b>pytaj, gdy wszystko pasuje</li><li><b>„Był już zator lub zakrzep?”</b>zapytaj pacjenta i&nbsp;rodzinę</li><li><b>Gorączka i&nbsp;kaszel</b>nie wykluczają zatoru</li><li><b>Czeka na łóżko</b>kto zagląda, co mierzy, kiedy woła</li></ol>
-    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
-  </div></div>
+  <div class="blok">
+    <h2 class="m">Co robić, gdy…</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="7"/><path d="M15.700 15.700 21 21"/></svg><div><b>Brakuje informacji o&nbsp;pacjencie</b><span>Sprawdź stare wypisy. Zapytaj pacjenta, czy możesz zadzwonić do bliskich.</span><strong>Nie może odpowiedzieć, a&nbsp;sprawa jest pilna? Zdecyduj z&nbsp;lekarzem.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h3.500l1.500 5-2.200 1.700a12 12 0 0 0 5.500 5.500L16 13l5 1.500V18a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg><div><b>Rodzina dzwoni sama</b><strong>Możesz jej wysłuchać także wtedy, gdy nie wolno ci nic powiedzieć o&nbsp;stanie pacjenta.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2.600A4.500 4.500 0 0 1 20 9c0 6-8 11-8 11z"/></svg><div><b>Pacjent czeka na łóżko</b><span>Ustalcie, jak często ktoś mierzy oddech, saturację, tętno i&nbsp;ciśnienie oraz sprawdza przytomność. Lekarz podaje wartości, przy których trzeba go wołać. Przy POChP mogą być inne.</span><strong>Wołaj też, gdy potrzeba coraz więcej tlenu.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9a8 8 0 0 1 14-3l2 2M20 3v5h-5M20 15a8 8 0 0 1-14 3l-2-2M4 21v-5h5"/></svg><div><b>Łóżko się zwolniło</b><strong>Zmierz wszystko jeszcze raz tuż przed przewiezieniem.</strong></div></li>
+    </ul>
+    <p class="note">Rady z&nbsp;obu list są nasze. O&nbsp;inną przyczynę objawów może zapytać każdy w&nbsp;zespole.</p>
+  </div>
+  <div class="blok wiecej">
+    <details class="zw" open><summary><h3>D-dimer nie rozstrzyga sam</h3></summary>
+      <ul class="lista"><li>Najpierw lekarz ocenia, jak prawdopodobny jest zator, na przykład w&nbsp;skali Wellsa.</li><li>Prawidłowy wynik czułego testu wyklucza zator tylko u&nbsp;stabilnego pacjenta, gdy prawdopodobieństwo jest małe lub pośrednie.</li><li>Podwyższony wynik daje też wiele innych stanów, na przykład sepsa lub nowotwór. U&nbsp;pacjentów leżących w&nbsp;szpitalu badanie zwykle mało wnosi.</li><li>Gdy prawdopodobieństwo jest duże, trzeba od razu badania obrazowego, najczęściej tomografii.</li></ul></details>
+    <details class="zw"><summary><h3>Co zaleca HAS</h3></summary>
+      <ul class="lista"><li>Zawsze pytać rodzinę i&nbsp;opiekunów.</li><li>Rozważać rozpoznanie wspólnie, na przykład w&nbsp;parach.</li><li>Zapewnić stały dostęp do doświadczonego lekarza.</li><li>Ustalić, kiedy trzeba poprosić specjalistę.</li><li>Powiedzieć pacjentowi i&nbsp;bliskim, przy jakich objawach mają wrócić. Ustnie i&nbsp;na piśmie.</li></ul></details>
+    <details class="zw"><summary><h3>Błędy w&nbsp;rozpoznaniu na SOR</h3></summary>
+      <p>Wśród bezpośrednich przyczyn ciężkich zdarzeń, które zgłosiły francuskie SOR-y, są na 2.&nbsp;miejscu.</p></details>
+  </div>
+  <div class="dal"><button class="go" data-go="3">Przejdź do testu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
 </section>
 
 <section id="s3">
-  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
-  <div class="in" id="quiz" style="padding-bottom:0"></div>
-  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+  <div class="quiz">
+    <div id="ktore" role="group" aria-label="Pytania testu"></div>
+    <h2 class="cichy">Test</h2>
+    <div id="quiz"></div>
+    <p id="score" aria-live="polite"></p>
+    <div class="dal"><button class="go" id="nast"></button></div>
+  </div>
 </section>
 
 <section id="s4">
-  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
-  <div class="in" id="chk" style="padding-top:10px"></div>
-  <div class="soft"><div class="in two top">
-    <div>
-      <h2 class="m">Lista do wyjaśnienia</h2>
-      <div class="txt" id="out" tabindex="0"></div>
-      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
-    </div>
-    <div>
-      <h2 class="m">Minuta na odprawie lub raporcie</h2>
-      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
-      <div class="txt" id="odp" tabindex="0"></div>
-      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
-    </div>
-  </div></div>
-  <div class="in note" id="zrodla">
-    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div id="chk"></div>
+  <div class="blok" id="lis">
+    <h2 class="m">Lista do wyjaśnienia</h2>
+    <div class="txt" id="out" tabindex="0"></div>
+    <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+  </div>
+  <div class="blok">
+    <h2 class="m">Opowiedz o&nbsp;tym na odprawie</h2>
+    <p>Mamy gotowy tekst na minutę i&nbsp;kartę A4 na tablicę.</p>
+    <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę</button><span id="cp2" aria-live="polite"></span></div>
+    <details class="zw" id="dodp"><summary><h3>Zobacz tekst</h3></summary><div class="txt" id="odp" tabindex="0"></div></details>
+  </div>
+  <a class="nastepna" href="../62-lek-nie-wrocil/index.html"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="o62a" gradientTransform="rotate(22.4 .5 .5)"><stop stop-color="#4c9f7a"/><stop offset="1" stop-color="#135257"/></linearGradient><linearGradient id="o62b" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dcf4cf"/></linearGradient><radialGradient id="o62c" cx="0.5700000000000001" cy="0" r=".9"><stop stop-color="#dcf4cf" stop-opacity=".75"/><stop offset="1" stop-color="#dcf4cf" stop-opacity="0"/></radialGradient></defs><rect width="400" height="400" fill="url(#o62a)"/><rect width="400" height="400" fill="url(#o62c)"/><circle cx="183.3" cy="49.4" r="330" fill="#4c9f7a" opacity="0.3"/><circle cx="183.3" cy="49.4" r="262" fill="#dcf4cf" opacity="0.4"/><circle cx="183.3" cy="49.4" r="196" fill="#4c9f7a" opacity="0.5"/><circle cx="183.3" cy="49.4" r="132" fill="#dcf4cf" opacity="0.7"/><circle cx="183.3" cy="49.4" r="72" fill="#4c9f7a" opacity="0.8"/><path d="M-16.7 420L137.3 49.4H229.3L383.3 420Z" fill="#fff" opacity=".22"/><rect x="71.8" y="310.7" width="210.3" height="26" rx="13" fill="#dcf4cf"/></svg><span><small>Następna lekcja</small><b>Lek nie wrócił po operacji</b></span></a>
+  <div class="dal konc"><a class="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" href="../../powtorka.html">Pięć pytań na dziś</a><button class="link" data-okno="ono">Zacznij tę lekcję od nowa</button></div>
+</section>
+
+<footer><p id="nota">Zdarzenie opisał w&nbsp;kwietniu 2025 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. Zaznacza, że opis nie jest pełny. Pisze, że nierozpoznany zator doprowadził do śmierci. Nie podaje, czy pacjentka miała też zapalenie płuc ani czy szybsze rozpoznanie by ją uratowało. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz medycyny ratunkowej oraz kardiolog lub internista.</p><p id="notak" hidden>Wersja próbna. Przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista.</p><button class="link" data-okno="ozr">Źródła</button></footer>
+
+<dialog id="ozr" aria-labelledby="hzr"><div class="gora"><h2 id="hzr">Źródła i&nbsp;zastrzeżenia</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <div id="zrodla">
     <p>Zdarzenie, przyczyny i&nbsp;zalecenia: HAS, Flash sécurité patient: <a href="https://www.has-sante.fr/jcms/p_3598581">„Erreurs diagnostiques dans les services des urgences. Diagnostic manqué, urgence aggravée”</a>, kwiecień 2025, zdarzenie 2.</p>
     <p>Objawy, ryzyko i&nbsp;badania, opisane własnymi słowami: <a href="https://journals.viamedica.pl/folia_cardiologica/article/download/FC.a2018.0118/47715">A. Skornicz i&nbsp;in., Folia Cardiologica 2018</a> oraz <a href="https://podyplomie.pl/kardiologia/09174,ostra-zatorowosc-plucna">G. Agnelli, C. Becattini, Kardiologia po Dyplomie 2010</a>. Tomografia, USG serca i&nbsp;D-dimer: <a href="https://academic.oup.com/eurheartj/article/41/4/543/5556136">wytyczne ESC o&nbsp;zatorowości płucnej, 2019</a>. Więcej po angielsku: <a href="https://www.hssib.org.uk/patient-safety-investigations/clinical-decision-making-diagnosis-of-pulmonary-embolism-in-emergency-departments/investigation-report/">raport HSIB o&nbsp;zatorze na SOR</a>, 2022. Odczyt 28 grudnia 2026.</p>
-    <p>Nasze wnioski, a&nbsp;nie treść źródeł: słowa w&nbsp;cudzysłowach przy pułapkach, całe ćwiczenie, sytuacje w&nbsp;teście i&nbsp;listy oznaczone jako nasza rada.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść źródeł: całe ćwiczenie, sytuacje w&nbsp;teście oraz rady i&nbsp;listy oznaczone jako nasze.</p>
     <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
     <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz medycyny ratunkowej oraz kardiolog lub internista. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
     <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
-    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
   </div>
-</section>
+</dialog>
+<dialog id="ono" aria-labelledby="hno"><div class="gora"><h2 id="hno">Zacząć od nowa?</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p>Znikną odpowiedzi, wynik testu i&nbsp;lista z&nbsp;tej lekcji. Postęp w&nbsp;innych lekcjach zostanie.</p>
+  <div class="dal"><button class="go" id="nowa">Wyczyść i&nbsp;zacznij</button></div>
+</dialog>
 
 <!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
 <div id="karta" data-kto="lekarz medycyny ratunkowej oraz kardiolog lub internista" data-zat=""></div>
@@ -253,18 +302,18 @@ Prosimy o pięć rzeczy:
 1. Gdy wszystko pasuje, pytamy na głos: „Co jeszcze to może być?”. Leczenia przy tym nie wstrzymujemy.
 2. Pacjenta z dusznością zawsze pytamy o przebyty zakrzep lub zator i o stałe leki. Za zgodą pacjenta pytamy też rodzinę.
 3. Gorączka, kaszel i prawidłowe zdjęcie płuc nie wykluczają zatoru.
-4. Pacjent czeka na łóżko? W karcie jest nazwisko osoby, która zagląda, co mierzy i kiedy woła lekarza.
-5. Nagle większa duszność, omdlenie, ból w klatce lub spadek saturacji? Od razu lekarz. Mówimy, co widzimy, i pytamy: „Czy to może być zator?”. Mdleje lub ma niskie ciśnienie? Zespół resuscytacyjny.
+4. Pacjent czeka na łóżko? W karcie jest wpisane, kto do niego zagląda (z nazwiska), co mierzy i kiedy woła lekarza.
+5. Nagle większa duszność, zasłabnięcie, ból w klatce lub spadek saturacji? Od razu lekarz. Mówimy, co widzimy, i pytamy: „Czy to może być zator?”. Mdleje, ma niskie ciśnienie albo coraz gorzej oddycha? Zespół resuscytacyjny. Nie reaguje i nie oddycha prawidłowo? Wzywamy zespół i od razu zaczynamy resuscytację.
 
 Kto teraz odpowiada za pacjentów, którzy czekają na łóżko?`};
 const QS=[
- {o:[['Pytam, co jeszcze daje takie objawy, także rodzinę',1,'Tak.','Te same objawy daje zator. Rodzina może wiedzieć o czymś, czego pacjent nie powiedział.'],
-     ['Zamykam sprawę, bo cztery objawy pasują do zapalenia płuc',0,'Pasują, ale nie tylko do niego.','Zator też może dać kaszel, gorączkę, duszność i mało tlenu.'],
+ {o:[['Sprawdzam, co jeszcze to może być, i pytam rodzinę',1,'Tak.','Zator może dać te same objawy. Rodzina może wiedzieć o czymś, czego pacjent nie powiedział.'],
+     ['Zostaję przy zapaleniu płuc, bo pasują wszystkie cztery objawy',0,'Pasują, ale nie tylko do niego.','Zator też może dać kaszel, gorączkę, duszność i mało tlenu.'],
      ['Czekam, czy antybiotyk zadziała',0,'Antybiotyk podaj bez zwłoki, ale samo czekanie to za mało.','Jednocześnie zapytaj lekarza, czy to może być też zator. Przy zatorze stan może się nagle załamać.']]},
  {q:'Zdjęcie płuc jest prawidłowe. Pacjent po operacji biodra ma nagłą duszność. Co to znaczy dla podejrzenia zatoru?',
-  o:[['Zator jest wykluczony, bo byłoby go widać',0,'Zwykłe zdjęcie zwykle go nie pokaże.','Zator potwierdza się innym badaniem, najczęściej tomografią z kontrastem.'],['Zator nadal jest możliwy',1,'Tak.','Prawidłowe zdjęcie go nie wyklucza. Operacja biodra zwiększa ryzyko. Od razu wołaj lekarza.'],['Trzeba powtórzyć zdjęcie jutro',0,'Nie ma na to czasu.','Nagła duszność po operacji wymaga lekarza teraz.']]},
+  o:[['Zator jest wykluczony, bo byłoby go widać',0,'Zwykłe zdjęcie najczęściej go nie pokaże.','Zator potwierdza się innym badaniem, najczęściej tomografią z kontrastem.'],['Zator nadal jest możliwy',1,'Tak.','Prawidłowe zdjęcie go nie wyklucza. Operacja biodra zwiększa ryzyko. Od razu wołaj lekarza.'],['Trzeba powtórzyć zdjęcie jutro',0,'Nie ma na to czasu.','Nagła duszność po operacji wymaga lekarza teraz.']]},
  {q:'Córka dzwoni na SOR: „Mama miała dwa lata temu zator”. Masz trzy inne sprawy naraz. Co robisz?',
-  o:[['Proszę, żeby powiedziała to na oddziale',0,'Na oddziale może być za późno.','Lekarz potrzebuje tego teraz, zanim zamknie rozpoznanie.'],['Odpowiadam, że nie udzielamy informacji',0,'Ona nie pyta. Ona Ci coś mówi.','Wysłuchać rodziny możesz zawsze.'],['Zapisuję to i od razu mówię lekarzowi',1,'Tak.','Jedno zdanie może zmienić plan. Zapytaj też o leki i zapisz numer telefonu.']]},
+  o:[['Proszę, żeby powiedziała to na oddziale',0,'Na oddziale może być za późno.','Lekarz potrzebuje tego teraz, zanim zamknie rozpoznanie.'],['Odpowiadam, że nie udzielamy informacji',0,'Córka o nic nie pyta, tylko coś ci mówi.','Wysłuchać rodziny możesz zawsze.'],['Zapisuję to i od razu mówię lekarzowi',1,'Tak.','Jedno zdanie może zmienić plan. Zapytaj też o leki i zapisz numer telefonu.']]},
  {q:'Pacjent z zapaleniem płuc czeka na SOR szóstą godzinę na łóżko. Co jest najważniejsze?',
   o:[['Wyznaczona osoba, pomiary i próg, przy którym woła',1,'Tak.','Wtedy pogorszenie ktoś zauważy, zanim będzie za późno.'],['Dzwonek przy łóżku i prośba, żeby wołał, gdy będzie gorzej',0,'Dzwonek jest potrzebny, ale nie wystarczy.','Pacjent, któremu brakuje tlenu, może nie mieć siły ani świadomości, żeby zadzwonić.'],['Szybki telefon na oddział, kiedy zwolni się łóżko',0,'To pomoże, ale nie w tej chwili.','Do przeniesienia ktoś musi pacjenta obserwować.']]}];
 const OR='lekarz kierujący oddziałem',KO='pielęgniarka oddziałowa lub pielęgniarz oddziałowy';
@@ -286,7 +335,7 @@ const tab=s=>{const e=s.e,wd=[1,1,1,1,s.q.includes('cor'),s.q.includes('wyp')];r
 `<rect x="196" y="20" width="92" height="270" rx="9" fill="#eef6f5"/>${e>1?`<rect x="296" y="20" width="92" height="270" rx="9" fill="#fbe9e4"/>`:''}${T(242,42,'zapalenie',15.5)}${T(242,59,'płuc',15.5)}${e>1?T(342,42,'zator',15.5,CZ)+T(342,59,'płuca',15.5,CZ):T(342,170,'?',44,'#9fb0b7')}<path d="M22 70H${e>1?388:288}" stroke="${k}" stroke-width="3.5"/>
 ${WI.map(([n,a,b],i)=>{const y=96+i*36;return wd[i]?`${T(24,y+5,n,i===5?14.5:17,k,'start')}${a?pt(242,y):T(242,y+6,'–',20,'#7c8a90')}${e>1&&b?pt(342,y):''}`:`<path d="M24 ${y}H150" stroke="#c3ccd0" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/>`}).join('')}`)};
 const ZL=[['kto','Kto zagląda: jedna osoba, z nazwiska'],['co','Co mierzy i jak często'],['kie','Przy jakich wartościach woła lekarza']];
-const KZ={kto:['W karcie jest nazwisko. Wiadomo, kto odpowiada.','Znowu odpowiada każdy, czyli nikt.'],co:['Monitor cały czas. Oddech, saturacja, tętno, ciśnienie i przytomność zapisane co pół godziny.','Ktoś zajrzy, ale nie wie, co zapisać.'],kie:['Są konkretne wartości. Nikt nie musi się zastanawiać, czy przeszkadzać.','Wynik będzie zapisany, ale nie wiadomo, co z nim zrobić.']};
+const KZ={kto:['W karcie jest nazwisko. Wiadomo, kto odpowiada.','Nazwiska już nie ma. Nie wiadomo, kto odpowiada.'],co:['Monitor cały czas. Oddech, saturacja, tętno, ciśnienie i przytomność zapisane co pół godziny.','Ktoś zajrzy, ale nie wie, co zapisać.'],kie:['Są konkretne wartości. Nikt nie musi się zastanawiać, czy przeszkadzać.','Wynik będzie zapisany, ale nie wiadomo, co z nim zrobić.']};
 const br=s=>['kto','co','kie'].find(n=>!s.z.includes(n));
 const box=s=>{const b=br(s),h=s.h,zl=h&&b;return rama(300,`Pacjentka w boksie${h?', trzy godziny później'+(zl?', nikt nie reaguje na spadek saturacji':', zespół zauważył pogorszenie i woła lekarza'):''}. Plan: ${ZL.filter(([n])=>s.z.includes(n)).length} z 3.`,
 `<path d="M16 26H394" stroke="${k}" stroke-width="5" stroke-linecap="round"/><path d="M20 28V${h&&!b?120:176}Q34 ${h&&!b?128:184} 44 28M44 28Q56 150 68 28" fill="#d9d2f3" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>
@@ -295,9 +344,9 @@ const box=s=>{const b=br(s),h=s.h,zl=h&&b;return rama(300,`Pacjentka w boksie${h
 <rect x="256" y="158" width="134" height="44" rx="8" fill="#12313c" stroke="${k}" stroke-width="4.5"/>${T(323,186,'saturacja '+(h?'86%':'94%'),17,h?'#ff9d8a':'#9be3b4')}
 ${lz(236,{z:h?1:0})}`)};
 const RP=[
- ['Izba przyjęć, tłok. Dzwoni syn pacjenta z dusznością: „Tata miał zakrzep w nodze i sam odstawił leki”.',['Zapisuję i od razu mówię lekarzowi','Proszę, żeby zadzwonił, gdy będzie spokojniej'],0,['Dobrze. Zakrzep i odstawiony lek zmieniają ocenę. Zapisz też numer syna, bo lekarz może mieć pytania.','Później rozpoznanie będzie już zamknięte. Ta informacja jest potrzebna teraz.']],
+ ['Tłok na izbie przyjęć. Dzwoni syn pacjenta z dusznością: „Tata miał zakrzep w nodze i sam odstawił leki”.',['Zapisuję i od razu mówię lekarzowi','Proszę, żeby zadzwonił, gdy będzie spokojniej'],0,['Dobrze. Zakrzep i odstawiony lek zmieniają ocenę. Zapisz też numer syna, bo lekarz może mieć pytania.','Później rozpoznanie będzie już zamknięte. Ta informacja jest potrzebna teraz.']],
  ['Oddział. Pacjentka trzeci dzień leczy zapalenie płuc. Wstała do łazienki, zasłabła i ma większą duszność.',['Kładę ją i czekam, bo antybiotyk działa powoli','Sadzam ją lub kładę, wołam lekarza i pytam: „Czy to może być zator?”'],1,['Pomoc przy położeniu się była potrzebna. Czekanie już nie. Nagłe zasłabnięcie to nie jest zwykły przebieg.','Dobrze. Zostań przy niej, zmierz saturację, tętno i ciśnienie. Lekarz sprawdzi też inne przyczyny, na przykład sepsę lub zawał.']],
- ['SOR. Łóżko na oddziale już czeka. Ostatni pomiar był trzy godziny temu.',['Mierzę wszystko teraz, potem przewożę','Rano był stabilny, więc od razu jedziemy'],0,['Dobrze. Wynik gorszy niż rano? Najpierw lekarz, potem decyzja o przewiezieniu.','Trzy godziny to długo. Pogorszenie wyjdzie na jaw w windzie, bez sprzętu i lekarza.']]];
+ ['SOR. Łóżko na oddziale już czeka. Ostatni pomiar był trzy godziny temu.',['Mierzę wszystko teraz, potem przewożę','Rano był stabilny, więc od razu jedziemy'],0,['Dobrze. Wynik gorszy niż rano? Najpierw lekarz, potem decyzja o przewiezieniu.','Trzy godziny to długo. Jeśli pacjentowi się pogorszyło, wyjdzie to na jaw w windzie, bez sprzętu i lekarza.']]];
 const dy=(x,y,w,a,b,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${b?62:40}" rx="10" fill="#fff" stroke="${c||k}" stroke-width="4.5"/>${T(x+w/2,y+26,a,16.5,c||k)}${b?T(x+w/2,y+48,b,16.5,c||k):''}`;
 const syt=s=>s.n===0?rama(250,'Telefon. Syn mówi, że ojciec miał zakrzep i odstawił leki.',`<path d="M70 214Q40 160 62 96Q70 74 92 78L104 118L88 130Q82 158 100 184L120 186L128 222Q88 236 70 214Z" fill="#39505a" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M118 98q16 -4 22 -22M126 120q30 -8 40 -42" stroke="${k}" stroke-width="5" fill="none" stroke-linecap="round"/>${dy(170,40,216,'„miał zakrzep w nodze”','')}${dy(170,96,216,'„sam odstawił leki”','')}<rect x="190" y="160" width="176" height="62" rx="8" fill="${s.o===0?'#e3f2f1':'#fff'}" stroke="${k}" stroke-width="4.5"/>${T(278,197,s.o===0?'zapisane':'notatka: pusta',17,s.o===0?TE:'#7c8a90')}`)
  :s.n===1?rama(250,'Pacjentka siedzi przy łóżku, słaba i z dusznością.',`${osoba(120,130,'',{wl:'#c9ccd1',s:1.35})}<path d="M170 92q10 -8 20 0t20 0M174 112q10 -8 20 0t20 0" stroke="${CZ}" stroke-width="4.5" fill="none" stroke-linecap="round"/>${dy(222,44,164,'zasłabła','przy wstawaniu',CZ)}${dy(222,124,164,'większa','duszność',CZ)}`)
@@ -321,52 +370,154 @@ draw(s){
  const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
  const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
  $('tyt').textContent=f===0?(e===0?'Wszystko pasuje':e===1?'Sprawa zamknięta':s.q.length===2?'Teraz widać różnicę':'Te same objawy, dwie choroby'):f===1?(!s.h?'Łóżka na razie nie ma':b?'Trzy godziny później':'Ktoś to zauważył'):'Co robisz?';
- $('opis').textContent=f===0?(e===0?'Pacjentka po siedemdziesiątce, chora od pięciu dni. Zdjęcie i wyniki też pasują do zapalenia płuc.':e===1?'Pacjentka czeka w boksie na łóżko. Tego samego dnia córka znajduje ją bez oddechu i tętna.':s.q.length===2?'Cztery objawy pasowały do obu chorób. Dopiero rozmowa i dokumenty przechyliły szalę.':'Sam zestaw objawów nie rozstrzyga. Skąd wziąć więcej informacji?'):f===1?(!s.h?'Badanie się opóźnia, zatoru jeszcze nie wykluczono. Lekarz o tym wie. Pacjentka dostaje antybiotyk i tlen, jest podłączona do monitora. Ułóż plan obserwacji, a potem puść czas.':b?'Saturacja spadła. Co z tym zrobił zespół?':'Saturacja spadła i plan zadziałał.'):R[0];
+ $('opis').textContent=f===0?(e===0?'Pacjentka po siedemdziesiątce, chora od pięciu dni. Zdjęcie i wyniki też pasują do zapalenia płuc.':e===1?'Pacjentka czeka w boksie na łóżko. Tego samego dnia córka znajduje ją bez oddechu i tętna.':s.q.length===2?'Cztery objawy pasowały do obu chorób. Na zator wskazały dopiero rozmowa i dokumenty.':'Sam zestaw objawów nie rozstrzyga. Skąd wziąć więcej informacji?'):f===1?(!s.h?'Badanie się opóźnia, zatoru jeszcze nie wykluczono. Lekarz o tym wie. Pacjentka dostaje antybiotyk i tlen, jest podłączona do monitora. Ułóż plan obserwacji i sprawdź, co będzie za trzy godziny.':b?'Saturacja spadła. Co z tym zrobił zespół?':'Saturacja spadła i plan zadziałał.'):R[0];
  if(f===0){w(1,'Zapalenie płuc','4 objawy','g');w(2,'Zator',e<2?'?':4+s.q.length+' '+(s.q.length?'wskazówek':'objawy'),e===1?'b':e<2?'':'b')}
  else if(f===1){w(1,'Plan',l+' z 3',l===3?'g':'');w(2,'Pogorszenie',!s.h?'?':b?'bez reakcji':'zauważone',!s.h?'':b?'b':'g')}
  else{w(1,'Sytuacja',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':ok?'dobra':'do zmiany',s.o===null?'':ok?'g':'b')}
  if(f===0&&s.q.length===1)$('r2').textContent='5 wskazówek';
- $('kom').textContent=f===0?(e===0?'Cztery objawy, cztery trafienia. Czy to wystarczy?':e===1?'Zapalenie płuc naprawdę pasowało. Przebyty zator za mało wpłynął na ocenę.':!s.q.length?'Kaszel, gorączka, duszność i mało tlenu pasują też do zatoru.':s.q.length===2?'Lekarz dopisuje: „Wykluczyć zator” i od razu zleca badanie.':s.x==='cor'?'Córka mówi: „Mama miała już zator. Potem długo brała leki”.':'W wypisie sprzed dwóch lat jest lek na zakrzepy. Dlaczego go brała?')
-  :f===1?(s.h?(b==='kto'?'Monitor pokazywał spadek. Każdy myślał, że patrzy ktoś inny. Nie patrzył nikt.':b==='co'?'A. Nowak zagląda. Pacjentka leży spokojnie, więc nikt nie patrzy na monitor i nie zapisuje wyniku.':b==='kie'?'W karcie jest wpis: 86%. Nikt nie wiedział, czy to już powód, żeby wołać lekarza.':'A. Nowak mierzy 86% i od razu woła lekarza. Zator jest na liście, więc wiadomo, czego szukać.'):s.x?KZ[s.x][s.z.includes(s.x)?0:1]:'Na razie plan jest pusty. Możesz go uzupełnić albo sprawdzić, co się stanie bez niego.')
+ $('kom').textContent=f===0?(e===0?'Pasują wszystkie cztery objawy. Czy to wystarczy?':e===1?'Zapalenie płuc naprawdę pasowało. Przebyty zator za mało wpłynął na ocenę.':!s.q.length?'Kaszel, gorączka, duszność i mało tlenu pasują też do zatoru.':s.q.length===2?'Lekarz dopisuje: „Wykluczyć zator” i od razu zleca badanie.':s.x==='cor'?'Córka mówi: „Mama miała już zator. Potem długo brała leki”.':'W wypisie sprzed dwóch lat jest lek na zakrzepy. Dlaczego go brała?')
+  :f===1?(s.h?(b==='kto'?'Monitor pokazywał spadek, ale każdy myślał, że patrzy ktoś inny.':b==='co'?'A. Nowak zagląda. Pacjentka leży spokojnie, więc nikt nie patrzy na monitor i nie zapisuje wyniku.':b==='kie'?'W karcie jest wpis: 86%. Nikt nie wiedział, czy to już powód, żeby wołać lekarza.':'A. Nowak mierzy 86% i od razu woła lekarza. Zator jest na liście, więc wiadomo, czego szukać.'):s.x?KZ[s.x][s.z.includes(s.x)?0:1]:'Na razie plan jest pusty. Możesz go uzupełnić albo sprawdzić, co się stanie bez niego.')
   :s.o===null?'Co robisz?':R[3][s.o]+(ok&&s.n===2?' To koniec ćwiczenia.':'');
  pokaz('wyb',f===0?(e===0?B('zam','Rozpoznanie gotowe, szukam łóżka')+B('por','Do czego jeszcze to pasuje?'):e===2?[['cor','Dzwonię do córki'],['wyp','Sprawdzam stare wypisy i leki']].filter(([n])=>!s.q.includes(n)).map(([n,x])=>B(n,x)).join(''):''):f===1?(s.h?'':ZL.map(([n,x])=>B(n,x,s.z.includes(n))).join('')):s.o===null?R[1].map((x,i)=>B('o'+i,x)).join(''):'');
  pokaz('ctl','');
- pokaz('dalej',f===0?(e===1?'<button class="go" data-t="cof">Cofnij czas</button>':s.q.length===2?'<button class="go" data-t="dal">Pacjentka czeka w boksie</button>':''):f===1?(!s.h?'<button class="go" data-t="czas">Puść czas: 3 godziny</button>':b?'<button class="go" data-t="pop">Popraw plan</button>':'<button class="go" data-t="dal">Trzy sytuacje</button>'):s.o===null?'':!ok?'<button class="go" data-t="cof">Zrób to inaczej</button>':s.n<2?'<button class="go" data-t="nast">Dalej</button>':'');
+ pokaz('dalej',f===0?(e===1?'<button class="go" data-t="cof">Cofnij czas</button>':s.q.length===2?'<button class="go" data-t="dal">Przejdź do boksu</button>':''):f===1?(!s.h?'<button class="go" data-t="czas">Sprawdź po trzech godzinach</button>':b?'<button class="go" data-t="pop">Popraw plan</button>':'<button class="go" data-t="dal">Przejdź do trzech sytuacji</button>'):s.o===null?'':!ok?'<button class="go" data-t="cof">Zrób to inaczej</button>':s.n<2?'<button class="go" data-t="nast">Dalej</button>':'');
  $('reset').hidden=!f&&!e}};
 
-// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+{const G=(a,b,k=0)=>`url(#~g${a.slice(1)}${b.slice(1)}${k})`;
+const BL=(a,o=90)=>`url(#~r${a.slice(1)}_${o})`;
+const scena=(P,w,h,opis,x,{tlo=['#fff4e8','#ffd9c4'],blask=[w*.3,h*.4,h*.55],podl}={})=>{const t=`<rect width="${w}" height="${h}" fill="${G(tlo[0],tlo[1],1)}"/>${blask?`<circle cx="${blask[0]}" cy="${blask[1]}" r="${blask[2]}" fill="${BL('#ffffff',90)}"/>`:''}${podl?`<path d="M0 ${podl[0]}Q${w/2} ${podl[0]-12} ${w} ${podl[0]}V${h}H0Z" fill="${G(podl[1],podl[2])}"/>`:''}`+x,d=[...new Set([...t.matchAll(/~(g[0-9a-f]{12}\d|r[0-9a-f]{6}_\d+)/g)].map(m=>m[1]))].map(i=>i[0]==='g'?`<linearGradient id="${P}${i}" x2="${[0,.35,1][i[13]]}" y2="${[1,1,0][i[13]]}"><stop stop-color="#${i.slice(1,7)}"/><stop offset="1" stop-color="#${i.slice(7,13)}"/></linearGradient>`:`<radialGradient id="${P}${i}"><stop stop-color="#${i.slice(1,7)}" stop-opacity="${i.split('_')[1]/100}"/><stop offset="1" stop-color="#${i.slice(1,7)}" stop-opacity="0"/></radialGradient>`).join('');return `<svg viewBox="0 0 ${w} ${h}" width="${w*3}" height="${h*3}" role="img" aria-label="${opis}"><defs>${d}</defs>${t.replaceAll('#~','#'+P).replaceAll('"~','"'+P)}</svg>`};
+const wst=(x,y,s,t,r=0)=>`<g transform="translate(${x} ${y})${r?` rotate(${r})`:''}${s!==1?` scale(${s})`:''}">${t}</g>`;
+const nap=(x,y,t,s=17,f='#0f2438',a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const cien=(x,y,rx,ry=rx*.15,o=.15)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#3b1730" opacity="${o}"/>`;
+const pigula=(x,y,t,f='#00706c',w=t.length*9.2+34)=>`<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="${f}"/>${nap(x,y+6,t,17,'#fff')}`;
+const dymek=(x,y,t,c='#0f2438',{w=t.length*9+28,og=1,ox=0}={})=>`${og?`<path d="M${x+ox-9} ${y+15}L${x+ox} ${y+31}L${x+ox+9} ${y+15}Z" fill="#fff"/>`:''}<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="#fff"/>${nap(x,y+6,t,16.5,c)}`;
+const SK={j:'#f6c6a0',s:'#e0a97e',c:'#a9714d',b:'#efcfba',z:'#dcd0cf'};
+const twarz=(oc='o',us='n',k='#5a3340',pol=.4)=>`<g fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round">${oc==='z'?'<path d="M-15 3q4 4 8 0M7 3q4 4 8 0"/>':`<circle cx="-11" cy="2" r="2.900" fill="${k}" stroke="none"/><circle cx="11" cy="2" r="2.900" fill="${k}" stroke="none"/>`}${us==='o'?'<ellipse cy="15" rx="6" ry="5" fill="#a5525f" stroke="none"/>':`<path d="${{n:'M-5 15H5',u:'M-7 12Q0 19 7 12',s:'M-7 17Q0 11 7 17'}[us]}"/>`}</g><circle cx="-18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/><circle cx="18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/>`;
+const WL={kr:'M-31-1Q-35-37 0-37Q35-37 31-1Q25-18 9-20Q-11-15-21-15Q-28-11-31-1Z',pr:'M-31 0Q-36-38 2-37Q35-36 31 0Q27-14 20-18Q0-10-22-18Q-28-12-31 0Z',ly:'M-31 4Q-34-8-29-14Q-28-4-27 4ZM31 4Q34-8 29-14Q28-4 27 4Z'};
+const glowa=(sk,wl,fr,tw)=>`<circle cx="-30" cy="4" r="6" fill="${sk}"/><circle cx="30" cy="4" r="6" fill="${sk}"/>${fr==='kok'?`<circle cx="4" cy="-39" r="13" fill="${wl}"/>`:''}<circle r="31" fill="${sk}"/><ellipse cx="-8" cy="-10" rx="20" ry="16" fill="#fff" opacity=".13"/><path d="${WL[fr]||WL.kr}" fill="${wl}"/>${tw}`;
+const buzia=({sk=SK.j,wl='#6b3b34',fr='kr',oc,us,pol,ms,ma,wa,cz}={})=>glowa(sk,wl,fr,twarz(oc,ms||ma?'n':us,undefined,pol))+(cz?'<path d="M-33-6Q-36-42 0-42Q36-42 33-6Q0-22-33-6Z" fill="#8fd0d6"/><path d="M-33-6Q0-22 33-6" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>':'')+(ms?'<path d="M-24 7Q0 1 24 7L20 24Q0 34-20 24Z" fill="#d9eff5"/><path d="M-24 8L-30 3M24 8L30 3M-15 14H15M-14 20H14" stroke="#a9d3df" stroke-width="2.200" stroke-linecap="round"/>':'')+(ma?'<path d="M-30 6Q0-2 30 6" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M-15 6Q0-6 15 6L17 20Q0 32-17 20Z" fill="#dff4f7" opacity=".9"/><path d="M-10 9Q-2 1 7 5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>':'')+(wa?'<path d="M-30 5Q-14 12-4 9M30 5Q14 12 4 9" fill="none" stroke="#9fd9e2" stroke-width="3.500" stroke-linecap="round"/>':'');
+const osoba=(x,y,s,o={})=>{const {sk=SK.j,wl='#6b3b34',fr='kr',ub='#5aa9c9',le}=o;return wst(x,y,s,`${fr==='dl'?`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L37 38Q0 54-37 38Z" fill="${wl}"/>`:''}<path d="M-58 200L-56 108Q-58 52-18 43H18Q58 52 56 108L58 200Z" fill="${le?'#fff':ub}"/><path d="M-11 20H11V44Q0 56-11 44Z" fill="${sk}"/><path d="M-11 30Q0 40 11 30V36Q0 46-11 36Z" fill="#8a3b3b" opacity=".16"/>${le?`<path d="M-18 43L-4 76L-10 200H10L4 76L18 43L8 49Q0 56-8 49Z" fill="${ub}"/><path d="M-20 45Q-26 78-8 84M20 45Q27 70 16 82" fill="none" stroke="#33495c" stroke-width="4" stroke-linecap="round"/><circle cx="15" cy="87" r="6" fill="#33495c"/>`:''}${buzia(o)}`)};
+const postac=(x,y,s,o={})=>{const {sk=SK.j,ub='#7b8fe0',sp='#4b578c',le,wg}=o;return wst(x,y,s,`${o.fr==='dl'?wst(0,-222,.74,`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L38 46Q0 56-38 46Z" fill="${o.wl||'#6b3b34'}"/>`):''}${cien(0,0,46,7,.2)}<path d="M-11-98L-14-18M11-98L14-18" stroke="${sp}" stroke-width="27" stroke-linecap="round"/><path d="M-20-6H-9M9-6H20" stroke="#fff" stroke-width="15" stroke-linecap="round"/><path d="M-20-168L-42-134L-49-110M20-168L${wg?'48-146L74-160':'42-134L49-110'}" fill="none" stroke="${le?'#fff':ub}" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-51" cy="-102" r="9" fill="${sk}"/><circle cx="${wg?80:51}" cy="${wg?-164:-102}" r="9" fill="${sk}"/><path d="M-32-170Q-30-190-11-192H11Q30-190 32-170L31-${le?62:102}Q30-${le?54:94} 20-${le?54:94}H-20Q-30-${le?54:94}-31-${le?62:102}Z" fill="${le?'#fff':ub}"/>${le?`<path d="M-11-192L0-160L11-192Z" fill="${ub}"/><path d="M-13-190Q-17-164-4-160" fill="none" stroke="#33495c" stroke-width="3.500" stroke-linecap="round"/>`:''}<path d="M-9-208H9V-190Q0-181-9-190Z" fill="${sk}"/>${wst(0,-222,.74,buzia(o))}`)};
+const lozko=(x,y,s,o={})=>{const {ko=['#5fb3b8','#2f7f93'],pot,brzuch=0}=o;return wst(x,y,s,`${cien(176,2,172,9,.16)}<path d="M34-24V-4M318-24V-4" stroke="#b9c6d2" stroke-width="8" stroke-linecap="round"/><circle cx="34" cy="0" r="7" fill="#5b6b7c"/><circle cx="318" cy="0" r="7" fill="#5b6b7c"/><rect x="0" y="-128" width="13" height="108" rx="6.500" fill="#fff"/><rect x="336" y="-94" width="13" height="74" rx="6.500" fill="#fff"/><rect x="6" y="-50" width="338" height="27" rx="12" fill="${G('#ffffff','#dfe9f1')}"/><g transform="rotate(-9 52 -78)"><rect x="14" y="-100" width="82" height="46" rx="20" fill="#fff"/></g>${wst(64,-92,.8,buzia(o)+(pot?'<path d="M-26-22q-6 9 0 11q6-2 0-11ZM29-16q-5 8 0 10q5-2 0-10Z" fill="#7cc3e6"/>':''),-7)}<path d="M80-38Q74-70 104-76Q152-80 184-${90+brzuch}Q206-${100+brzuch*2} 232-${92+brzuch}Q262-82 278-74Q302-68 326-66Q340-62 340-48Q340-36 330-36H92Q82-36 80-38Z" fill="${G(ko[0],ko[1],1)}"/><path d="M104-76Q94-70 94-56Q142-58 178-72Q172-82 168-84Q146-79 104-76Z" fill="#fff" opacity=".85"/><path d="M196-${84+brzuch*1.6}Q214-${92+brzuch*1.6} 234-82M280-56Q302-58 320-52" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".25"/>`)};
+const stojak=(x,y1,y2,haki=[])=>{const a=Math.min(x,...haki),b=Math.max(x,...haki);return `${cien(x,y2+8,52,8,.18)}<path d="M${x-35} ${y2+8}Q${x} ${y2-14} ${x+35} ${y2+8}" fill="none" stroke="#a9b8c6" stroke-width="9" stroke-linecap="round"/><circle cx="${x-35}" cy="${y2+10}" r="7" fill="#5b6b7c"/><circle cx="${x+35}" cy="${y2+10}" r="7" fill="#5b6b7c"/><rect x="${x-4}" y="${y1}" width="8" height="${y2-y1}" rx="4" fill="${G('#f4f7fa','#a9b8c6',2)}"/>${haki.length?`<path d="M${a} ${y1+12}V${y1+10}Q${a} ${y1+4} ${a+6} ${y1+4}H${b-6}Q${b} ${y1+4} ${b} ${y1+10}V${y1+12}" fill="none" stroke="#b9c6d2" stroke-width="7" stroke-linecap="round"/>`:''}`};
+const worek=(x,y,s=1,{ety='',ek='#ffffff',pl=['#cfeafa','#8fc6e8'],ile=.8}={})=>{const t=20+118*(1-ile);return wst(x,y,s,`<path d="M0 0v16" stroke="#9fb0bd" stroke-width="4" stroke-linecap="round"/><rect x="-33" y="17" width="76" height="126" rx="20" fill="#3b1730" opacity=".1"/><path d="M-37 32q0-18 18-18h38q18 0 18 18v84q0 18-14 23l-13 5h-20l-13-5q-14-5-14-23Z" fill="${G('#ffffff','#e3f1fa')}"/>${ile>.12?`<path d="M-37 ${Math.max(32,t)}q18-7 37 0t37 0V116q0 18-14 23l-13 5h-20l-13-5q-14-5-14-23Z" fill="${G(pl[0],pl[1])}"/>`:''}<rect x="-10" y="21" width="20" height="7" rx="3.500" fill="#8fb9d2" opacity=".7"/><path d="M-28 34V106" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".75"/>${ety?`<rect x="${-Math.max(37,ety.length*5+8)}" y="64" width="${Math.max(74,ety.length*10+16)}" height="38" rx="11" fill="${ek}"/>${nap(0,89,ety,16,ek==='#ffffff'?'#0f2438':'#fff')}`:'<rect x="-22" y="64" width="46" height="42" rx="7" fill="#fff" opacity=".95"/><path d="M-14 74h29M-14 82h22M-14 90h27M-14 98h15" stroke="#9db0c0" stroke-width="3" stroke-linecap="round"/>'}<rect x="-5" y="142" width="10" height="13" rx="3" fill="#7fa9c4"/><rect x="-8" y="154" width="16" height="28" rx="7" fill="#fff" opacity=".9"/><path d="M-8 170h16v5a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7Z" fill="${pl[1]}"/>`)};
+const linia=(d,c='#4aa3d2',rusza=1)=>`<path d="${d}" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path${rusza?' class="plyn"':''} d="${d}" fill="none" stroke="${c}" stroke-width="3.500" stroke-dasharray="9 9" stroke-linejoin="round"/>`;
+const monitor=(x,y,w,h,t='')=>`<rect x="${x+2}" y="${y+6}" width="${w}" height="${h}" rx="20" fill="#3b1730" opacity=".16"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="20" fill="${G('#1b3350','#0d1c30')}"/>${t}`;
+const fala=(x,y,w,typ='ekg',c='#74e4ea',a=22)=>{let d=`M${x} ${y}`;const n=Math.max(2,Math.round(w/48)),q=w/n;for(let i=0;i<n;i++){const s=x+i*q;d+=typ==='ekg'?`H${s+q*.3}l${q*.07} ${-a*.25}l${q*.07} ${a*.25}h${q*.06}l${q*.06} ${a*.25}l${q*.08} ${-a*1.25}l${q*.09} ${a*1.4}l${q*.05} ${-a*.4}`:typ==='oddech'?`Q${s+q*.25} ${y-a} ${s+q*.5} ${y}T${s+q} ${y}`:typ==='puls'?`Q${s+q*.18} ${y-a*1.5} ${s+q*.36} ${y-a*.3}Q${s+q*.5} ${y-a*.7} ${s+q*.62} ${y-a*.1}T${s+q} ${y}`:''}return `<path d="${d}H${x+w}" fill="none" stroke="${c}" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/>`};
+const kartka=(x,y,w,h,t='',{tyt='',kat=0,klips=0}={})=>`<g${kat?` transform="rotate(${kat} ${x+w/2} ${y+h/2})"`:''}><rect x="${x+3}" y="${y+6}" width="${w}" height="${h}" rx="12" fill="#3b1730" opacity=".13"/>${klips?`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+18}" rx="16" fill="${G('#c98f5c','#a56a3c')}"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${klips?6:12}" fill="#fff"/>${klips?`<rect x="${x+w/2-26}" y="${y-18}" width="52" height="18" rx="7" fill="#8fa1b3"/>`:''}${tyt?`${nap(x+16,y+28,tyt,16.5,'#0f2438','start')}<path d="M${x+16} ${y+39}H${x+w-16}" stroke="#dbe3ec" stroke-width="3" stroke-linecap="round"/>`:''}${t}</g>`;
+const linijki=(x,y,ws,c='#cfd9e4',o=17)=>ws.map((w,i)=>`<path d="M${x} ${y+i*o}h${w}" stroke="${c}" stroke-width="6" stroke-linecap="round"/>`).join('');
+const telefon=(x,y,s=1,{t='',t2='',tlo=['#fff0f4','#f2bfdb'],sluch='#00807a',kat=0}={})=>wst(x,y,s,`<rect x="-60" y="-110" width="124" height="232" rx="26" fill="#3b1730" opacity=".16"/><rect x="-62" y="-116" width="124" height="232" rx="26" fill="#0d1330"/><rect x="-55" y="-109" width="110" height="218" rx="20" fill="${G(tlo[0],tlo[1],1)}"/><rect x="-20" y="-101" width="40" height="9" rx="4.500" fill="#0d1330"/>${t?nap(0,-34,t,t.length>5?24:40):''}${t2?nap(0,-8,t2,15.5):''}${sluch?`<circle cy="60" r="25" fill="${sluch}"/><path d="M-10 50c2 12 8 18 20 20l3-7-7-4-3 3c-4-2-6-4-8-8l3-3-4-7Z" fill="#fff"/>`:''}`,kat);
+const okno=(x,y,w,h,pora=0)=>{const [a,b]=[['#a9ddf5','#e6f6fb'],['#2c2a63','#7d4b8c'],['#ffb98a','#ffe5b8'],['#1f2152','#553a7c']][pora],m=x+w/2;return `<rect x="${x-7}" y="${y-7}" width="${w+14}" height="${h+14}" rx="18" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${G(a,b)}"/>${pora%2?`<path d="M${x+w*.76} ${y+h*.24}a16 16 0 1 0 9 25a14 14 0 0 1-9-25Z" fill="#fff3cf"/><g fill="#fff"><circle cx="${x+w*.18}" cy="${y+h*.26}" r="1.800"/><circle cx="${x+w*.38}" cy="${y+h*.5}" r="1.500"/><circle cx="${x+w*.24}" cy="${y+h*.76}" r="1.800"/></g>`:pora===2?`<circle cx="${x+w*.7}" cy="${y+h*.62}" r="${h*.24}" fill="#fff6d8"/>`:`<circle cx="${x+w*.76}" cy="${y+h*.3}" r="${h*.18}" fill="#fff3b8"/><g fill="#fff"><circle cx="${x+w*.22}" cy="${y+h*.66}" r="${h*.14}"/><circle cx="${x+w*.36}" cy="${y+h*.58}" r="${h*.18}"/></g>`}<path d="M${m} ${y}V${y+h}" stroke="#fff" stroke-width="5"/>`};
+const zegar=(x,y,s=1,g=4,m=0)=>{const A=(t,r)=>`${(Math.sin(t)*r).toFixed(1)} ${(-Math.cos(t)*r).toFixed(1)}`;return wst(x,y,s,`<circle cy="4" r="34" fill="#3b1730" opacity=".12"/><circle r="34" fill="#fff"/><path d="M0-27V-23M27 0H23M0 27V23M-27 0H-23" stroke="#c3cfdd" stroke-width="3" stroke-linecap="round"/><path d="M0 0L${A((g%12+m/60)*Math.PI/6,13)}M0 0L${A(m*Math.PI/30,21)}" stroke="#5a3340" stroke-width="4.500" stroke-linecap="round"/>`)};
+const drzwi=(x,y,w,h,{ot=0,noc=0,szyld='',c=['#d9b48c','#b98a5e']}={})=>`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+9}" rx="10" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="5" fill="${ot?noc?G('#241c4e','#7d3f86'):G('#fff6e2','#ffe0b0'):G(c[0],c[1])}"/>${ot?`<path d="M${x} ${y}L${x+w*.34} ${y+14}V${y+h-8}L${x} ${y+h}Z" fill="${c[1]}"/>`:`<circle cx="${x+w-14}" cy="${y+h*.55}" r="5" fill="#fff"/>`}${szyld?`<rect x="${x+w/2-szyld.length*5-12}" y="${y-38}" width="${szyld.length*10+24}" height="28" rx="10" fill="#00706c"/>${nap(x+w/2,y-18,szyld,16,'#fff')}`:''}`;
+const dzwoni=(x,y,s,o={})=>osoba(x,y,s,o)+wst(x,y,s,`<path d="M38 72L61 98L44 23" fill="none" stroke="#3b1730" stroke-width="29" stroke-linecap="round" stroke-linejoin="round" opacity=".06"/><path d="M38 72L61 98L44 23" fill="none" stroke="${o.le?'#fff':o.ub||'#5aa9c9'}" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><rect x="25" y="-18" width="17" height="38" rx="6" fill="#1b2440" transform="rotate(10 33 1)"/><circle cx="41" cy="10" r="11.500" fill="${o.sk||SK.j}"/>`);
+const chmura=(x,y,w,l,ox=60)=>{const h=l.length*23+24;return `<path d="M${x+ox-12} ${y+h-4}L${x+ox-6} ${y+h+20}L${x+ox+16} ${y+h-4}Z" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="22" fill="#fff"/>${l.map((t,i)=>nap(x+w/2,y+29+i*23,t,17)).join('')}`};
+const siedzi=(x,y,s,o={})=>{const {sk='#efcfba',wl='#d9d6dc',ub='#8fa7d8',sp='#5d6a9c'}=o;return wst(x,y,s,`${cien(0,0,56,7,.2)}<rect x="-44" y="-176" width="88" height="110" rx="18" fill="#c78a5c"/><path d="M-38-60V-4M38-60V-4" stroke="#a86a40" stroke-width="9" stroke-linecap="round"/><path d="M-32-170Q-30-190-11-192H11Q30-190 32-170L31-70H-31Z" fill="${ub}"/><rect x="-48" y="-72" width="96" height="16" rx="8" fill="#a86a40"/><path d="M-17-70V-52M17-70V-52M-19-50L-20-18M19-50L20-18" stroke="${sp}" stroke-width="27" stroke-linecap="round"/><path d="M-26-6H-15M15-6H26" stroke="#ffffff" stroke-width="15" stroke-linecap="round"/><path d="M-21-169L-37-126L-26-84M21-169L37-126L26-84" fill="none" stroke="${ub}" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/><path d="M-19-152L-26-124L-17-90M19-152L26-124L17-90" fill="none" stroke="#3b1730" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" opacity=".16"/><circle cx="-23" cy="-72" r="9" fill="${sk}"/><circle cx="23" cy="-72" r="9" fill="${sk}"/><path d="M-9-208H9V-190Q0-181-9-190Z" fill="${sk}"/>${wst(0,-222,.74,buzia({sk,wl,fr:'pr',pol:.3,...o}))}`)};
+const chwiej=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="none" stroke="#b8263c" stroke-width="5" stroke-linecap="round"><path d="M0-18Q12 0 0 18M16-28Q34 0 16 28"/></g>`;
+// Lekcja 61: płuca z zatorem pod rozpoznaniem zapalenia płuc, potem dwie choroby obok siebie, boks z planem obserwacji i trzy sytuacje. Nazwy objawów (WI), plan i sytuacje (RP) pochodzą z treści lekcji.
+{const ZLY='#b8263c',DOB='#00706c',CIE='#0f2438',SZA='#7a86a6',TLO={tlo:['#f6f5ff','#c9cbf6'],blask:[120,110,200]},POD=[262,'#a9adeb','#6f74cf'];
+const MAMA={sk:SK.b,wl:'#c9ccd6',fr:'kok',pol:.25},PAN={sk:SK.b,wl:'#c9ccd6',fr:'pr',pol:.25},CORKA={wl:'#6b3a30',fr:'dl',ub:'#e58a5e'},PIEL={ub:'#4f86dd',sk:SK.s,wl:'#3a2430',fr:'kok'},LEK={le:1,ub:'#26a6a0',wl:'#5a2f3a',fr:'kr'};
+// płuca od przodu, środek w (x,y): nac naciek zapalny, zat skrzep w tętnicy prawego płuca (po lewej stronie rysunku)
+const PP='M-12 156Q-54 142-76 196Q-90 244-84 280Q-48 262-14 278Q-8 214-12 156Z',PL='M12 156Q54 142 76 196Q90 244 84 272Q56 256 34 264Q36 236 16 222Q10 190 12 156Z';
+const plucka=(x,y,s,{nac,zat}={})=>wst(x,y,s,`<g transform="translate(0 -208)"><path d="${PP}" fill="${zat?G('#f9c9cb','#e8a4ae'):G('#fbb9b4','#ec8d8c')}"/><path d="${PL}" fill="${G('#fbb9b4','#ec8d8c')}"/><path d="M-64 194Q-56 168-36 162M64 196Q56 168 36 162" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity=".4"/>
+<g fill="none" stroke-linecap="round"><path d="M0 116V172L-26 190M0 172L26 190" stroke="#e58f88" stroke-width="19"/><path d="M0 114V172L-26 190M0 172L26 190" stroke="#fff3ec" stroke-width="13"/></g>
+${nac?`<g fill="#fff4c4"><circle cx="-58" cy="246" r="17" opacity=".95"/><circle cx="-38" cy="240" r="13" opacity=".9"/><circle cx="-70" cy="262" r="11" opacity=".85"/><circle cx="-46" cy="258" r="11" opacity=".85"/><circle cx="-64" cy="226" r="8" opacity=".7"/></g><g fill="#e3b34a"><circle cx="-60" cy="244" r="3.500"/><circle cx="-44" cy="240" r="3"/><circle cx="-68" cy="260" r="3"/><circle cx="-48" cy="257" r="3"/></g>`:''}
+${zat?`<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 268V234Q4 216-14 214H-34M4 236Q4 214 20 211L36 208" stroke="#5f6bd6" stroke-width="11"/><path d="M36 208Q54 212 60 234M36 208Q50 200 54 184" stroke="#5f6bd6" stroke-width="6.500"/><path d="M60 234L70 252M60 234L52 248" stroke="#5f6bd6" stroke-width="4"/><path d="M-40 214Q-58 218-62 236M-40 214Q-54 206-57 190M-62 236L-72 256M-62 236L-52 254" stroke="#b7a9cf" stroke-width="5" stroke-dasharray="1 8"/></g><circle cx="-36" cy="214" r="34" fill="${BL('#ff4d5e',80)}"/><path d="M-50 206Q-36 200-24 207Q-19 214-25 221Q-38 227-50 221Q-56 213-50 206Z" fill="#8f1730"/><path d="M-45 211Q-37 207-30 210" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".5"/><circle cx="-37" cy="214" r="24" fill="none" stroke="#ffffff" stroke-width="5"/><circle cx="-37" cy="214" r="27" fill="none" stroke="${ZLY}" stroke-width="3"/>`:''}</g>`);
+const kolo=(x,y,r,t,a='#ffffff',b='#eef0ff')=>`<circle cx="${x+2}" cy="${y+6}" r="${r+6}" fill="#3b1730" opacity=".12"/><circle cx="${x}" cy="${y}" r="${r+6}" fill="#ffffff"/><circle cx="${x}" cy="${y}" r="${r}" fill="${G(a,b)}"/>${t}`;
+const pyt=(x,y,r=16,c='#a35a00')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#ffffff"/>${nap(x,y+r*.48,'?',r*1.4,c)}`;
+const ptak=(x,y,c=DOB)=>`<path d="M${x-7} ${y}l5 5.500 10-11" fill="none" stroke="${c}" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>`;
+// osoba stoi za łóżkiem: popiersie do wysokości materaca m, niżej nogi do podłogi d
+let nrS=0;
+const stoi=(x,y,s,o,m,d)=>{const q='st'+nrS++;return `<clipPath id="~${q}"><rect x="${x-90}" y="-20" width="180" height="${m+20}"/></clipPath><path d="M${x-14} ${m-8}V${d-12}M${x+14} ${m-8}V${d-12}" stroke="${o.sp||'#4b578c'}" stroke-width="22"/><path d="M${x-22} ${d-4}H${x-12}M${x+12} ${d-4}H${x+22}" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/><g clip-path="url(#~${q})">${osoba(x,y,s,o)}</g>`};
+// zadyszka przy ustach
+const dyszy=(x,y,s=1)=>wst(x,y,s,`<path d="M0-8q8-7 16 0t16 0M2 6q8-7 16 0t16 0" fill="none" stroke="${ZLY}" stroke-width="4.500" stroke-linecap="round"/>`);
+// --- krok 1: objawy pasują, a skrzep w płucu zostaje niezauważony
+const wstep=P=>scena(P,400,320,'Starsza pacjentka z maską tlenową. Na jej piersi widać płuca, a w tętnicy skrzep, zaznaczony na czerwono. Na karcie rozpoznanie: zapalenie płuc, odhaczone są kaszel, gorączka i duszność. Niżej, ze znakiem zapytania: był już zator.',
+`${osoba(122,86,1.5,{...MAMA,ub:'#8f97e6',us:'s',ma:1})}<path d="M100 104Q60 128 40 170T-6 214" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity=".9"/><path class="plyn" d="M100 104Q60 128 40 170T-6 214" fill="none" stroke="#5fb4d6" stroke-width="3.500" stroke-dasharray="9 9"/>
+${kolo(122,232,72,plucka(122,232,.74,{zat:1}))}
+${kartka(224,22,160,172,`${['kaszel','gorączka','duszność'].map((t,i)=>nap(240,85+i*27,t,16.5,CIE,'start')+ptak(366,80+i*27)).join('')}<rect x="232" y="150" width="144" height="34" rx="11" fill="#fff1c9"/>${nap(304,173,'zapalenie płuc',16.5)}`,{tyt:'Rozpoznanie',kat:2})}
+<path d="M242 250Q192 262 140 246" fill="none" stroke="${ZLY}" stroke-width="4.500" stroke-linecap="round" stroke-dasharray="1 10"/><rect x="236" y="226" width="146" height="46" rx="14" fill="#ffffff"/><rect x="236" y="226" width="146" height="46" rx="14" fill="none" stroke="${ZLY}" stroke-width="2.500" stroke-dasharray="6 6"/>${nap(309,255,'był już zator',17,ZLY)}${pyt(380,228,15,ZLY)}`,{...TLO,blask:[110,90,190]});
+// --- ćwiczenie 1: te same objawy, dwie choroby
+const wiersz=(s,i)=>{const n=['','','','','cor','wyp'][i],jest=!n||s.q.includes(n),y=194+i*39,e=s.e;if(e<2&&n)return '';const [t,a,b]=WI[i];
+return jest?`${a?`<path d="M88 ${y}H112" stroke="#9aa3cf" stroke-width="3.500" stroke-linecap="round" stroke-dasharray="1 8"/><circle cx="70" cy="${y}" r="14" fill="#ffffff"/>${ptak(69.500,y)}`:n==='cor'?`<circle cx="66" cy="${y}" r="19" fill="#ffffff"/>${wst(66,y,.42,`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L36 34Q0 44-36 34Z" fill="#6b3a30"/>`+buzia({...CORKA,fr:'kr'}))}`:`<rect x="52" y="${y-17}" width="28" height="35" rx="5" fill="#ffffff"/>${linijki(58,y-8,[16,16,10],'#9aa3cf',8)}`}
+<rect x="112" y="${y-16}" width="176" height="33" rx="16.500" fill="${n?ZLY:'#ffffff'}"/>${nap(200,y+6,t,16,n?'#ffffff':CIE)}${e===2&&b?`<path d="M290 ${y}H312" stroke="${n?ZLY:'#9aa3cf'}" stroke-width="3.500" stroke-linecap="round" stroke-dasharray="1 8"/><circle cx="330" cy="${y}" r="14" fill="${n?ZLY:'#ffffff'}"/>${ptak(329.500,y,n?'#ffffff':ZLY)}`:''}`
+:`<g data-t="${n}" style="cursor:pointer"><rect x="112" y="${y-16}" width="176" height="33" rx="16.500" fill="#ffffff" opacity=".35"/><rect x="112" y="${y-16}" width="176" height="33" rx="16.500" fill="none" stroke="${SZA}" stroke-width="2.500" stroke-dasharray="6 6"/>${nap(200,y+7,'?',19,'#4a5578')}</g>`};
+const porown=(P,s)=>{const e=s.e,w=[1,1,1,1,s.q.includes('cor'),s.q.includes('wyp')];return scena(P,400,e===2?420:346,`Objawy: kaszel, gorączka, duszność i mało tlenu. ${e<2?'Na rysunku jest tylko jedna choroba, zapalenie płuc, i pasują do niej wszystkie cztery. Obok miejsce ze znakiem zapytania.':'Pasują i do zapalenia płuc, i do zatoru płuca, w którym skrzep zatyka tętnicę.'}${w[4]?' Od córki wiadomo, że był już zator.':''}${w[5]?' W starych wypisach jest lek na zakrzepy.':''}${w[4]||w[5]?' To wskazuje na zator.':''}`,
+`${kolo(80,76,56,plucka(80,76,.56,{nac:1}))}${nap(80,158,'zapalenie płuc',16.5)}${e===2?kolo(320,76,56,plucka(320,76,.56,{zat:1}))+nap(320,158,'zator płuca',16.5,ZLY):`<circle cx="320" cy="76" r="60" fill="#ffffff" opacity=".4"/><circle cx="320" cy="76" r="60" fill="none" stroke="${SZA}" stroke-width="3" stroke-dasharray="8 8"/>${nap(320,93,'?',50,SZA)}`}${WI.map((_,i)=>wiersz(s,i)).join('')}`,{...TLO,blask:[200,120,230]})};
+// rozpoznanie zamknięte: karta odłożona, przy zasłoniętym boksie stoi córka
+const zaslona=(x,y,w,h,n)=>{const q=w/n;let d=`M${x} ${y}H${x+w}V${y+h}`;for(let i=n;i>0;i--)d+=`Q${x+i*q-q/2} ${y+h+11} ${x+(i-1)*q} ${y+h}`;return `<path d="${d}Z" fill="${G('#b9bdf3','#8a90e0')}"/><path d="${Array.from({length:n-1},(_,i)=>`M${x+(i+1)*q} ${y+6}V${y+h-4}`).join('')}" stroke="#6f74cf" stroke-width="4" stroke-linecap="round" opacity=".4"/><path d="${Array.from({length:n},(_,i)=>`M${x+(i+.5)*q-3} ${y+10}V${y+h-8}`).join('')}" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".28"/><rect x="${x-8}" y="${y-8}" width="${w+16}" height="10" rx="5" fill="#ffffff"/>`};
+const zamkn=P=>scena(P,400,346,'Boks na SOR zasłonięty kotarą, widać tylko koła łóżka. Przed nim stoi zmartwiona córka. Obok wisi karta: zapalenie płuc, rozpoznanie zamknięte. Zegar pokazuje, że minął czas.',
+`<path d="M176 296V270M356 296V270" stroke="#b9c6d2" stroke-width="8" stroke-linecap="round"/><circle cx="176" cy="298" r="8" fill="#5b6b7c"/><circle cx="356" cy="298" r="8" fill="#5b6b7c"/><rect x="160" y="256" width="214" height="18" rx="8" fill="#eef1fb"/>${zaslona(152,44,236,214,7)}${kartka(16,24,120,132,`<rect x="24" y="72" width="104" height="56" rx="12" fill="#fff1c9"/>${nap(76,96,'zapalenie',16.5)}${nap(76,117,'płuc',16.5)}`,{tyt:'Karta',klips:1})}${zegar(76,206,.94,5,20)}${postac(262,322,.96,{...CORKA,sp:'#4b578c',us:'s'})}`,{...TLO,podl:[280,'#a9adeb','#6f74cf']});
+// --- ćwiczenie 2: boks, plan i trzy godziny
+const boks=(P,s)=>{const h=s.h,b=br(s),W=[['kto','kto','A. Nowak'],['co','co','oddech, saturacja…'],['kie','kiedy','poniżej 90%: lekarz']],mam=n=>s.z.includes(n);
+const st=(x,y,s,o)=>stoi(x,y,s,o,340,376),ludzie=!h?'':b==='kto'?`<g opacity=".34">${st(222,232,.74,{...PIEL,ub:'#8a90b8',sp:'#8a90b8'})}${st(318,232,.74,{...LEK,le:0,ub:'#8a90b8',sp:'#8a90b8'})}</g>${pyt(266,204,15)}${pyt(362,204,15)}`:b==='co'?`${st(292,232,.8,{...PIEL,us:'n'})}${dymek(268,168,'„leży spokojnie”',CIE,{ox:20,w:150})}`:b==='kie'?`${st(300,232,.8,{...PIEL,us:'s'})}<g transform="rotate(-6 226 270)"><rect x="198" y="250" width="62" height="46" rx="8" fill="#ffffff"/>${nap(229,280,'86%',19,ZLY)}</g>${dymek(278,168,'„już wołać?”',CIE,{ox:18})}`:`${st(206,234,.78,{...PIEL})}${st(311,232,.82,{...LEK})}${dymek(262,168,'„saturacja 86%”',DOB,{ox:-48,w:150})}`;
+return scena(P,400,404,`Pacjentka w boksie${h?`, trzy godziny później. Saturacja 86%. ${b==='kto'?'Nikt nie stoi przy łóżku, dwie osoby myślą, że patrzy ktoś inny.':b==='co'?'Osoba przy łóżku widzi, że pacjentka leży spokojnie, i nie patrzy na monitor.':b==='kie'?'Osoba przy łóżku zapisała 86% i nie wie, czy wołać lekarza.':'Osoba przy łóżku zauważyła spadek, a lekarz już przyszedł.'}`:', godzina 11:00. Saturacja 94%.'} Plan: ${ZL.filter(([n])=>mam(n)).length} z 3.`,
+`${zegar(62,56,.98,h?2:11,0)}${nap(62,116,h?'14:00':'11:00',18)}
+${kartka(126,22,256,113,W.map(([n,a,c],i)=>{const y=52+i*32,o=mam(n);return `<g${h?'':` data-t="${n}" style="cursor:pointer"`}><rect x="132" y="${y-15}" width="244" height="30" rx="9" fill="${o?'#e3f4f1':'#ffffff'}"/>${nap(142,y+6,a,16.5,o?DOB:'#5b6789','start')}${o?nap(196,y+6,c,16,CIE,'start'):h&&n===b?`<rect x="194" y="${y-12}" width="176" height="24" rx="8" fill="none" stroke="${ZLY}" stroke-width="2.500" stroke-dasharray="5 5"/>${nap(282,y+6,'brak',16,ZLY)}`:`<path d="M198 ${y+1}H364" stroke="#c4c9de" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 11"/>`}</g>`}).join(''),{klips:1})}
+<path d="M70 226V262" stroke="#8fa1b3" stroke-width="8"/>${monitor(14,152,134,80,`${fala(26,h?179:181,110,'puls',h?'#ff9c8a':'#74e4ea',h?8:12)}${nap(81,219,h?'86%':'94%',27,h?'#ff9c8a':'#a5ebf2')}`)}
+${ludzie}${lozko(22,380,.98,{...MAMA,sk:h?SK.z:SK.b,oc:h?'z':'o',ma:1,us:'n',pol:h?.05:.25,ko:['#8f97e6','#5d64c4']})}`,{...TLO,podl:[348,'#a9adeb','#6f74cf'],blask:[250,220,190]})};
+// --- ćwiczenie 3: trzy sytuacje. t: 0 przed decyzją, 1 dobra, 2 zła
+const mur='<rect x="140" y="0" width="10" height="400" fill="#ffffff"/>',tlum=(x,y,s)=>osoba(x,y,s,{ub:'#a9add6',wl:'#7c809f',sk:'#e6cdbd'});
+const zapis=(t)=>`<rect x="-10" y="238" width="0" height="0"/>${kartka(166,232,140,78,t===1?`${nap(236,264,'zakrzep w nodze',15.5)}${nap(236,290,'odstawione leki',15.5)}`:`<path d="M182 260H290M182 284H262" stroke="#c4c9de" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 11"/>`,{kat:-2})}`;
+const SY=[t=>`<rect x="0" y="0" width="144" height="400" fill="${G('#fff3dc','#f3cf9b')}"/><path d="M15 330H121V400H15Z" fill="#4f9aa8"/>${mur}${dzwoni(68,150,.92,{wl:'#4a2f28',ub:'#4f9aa8',us:t===2?'s':'n'})}${t===2?'':chmura(14,14,t?200:226,t?['„miał zakrzep','w nodze”']:['„Tata miał zakrzep','i sam odstawił leki”'],52)}
+${t===2?`${osoba(222,150,.86,{...PIEL})}${tlum(306,142,.68)}${tlum(366,138,.62)}`:t===1?`${dzwoni(214,150,.86,{...PIEL})}${osoba(334,144,.92,{...LEK})}`:`<g opacity=".7">${tlum(318,136,.62)}${tlum(370,140,.66)}</g>${dzwoni(224,150,.86,{...PIEL})}`}<path d="M150 236H400V400H150Z" fill="${G('#c9a27f','#a87954')}"/><path d="M150 237H400" stroke="#ffffff" stroke-width="4" opacity=".45"/>${zapis(t)}${t===2?`${wst(346,268,.9,'<rect x="-40" y="-8" width="80" height="34" rx="11" fill="#33495c"/><path d="M-38-10Q-40-26-24-26H24Q40-26 38-10L24-8Q22-16 14-16H-14Q-22-16-24-8Z" fill="#24364f"/><g fill="#b9c6d2"><circle cx="-12" cy="8" r="3"/><circle cy="8" r="3"/><circle cx="12" cy="8" r="3"/><circle cx="-12" cy="17" r="3"/><circle cy="17" r="3"/><circle cx="12" cy="17" r="3"/></g>')}`:t?'':pyt(304,236,16)}`,
+ t=>t===0?`${drzwi(286,92,84,186,{szyld:'łazienka',c:['#e4e6fb','#b3b8ea']})}<g transform="rotate(-9 166 290)">${postac(166,290,.98,{...MAMA,sk:SK.z,ub:'#dfe3f8',sp:'#aab1dc',us:'s',pol:.05})}</g>${chwiej(222,140,.75)}<g transform="matrix(-1 0 0 1 84 0)">${chwiej(0,150,.75)}</g>${dyszy(158,84)}`:t===2?`${okno(286,30,92,72,1)}${zegar(232,66,.86,8,0)}${stojak(56,24,268,[82])}${worek(82,30,.84,{ety:'antybiotyk',ile:.5})}${linia('M82 183C82 210 118 198 126 214')}${lozko(36,290,.94,{...MAMA,sk:SK.z,us:'s',pot:1,pol:.05,ko:['#8f97e6','#5d64c4']})}${dyszy(126,186,.9)}`:`${siedzi(86,290,.92,{...MAMA,ub:'#dfe3f8',sp:'#aab1dc',us:'n'})}${postac(196,290,.92,{...PIEL,sp:'#4f86dd'})}${postac(318,290,.94,{...LEK,sp:'#4b578c'})}${dymek(308,25,'„czy to zator?”',DOB,{ox:10,w:146})}`,
+ t=>t===2?`<rect x="0" y="0" width="400" height="400" fill="${G('#d5dae6','#9aa5bd')}"/><path d="M60 0V268M200 0V268M340 0V268" stroke="#ffffff" stroke-width="3" opacity=".5"/><path d="M0 268H400V400H0Z" fill="#7b86a3"/><rect x="152" y="14" width="96" height="38" rx="12" fill="#24364f"/>${nap(182,40,'2',20,'#ffd75e')}<path d="M216 42V26M209 32l7-7 7 7" fill="none" stroke="#ffd75e" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>${stoi(306,122,.96,{ub:'#7fae4b',wl:'#4a2f28',us:'s'},254,288)}${lozko(18,292,1,{...PAN,sk:SK.z,us:'s',pol:.05,pot:1,ko:['#8f97e6','#5d64c4']})}${dyszy(112,176)}`
+ :`${zegar(62,64,.98,2,0)}${nap(62,126,'14:00',18)}${t?`${monitor(104,28,152,92,`${fala(118,62,124,'puls','#74e4ea',14)}${nap(180,102,'pomiar 14:00',16.5,'#a5ebf2')}`)}${stoi(302,120,.94,{...PIEL},254,288)}<path d="M140 120C140 160 214 150 218 206" fill="none" stroke="#33495c" stroke-width="4.500" stroke-linecap="round"/>`:`${kartka(124,30,152,84,`${nap(200,64,'ostatni pomiar',16.5)}${nap(200,94,'11:00',21,ZLY)}`)}${drzwi(304,66,78,184,{szyld:'oddział',c:['#e4e6fb','#b3b8ea']})}`}${lozko(18,292,.98,{...PAN,us:'n',ko:['#8f97e6','#5d64c4']})}${t?`<path d="M122 222Q158 206 186 211" fill="none" stroke="#dfe3f8" stroke-width="19" stroke-linecap="round"/><circle cx="201" cy="213" r="9.500" fill="${SK.b}"/><rect x="202" y="204" width="32" height="19" rx="8" fill="#33495c"/><rect x="208" y="209" width="12" height="8" rx="4" fill="#ff6b57"/>`:''}`];
+const OPI=[['Syn dzwoni na izbę przyjęć i mówi: tata miał zakrzep i sam odstawił leki. Notatka jest pusta, za plecami czekają ludzie.','Na notatce jest zapisane: zakrzep w nodze, odstawione leki. Lekarz stoi już obok i słucha.','Słuchawka odłożona, notatka pusta. Syn dalej trzyma telefon, a w izbie przyjęć czekają ludzie.'],['Blada pacjentka chwieje się przy drzwiach łazienki i ma zadyszkę.','Pacjentka siedzi, obok stoi pielęgniarka, a lekarz pyta: czy to zator?','Blada pacjentka z zadyszką leży sama. Kapie antybiotyk, za oknem wieczór.'],['Pacjent na łóżku przed drzwiami na oddział. Ostatni pomiar o 11:00, zegar pokazuje 14:00.','Przy łóżku działa monitor, pomiar o 14:00. Obok stoi pielęgniarka.','Winda. Pacjent na łóżku jest blady i ma zadyszkę. Nie ma monitora ani lekarza, jest tylko osoba, która ją wiezie.']];
+const WYN=[['lekarz już wie','lekarz o tym nie wie'],['lekarz przyszedł od razu','lekarza nikt nie wezwał'],['zmierzone przed drogą','pogorszenie w windzie']];
+const sytuacja=(P,s)=>{const t=s.o===null?0:s.o===RP[s.n][2]?1:2,H=(s.n?308:326)+(t?40:0);return scena(P,400,H,OPI[s.n][t],SY[s.n](t)+(t?pigula(s.n?200:275,H-28,WYN[s.n][t-1],t===1?DOB:ZLY):''),{...TLO,podl:POD})};
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=s.f===0?s.e===1?zamkn('b'):porown('b',s):s.f===1?boks('b',s):sytuacja('b',s)}}}
+
+// ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
-const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+const nowy=()=>({step:0,pyt:1,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
 let S=nowy();
 $('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
-$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+$('ktore').innerHTML=[1,2,3].map(i=>`<button data-p="${i}">${i}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt" id="pyt${i}"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
 document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
 $('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
 $('odp').textContent=INFO.odprawa;
 // Lista z kroku 5, pogrupowana według tego, kogo zapytać
 const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
  return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+// najbliższe pytanie bez odpowiedzi, najpierw dalsze, potem pominięte; 4 to krok „U nas”
+const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||4;
+// przewija tylko tyle, żeby było widać wyjaśnienie
+const pokaz=e=>{if(!e||!e.getClientRects().length)return;const r=e.getBoundingClientRect(),g=document.querySelector('nav').getBoundingClientRect().bottom;if(r.bottom>innerHeight-12||r.top<g)e.scrollIntoView({block:'nearest'})};
 const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
  KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
  sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
  document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
-  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h;e.className='fb '+(a===null?'':QS[i].o[a][1]?'dobrze':'zle')}});
  const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
- $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ $('score').textContent=an.length<3?'':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Wróć do pytań oznaczonych ×.`;
+ // Test pokazuje jedno pytanie naraz. Pozostałe są ukryte, ale zostają na stronie (czyta je katalog i powtórka).
+ [1,2,3].forEach(i=>{const a=S.q[i],w=a===null?0:QS[i].o[a][1]?1:2,b=$('ktore').children[i-1];$('pyt'+i).hidden=i!==S.pyt;b.textContent=[i,'✓','×'][w];b.className=['','yes','no'][w];b.setAttribute('aria-label',`Pytanie ${i}, ${['bez odpowiedzi','poprawnie','do poprawy'][w]}`);i===S.pyt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ const cel=dokad();$('nast').innerHTML=(cel>3?'Jak jest u was?':cel<=S.pyt?'Wróć do pominiętego':'Dalej')+' <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';$('nast').hidden=S.q[S.pyt]===null;
+ // Przycisk „dalej” pokazuje się dopiero po odpowiedzi. Kto chce pominąć pytanie, ma kroki u góry i numery pytań.
+ $('cta').hidden=S.q[0]===null;$('lis').hidden=!S.c.some(v=>v>0)&&S.c.includes(null);$('nota').hidden=S.step>0;$('notak').hidden=!S.step||!!$('karta').dataset.zat;
  document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
  $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
  try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
 const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
-const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{const o=$(id).closest('details');if(o)o.open=true;getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k],[data-p],[data-okno],[data-zamknij]');if(!b)return;const d=b.dataset;
+ if(d.okno)return $(d.okno).showModal();
+ if('zamknij'in d)return b.closest('dialog').close();
+ if(d.p)return pytanie(+d.p);
  if(d.go)return go(+d.go,1);
  if(d.k)return kopiuj(...d.k.split(' '));
  if(d.t)sim.act(S.s,d.t);
  if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
  if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
- draw()});
+ draw();if(d.a){const w=$('fb'+b.parentNode.dataset.q),n=$(b.parentNode.dataset.q==='0'?'cta':'nast');pokaz(n.getBoundingClientRect().bottom-w.getBoundingClientRect().top<innerHeight-170?n:w)}if(d.t)pokaz($('kom'))});
+const pytanie=i=>{S.pyt=i;draw();const h=$('q'+i);h.tabIndex=-1;h.focus({preventScroll:true});scrollTo(0,0)};
+$('nast').onclick=()=>{const i=dokad();i>3?go(4,1):pytanie(i)};
+document.querySelectorAll('dialog').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.close()}));
 $('reset').onclick=()=>{S.s=sim.start();draw()};
-$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+$('nowa').onclick=()=>{$('ono').close();S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
 addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
 const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
 const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
@@ -377,9 +528,6 @@ const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 $('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
 addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
-// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
-if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
- for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
 draw();
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
 }
