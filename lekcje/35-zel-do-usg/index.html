@@ -40,7 +40,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
 @media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
 @media(max-width:759px){main{margin-top:10px}.hist{margin:0 -8px;padding:20px 20px 16px}.hist .meta{margin-bottom:8px}.hist h1{font-size:30px}.hist h1+p{margin-top:12px}.hist .art{margin-top:14px}.dec{padding-top:22px}.dec h2{font-size:23px}.dec .opt{margin-top:16px}}
-#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p{color:var(--ink)}
+#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p:not(.note){color:var(--ink)}#ciag .pic{margin-top:18px}#pic0b:empty{display:none}#ciag .note{margin-top:10px}
 #pytg,#hlis{scroll-margin-top:calc(var(--gora) + 16px)}
 #dopyt{display:none}@media(max-width:759px){#dopyt:not([hidden]){display:inline-flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));width:auto;z-index:4;white-space:nowrap;box-shadow:0 8px 28px -6px #0b152088}}
 .meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
@@ -90,8 +90,10 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #ktp{margin:0 0 12px;font-size:15px;color:var(--dim)}#ktore{display:flex;gap:8px;margin-bottom:12px}#ktore button{min-width:44px;border:0;border-radius:99px;white-space:nowrap;background:var(--soft);padding:0 13px;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
 .pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* trzy przyciski obok siebie: na wąskim telefonie dłuższe słowa ledwo się mieszczą, w Firefoksie litery są szersze */
+@media(max-width:400px){main #wyb .trzy button,main #wyb .para button{padding-left:10px!important;padding-right:10px!important;min-width:0;overflow-wrap:break-word}main #wyb .trzy button{font-size:15px;letter-spacing:-.01em;padding-left:5px!important;padding-right:5px!important;justify-content:center}}
 /* Krok 5 */
-#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
+#chk button{scroll-margin-bottom:76px}#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
 #chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 .txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
@@ -99,7 +101,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 /* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
 .pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
-#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+#pic0.pic,#pic0b.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
 @media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
 /* Stopka i okna */
@@ -119,7 +121,7 @@ footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta: ciaśniejszy układ. Rozmiar liter dobiera zmiesc() w silnik.js */
 #karta.gk{line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
-#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta.gk .ks{font-size:7pt;line-height:1.25}#karta a{text-decoration:none}
 /* Tylko ta lekcja */
 :root{--air:#aee9d8}
 #wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
@@ -164,14 +166,15 @@ else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTime
  <div class="hist air">
   <p class="meta">Lekcja 35 · 5 minut · wersja próbna</p>
   <h1>Bakterie w&nbsp;nowej butelce żelu do USG</h1>
-<p>W&nbsp;jednym ze szpitali w&nbsp;USA w&nbsp;dwa miesiące u&nbsp;ośmiu pacjentów wykryto tę samą, nietypową bakterię. Trop prowadził do zwykłego żelu do USG. Bakterie wyrosły z&nbsp;8 na 13 sprawdzonych butelek, a&nbsp;żadna nie była wcześniej otwarta.</p>
-<p>Co najmniej siedmioro z&nbsp;tych pacjentów miało zabieg pod kontrolą USG. Zwykłego żelu używano na przykład do szukania żyły. Potem igła przechodziła przez to samo miejsce.</p>
+<p>Szpital w&nbsp;USA. Zwykłego żelu do USG używa się tu na przykład do szukania żyły. Potem igła przechodzi przez to samo miejsce.</p>
+
   <div class="art"><div class="pic" id="pic0"></div></div>
  </div>
  <div class="dec">
   <h2 id="pytg">Chcesz znaleźć żyłę pod kontrolą USG. Przy aparacie stoi tylko nowa butelka zwykłego żelu. Co robisz?</h2>
   <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-  
+  <div id="ciag" hidden><h3>Co było dalej</h3><p>W&nbsp;dwa miesiące u&nbsp;ośmiu pacjentów tego szpitala wykryto tę samą, nietypową bakterię. Trop prowadził do zwykłego żelu do USG. Bakterie wyrosły z&nbsp;8 na 13 sprawdzonych butelek, a&nbsp;żadna nie była wcześniej otwarta.</p>
+<p>Co najmniej siedmioro z&nbsp;tych pacjentów miało zabieg pod kontrolą USG.</p><div class="pic" id="pic0b"></div></div>
   <div class="dal"><button class="go" data-go="1" id="cta">Zobacz, co wnosi igła <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
  </div>
 </section>
@@ -428,6 +431,7 @@ const przedramie=(x,y,s=1,{sk=SK.j,rek='#5aa9c9',wen=1}={})=>wst(x,y,s,`<path d=
 const tulow=(x,y,s=1,{sk=SK.j,na=''}={})=>wst(x,y,s,`<path d="M-18-110H18V-78Q62-72 82-50Q92-34 94 40L76 44L70-14Q66 40 72 120H-72Q-66 40-70-14L-76 44L-94 40Q-92-34-82-50Q-62-72-18-78Z" fill="${sk}"/><path d="M-18-92Q0-80 18-92V-82Q0-68-18-82Z" fill="#8a3b3b" opacity=".14"/><path d="M-6 76Q0 80 6 76" stroke="#c98a68" stroke-width="3" fill="none" stroke-linecap="round"/>${na}`);
 const butelka=(x,y,s=1,{ko=['#d98a4e','#a8552e'],ek='#ffffff',ety='',e2='',ka='#f4f7fa',pompka=0}={})=>wst(x,y,s,`${cien(0,72,42,6,.18)}${pompka?'<path d="M0-72V-92H-26V-84" fill="none" stroke="#c3d2de" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>':''}<rect x="-19" y="-78" width="38" height="24" rx="7" fill="${ka}"/><path d="M-16-56H16V-44Q38-36 38-14V56Q38 72 22 72H-22Q-38 72-38 56V-14Q-38-36-16-44Z" fill="${G(ko[0],ko[1],1)}"/><rect x="-38" y="-14" width="76" height="62" fill="${ek}"/>${ety?nap(0,e2?12:23,ety,16)+(e2?nap(0,33,e2,14.5,'#3a5063'):''):'<path d="M-24 2H24M-24 14H12M-24 26H18" stroke="#0f2438" stroke-width="3.500" stroke-linecap="round" opacity=".3"/>'}<path d="M-29-20V58" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".35"/>`);
 const monitor=(x,y,w,h,t='')=>`<rect x="${x+2}" y="${y+6}" width="${w}" height="${h}" rx="20" fill="#3b1730" opacity=".16"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="20" fill="${G('#1b3350','#0d1c30')}"/>${t}`;
+const ekran=(x,y,w,h,t='',{pasek='',c='#00706c',nozka=1}={})=>`${nozka?`<path d="M${x+w/2-14} ${y+h}h28l6 22h-40Z" fill="#b9c6d2"/><rect x="${x+w/2-42}" y="${y+h+20}" width="84" height="9" rx="4.500" fill="#a9b8c6"/>`:''}<rect x="${x+2}" y="${y+6}" width="${w}" height="${h}" rx="16" fill="#3b1730" opacity=".14"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="16" fill="#24364f"/><rect x="${x+7}" y="${y+7}" width="${w-14}" height="${h-14}" rx="10" fill="#fff"/>${pasek?`<path d="M${x+7} ${y+39}V${y+17}a10 10 0 0 1 10-10H${x+w-17}a10 10 0 0 1 10 10V${y+39}Z" fill="${c}"/>${nap(x+20,y+29,pasek,15.5,'#fff','start')}`:''}${t}`;
 const kartka=(x,y,w,h,t='',{tyt='',kat=0,klips=0}={})=>`<g${kat?` transform="rotate(${kat} ${x+w/2} ${y+h/2})"`:''}><rect x="${x+3}" y="${y+6}" width="${w}" height="${h}" rx="12" fill="#3b1730" opacity=".13"/>${klips?`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+18}" rx="16" fill="${G('#c98f5c','#a56a3c')}"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${klips?6:12}" fill="#fff"/>${klips?`<rect x="${x+w/2-26}" y="${y-18}" width="52" height="18" rx="7" fill="#8fa1b3"/>`:''}${tyt?`${nap(x+16,y+28,tyt,16.5,'#0f2438','start')}<path d="M${x+16} ${y+39}H${x+w-16}" stroke="#dbe3ec" stroke-width="3" stroke-linecap="round"/>`:''}${t}</g>`;
 const lupa=(x,y,r,t,id='l')=>`<clipPath id="~${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath><path d="M${x+r*.72} ${y+r*.72}L${x+r*1.25} ${y+r*1.25}" stroke="#5b6b7c" stroke-width="${r*.2}" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="${r+8}" fill="#fff"/><g clip-path="url(#~${id})">${t}</g><path d="M${x-r*.66} ${y-r*.36}Q${x-r*.5} ${y-r*.7} ${x-r*.14} ${y-r*.78}" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/>`;
 const stol=(x,y,w,c=['#ffffff','#d5e0ea'],nogi=46)=>`${nogi?`<path d="M${x+22} ${y+14}V${y+nogi}M${x+w-22} ${y+14}V${y+nogi}" stroke="#b9c6d2" stroke-width="9" stroke-linecap="round"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="17" rx="8.500" fill="${G(c[0],c[1])}"/>`;
@@ -447,8 +451,11 @@ const igl=(x,y,x2,y2)=>{const a=Math.atan2(y2-y,x2-x)*180/Math.PI,d=Math.hypot(x
 const plama=(x,y,w,h)=>`<path d="M${x} ${y}Q${x+4} ${y-h} ${x+w*.2} ${y-h*.9}Q${x+w*.42} ${y-h*1.3} ${x+w*.62} ${y-h*.95}Q${x+w*.92} ${y-h*1.1} ${x+w} ${y}Z" fill="${G(ZEL[0],ZEL[1])}" opacity=".9"/><path d="M${x+w*.12} ${y-h*.6}Q${x+w*.3} ${y-h*.95} ${x+w*.44} ${y-h*.85}" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>`;
 // przekrój skóry: Y poziom skóry, D dół rysunku, V żyła
 const tkanka=(Y,D,V)=>`<path d="M0 ${Y+20}H400V${D}H0Z" fill="${G('#f9b7a6','#dd8093')}"/><path d="M0 ${Y}H400V${Y+24}Q300 ${Y+17} 200 ${Y+24}T0 ${Y+24}Z" fill="#f8cfae"/><path d="M0 ${Y}H400" stroke="#fff" stroke-width="4" opacity=".5"/>${V?`<rect x="-20" y="${V}" width="440" height="54" fill="#5d62b0" opacity=".25" transform="translate(0 5)"/><rect x="-20" y="${V}" width="440" height="54" fill="${G('#8fa0e6','#5a5fb8')}"/><path d="M0 ${V+11}H400" stroke="#fff" stroke-width="5" opacity=".28"/>${nap(46,V+34,'żyła',17,'#fff')}`:''}`;
-// --- krok 1
-const wstep=P=>scena(P,400,326,'Nowa, zamknięta butelka żelu do USG. W powiększeniu widać w niej bakterie. Niżej igła przechodzi przez żel na skórze i wnosi bakterie do żyły.',
+// --- krok 1. po=0: chwila decyzji, żelu na skórze jeszcze nie ma; po=1: dalszy ciąg
+const wstep=(P,po)=>!po?scena(P,400,326,'Przekrój skóry i żyły. Na skórze stoi nowa, zamknięta butelka żelu do USG. Obok są głowica i ekran aparatu, a nad skórą czeka igła.',
+`${tkanka(206,326,254)}${but35(72,132,1.12,{pl:1,et:'żel',e2:''})}${glo(284,205,.92,0,1)}
+${ekran(132,18,132,96,'<rect x="141" y="27" width="114" height="78" rx="8" fill="#1b2340"/><path d="M149 46Q198 38 247 46M149 92Q198 98 247 92" fill="none" stroke="#7d8bb5" stroke-width="6" stroke-linecap="round" opacity=".7"/><ellipse cx="198" cy="69" rx="21" ry="12" fill="#0a0f20" stroke="#8fa0e6" stroke-width="4"/>',{nozka:0})}
+${igl(378,92,346,176)}`,TL):scena(P,400,326,'Nowa, zamknięta butelka żelu do USG. W powiększeniu widać w niej bakterie. Niżej igła przechodzi przez żel na skórze i wnosi bakterie do żyły.',
 `${tkanka(206,326,254)}${plama(150,208,214,24)}${but35(80,132,1.12,{pl:1,et:'żel',e2:''})}
 ${lupa(178,82,48,`<rect x="110" y="20" width="140" height="140" fill="${G('#e6f7fd','#a5d9ef',1)}"/><circle cx="150" cy="112" r="6" fill="#fff" opacity=".7"/><circle cx="212" cy="52" r="4" fill="#fff" opacity=".7"/>${bakty([[158,62,20],[196,72,-35],[172,92,60],[202,104,10],[152,94,-20]],1)}`)}
 ${igl(368,98,252,284)}${bakty([[186,196,15],[232,194,-20],[288,198,40],[334,200,0]],.8)}${bakty([[284,246,-58],[236,284,10],[206,272,-25],[172,288,15],[128,274,-10]],.95)}`,TL);
@@ -491,7 +498,7 @@ ${cien(100,374,88,9,.22)}<path d="M100 150V346M46 366L100 338L154 366" fill="non
 <g data-t="mie" style="cursor:pointer">${z.mie?`${sasz(68,236,.7)}${sasz(132,236,.7)}`:`<circle cx="100" cy="228" r="22" fill="#fff"/>${nap(100,238,'?',28,ZL)}`}<path d="M36 258H164L154 312Q152 320 144 320H56Q48 320 46 312Z" fill="${G('#c9b8ea','#8b72c4')}"/><path d="M36 260H164" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".6"/>${nap(100,297,z.mie?'pod ręką':'pusty',16,'#fff')}</g>
 <g data-t="zes" style="cursor:pointer">${plytka(204,118,186,122,'','#fff7fa')}<path d="M216 146H378L366 222Q365 228 358 228H236Q229 228 228 222Z" fill="${G('#dcebf5','#a9c6dc')}"/>${nap(297,138,'zestaw do wkłucia',16,CI)}${wst(242,204,.62,igl(0,0,56,-62))}${z.zes?`${sasz(306,186,.62)}<path d="M340 216V172Q340 160 351 160T362 172V216Z" fill="#fff" opacity=".9"/><path d="M340 212H362" stroke="#9cc3e6" stroke-width="4"/>`:`<rect x="282" y="158" width="50" height="58" rx="8" fill="none" stroke="${ZL}" stroke-width="3" stroke-dasharray="4 7" stroke-linecap="round"/>${nap(307,195,'?',24,ZL)}`}</g>
 <g data-t="but" style="cursor:pointer">${z.but?`${wst(296,298,1,but35(0,0,.6,{ile:.1}),28)}${kosz(296,322)}${znak(352,318,1)}`:`${stol(204,374,186,['#ffffff','#e2d3ea'],0)}${but35(258,322,.78,{ile:.4})}${wst(338,282,1,`<path d="M-26-34H22Q30-34 30-26V30Q30 38 22 38H-26Q-34 38-34 30V-26Q-34-34-26-34Z" fill="${G('#e7f6fc','#a8d8ec',1)}"/><path d="M-34-28L-52-40L-44-14Z" fill="#7a5fc0"/><path d="M8-24V26" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/>`,-22)}<path d="M276 258Q262 256 259 268" fill="none" stroke="${ZEL[1]}" stroke-width="8" stroke-linecap="round"/>${bakty([[244,354,10],[266,360,-20]],.6)}${znak(222,280,0)}`}</g>`,{...TL,podl:[330,...POD]})};
-const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=(s.f===0?wkl35:s.f===1?syt35:oddz35)('b',s)}}}
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a',0);$('pic0b').innerHTML=wstep('c',1);$('pic1').innerHTML=(s.f===0?wkl35:s.f===1?syt35:oddz35)('b',s)}}}
 
 // ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
@@ -560,7 +567,7 @@ const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
  // zapis włączamy dopiero po odczycie; stan z innej wersji lekcji, którego nie da się narysować, odrzucamy
  zapisuj=1;try{draw()}catch{S=nowy();if(i>=0){S.step=i;S.byl[i]=1}draw()}};
 // Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
-const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=($('pic0b')?.innerHTML||$('pic0')?.innerHTML)?.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 // Największe litery, przy których karta mieści się na jednej stronie A4. Każdy komputer ma inną czcionkę, więc mierzymy tuż przed drukiem. 1003 px to około 265 mm z 271.
 const zmiesc=()=>{const K=$('karta');K.classList.add('mierz');for(let f=12.6;f>8;f-=.2){K.style.fontSize=f+'pt';K.classList.toggle('gk',f<11.7);if(K.scrollHeight<=1003)break}K.classList.remove('mierz')};

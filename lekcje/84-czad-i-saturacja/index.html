@@ -40,7 +40,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
 @media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
 @media(max-width:759px){main{margin-top:10px}.hist{margin:0 -8px;padding:20px 20px 16px}.hist .meta{margin-bottom:8px}.hist h1{font-size:30px}.hist h1+p{margin-top:12px}.hist .art{margin-top:14px}.dec{padding-top:22px}.dec h2{font-size:23px}.dec .opt{margin-top:16px}}
-#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p{color:var(--ink)}
+#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p:not(.note){color:var(--ink)}#ciag .pic{margin-top:18px}#pic0b:empty{display:none}#ciag .note{margin-top:10px}
 #pytg,#hlis{scroll-margin-top:calc(var(--gora) + 16px)}
 #dopyt{display:none}@media(max-width:759px){#dopyt:not([hidden]){display:inline-flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));width:auto;z-index:4;white-space:nowrap;box-shadow:0 8px 28px -6px #0b152088}}
 .meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
@@ -90,8 +90,10 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #ktp{margin:0 0 12px;font-size:15px;color:var(--dim)}#ktore{display:flex;gap:8px;margin-bottom:12px}#ktore button{min-width:44px;border:0;border-radius:99px;white-space:nowrap;background:var(--soft);padding:0 13px;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
 .pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* trzy przyciski obok siebie: na wąskim telefonie dłuższe słowa ledwo się mieszczą, w Firefoksie litery są szersze */
+@media(max-width:400px){main #wyb .trzy button,main #wyb .para button{padding-left:10px!important;padding-right:10px!important;min-width:0;overflow-wrap:break-word}main #wyb .trzy button{font-size:15px;letter-spacing:-.01em;padding-left:5px!important;padding-right:5px!important;justify-content:center}}
 /* Krok 5 */
-#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
+#chk button{scroll-margin-bottom:76px}#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
 #chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 .txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
@@ -99,7 +101,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 /* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
 .pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
-#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+#pic0.pic,#pic0b.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
 @media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
 /* Stopka i okna */
@@ -119,7 +121,7 @@ footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta: ciaśniejszy układ. Rozmiar liter dobiera zmiesc() w silnik.js */
 #karta.gk{line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
-#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta.gk .ks{font-size:7pt;line-height:1.25}#karta a{text-decoration:none}
 :root{--hist0:#e6f0ff;--hist1:#c3d7f3;--hist2:#d8e5f7;--pole:#eff6ff;--s1:#6a9be0;--s2:#dbeaff}
 /* Ciemny motyw */
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#162c4f;--hist1:#1d3b6f;--hist2:#19335e}}
@@ -158,14 +160,15 @@ else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTime
  <div class="hist air">
   <p class="meta">Lekcja 84 · 5 minut · wersja próbna</p>
   <h1>Dobra saturacja przy zatruciu czadem</h1>
-<p>Sierpień 1998, zakład tworzyw sztucznych w&nbsp;stanie Iowa w&nbsp;USA. Po hali jeżdżą dwa wózki widłowe na gaz. Klimatyzację wyłączono na czas serwisu, a&nbsp;wentylator wyciągowy się zepsuł. Na każdej z&nbsp;trzech kolejnych zmian choruje więcej osób, w&nbsp;sumie 34 z&nbsp;75. Najczęściej boli je głowa.</p>
-<p>Pięć osób trafia na ten sam SOR. U&nbsp;trzech z&nbsp;nich najpierw pada podejrzenie czadu. Pulsoksymetr pokazuje jednak wysoki wynik, więc lekarze odrzucają to rozpoznanie. Po wypisie te trzy osoby wracają do pracy, prosto do czadu.</p>
-  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy. Raport pisze tylko o&nbsp;„wysokich” wskazaniach pulsoksymetru, więc 98% to przykład. Nie wiadomo też, czy tym osobom zbadano HbCO i&nbsp;co było z&nbsp;nimi dalej.</p>
+<p>Sierpień 1998, zakład tworzyw sztucznych w&nbsp;stanie Iowa w&nbsp;USA. Na każdej z&nbsp;trzech kolejnych zmian choruje więcej osób, w&nbsp;sumie 34 z&nbsp;75. Najczęściej boli je głowa. Pięć osób trafia na ten sam SOR.</p>
+
+  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy.</p>
  </div>
  <div class="dec">
   <h2 id="pytg">Zima, SOR. Pacjentkę boli głowa i&nbsp;ma nudności, ale nie gorączkuje. Saturacja 98%. Co robisz?</h2>
   <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-  
+  <div id="ciag" hidden><h3>Co się naprawdę wydarzyło</h3><p>W&nbsp;zakładzie w&nbsp;Iowa po hali jeżdżą dwa wózki widłowe na gaz. Klimatyzację wyłączono na czas serwisu, a&nbsp;wentylator wyciągowy się zepsuł.</p>
+<p>U&nbsp;trzech z&nbsp;pięciu osób na SOR najpierw pada podejrzenie czadu. Pulsoksymetr pokazuje jednak wysoki wynik, więc lekarze odrzucają to rozpoznanie. Po wypisie te trzy osoby wracają do pracy, prosto do czadu.</p><div class="pic" id="pic0b"></div><p class="note">Rysunek poglądowy. Raport pisze tylko o&nbsp;„wysokich” wskazaniach pulsoksymetru, więc 98% to przykład. Nie wiadomo też, czy tym osobom zbadano HbCO i&nbsp;co było z&nbsp;nimi dalej.</p></div>
   <div class="dal"><button class="go" data-go="1" id="cta">Zobacz, co widzi pulsoksymetr <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
  </div>
 </section>
@@ -419,10 +422,15 @@ const strazak=(x,y,s)=>wst(x,y,s,`<rect x="-41" y="-180" width="17" height="66" 
 const wozek=(x,y,s=1)=>wst(x,y,s,`${cien(6,4,92,8,.25)}<path d="M62-128V-6M72-128V-6" stroke="#4a5568" stroke-width="7" stroke-linecap="round"/><path d="M76-30V-8H118" fill="none" stroke="#33415c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M-34-66V-122H34L48-62" fill="none" stroke="#4a5568" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M-62-18V-52Q-62-68-46-68H6L16-42H52V-18Q52-10 44-10H-54Q-62-10-62-18Z" fill="${G('#ffc24a','#ef8f2f')}"/><rect x="-60" y="-88" width="46" height="21" rx="10" fill="${G('#f4f7fa','#a9b8c6')}"/><path d="M-50-88V-67M-24-88V-67" stroke="#5b6b7c" stroke-width="3"/><path d="M-4-68V-96" stroke="#33415c" stroke-width="13" stroke-linecap="round"/><path d="M14-44L26-76" stroke="#33415c" stroke-width="5" stroke-linecap="round"/><circle cx="-36" cy="-12" r="17" fill="#2a2f3d"/><circle cx="-36" cy="-12" r="7" fill="#aab2cc"/><circle cx="32" cy="-10" r="20" fill="#2a2f3d"/><circle cx="32" cy="-10" r="8" fill="#aab2cc"/><path d="M-62-32H-76" stroke="#5b6b7c" stroke-width="7" stroke-linecap="round"/>`);
 const panel84=(id,x,y,w,h,a,b,t)=>`<clipPath id="~${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="20"/></clipPath><g clip-path="url(#~${id})"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${G(a,b)}"/>${t}</g>`;
 // --- krok 1: SOR i hala, do której pracownik wraca
-const wstep=P=>scena(P,400,302,'Po lewej SOR: pracownik z bólem głowy, a nad nim ekran z saturacją 98%, z dopiskiem przykład. Po prawej hala, w której wózek widłowy wydziela czad. Strzałka prowadzi z SOR z powrotem do hali.',
+const bol84=(x,y,s)=>wst(x,y,s,`<path d="M-26-42l-8-11M0-49V-63M26-42l8-11" stroke="${ZLY}" stroke-width="5.500" stroke-linecap="round" fill="none"/>`);
+// po=0: ludzi z zakładu boli głowa, część trafia na SOR, przyczyny nikt nie zna; po=1: czad i powrót do hali
+const wstep=(P,po)=>po?scena(P,400,302,'Po lewej SOR: pracownik z bólem głowy, a nad nim ekran z saturacją 98%, z dopiskiem przykład. Po prawej hala, w której wózek widłowy wydziela czad. Strzałka prowadzi z SOR z powrotem do hali.',
 `<rect x="2" y="2" width="396" height="298" rx="26" fill="#ffffff"/>${panel84('a',10,10,176,282,'#eef5ff','#b5d0f5',`${spo(24,54,148,104,{d:'przykład'})}${osoba(98,206,.94,{wl:'#5a3a2c',ub:'#4b6ea8',us:'s',pol:.55})}`)}${nap(28,38,'SOR',18,CIE,'start')}
 ${panel84('b',194,10,196,282,'#e6e1da','#b9ae9f',`<path d="M194 250H390V292H194Z" fill="#8f8577"/><path d="M206 70H378M206 96H378" stroke="#ffffff" stroke-width="3" opacity=".35"/>${wozek(289,264,.84)}${czad(221,218,.68)}${czad(227,178,.82)}${czad(252,134,1.05)}${czad(338,124,.95)}${czad(292,88,.9,.85)}`)}${nap(212,38,'zakład pracy',18,CIE,'start')}
-<circle cx="190" cy="268" r="27" fill="#ffffff"/><path d="M175 268H203" stroke="${ZLY}" stroke-width="6.500" stroke-linecap="round"/>${grot(205,268,0,ZLY)}`,{tlo:['#ffffff','#e3ecf8'],blask:null});
+<circle cx="190" cy="268" r="27" fill="#ffffff"/><path d="M175 268H203" stroke="${ZLY}" stroke-width="6.500" stroke-linecap="round"/>${grot(205,268,0,ZLY)}`,{tlo:['#ffffff','#e3ecf8'],blask:null}):scena(P,400,302,'Po prawej zakład pracy: trzy osoby, które boli głowa. Strzałka prowadzi stamtąd na SOR. Tam pracownik mówi: boli mnie głowa.',
+`<rect x="2" y="2" width="396" height="298" rx="26" fill="#ffffff"/>${panel84('a',10,10,176,282,'#eef5ff','#b5d0f5',`${osoba(98,184,1.14,{wl:'#5a3a2c',ub:'#4b6ea8',us:'s',pol:.55})}${bol84(98,184,1)}${dymek(98,84,'boli mnie głowa',CIE,{w:152})}`)}${nap(28,38,'SOR',18,CIE,'start')}
+${panel84('b',194,10,196,282,'#e6e1da','#b9ae9f',`<path d="M194 250H390V292H194Z" fill="#8f8577"/>${[0,1,2,3].map(i=>`<rect x="${210+i*44}" y="56" width="34" height="38" rx="7" fill="#ffffff" opacity=".6"/>`).join('')}${postac(292,248,.6,{wl:'#6b3b34',fr:'kok',ub:'#5a9a8a',sp:'#4b578c',us:'s',pol:.5})}${bol84(292,115,.5)}${postac(236,280,.68,{wl:'#3a2c34',ub:'#e0954a',sp:'#4b578c',sk:SK.s,us:'s',pol:.5})}${bol84(236,129,.56)}${postac(348,280,.68,{wl:'#8a5a3c',ub:'#7f8fd6',sp:'#4a4a6c',us:'s',pol:.5})}${bol84(348,129,.56)}`)}${nap(212,38,'zakład pracy',18,CIE,'start')}
+<circle cx="190" cy="262" r="24" fill="#ffffff"/><path d="M202 262H179" stroke="${CIE}" stroke-width="6" stroke-linecap="round"/>${grot(177,262,180,CIE,.9)}`,{tlo:['#ffffff','#e3ecf8'],blask:null});
 // --- ćwiczenie 1: ekran u góry, naczynie z krwinkami na dole
 const KRW=[[58,292],[142,276],[226,294],[310,278],[90,350],[174,338],[258,354],[342,340]],KOL=[5,1,6,3,0,7,2,4];
 const krwinka=(x,y,co)=>`<ellipse cx="${x+1}" cy="${y+4}" rx="33" ry="27" fill="#7a1430" opacity=".22"/><ellipse cx="${x}" cy="${y}" rx="33" ry="27" fill="${co?G('#b06a78','#7d3f55'):G('#ff6b6f','#d2334b')}"/><ellipse cx="${x}" cy="${y}" rx="20" ry="16" fill="#3b1730" opacity=".14"/>${co?`<path d="M${x-17} ${y-11}H${x+17}Q${x+22} ${y} ${x+17} ${y+11}H${x-17}Q${x-22} ${y} ${x-17} ${y-11}Z" fill="${SZ}"/>${nap(x,y+6,'CO',16,'#ffffff')}`:`<circle cx="${x}" cy="${y}" r="16.500" fill="#e9f8ff"/>${nap(x,y+6,'O₂',16,'#175a86')}`}`;
@@ -464,7 +472,7 @@ ${kartka(258,26,128,222,`${kropla(322,60,1,'#c22f3d')}${nap(322,102,'HbCO',18.5)
 ${czad(330,226,1.05)}${czad(364,168,.9)}${t===2?`${czad(230,64,1)}${czad(32,64,.95)}${czad(132,62,.9)}${czad(238,222,.85)}`:''}`];
 const OPI=[['Dom, stół z zupą.',['Czworo domowników stoi na zewnątrz, kobieta dzwoni pod 112.','Czworo chorych domowników siedzi w domu obok piecyka, wokół unosi się czad.'],'Przy stole siedzi czworo chorych domowników, kobieta dzwoni.'],['Pacjent z bólem głowy. Zegary: wyjście z garażu o 8:00, pobranie krwi o 15:00. Na karcie HbCO prawidłowe.',['W karcie są zapisane obie godziny.','W karcie jest wpis: czad wykluczony.']],['Kuchnia. Pacjentka i ratownik przy stole, na małym ekranie 98%. W przedpokoju alarmuje czujka czadu.',['Pacjentka i ratownik stoją przed domem obok karetki.','Zostali w kuchni, czad jest już wokół nich.']]];
 const syt84=(P,s)=>{const R=RP[s.n],t=s.o===null?0:s.o===R[2]?1:2;return scena(P,400,t?348:300,`${OPI[s.n][0]}${t?' '+OPI[s.n][1][t-1]:OPI[s.n][2]?' '+OPI[s.n][2]:''}`,`${SC[s.n](P,t)}${t?`<path d="M0 300H400V348H0Z" fill="#5f84c0"/>${pigula(200,324,R[4][t-1],t===1?DOB:ZLY)}`:''}`,{...DZ,podl:[262,'#8fb0e0','#5f84c0'],blask:[110,110,160]})};
-const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=s.f===0?(s.k===1?wrocila('b'):lozko84('b',s)):s.f===1?dom84('b',s):syt84('b',s)}}}
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a',0);$('pic0b').innerHTML=wstep('c',1);$('pic1').innerHTML=s.f===0?(s.k===1?wrocila('b'):lozko84('b',s)):s.f===1?dom84('b',s):syt84('b',s)}}}
 
 // ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
@@ -533,7 +541,7 @@ const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
  // zapis włączamy dopiero po odczycie; stan z innej wersji lekcji, którego nie da się narysować, odrzucamy
  zapisuj=1;try{draw()}catch{S=nowy();if(i>=0){S.step=i;S.byl[i]=1}draw()}};
 // Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
-const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=($('pic0b')?.innerHTML||$('pic0')?.innerHTML)?.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 // Największe litery, przy których karta mieści się na jednej stronie A4. Każdy komputer ma inną czcionkę, więc mierzymy tuż przed drukiem. 1003 px to około 265 mm z 271.
 const zmiesc=()=>{const K=$('karta');K.classList.add('mierz');for(let f=12.6;f>8;f-=.2){K.style.fontSize=f+'pt';K.classList.toggle('gk',f<11.7);if(K.scrollHeight<=1003)break}K.classList.remove('mierz')};

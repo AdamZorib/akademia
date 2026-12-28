@@ -40,7 +40,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
 @media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
 @media(max-width:759px){main{margin-top:10px}.hist{margin:0 -8px;padding:20px 20px 16px}.hist .meta{margin-bottom:8px}.hist h1{font-size:30px}.hist h1+p{margin-top:12px}.hist .art{margin-top:14px}.dec{padding-top:22px}.dec h2{font-size:23px}.dec .opt{margin-top:16px}}
-#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p{color:var(--ink)}
+#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p:not(.note){color:var(--ink)}#ciag .pic{margin-top:18px}#pic0b:empty{display:none}#ciag .note{margin-top:10px}
 #pytg,#hlis{scroll-margin-top:calc(var(--gora) + 16px)}
 #dopyt{display:none}@media(max-width:759px){#dopyt:not([hidden]){display:inline-flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));width:auto;z-index:4;white-space:nowrap;box-shadow:0 8px 28px -6px #0b152088}}
 .meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
@@ -90,8 +90,10 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #ktp{margin:0 0 12px;font-size:15px;color:var(--dim)}#ktore{display:flex;gap:8px;margin-bottom:12px}#ktore button{min-width:44px;border:0;border-radius:99px;white-space:nowrap;background:var(--soft);padding:0 13px;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
 .pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* trzy przyciski obok siebie: na wąskim telefonie dłuższe słowa ledwo się mieszczą, w Firefoksie litery są szersze */
+@media(max-width:400px){main #wyb .trzy button,main #wyb .para button{padding-left:10px!important;padding-right:10px!important;min-width:0;overflow-wrap:break-word}main #wyb .trzy button{font-size:15px;letter-spacing:-.01em;padding-left:5px!important;padding-right:5px!important;justify-content:center}}
 /* Krok 5 */
-#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
+#chk button{scroll-margin-bottom:76px}#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
 #chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 .txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
@@ -99,7 +101,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 /* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
 .pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
-#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+#pic0.pic,#pic0b.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
 @media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
 /* Stopka i okna */
@@ -119,7 +121,7 @@ footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta: ciaśniejszy układ. Rozmiar liter dobiera zmiesc() w silnik.js */
 #karta.gk{line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
-#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta.gk .ks{font-size:7pt;line-height:1.25}#karta a{text-decoration:none}
 :root{--hist0:#ffe4dd;--hist1:#efbfd2;--hist2:#f4d5e2;--pole:#ffede9;--s1:#d65f8f;--s2:#ffd8cf}
 /* Ciemny motyw */
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#331d3b;--hist1:#4e224e;--hist2:#402044}}
@@ -158,14 +160,15 @@ else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTime
  <div class="hist air">
   <p class="meta">Lekcja 121 · 5 minut · wersja próbna</p>
   <h1>Noworodek stękał w&nbsp;nocy</h1>
-<p>Anglia. Dziewczynka rodzi się po południu przez cięcie cesarskie, w&nbsp;dobrym stanie. Kilka minut po północy, na oddziale położniczym, zaczyna stękać przy oddychaniu. Nie ma jeszcze dziesięciu godzin.</p>
-<p>Około 00:30 zagląda do mamy ktoś z&nbsp;zespołu położnych, około 02:30 położna. Rodziców martwi płacz i&nbsp;oddech córki, ale nikt nie pyta tak, żeby mogli o&nbsp;tym powiedzieć. Dopiero około 7:00 personel zauważa, że dziecko oddycha z&nbsp;wysiłkiem. To sepsa, a&nbsp;antybiotyk dziewczynka dostaje dopiero o&nbsp;10:00. Umiera przed upływem pierwszej doby.</p>
-  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy. Raport nie podaje, czy w&nbsp;czasie nocnych wizyt stękanie było słychać ani o&nbsp;co wtedy zapytano.</p>
+<p>Anglia. Dziewczynka rodzi się po południu przez cięcie cesarskie, w&nbsp;dobrym stanie. W&nbsp;nocy jest z&nbsp;mamą na oddziale położniczym.</p>
+
+  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy.</p>
  </div>
  <div class="dec">
   <h2 id="pytg">Noc na położnictwie. Wchodzisz do mamy po cięciu cesarskim, dziecko leży obok. Co robisz?</h2>
   <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-  
+  <div id="ciag" hidden><h3>Co było dalej</h3><p>Kilka minut po północy dziewczynka zaczyna stękać przy oddychaniu. Nie ma jeszcze dziesięciu godzin. Około 00:30 zagląda do mamy ktoś z&nbsp;zespołu położnych, około 02:30 położna. Rodziców martwi płacz i&nbsp;oddech córki, ale nikt nie pyta tak, żeby mogli o&nbsp;tym powiedzieć.</p>
+<p>Dopiero około 7:00 personel zauważa, że dziecko oddycha z&nbsp;wysiłkiem. To sepsa, a&nbsp;antybiotyk dziecko dostaje dopiero o&nbsp;10:00. Umiera przed upływem pierwszej doby.</p><div class="pic" id="pic0b"></div><p class="note">Rysunek poglądowy. Raport nie podaje, czy w&nbsp;czasie nocnych wizyt stękanie było słychać ani o&nbsp;co wtedy zapytano.</p></div>
   <div class="dal"><button class="go" data-go="1" id="cta">Zacznij nocny obchód <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
  </div>
 </section>
@@ -423,8 +426,9 @@ ${nd?chmura(12,nd.length>1?74:84,nd.length>1?186:nd[0].length*9.4+30,nd,no+50):'
 ${tm?mysl(212,64,176,tm,318,164):''}${td?chmura(206,td.length>1?68:92,182,td,104):''}${x}`,ran?RAN:NOC);
 const T1=['Dziwnie oddycha.','Czy to normalne?'];
 // krok 1: osoba z personelu w drzwiach, mama śpi, tata martwi się przy łóżeczku
-const wstep=P=>scena(P,400,330,'Noc na oddziale położniczym. W drzwiach stoi osoba z personelu i patrzy na mamę, która śpi. Obok łóżeczka stoi tata i myśli: dziwnie oddycha. Z łóżeczka słychać cichy dźwięk: yhh.',
-`${cieplo(70,150,150)}${cieplo(280,170,150)}${drzwi(26,46,92,226,{ot:1})}${postac(74,268,.86,{...PIE,sp:'#2f7f8a'})}${osoba(300,122,1,{...TATA,us:'s'})}${lozko(4,322,.58,{...MAMA,oc:'z',ko:['#e9a3ba','#b9628a']})}${loz(296,322,1.02,{us:'o'})}${yhh(178,196,2)}${mysl(142,14,140,['Dziwnie','oddycha…'],272,104)}`,{...NOC,podl:[274,'#453d80','#2f285c']});
+// po=0: spokojna noc, dziecko śpi; po=1: dalszy ciąg, pokazuje się po wyborze odpowiedzi
+const wstep=(P,po)=>scena(P,400,330,po?'Noc na oddziale położniczym. W drzwiach stoi osoba z personelu i patrzy na mamę, która śpi. Obok łóżeczka stoi tata i myśli: dziwnie oddycha. Z łóżeczka słychać cichy dźwięk: yhh.':'Noc na oddziale położniczym. W drzwiach stoi osoba z personelu i patrzy na mamę, która leży w łóżku. Obok stoi tata, a w łóżeczku leży noworodek z zamkniętymi oczami.',
+`${cieplo(70,150,150)}${cieplo(280,170,150)}${drzwi(26,46,92,226,{ot:1})}${postac(74,268,.86,{...PIE,sp:'#2f7f8a'})}${osoba(300,122,1,{...TATA,us:po?'s':'n'})}${po?'':okno(156,26,78,60,3)}${lozko(4,322,.58,{...MAMA,oc:po?'z':'o',ko:['#e9a3ba','#b9628a']})}${loz(296,322,1.02,{us:po?'o':'n'})}${po?yhh(178,196,2)+mysl(142,14,140,['Dziwnie','oddycha…'],272,104):''}`,{...NOC,podl:[274,'#453d80','#2f285c']});
 const obchod=(P,s)=>s.k===2?sala(P,'Siódma rano. Osoba z personelu stoi przy łóżeczku i patrzy na dziecko, które głośno stęka. Tata mówi: stęka od północy.',{g:'07:00',ran:1,nx:176,nus:'s',nu:ASY,td:['Stęka','od północy'],yh:2,b:{pol:.05,sk:'#f1d6c4'},mus:'s'})
  :s.k?sala(P,`Godzina ${s.g?'02:30':'00:30'}. Osoba z personelu podchodzi do łóżeczka i taty. Tata myśli: dziwnie oddycha, czy to normalne?`,{g:s.g?'02:30':'00:30',nx:178,nu:s.g?ASY:PIE,tm:T1,yh:1,moc:s.g?'z':'o'})
  :s.g?sala(P,'Godzina 02:30. Druga osoba z personelu pyta mamę: czy ból mija? Mama mówi: tak. Tata myśli: znowu tak oddycha. Z łóżeczka słychać cichy dźwięk.',{g:'02:30',nx:112,nu:ASY,nd:['Czy ból mija?'],md:'tak',tm:['Znowu tak','oddycha…']})
@@ -459,7 +463,7 @@ const zespol=P=>scena(P,400,440,'Lekarz i druga osoba z zespołu stoją nad łó
 const pomoc=(P,s)=>s.e===3?zespol(P):s.e===1||s.e===2&&!s.r?tel(P,s):s.e===2?sala(P,'Godzina 00:45. Osoba z personelu sama czeka przy łóżeczku. Dziecko jest bledsze i dalej stęka. Tata pyta: kiedy ktoś przyjdzie?',{g:'00:45',nx:170,nus:'s',td:['Kiedy ktoś','przyjdzie?'],yh:2,b:{pol:.04,sk:'#eed9cc'},mus:'s'})
  :s.r==='godz'?sala(P,'Godzina 01:30. Przy łóżeczku nie ma nikogo z personelu. Tata myśli: nadal stęka. Dziecko stęka wyraźnie.',{g:'01:30',nu:null,tm:['Nadal stęka…'],yh:2,moc:'z'})
  :s.r?piers(P):sala(P,'Osoba z personelu stoi przy łóżeczku i patrzy na dziecko, które wyraźnie stęka. Tata patrzy na nią.',{nx:174,yh:2,nus:'n',mus:'s'});
-const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=[obchod,pytam,pomoc][s.f]('b',s)}}}
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a',0);$('pic0b').innerHTML=wstep('c',1);$('pic1').innerHTML=[obchod,pytam,pomoc][s.f]('b',s)}}}
 
 // ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
@@ -528,7 +532,7 @@ const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
  // zapis włączamy dopiero po odczycie; stan z innej wersji lekcji, którego nie da się narysować, odrzucamy
  zapisuj=1;try{draw()}catch{S=nowy();if(i>=0){S.step=i;S.byl[i]=1}draw()}};
 // Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
-const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=($('pic0b')?.innerHTML||$('pic0')?.innerHTML)?.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 // Największe litery, przy których karta mieści się na jednej stronie A4. Każdy komputer ma inną czcionkę, więc mierzymy tuż przed drukiem. 1003 px to około 265 mm z 271.
 const zmiesc=()=>{const K=$('karta');K.classList.add('mierz');for(let f=12.6;f>8;f-=.2){K.style.fontSize=f+'pt';K.classList.toggle('gk',f<11.7);if(K.scrollHeight<=1003)break}K.classList.remove('mierz')};

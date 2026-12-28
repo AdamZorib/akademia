@@ -40,7 +40,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
 @media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
 @media(max-width:759px){main{margin-top:10px}.hist{margin:0 -8px;padding:20px 20px 16px}.hist .meta{margin-bottom:8px}.hist h1{font-size:30px}.hist h1+p{margin-top:12px}.hist .art{margin-top:14px}.dec{padding-top:22px}.dec h2{font-size:23px}.dec .opt{margin-top:16px}}
-#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p{color:var(--ink)}
+#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p:not(.note){color:var(--ink)}#ciag .pic{margin-top:18px}#pic0b:empty{display:none}#ciag .note{margin-top:10px}
 #pytg,#hlis{scroll-margin-top:calc(var(--gora) + 16px)}
 #dopyt{display:none}@media(max-width:759px){#dopyt:not([hidden]){display:inline-flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));width:auto;z-index:4;white-space:nowrap;box-shadow:0 8px 28px -6px #0b152088}}
 .meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
@@ -90,8 +90,10 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #ktp{margin:0 0 12px;font-size:15px;color:var(--dim)}#ktore{display:flex;gap:8px;margin-bottom:12px}#ktore button{min-width:44px;border:0;border-radius:99px;white-space:nowrap;background:var(--soft);padding:0 13px;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
 .pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* trzy przyciski obok siebie: na wąskim telefonie dłuższe słowa ledwo się mieszczą, w Firefoksie litery są szersze */
+@media(max-width:400px){main #wyb .trzy button,main #wyb .para button{padding-left:10px!important;padding-right:10px!important;min-width:0;overflow-wrap:break-word}main #wyb .trzy button{font-size:15px;letter-spacing:-.01em;padding-left:5px!important;padding-right:5px!important;justify-content:center}}
 /* Krok 5 */
-#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
+#chk button{scroll-margin-bottom:76px}#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
 #chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 .txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
@@ -99,7 +101,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 /* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
 .pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
-#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+#pic0.pic,#pic0b.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
 @media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
 /* Stopka i okna */
@@ -119,7 +121,7 @@ footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta: ciaśniejszy układ. Rozmiar liter dobiera zmiesc() w silnik.js */
 #karta.gk{line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
-#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta.gk .ks{font-size:7pt;line-height:1.25}#karta a{text-decoration:none}
 /* Tylko ta lekcja */
 :root{--air:#d9cdb8}
 #wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
@@ -163,14 +165,14 @@ else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTime
  <div class="hist air">
   <p class="meta">Lekcja 20 · 5 minut · wersja próbna</p>
   <h1>Połknięta bateria z&nbsp;aparatu słuchowego</h1>
-<p>Roczne dziecko nosi aparat słuchowy. Komora na baterię otwiera się lekko, bo nie ma żadnego zabezpieczenia. Dziecko połyka baterię.</p>
-<p>Bateria, która utknie w&nbsp;przełyku, szybko niszczy jego ścianę. Dziecko może przy tym wyglądać zupełnie dobrze.</p>
+<p>Roczne dziecko nosi aparat słuchowy. Komora na baterię otwiera się lekko, bo nie ma żadnego zabezpieczenia.</p>
+
   <div class="art"><div class="pic" id="pic0"></div></div>
  </div>
  <div class="dec">
   <h2 id="pytg">Dzwoni rodzic: „Aparat córki leży na dywanie, bez baterii. Mała się bawi, nic jej nie jest”. Co mówisz?</h2>
   <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-  
+  <div id="ciag" hidden><h3>Co się naprawdę wydarzyło</h3><p>Dziecko połyka baterię. Bateria, która utknie w&nbsp;przełyku, szybko niszczy jego ścianę. Dziecko może przy tym wyglądać zupełnie dobrze.</p><div class="pic" id="pic0b"></div></div>
   <div class="dal"><button class="go" data-go="1" id="cta">Porozmawiaj z&nbsp;rodzicami na SOR <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
  </div>
 </section>
@@ -422,8 +424,9 @@ ${ot?`<path d="M-24 24L-62 30Q-76 44-66 60Q-52 76-32 66L-14 50Z" fill="${G('#7ea
 const bobas=(x,y,s,o={})=>{const {ub='#ffb454',sp='#5b86d6',ap,k='',slina,sk=SK.j}=o;return wst(x,y,s,`${cien(0,6,70,9,.2)}<path d="M-31-22Q-34-80-12-86H12Q34-80 31-22Q30 0 0 0Q-30 0-31-22Z" fill="${ub}"/><path d="M-22-10Q-46-4-58 2M22-10Q46-4 58 2" stroke="${sp}" stroke-width="25" stroke-linecap="round"/><path d="M-62-2L-66 5M62-2L66 5" stroke="#ffffff" stroke-width="19" stroke-linecap="round"/>${k}<path d="M-25-74Q-44-54-36-34M25-74Q44-54 36-34" fill="none" stroke="#3b1730" stroke-width="20" stroke-linecap="round" opacity=".1"/><path d="M-25-74Q-44-54-36-36M25-74Q44-54 36-36" fill="none" stroke="${ub}" stroke-width="17" stroke-linecap="round"/><circle cx="-34" cy="-28" r="8.500" fill="${sk}"/><circle cx="34" cy="-28" r="8.500" fill="${sk}"/><path d="M-9-96H9V-82Q0-74-9-82Z" fill="${sk}"/>${wst(0,-120,1.14,buzia({...DZ,...o})+(slina?`<path d="M7 17q5 8 0 11q-5-3 0-11Z" fill="#58b4dd"/><path d="M-1 24q4 7 0 10q-4-3 0-10Z" fill="#58b4dd"/>`:'')+(ap?'<path d="M30-9Q43-7 38 15" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/><path d="M30-9Q43-7 38 15" fill="none" stroke="#4f7ecb" stroke-width="8" stroke-linecap="round"/>':''))}`)};
 // przełyk w okienku na klatce: b bateria, zn znak zapytania, moc poświaty
 const okienko=(b,moc)=>`${moc?`<circle cy="-52" r="34" fill="${BL('#ff3d4f',moc)}"/>`:''}${b?`<path d="M0-84V-22" stroke="#ffffff" stroke-width="24" stroke-linecap="round" opacity=".6"/><path d="M0-84V-22" stroke="#f2a39c" stroke-width="16" stroke-linecap="round"/><path d="M0-84V-22" stroke="#c9626a" stroke-width="6" stroke-linecap="round"/><circle cy="-52" r="25" fill="${BL('#e3122b',95)}"/><circle cy="-52" r="16.500" fill="#ffffff"/>${przodB(0,-52,14)}`:`<circle cy="-52" r="16" fill="#ffffff"/>${nap(0,-44,'?',23,moc?ZLE:'#2b3192')}`}`;
-const krok1=P=>scena(P,400,310,'Małe dziecko siedzi na dywanie i się uśmiecha. W jego przełyku widać baterię guzikową, a ściana wokół niej jest czerwona. Obok leży aparat słuchowy z otwartą, pustą komorą.',
-`<ellipse cx="190" cy="278" rx="196" ry="36" fill="#ffffff" opacity=".6"/><ellipse cx="190" cy="278" rx="172" ry="27" fill="#ffd9cf"/>${okno(296,22,80,64,0)}${bobas(122,272,1.42,{us:'u',k:okienko(1,0),ub:'#ffc470'})}
+// po=0: chwila decyzji, wiadomo tylko, że komora jest pusta; po=1: dalszy ciąg, pokazuje się po wyborze odpowiedzi
+const krok1=(P,po)=>scena(P,400,310,'Małe dziecko siedzi na dywanie i się uśmiecha. '+(po?'W jego przełyku widać baterię guzikową, a ściana wokół niej jest czerwona. ':'')+'Obok leży aparat słuchowy z otwartą, pustą komorą.',
+`<ellipse cx="190" cy="278" rx="196" ry="36" fill="#ffffff" opacity=".6"/><ellipse cx="190" cy="278" rx="172" ry="27" fill="#ffd9cf"/>${okno(296,22,80,64,0)}${bobas(122,272,1.42,{us:'u',k:po?okienko(1,0):'',ub:'#ffc470'})}
 ${cien(300,250,62,7,.2)}${aparat(292,182,1.02,1)}${nap(300,286,'komora pusta',16.5,ZLE)}`,{...NIEB,podl:[232,'#9dbdf0','#5f86d2'],blask:[130,120,190]});
 // --- ćwiczenie 1: rozmowa na SOR
 const os=m=>`${plytka(10,288,380,130)}${nap(200,311,'jeśli to bateria w przełyku',15.5,'#3a5063')}<path d="M38 332H362" stroke="#dde5ee" stroke-width="12" stroke-linecap="round"/><path d="M38 332H${osX(m)}" stroke="${ZLE}" stroke-width="12" stroke-linecap="round"/>${[[92,'15 min','widać','uszkodzenie',15],[210,'2 godz.','może się','przebić',120],[330,'12 godz.','zwykle','martwica',720]].map(([x,a,b,c,t])=>`<path d="M${x} 326V338" stroke="${m>=t?'#ffffff':'#8fa1b3'}" stroke-width="3.500" stroke-linecap="round"/>${nap(x,364,a,16,m>=t?ZLE:CIE)}${[b,c].map((q,i)=>nap(x,383+i*18,q,15,m>=t?ZLE:'#3a5063')).join('')}`).join('')}<circle cx="${osX(m)}" cy="332" r="11" fill="#ffffff"/><circle cx="${osX(m)}" cy="332" r="7.500" fill="${ZLE}"/>`;
@@ -453,7 +456,7 @@ ${siedzi(324,388,.92,{fr:'kok',wl:'#d9dce4',ub:'#8c7ad6',sp:'#4f5a94',sk:SK.b,us
 <path d="M296 180L282 116L330 134Z" fill="#ffffff" opacity=".65"/>${kolko(318,82,aparat(312,86,.46,!z.bab)+(z.bab?klodka(301,106,.72):''),'#f3f8ff','#c3d9fa',z.bab?1:0)}
 ${bobas(112,372,.98,{ap:1,us:'u',ub:'#ffc470'})}<path d="M152 256L164 186L216 190Z" fill="#ffffff" opacity=".6"/>${kolko(192,154,aparat(186,158,.46,!z.kom)+(z.kom?klodka(175,178,.72):''),'#f3f8ff','#c3d9fa',z.kom?1:0)}
 ${z.kom?'':guz(112,391,.95)}${z.bab?'':guz(262,392,.95)}`,{tlo:['#fffaf0','#cfe0fa'],podl:[318,'#9dbdf0','#5f86d2'],blask:[210,150,180]});
-const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=krok1('a');$('pic1').innerHTML=s.f===0?rozmowa('b',s):s.f===1?film('b',s):pokojS('b',s.z)}}}
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=krok1('a',0);$('pic0b').innerHTML=krok1('c',1);$('pic1').innerHTML=s.f===0?rozmowa('b',s):s.f===1?film('b',s):pokojS('b',s.z)}}}
 
 // ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
@@ -522,7 +525,7 @@ const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
  // zapis włączamy dopiero po odczycie; stan z innej wersji lekcji, którego nie da się narysować, odrzucamy
  zapisuj=1;try{draw()}catch{S=nowy();if(i>=0){S.step=i;S.byl[i]=1}draw()}};
 // Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
-const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=($('pic0b')?.innerHTML||$('pic0')?.innerHTML)?.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 // Największe litery, przy których karta mieści się na jednej stronie A4. Każdy komputer ma inną czcionkę, więc mierzymy tuż przed drukiem. 1003 px to około 265 mm z 271.
 const zmiesc=()=>{const K=$('karta');K.classList.add('mierz');for(let f=12.6;f>8;f-=.2){K.style.fontSize=f+'pt';K.classList.toggle('gk',f<11.7);if(K.scrollHeight<=1003)break}K.classList.remove('mierz')};

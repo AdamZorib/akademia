@@ -40,7 +40,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
 @media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
 @media(max-width:759px){main{margin-top:10px}.hist{margin:0 -8px;padding:20px 20px 16px}.hist .meta{margin-bottom:8px}.hist h1{font-size:30px}.hist h1+p{margin-top:12px}.hist .art{margin-top:14px}.dec{padding-top:22px}.dec h2{font-size:23px}.dec .opt{margin-top:16px}}
-#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p{color:var(--ink)}
+#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p:not(.note){color:var(--ink)}#ciag .pic{margin-top:18px}#pic0b:empty{display:none}#ciag .note{margin-top:10px}
 #pytg,#hlis{scroll-margin-top:calc(var(--gora) + 16px)}
 #dopyt{display:none}@media(max-width:759px){#dopyt:not([hidden]){display:inline-flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));width:auto;z-index:4;white-space:nowrap;box-shadow:0 8px 28px -6px #0b152088}}
 .meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
@@ -90,8 +90,10 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #ktp{margin:0 0 12px;font-size:15px;color:var(--dim)}#ktore{display:flex;gap:8px;margin-bottom:12px}#ktore button{min-width:44px;border:0;border-radius:99px;white-space:nowrap;background:var(--soft);padding:0 13px;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
 .pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* trzy przyciski obok siebie: na wąskim telefonie dłuższe słowa ledwo się mieszczą, w Firefoksie litery są szersze */
+@media(max-width:400px){main #wyb .trzy button,main #wyb .para button{padding-left:10px!important;padding-right:10px!important;min-width:0;overflow-wrap:break-word}main #wyb .trzy button{font-size:15px;letter-spacing:-.01em;padding-left:5px!important;padding-right:5px!important;justify-content:center}}
 /* Krok 5 */
-#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
+#chk button{scroll-margin-bottom:76px}#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
 #chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 .txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
@@ -99,7 +101,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 /* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
 .pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
-#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+#pic0.pic,#pic0b.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
 @media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
 /* Stopka i okna */
@@ -119,7 +121,7 @@ footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta: ciaśniejszy układ. Rozmiar liter dobiera zmiesc() w silnik.js */
 #karta.gk{line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
-#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta.gk .ks{font-size:7pt;line-height:1.25}#karta a{text-decoration:none}
 /* Tylko ta lekcja */
 :root{--air:#e6d2f5}
 #wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
@@ -162,14 +164,15 @@ else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTime
  <div class="hist air">
   <p class="meta">Lekcja 85 · 5 minut · wersja próbna</p>
   <h1>Odra wzięta za zwykłą wysypkę</h1>
-<p>Pensylwania, marzec 2009 roku. Dziesięcioletni chłopiec ma gorączkę, katar, czerwone oczy i&nbsp;wysypkę. Dwa dni wcześniej przyleciał z&nbsp;zagranicy. Pediatra kieruje go na SOR. Lekarz rozpoznaje tam wysypkę wirusową i&nbsp;chłopiec wraca do domu.</p>
-<p>Przez cztery godziny w&nbsp;sąsiednich pokojach było dwoje innych dzieci. Po około dwóch tygodniach na odrę zachorowało pięć osób, które były wtedy na tym SOR: troje dzieci, ojciec dwojga z&nbsp;nich i&nbsp;lekarz, który badał chłopca.</p>
-  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy. Raport nie podaje, którędy wirus dostał się do sąsiednich pokoi.</p>
+<p>Pensylwania, marzec 2009 roku. Dziesięcioletni chłopiec ma gorączkę, katar, czerwone oczy i&nbsp;wysypkę. Dwa dni wcześniej przyleciał z&nbsp;zagranicy. Pediatra kieruje go na SOR.</p>
+
+  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy.</p>
  </div>
  <div class="dec">
   <h2 id="pytg">Do rejestracji podchodzi rodzic z&nbsp;dzieckiem, które ma gorączkę i&nbsp;wysypkę. W&nbsp;poczekalni siedzi dziesięć osób. Co robisz?</h2>
   <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-  
+  <div id="ciag" hidden><h3>Co było dalej</h3><p>Na SOR lekarz rozpoznaje u&nbsp;chłopca wysypkę wirusową. Chłopiec wraca do domu. Przez cztery godziny w&nbsp;sąsiednich pokojach było dwoje innych dzieci.</p>
+<p>Po około dwóch tygodniach na odrę zachorowało pięć osób, które były wtedy na tym SOR: troje dzieci, ojciec dwojga z&nbsp;nich i&nbsp;lekarz, który badał chłopca.</p><div class="pic" id="pic0b"></div><p class="note">Rysunek poglądowy. Raport nie podaje, którędy wirus dostał się do sąsiednich pokoi.</p></div>
   <div class="dal"><button class="go" data-go="1" id="cta">Sprawdź, co zostaje w&nbsp;powietrzu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
  </div>
 </section>
@@ -413,11 +416,15 @@ const chm=(id,d,pl,za,m=1)=>`<clipPath id="~${id}"><path d="${d}"/></clipPath><g
 const pr=(x,y,w,h,r=16)=>`M${x+r} ${y}H${x+w-r}Q${x+w} ${y} ${x+w} ${y+r}V${y+h-r}Q${x+w} ${y+h} ${x+w-r} ${y+h}H${x+r}Q${x} ${y+h} ${x} ${y+h-r}V${y+r}Q${x} ${y} ${x+r} ${y}Z`;
 const mama=(x,y,s,o={})=>`${postac(x,y,s,{...MAMA,...o})}${niemowle(x-8*s,y-128*s,.62*s,{ko:'#fff6d8',pas:'#f0b7a0'})}<path d="M${x-44*s} ${y-128*s}Q${x-20*s} ${y-82*s} ${x+36*s} ${y-98*s}" fill="none" stroke="${o.ub||MAMA.ub}" stroke-width="${19*s}" stroke-linecap="round"/><circle cx="${x+38*s}" cy="${y-99*s}" r="${9*s}" fill="${SK.j}"/>`;
 // krok 1: chłopiec z lekarzem, a za ścianą rodzic z niemowlęciem
-const wstep=P=>scena(P,400,322,'Dwa sąsiednie pokoje na SOR. W pokoju 1 stoi chłopiec z wysypką na twarzy, obok niego lekarz. Za ścianą, w pokoju 2, rodzic trzyma niemowlę. Fioletowa chmura z wirusami wypełnia pokój 1 i sięga do pokoju 2.',
+// po=0: rejestracja SOR i ludzie w poczekalni; po=1: dwa sąsiednie pokoje
+const wstep=(P,po)=>po?scena(P,400,322,'Dwa sąsiednie pokoje na SOR. W pokoju 1 stoi chłopiec z wysypką na twarzy, obok niego lekarz. Za ścianą, w pokoju 2, rodzic trzyma niemowlę. Fioletowa chmura z wirusami wypełnia pokój 1 i sięga do pokoju 2.',
 `<rect x="246" y="0" width="154" height="284" fill="${G('#fff4e2','#f8d3a8')}"/><rect x="240" y="0" width="12" height="290" fill="#ffffff"/>
 ${chm('c','M0 0H400V282H0Z',[[92,130,170],[210,90,120],[318,120,120]],[[30,96],[74,62],[146,44],[206,112],[222,44],[282,70],[366,112]],.95)}
 ${postac(180,302,.98,{...LEK,fr:'kr',us:'n'})}${chory(84,304,1.08)}${mama(324,302,.95,{us:'n'})}
-${pigula(62,30,'pokój 1','#5b3a8c',94)}${pigula(346,30,'pokój 2','#5b3a8c',94)}`,{...FIO,blask:null});
+${pigula(62,30,'pokój 1','#5b3a8c',94)}${pigula(346,30,'pokój 2','#5b3a8c',94)}`,{...FIO,blask:null}):scena(P,400,322,'Rejestracja SOR. Przy ladzie stoi dorosły z chłopcem, który ma wysypkę na twarzy. Za nimi siedzą ludzie w poczekalni.',
+`<g opacity=".75">${siedzi(36,246,.62,{...OSO[1],sp:'#5d5a94'})}${siedzi(96,246,.62,{...OSO[0],sp:'#5d5a94'})}${siedzi(156,246,.62,{...OSO[2],sp:'#4b578c'})}${siedzi(216,246,.62,{...OSO[3],sp:'#5d5a94'})}</g>
+${pigula(316,30,'rejestracja SOR','#5b3a8c',146)}${osoba(334,124,.92,{...PIE,us:'n'})}<path d="M262 214H410V330H262Z" fill="${G('#ffffff','#dcc9ea')}"/><rect x="252" y="204" width="160" height="16" rx="8" fill="#ffffff"/><path d="M284 240V322M330 240V322M376 240V322" stroke="#c39adf" stroke-width="3" opacity=".45"/>
+${postac(112,308,1.02,{wl:'#4a2f28',ub:'#5f86c9',sp:'#4b578c',us:'n'})}${chory(200,308,1.04)}`,{...FIO,blask:[150,120,170]});
 // --- ćwiczenie 1: plan SOR z góry
 let NZ=0;const zet=(x,y,o,{r=23,w=0,inf=0,ch=0}={})=>{const i=NZ++,s=r/44;return `<clipPath id="~z${i}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath><circle cx="${x+1}" cy="${y+4}" r="${r+4}" fill="#3b1730" opacity=".16"/><circle cx="${x}" cy="${y}" r="${r+4}" fill="${ch?WIR:'#ffffff'}"/><g clip-path="url(#~z${i})"><rect x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" fill="${w?'#ffe3b8':ch?'#eadcf5':'#e2f1f6'}"/>${inf?niemowle(x-7,y-6,.46,{ko:'#fff6d8',pas:'#f0b7a0'}):osoba(x,y-2,s,o)}${w?wys(x,y-2,s):''}${w&&o.ms?maska(x,y-2,s):''}</g>`};
 const krz=(x,y)=>`<rect x="${x-24}" y="${y-30}" width="48" height="12" rx="6" fill="#c48f5e"/><rect x="${x-22}" y="${y-22}" width="44" height="42" rx="11" fill="#e2b988"/>`;
@@ -467,7 +474,7 @@ ${o===0?`${postac(186,302,1,{...PIE,ms:1,us:'n'})}${postac(260,302,1.02,{...LEK,
 :`${chm('q','M0 0H400V300H0Z',[[90,150,140],[240,150,150]],[[36,86],[150,70],[232,56],[368,90]],.8)}${puste(72,190,34)}${mama(330,300,.95)}${postac(204,300,.98,{...OSO[0]})}<ellipse cx="204" cy="184" rx="35" ry="31" fill="#d9688a"/><path d="M182 172Q190 158 208 158" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".45"/>`];
 const OPI=[['Rodzic dzwoni z parkingu, obok stoi dziecko z wysypką.',['Dziecko siedzi w poczekalni między pacjentami, wszędzie jest chmura.','Osoba z personelu w masce prowadzi dziecko w maseczce i rodzica do otwartych drzwi osobnego pokoju.']],['Dziecko leży blade w łóżku. Plamki widać przez szkło.',['Przy dziecku są trzy osoby z zespołu, wszystkie w maskach.','Dziecko leży samo z zamkniętymi oczami, a ktoś szuka w komputerze danych o szczepieniach.']],['W poczekalni stoją kobieta w ciąży i rodzic z niemowlęciem. Dziecka z wysypką już nie ma, została chmura.',['Na ekranie jest napis: odra, czekamy. Mijają kolejne dni.','Ktoś dzwoni i ma listę osób, które były obok. Zegar przypomina: do 72 godzin lub do 6 dni.']]];
 const syt=(P,s)=>{const R=RP[s.n],o=s.o,ok=o===R[2];return scena(P,400,o===null?330:372,`${OPI[s.n][0]}${o===null?'':' '+OPI[s.n][1][o]}`,`${SC[s.n](P,o)}${o===null?'':pigula(200,342,R[4][ok?0:1],ok?DO:ZLY)}`,FIO)};
-const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=[plan,nowe,syt][s.f]('b',s)}}}
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a',0);$('pic0b').innerHTML=wstep('c',1);$('pic1').innerHTML=[plan,nowe,syt][s.f]('b',s)}}}
 
 // ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
@@ -536,7 +543,7 @@ const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
  // zapis włączamy dopiero po odczycie; stan z innej wersji lekcji, którego nie da się narysować, odrzucamy
  zapisuj=1;try{draw()}catch{S=nowy();if(i>=0){S.step=i;S.byl[i]=1}draw()}};
 // Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
-const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=($('pic0b')?.innerHTML||$('pic0')?.innerHTML)?.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 // Największe litery, przy których karta mieści się na jednej stronie A4. Każdy komputer ma inną czcionkę, więc mierzymy tuż przed drukiem. 1003 px to około 265 mm z 271.
 const zmiesc=()=>{const K=$('karta');K.classList.add('mierz');for(let f=12.6;f>8;f-=.2){K.style.fontSize=f+'pt';K.classList.toggle('gk',f<11.7);if(K.scrollHeight<=1003)break}K.classList.remove('mierz')};

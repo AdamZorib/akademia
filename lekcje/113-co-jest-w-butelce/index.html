@@ -40,7 +40,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
 @media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
 @media(max-width:759px){main{margin-top:10px}.hist{margin:0 -8px;padding:20px 20px 16px}.hist .meta{margin-bottom:8px}.hist h1{font-size:30px}.hist h1+p{margin-top:12px}.hist .art{margin-top:14px}.dec{padding-top:22px}.dec h2{font-size:23px}.dec .opt{margin-top:16px}}
-#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p{color:var(--ink)}
+#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p:not(.note){color:var(--ink)}#ciag .pic{margin-top:18px}#pic0b:empty{display:none}#ciag .note{margin-top:10px}
 #pytg,#hlis{scroll-margin-top:calc(var(--gora) + 16px)}
 #dopyt{display:none}@media(max-width:759px){#dopyt:not([hidden]){display:inline-flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));width:auto;z-index:4;white-space:nowrap;box-shadow:0 8px 28px -6px #0b152088}}
 .meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
@@ -90,8 +90,10 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #ktp{margin:0 0 12px;font-size:15px;color:var(--dim)}#ktore{display:flex;gap:8px;margin-bottom:12px}#ktore button{min-width:44px;border:0;border-radius:99px;white-space:nowrap;background:var(--soft);padding:0 13px;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
 .pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* trzy przyciski obok siebie: na wąskim telefonie dłuższe słowa ledwo się mieszczą, w Firefoksie litery są szersze */
+@media(max-width:400px){main #wyb .trzy button,main #wyb .para button{padding-left:10px!important;padding-right:10px!important;min-width:0;overflow-wrap:break-word}main #wyb .trzy button{font-size:15px;letter-spacing:-.01em;padding-left:5px!important;padding-right:5px!important;justify-content:center}}
 /* Krok 5 */
-#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
+#chk button{scroll-margin-bottom:76px}#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
 #chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 .txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
@@ -99,7 +101,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 /* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
 .pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
-#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+#pic0.pic,#pic0b.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
 @media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
 /* Stopka i okna */
@@ -119,7 +121,7 @@ footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta: ciaśniejszy układ. Rozmiar liter dobiera zmiesc() w silnik.js */
 #karta.gk{line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
-#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta.gk .ks{font-size:7pt;line-height:1.25}#karta a{text-decoration:none}
 :root{--hist0:#ffebe7;--hist1:#efd0e7;--hist2:#f5e0f0;--pole:#fff2f0;--s1:#d889c4;--s2:#ffe3dd}
 /* Ciemny motyw */
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#352549;--hist1:#523065;--hist2:#432a56}}
@@ -158,14 +160,15 @@ else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTime
  <div class="hist air">
   <p class="meta">Lekcja 113 · 5 minut · wersja próbna</p>
   <h1>Co było w&nbsp;butelce</h1>
-<p>Anglia. Dziewczynka urodziła się zdrowa. Najpierw była karmiona tylko piersią, potem także butelką i&nbsp;tak zapisywało to wielu pracowników ochrony zdrowia. W&nbsp;butelce było mleko krowie. Rodzice nie wiedzieli o&nbsp;ryzyku, chcieli dla niej dobrze.</p>
-<p>Do szpitala trafiła blada, ze wzdętym brzuchem. Dostała antybiotyk na zakażenie moczu. Po miesiącu wróciła z&nbsp;głęboką niedokrwistością i&nbsp;dopiero wtedy ktoś ustalił, co pije. Potrzebowała przetoczenia krwi. Zmarła z&nbsp;powikłań leczenia, miała 9&nbsp;miesięcy. Według koronera niedokrwistość wzięła się z&nbsp;picia mleka krowiego.</p>
-  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy. Raport nie podaje, od kiedy dziewczynka piła mleko krowie ani ile go było.</p>
+<p>Anglia. Dziewczynka urodziła się zdrowa. Najpierw była karmiona tylko piersią, potem także butelką i&nbsp;tak zapisywało to wielu pracowników ochrony zdrowia.</p>
+
+  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy.</p>
  </div>
  <div class="dec">
   <h2 id="pytg">W&nbsp;karcie niemowlęcia jest wpis „karmienie: pierś i&nbsp;butelka”. Co robisz?</h2>
   <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-  
+  <div id="ciag" hidden><h3>Co było dalej</h3><p>W&nbsp;butelce tej dziewczynki było mleko krowie. Rodzice nie wiedzieli o&nbsp;ryzyku, chcieli dla niej dobrze. Do szpitala trafiła blada, ze wzdętym brzuchem. Dostała antybiotyk na zakażenie moczu. Po miesiącu wróciła z&nbsp;głęboką niedokrwistością i&nbsp;dopiero wtedy ktoś ustalił, co pije.</p>
+<p>Potrzebowała przetoczenia krwi. Zmarła z&nbsp;powikłań leczenia, miała 9&nbsp;miesięcy. Według koronera niedokrwistość wzięła się z&nbsp;picia mleka krowiego.</p><div class="pic" id="pic0b"></div><p class="note">Rysunek poglądowy. Raport nie podaje, od kiedy dziewczynka piła mleko krowie ani ile go było.</p></div>
   <div class="dal"><button class="go" data-go="1" id="cta">Zobacz drogę tej karty <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
  </div>
 </section>
@@ -419,8 +422,8 @@ const zDz=(x,y,s,kto,{bl=0,oc='o',us='n',mu='n',lzy=0}={})=>`${osoba(x,y,s,{...k
 const corka=(x,y,s,us)=>`${wst(x,y,s,`<path d="M-27-146Q-31-181 0-180Q31-181 27-146L32-102Q0-90-32-102Z" fill="${CORKA.wl}"/>`)}${maluch(x,y,s,{...CORKA,us})}`;
 // krok 1: naklejona butelka, blade dziecko i trzy karty z tym samym słowem
 const wpis=(x,y,i,k)=>`<g transform="rotate(${k} ${x+50} ${y+38})"><rect x="${x+3}" y="${y+6}" width="104" height="76" rx="14" fill="#3b1730" opacity=".13"/><rect x="${x}" y="${y}" width="104" height="76" rx="14" fill="#ffffff"/>${wst(x+26,y+31,.52,buzia(P4[i]))}<path d="M${x+52} ${y+22}H${x+90}M${x+52} ${y+35}H${x+78}" stroke="#d9dfe8" stroke-width="6" stroke-linecap="round"/>${nap(x+52,y+66,'butelka',17,FI)}</g>`;
-const wstep=P=>scena(P,400,320,'Duża butelka ze smoczkiem, zasłonięta naklejką z napisem butelka i znakiem zapytania. Obok mama trzyma blade niemowlę. Po prawej trzy karty od trzech różnych osób, na każdej to samo słowo: butelka.',
-`${zDz(78,132,1.02,{...MAMA},{bl:3,us:'n'})}${wpis(284,18,0,3)}${wpis(280,112,1,-3)}${wpis(286,206,3,2)}${flaszka(206,300,1.28,0)}${nap(206,268,'?',34,ZL)}`,TL(262));
+const wstep=(P,po)=>scena(P,400,320,`Duża butelka ze smoczkiem, zasłonięta naklejką z napisem butelka${po?' i znakiem zapytania':''}. Obok mama trzyma ${po?'blade ':''}niemowlę. Po prawej trzy karty od trzech różnych osób, na każdej to samo słowo: butelka.`,
+`${zDz(78,132,1.02,{...MAMA},{bl:po?3:0,us:'n'})}${wpis(284,18,0,3)}${wpis(280,112,1,-3)}${wpis(286,206,3,2)}${flaszka(206,300,1.28,0)}${po?nap(206,268,'?',34,ZL):''}`,TL(262));
 // ćwiczenie 1: u góry cztery osoby, na dole butelka, mama z dzieckiem i karta
 const portret=(x,i,s)=>{const byl=i<s.g||s.k===2,ja=i===s.g&&s.k<2;return `<g opacity="${byl||ja?1:.38}"><circle cx="${x+1}" cy="51" r="35" fill="#3b1730" opacity=".12"/><circle cx="${x}" cy="47" r="35" fill="${ja?FI:'#ffffff'}"/><circle cx="${x}" cy="47" r="30" fill="${G('#e8f4f6','#b9d7e2')}"/>${wst(x,49,.72,buzia(P4[i]))}</g>${byl?`<circle cx="${x-3}" cy="89" r="4" fill="#ffffff"/><rect x="${x-46}" y="96" width="92" height="28" rx="14" fill="#ffffff"/>${nap(x,115,'mieszanka',16,'#6b4a00')}`:ja&&s.k===1?`<path d="M${x-9} 98L${x} 85L${x+9} 98Z" fill="${DO}"/><rect x="${x-40}" y="96" width="80" height="30" rx="15" fill="${DO}"/>${nap(x,117,'pytam',17,'#ffffff')}`:''}`};
 const droga=(P,s)=>scena(P,400,410,`Cztery osoby, które po kolei widzą kartę niemowlęcia. ${s.k===2?'Wszystkie pomyślały: mieszanka.':s.g?`Osób, które pomyślały: mieszanka: ${s.g}.`:'Pierwsza osoba trzyma kartę.'} Na karcie jest: karmienie, pierś, butelka. ${s.k===1?'Naklejka na butelce ma odklejony róg.':'Naklejka z napisem butelka zasłania to, co jest w środku.'} Dziecko jest ${['różowe','trochę bledsze','blade','bardzo blade'][s.g]}.`,
@@ -442,7 +445,7 @@ t=>`${zDz(118,130,1.16,BAB,{bl:0,us:'u',mu:t===1?'u':'n'})}${flaszka(292,276,1.0
 t=>`${zDz(94,126,1.1,TATA,{bl:0,us:'n',mu:t===1?'u':t?'s':'n'})}${t===1?`${corka(222,276,.86,'u')}${telefon(326,148,1.02,{tlo:['#eef9f8','#a9d9d6'],sluch:'#00807a'})}${wst(326,96,.68,buzia({wl:'#7a4632',fr:'kok',us:'u'}))}${nap(326,152,'tłumacz',19)}${fale(258,140,2,DO,-1,.9)}`:`${corka(296,276,1.06,t?'s':'o')}${t?`<path d="M286 58L292 78L306 60Z" fill="#ffffff"/><rect x="222" y="14" width="140" height="50" rx="24" fill="#ffffff"/>${nap(292,47,'miesz… co?',18,ZL)}`:chmura(196,8,184,['Ja przetłumaczę'],92)}`}`];
 const OPS=[['Blade niemowlę leży w łóżeczku. W karcie jest rozpoznanie: zakażenie moczu. Mama pyta.','Lekarz bada blade niemowlę. W karcie oprócz zakażenia moczu jest pytanie: bladość, skąd?','Blade niemowlę leży samo. W karcie jest tylko zakażenie moczu. Mama jest zmartwiona.'],['Babcia trzyma wnuka i mówi: samo zdrowie. Obok stoi butelka z naklejką butelka.','Naklejka zeszła, w butelce jest mleko kozie. Babcia się uśmiecha.','Butelka dalej ma naklejkę butelka, a ktoś myśli: mieszanka?'],['Tata trzyma niemowlę. Ośmioletnia córka mówi: ja przetłumaczę.','Na telefonie jest tłumaczka. Tata i córka się uśmiechają.','Dziewczynka nie zna słowa mieszanka i jest zmartwiona, tata też.']];
 const syt=(P,s)=>{const t=s.o===null?0:s.o===RP[s.n][2]?1:2;return scena(P,400,t?340:300,OPS[s.n][t],SY[s.n](t)+(t?pigula(200,314,RP[s.n][4][t-1],t===1?DO:ZL):''),TL(262))};
-const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=[droga,rozm,syt][s.f]('b',s)}}}
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a',0);$('pic0b').innerHTML=wstep('c',1);$('pic1').innerHTML=[droga,rozm,syt][s.f]('b',s)}}}
 
 // ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
@@ -511,7 +514,7 @@ const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
  // zapis włączamy dopiero po odczycie; stan z innej wersji lekcji, którego nie da się narysować, odrzucamy
  zapisuj=1;try{draw()}catch{S=nowy();if(i>=0){S.step=i;S.byl[i]=1}draw()}};
 // Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
-const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=($('pic0b')?.innerHTML||$('pic0')?.innerHTML)?.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 // Największe litery, przy których karta mieści się na jednej stronie A4. Każdy komputer ma inną czcionkę, więc mierzymy tuż przed drukiem. 1003 px to około 265 mm z 271.
 const zmiesc=()=>{const K=$('karta');K.classList.add('mierz');for(let f=12.6;f>8;f-=.2){K.style.fontSize=f+'pt';K.classList.toggle('gk',f<11.7);if(K.scrollHeight<=1003)break}K.classList.remove('mierz')};

@@ -40,7 +40,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
 @media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
 @media(max-width:759px){main{margin-top:10px}.hist{margin:0 -8px;padding:20px 20px 16px}.hist .meta{margin-bottom:8px}.hist h1{font-size:30px}.hist h1+p{margin-top:12px}.hist .art{margin-top:14px}.dec{padding-top:22px}.dec h2{font-size:23px}.dec .opt{margin-top:16px}}
-#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p{color:var(--ink)}
+#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p:not(.note){color:var(--ink)}#ciag .pic{margin-top:18px}#pic0b:empty{display:none}#ciag .note{margin-top:10px}
 #pytg,#hlis{scroll-margin-top:calc(var(--gora) + 16px)}
 #dopyt{display:none}@media(max-width:759px){#dopyt:not([hidden]){display:inline-flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));width:auto;z-index:4;white-space:nowrap;box-shadow:0 8px 28px -6px #0b152088}}
 .meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
@@ -90,8 +90,10 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #ktp{margin:0 0 12px;font-size:15px;color:var(--dim)}#ktore{display:flex;gap:8px;margin-bottom:12px}#ktore button{min-width:44px;border:0;border-radius:99px;white-space:nowrap;background:var(--soft);padding:0 13px;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
 .pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* trzy przyciski obok siebie: na wąskim telefonie dłuższe słowa ledwo się mieszczą, w Firefoksie litery są szersze */
+@media(max-width:400px){main #wyb .trzy button,main #wyb .para button{padding-left:10px!important;padding-right:10px!important;min-width:0;overflow-wrap:break-word}main #wyb .trzy button{font-size:15px;letter-spacing:-.01em;padding-left:5px!important;padding-right:5px!important;justify-content:center}}
 /* Krok 5 */
-#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
+#chk button{scroll-margin-bottom:76px}#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
 #chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 .txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
@@ -99,7 +101,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 /* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
 .pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
-#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+#pic0.pic,#pic0b.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
 @media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
 /* Stopka i okna */
@@ -119,7 +121,7 @@ footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta: ciaśniejszy układ. Rozmiar liter dobiera zmiesc() w silnik.js */
 #karta.gk{line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
-#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta.gk .ks{font-size:7pt;line-height:1.25}#karta a{text-decoration:none}
 /* Tylko ta lekcja */
 #wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
 :root{--hist0:#ffebe7;--hist1:#efd0e7;--hist2:#f5e0f0;--pole:#fff2f0;--s1:#d889c4;--s2:#ffe3dd}
@@ -160,14 +162,15 @@ else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTime
  <div class="hist air">
   <p class="meta">Lekcja 90 · 5 minut · wersja próbna</p>
   <h1>Metotreksat podawany codziennie</h1>
-<p>Francja, placówka dla osób starszych. Pacjentka ma 80 lat i&nbsp;leczy się metotreksatem. W&nbsp;zleceniu jest jedna tabletka na tydzień. Leki układa się tam wcześniej w&nbsp;pojemniku z&nbsp;przegródkami. Przez osiem dni pielęgniarki podają jej jedną tabletkę dziennie.</p>
-<p>We krwi pacjentki zaczyna brakować płytek i&nbsp;czerwonych krwinek. Trafia do szpitala uniwersyteckiego i&nbsp;tam umiera. Placówka miała procedurę dla leków wysokiego ryzyka. Leżała w&nbsp;głębi szafki z&nbsp;lekami.</p>
-  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy. HAS nie podaje, na co był lek, kto i&nbsp;jak zauważył pomyłkę ani jakie objawy miała pacjentka.</p>
+<p>Francja, placówka dla osób starszych. Pacjentka ma 80 lat i&nbsp;leczy się metotreksatem. Leki układa się tam wcześniej w&nbsp;pojemniku z&nbsp;przegródkami.</p>
+
+  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy.</p>
  </div>
  <div class="dec">
   <h2 id="pytg">Układasz leki na cały tydzień. Na karcie pacjentki jest: „metotreksat, 1&nbsp;tabletka”. Inne leki bierze codziennie. Co robisz?</h2>
   <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-  
+  <div id="ciag" hidden><h3>Co było dalej</h3><p>W&nbsp;zleceniu pacjentki jest jedna tabletka metotreksatu na tydzień. Przez osiem dni pielęgniarki podają jej jedną tabletkę dziennie. We krwi pacjentki zaczyna brakować płytek i&nbsp;czerwonych krwinek. Trafia do szpitala uniwersyteckiego i&nbsp;tam umiera.</p>
+<p>Placówka miała procedurę dla leków wysokiego ryzyka. Leżała w&nbsp;głębi szafki z&nbsp;lekami.</p><div class="pic" id="pic0b"></div><p class="note">Rysunek poglądowy. HAS nie podaje, na co był lek, kto i&nbsp;jak zauważył pomyłkę ani jakie objawy miała pacjentka.</p></div>
   <div class="dal"><button class="go" data-go="1" id="cta">Ułóż leki w&nbsp;pojemniku <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
  </div>
 </section>
@@ -417,10 +420,14 @@ const REK='#b3a2e8';// fioletowa rękawiczka, bo metotreksat to lek cytotoksyczn
 // reka z rękawem wkłada tabletkę: dłoń w (x,y), ramię z prawego dolnego rogu lub z góry
 const reka=(x,y,X,Y,ub='#2f9aa0',sk=SK.j)=>`<path d="M${X} ${Y}L${x+(X-x)*.42} ${y+(Y-y)*.42}" stroke="${ub}" stroke-width="44" stroke-linecap="round"/><path d="M${x+(X-x)*.4} ${y+(Y-y)*.4}L${x+(X-x)*.13} ${y+(Y-y)*.13}" stroke="${sk}" stroke-width="28" stroke-linecap="round"/><circle cx="${x+(X-x)*.13}" cy="${y+(Y-y)*.13}" r="18" fill="${sk}"/><path d="M${x+(X-x)*.1-10} ${y+(Y-y)*.1}L${x-8} ${y+2}M${x+(X-x)*.1+8} ${y+(Y-y)*.1+4}L${x+9} ${y+3}" stroke="${sk}" stroke-width="11" stroke-linecap="round"/>`;
 // krok 1: pojemnik z żółtą tabletką w każdej przegródce, zlecenie i procedura w głębi szafki
-const wstep=P=>scena(P,400,328,'Pojemnik na leki z siedmioma przegródkami, od poniedziałku do niedzieli. W każdej leży żółta tabletka metotreksatu, a ręka w rękawiczce wkłada ostatnią. Na zleceniu obok jest napisane: 1 tabletka na tydzień. W głębi szafki, za pudełkami, leży kartka z procedurą.',
+// po=0: układanie leków, metotreksat jeszcze w kieliszku; po=1: tabletka na każdy dzień i procedura za pudełkami
+const wstep=(P,po)=>po?scena(P,400,328,'Pojemnik na leki z siedmioma przegródkami, od poniedziałku do niedzieli. W każdej leży żółta tabletka metotreksatu, a ręka w rękawiczce wkłada ostatnią. Na zleceniu obok jest napisane: 1 tabletka na tydzień. W głębi szafki, za pudełkami, leży kartka z procedurą.',
 `${stolik(204,328)}${kartka(18,26,192,112,`${zolta(40,92,13)}${nap(60,88,'metotreksat',17,CIE,'start')}${nap(60,110,'1 tabl. na tydzień',16,ZLY,'start')}`,{tyt:'zlecenie',klips:1})}
 ${szafka(236,10,150,182,2)}<g transform="rotate(-7 300 60)"><rect x="262" y="26" width="86" height="58" rx="5" fill="#ffffff" stroke="#cfd9e4" stroke-width="2"/>${nap(305,46,'procedura',15.5,ZLY)}${linijki(272,58,[60],'#cfd9e4')}</g>${pudelko(276,78,.62,{pas:'#5b8fd0'})}${pudelko(340,80,.58,{pas:'#4aa886',w:88})}${pudelko(270,158,.6,{pas:'#d889c4',w:78})}${butelka(318,150,.42)}${butelka(350,150,.42,{ko:['#bfe6f0','#6fb6cc']})}
-${poj(10,222,336,92,i=>i<6?'cz':'c')}${zolta(318,284,11.5)}${reka(321,281,436,238,'#2f9aa0',REK)}`,{...TLO});
+${poj(10,222,336,92,i=>i<6?'cz':'c')}${zolta(318,284,11.5)}${reka(321,281,436,238,'#2f9aa0',REK)}`,{...TLO}):scena(P,400,328,'Pojemnik na leki z siedmioma przegródkami, od poniedziałku do niedzieli. W każdej leżą inne, codzienne leki. Obok stoi kieliszek z żółtą tabletką metotreksatu. Na karcie pacjentki jest napisane: metotreksat, 1 tabletka.',
+`${stolik(204,328)}${kartka(18,26,192,112,`${zolta(40,92,13)}${nap(60,88,'metotreksat',17,CIE,'start')}${nap(60,110,'1 tabletka',16.5,CIE,'start')}`,{tyt:'karta pacjentki',klips:1})}
+${szafka(236,10,150,182,2)}${pudelko(276,78,.62,{pas:'#5b8fd0'})}${pudelko(340,80,.58,{pas:'#4aa886',w:88})}${pudelko(270,158,.6,{pas:'#d889c4',w:78})}${butelka(318,150,.42)}${butelka(350,150,.42,{ko:['#bfe6f0','#6fb6cc']})}
+${kieliszek(204,184,.86)}${zolta(204,199,10.5)}${poj(32,224,336,92,()=>'c')}`,{...TLO});
 // ćwiczenie 1
 const ukl=(P,s)=>{const {k,d}=s,p=[0,1,3,5,8].indexOf(d),dru=d>7,ile=dru?d-7:d,wz=i=>i<ile;
  if(k===1&&d)return scena(P,400,408,`Pacjentka po podaniu ${d} tabletek metotreksatu${p>2?', blada':''}. Na schemacie krwi ${['','płytek i czerwonych krwinek jest dużo','płytek i czerwonych krwinek ubywa','płytek i czerwonych krwinek jest mało','zostało bardzo mało płytek i czerwonych krwinek'][p]}. W pojemniku puste przegródki: ${dru?'poniedziałek w drugim tygodniu':d}.`,
@@ -452,7 +459,7 @@ const SYT=[(P,o)=>o===null?`${kartka(20,30,226,226,`${linijki(38,90,[150,120])}<
  :`${chora(112,130,1.3)}<path d="M0 252H400V330H0Z" fill="${G('#f3b58c','#d98a62')}"/>${butelka(262,184,.98,{ko:['#bfeee0','#5fbfa4'],ety:'płukanka',ka:'#ffffff'})}${kieliszek(338,222,.86,{pl:'#a8e6d2'})}`}];
 const OPS=[['Karta wypisowa z wpisem: metotreksat 1 tabletka 1 x dz. Obok starsza pacjentka.',['Pojemnik z żółtą tabletką w każdej z siedmiu przegródek, pacjentka jest blada.','Pielęgniarka dzwoni, a w zleceniu jest teraz: w środę.']],['Pacjent mówi: w poniedziałki i w czwartki. Obok dwie żółte tabletki.',['Lekarka pyta pacjenta: ile i kiedy ostatnio?','W zleceniu wpisano poniedziałek i czwartek, w pojemniku są dwie tabletki.']],['Pacjentka z ranami w ustach mówi: boli mnie w ustach. Obok jej pojemnik, cztery przegródki są puste.',['Na stole stoją płukanka i kubek. Pojemnika nikt nie obejrzał.','Lekarka i pacjentka oglądają pojemnik. Brakuje czterech tabletek.']]];
 const syt=(P,s)=>{const o=s.o,ok=o===RP[s.n][2];return scena(P,400,330,OPS[s.n][0]+(o===null?'':' '+OPS[s.n][1][o]),`${SYT[s.n](P,o)}${o===null?'':pigula(200,302,RP[s.n][4][ok?0:1],ok?DO:ZLY)}`,{...TLO,podl:[270,'#f3b58c','#d98a62']})};
-const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=[ukl,zab,syt][s.f]('b',s)}}}
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a',0);$('pic0b').innerHTML=wstep('c',1);$('pic1').innerHTML=[ukl,zab,syt][s.f]('b',s)}}}
 
 // ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
@@ -521,7 +528,7 @@ const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
  // zapis włączamy dopiero po odczycie; stan z innej wersji lekcji, którego nie da się narysować, odrzucamy
  zapisuj=1;try{draw()}catch{S=nowy();if(i>=0){S.step=i;S.byl[i]=1}draw()}};
 // Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
-const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=($('pic0b')?.innerHTML||$('pic0')?.innerHTML)?.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 // Największe litery, przy których karta mieści się na jednej stronie A4. Każdy komputer ma inną czcionkę, więc mierzymy tuż przed drukiem. 1003 px to około 265 mm z 271.
 const zmiesc=()=>{const K=$('karta');K.classList.add('mierz');for(let f=12.6;f>8;f-=.2){K.style.fontSize=f+'pt';K.classList.toggle('gk',f<11.7);if(K.scrollHeight<=1003)break}K.classList.remove('mierz')};

@@ -40,7 +40,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
 @media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
 @media(max-width:759px){main{margin-top:10px}.hist{margin:0 -8px;padding:20px 20px 16px}.hist .meta{margin-bottom:8px}.hist h1{font-size:30px}.hist h1+p{margin-top:12px}.hist .art{margin-top:14px}.dec{padding-top:22px}.dec h2{font-size:23px}.dec .opt{margin-top:16px}}
-#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p{color:var(--ink)}
+#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p:not(.note){color:var(--ink)}#ciag .pic{margin-top:18px}#pic0b:empty{display:none}#ciag .note{margin-top:10px}
 #pytg,#hlis{scroll-margin-top:calc(var(--gora) + 16px)}
 #dopyt{display:none}@media(max-width:759px){#dopyt:not([hidden]){display:inline-flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));width:auto;z-index:4;white-space:nowrap;box-shadow:0 8px 28px -6px #0b152088}}
 .meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
@@ -90,8 +90,10 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #ktp{margin:0 0 12px;font-size:15px;color:var(--dim)}#ktore{display:flex;gap:8px;margin-bottom:12px}#ktore button{min-width:44px;border:0;border-radius:99px;white-space:nowrap;background:var(--soft);padding:0 13px;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
 .pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* trzy przyciski obok siebie: na wąskim telefonie dłuższe słowa ledwo się mieszczą, w Firefoksie litery są szersze */
+@media(max-width:400px){main #wyb .trzy button,main #wyb .para button{padding-left:10px!important;padding-right:10px!important;min-width:0;overflow-wrap:break-word}main #wyb .trzy button{font-size:15px;letter-spacing:-.01em;padding-left:5px!important;padding-right:5px!important;justify-content:center}}
 /* Krok 5 */
-#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
+#chk button{scroll-margin-bottom:76px}#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
 #chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 .txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
@@ -99,7 +101,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 /* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
 .pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
-#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+#pic0.pic,#pic0b.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
 @media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
 /* Stopka i okna */
@@ -119,7 +121,7 @@ footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta: ciaśniejszy układ. Rozmiar liter dobiera zmiesc() w silnik.js */
 #karta.gk{line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
-#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta.gk .ks{font-size:7pt;line-height:1.25}#karta a{text-decoration:none}
 :root{--hist0:#ffeedb;--hist1:#f9cfd7;--hist2:#fbe0e5;--pole:#fff4e8;--s1:#ef879c;--s2:#ffe6cb}
 /* Ciemny motyw */
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#47243e;--hist1:#702f53;--hist2:#5a2948}}
@@ -158,14 +160,15 @@ else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTime
  <div class="hist air">
   <p class="meta">Lekcja 124 · 5 minut · wersja próbna</p>
   <h1>Gastrostomia przeciekała, a&nbsp;żywienie płynęło dalej</h1>
-<p>Anglia, 2022 rok. Rak zwęził przełyk i&nbsp;starszy pacjent nie może jeść. Chirurg zakłada mu gastrostomię, czyli zgłębnik prosto do żołądka. Następnego dnia pacjenta boli brzuch i&nbsp;gorzej mu się oddycha. W&nbsp;ciągu dnia personel dwa razy zauważa przeciek. Przed północą znów przecieka. Pacjenta ogląda lekarz, a&nbsp;żywienie płynie dalej.</p>
-<p>O&nbsp;siódmej rano przeciek jest większy, a&nbsp;na brzuchu widać plamy. Chirurg przychodzi po ponad trzech godzinach i&nbsp;rozpoznaje wstrząs septyczny. Mieszanka i&nbsp;treść żołądka wylały się do brzucha. Mimo kolejnych operacji pacjent umiera niecałe dwa tygodnie później. Nie udało się ustalić, skąd wziął się przeciek.</p>
+<p>Anglia, 2022 rok. Rak zwęził przełyk i&nbsp;starszy pacjent nie może jeść. Chirurg zakłada mu gastrostomię, czyli zgłębnik prosto do żołądka. Następnego dnia pacjenta boli brzuch i&nbsp;gorzej mu się oddycha. W&nbsp;ciągu dnia personel dwa razy zauważa przeciek.</p>
+
   <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy. Raport nie opisuje opatrunku ani sprzętu do żywienia.</p>
  </div>
  <div class="dec">
   <h2 id="pytg">Wczoraj pacjentowi założono gastrostomię. Dziś boli go brzuch, a&nbsp;opatrunek przemókł drugi raz. Pompa pracuje. Co robisz najpierw?</h2>
   <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-  
+  <div id="ciag" hidden><h3>Co było dalej</h3><p>Przed północą gastrostomia znów przecieka. Pacjenta ogląda lekarz, a&nbsp;żywienie płynie dalej. O&nbsp;siódmej rano przeciek jest większy, a&nbsp;na brzuchu widać plamy.</p>
+<p>Chirurg przychodzi po ponad trzech godzinach i&nbsp;rozpoznaje wstrząs septyczny. Mieszanka i&nbsp;treść żołądka wylały się do brzucha. Mimo kolejnych operacji pacjent umiera niecałe dwa tygodnie później. Nie udało się ustalić, skąd wziął się przeciek.</p><div class="pic" id="pic0b"></div></div>
   <div class="dal"><button class="go" data-go="1" id="cta">Zostań z&nbsp;pacjentem na noc <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
  </div>
 </section>
@@ -417,8 +420,9 @@ return scena(P,400,444,`Godzina ${GODZ[k]}. Pacjent w łóżku${k>1?', blady i s
 `${okno(24,22,58,46,[0,3,2,0][k])}${zegar(132,46,.86,Math.floor(h),h%1*60)}${z===2?postac(262,224,.86,{...CHI,us:'n'}):''}${pacjent(238,k,z,pl)}${gaza(158,162,.56,m)}${zyw(346,218,on)}${kabel(`M314 170Q280 ${z===2?196:140} 236 160T160 160`,on)}
 ${pl?strzykawka(196,132,.5,{ig:0,pl:'#8fcdf0',ile:.5,kat:-28}):''}${z===2?'':k<3?dymek(116,104,['boli','boli bardziej','zimno mi','…'][k],k>1?ZLE:'#0f2438',{ox:-26}):''}
 ${w?wew(P,258,[.2,.55,.95,1.1][k],on,pl):zew(P,258,[.6,.8,1,1][k],k,on)}`,{...T,podl:[204,...(c?PODN:POD)]})};
-const pic124=P=>scena(P,400,356,'Pacjent leży w łóżku. Gaza przy gastrostomii jest mokra, a pompa podaje mieszankę. Obok stoi osoba z personelu i mówi: znowu mokro.',
-`${okno(24,24,62,50,1)}${wst(0,26,1,`${postac(218,268,.9,{...PIE,us:'o'})}${lozko(6,308,.86,{...PAC,us:'s',ko:['#8fb7e0','#4f7fb8']})}${gaza(172,226,.72,.8)}${stojak(346,16,290,[346])}${mies(346,24,.74,.6)}${pom(346,206,.62,1)}${kabel('M310 212Q276 172 240 208T174 224',1)}`)}${chmura(108,8,150,['„Znowu mokro”'],72)}`,{...NOC,podl:[276,...PODN]});
+// po=0: dzień po założeniu; po=1: noc, dalszy ciąg, pokazuje się po wyborze odpowiedzi
+const pic124=(P,po)=>scena(P,400,356,'Pacjent leży w łóżku. Gaza przy gastrostomii jest mokra, a pompa podaje mieszankę. Obok stoi osoba z personelu'+(po?' i mówi: znowu mokro.':'. Pacjent mówi: boli brzuch.'),
+`${okno(24,24,62,50,po?1:0)}${wst(0,26,1,`${postac(218,268,.9,{...PIE,us:po?'o':'n'})}${lozko(6,308,.86,{...PAC,us:'s',ko:['#8fb7e0','#4f7fb8']})}${gaza(172,226,.72,po?.8:.5)}${stojak(346,16,290,[346])}${mies(346,24,.74,.6)}${pom(346,206,.62,1)}${kabel('M310 212Q276 172 240 208T174 224',1)}`)}${po?chmura(108,8,150,['„Znowu mokro”'],72):dymek(100,184,'„boli brzuch”','#0f2438',{ox:-22})}`,{...(po?NOC:TLO),podl:[276,...(po?PODN:POD)]});
 // telefon do chirurga: kartka z czterema zdaniami
 const rozm=(P,s)=>{const L=[['a','boli brzuch','sam opatrunek'],['b','drugi raz','który raz?'],['c','żywienie stoi','żywienie?'],['d','proszę teraz','kiedyś']],q=ile(s),ok=s.r&&q===4;
 return scena(P,400,408,`Pielęgniarka dzwoni do chirurga. Na kartce: ${L.map(x=>s[x[0]]?x[1]:x[2]).join(', ')}. ${s.r?ok?'Chirurg mówi: już idę.':'Chirurg mówi: zajrzę rano.':'Chirurg słucha.'}`,
@@ -433,7 +437,7 @@ const W=[()=>`${okno(24,24,60,48,0)}${t===1?dzwoni(226,120,.8,{...PIE,us:'o'}):p
 const OP=[['Pacjent w łóżku, pompa z mieszanką stoi. Insulina nadal działa.',' Pielęgniarka mierzy cukier i pyta lekarza przez telefon, co z insuliną.',' Pacjent jest blady i spocony, nikt nie zmierzył cukru.'],['W domu pacjent siedzi na krześle, gaza przy zgłębniku jest mokra. Żona dzwoni.',' Oboje jadą do szpitala.',' Strzykawka do balonika przekreślona, zegar chodzi, pacjent czeka w domu.'],['Starsza pacjentka siedzi spokojnie, przy zgłębniku jest jedna kropla.',' Obok kartka: skóra czysta, kropla, nie boli, zgłoszone dziś.',' Podjechała niepotrzebna karetka.']][n];
 return scena(P,400,H,OP[0]+(t?OP[t]:''),`${W()}${t?pigula(200,H-28,RP[n][4][t-1],t===1?DO:ZLE):''}`,{...TLO,podl:[262,...POD]})};
 const cw=(P,s)=>s.f===2?syt(P,s):s.f===1?rozm(P,s):noc(P,s);
-const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=pic124('a');$('pic1').innerHTML=cw('b',s)}}}
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=pic124('a',0);$('pic0b').innerHTML=pic124('c',1);$('pic1').innerHTML=cw('b',s)}}}
 
 // ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
@@ -502,7 +506,7 @@ const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
  // zapis włączamy dopiero po odczycie; stan z innej wersji lekcji, którego nie da się narysować, odrzucamy
  zapisuj=1;try{draw()}catch{S=nowy();if(i>=0){S.step=i;S.byl[i]=1}draw()}};
 // Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
-const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=($('pic0b')?.innerHTML||$('pic0')?.innerHTML)?.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 // Największe litery, przy których karta mieści się na jednej stronie A4. Każdy komputer ma inną czcionkę, więc mierzymy tuż przed drukiem. 1003 px to około 265 mm z 271.
 const zmiesc=()=>{const K=$('karta');K.classList.add('mierz');for(let f=12.6;f>8;f-=.2){K.style.fontSize=f+'pt';K.classList.toggle('gk',f<11.7);if(K.scrollHeight<=1003)break}K.classList.remove('mierz')};

@@ -40,7 +40,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
 @media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
 @media(max-width:759px){main{margin-top:10px}.hist{margin:0 -8px;padding:20px 20px 16px}.hist .meta{margin-bottom:8px}.hist h1{font-size:30px}.hist h1+p{margin-top:12px}.hist .art{margin-top:14px}.dec{padding-top:22px}.dec h2{font-size:23px}.dec .opt{margin-top:16px}}
-#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p{color:var(--ink)}
+#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p:not(.note){color:var(--ink)}#ciag .pic{margin-top:18px}#pic0b:empty{display:none}#ciag .note{margin-top:10px}
 #pytg,#hlis{scroll-margin-top:calc(var(--gora) + 16px)}
 #dopyt{display:none}@media(max-width:759px){#dopyt:not([hidden]){display:inline-flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));width:auto;z-index:4;white-space:nowrap;box-shadow:0 8px 28px -6px #0b152088}}
 .meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
@@ -90,8 +90,10 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #ktp{margin:0 0 12px;font-size:15px;color:var(--dim)}#ktore{display:flex;gap:8px;margin-bottom:12px}#ktore button{min-width:44px;border:0;border-radius:99px;white-space:nowrap;background:var(--soft);padding:0 13px;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
 .pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* trzy przyciski obok siebie: na wąskim telefonie dłuższe słowa ledwo się mieszczą, w Firefoksie litery są szersze */
+@media(max-width:400px){main #wyb .trzy button,main #wyb .para button{padding-left:10px!important;padding-right:10px!important;min-width:0;overflow-wrap:break-word}main #wyb .trzy button{font-size:15px;letter-spacing:-.01em;padding-left:5px!important;padding-right:5px!important;justify-content:center}}
 /* Krok 5 */
-#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
+#chk button{scroll-margin-bottom:76px}#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
 #chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 .txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
@@ -99,7 +101,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 /* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
 .pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
-#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+#pic0.pic,#pic0b.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
 @media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
 /* Stopka i okna */
@@ -119,7 +121,7 @@ footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta: ciaśniejszy układ. Rozmiar liter dobiera zmiesc() w silnik.js */
 #karta.gk{line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
-#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta.gk .ks{font-size:7pt;line-height:1.25}#karta a{text-decoration:none}
 /* Tylko ta lekcja */
 #wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
 :root{--hist0:#ffebc2;--hist1:#f9d2b7;--hist2:#fbe2d0;--pole:#fff2d8;--s1:#f08f4a;--s2:#ffe3a8}
@@ -160,14 +162,15 @@ else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTime
  <div class="hist air">
   <p class="meta">Lekcja 117 · 5 minut · wersja próbna</p>
   <h1>Lek trafił do sąsiadki o&nbsp;podobnym nazwisku</h1>
-<p>Anglia, 2016 rok. Apteka co tydzień dowozi pacjentce leki do domu. Pewnego dnia razem z&nbsp;nimi zostaje u&nbsp;niej morfina dla kogoś innego. Ta osoba mieszka kilka domów dalej, po tej samej stronie ulicy, i&nbsp;ma bardzo podobne imię i&nbsp;nazwisko.</p>
-<p>Pomyłkę wykryto po ośmiu dniach. Dzień później pacjentkę znaleziono martwą. Cudzy lek był w&nbsp;jej domu i&nbsp;brakowało dziewięciu sztuk. <strong>Koroner powiązał śmierć z&nbsp;morfiną. Badanie wykazało też zapalenie płuc.</strong></p>
-  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy. Raport nie podaje, jak brzmiały oba nazwiska, czy leki były podpisane ani co było z&nbsp;osobą, która na morfinę czekała.</p>
+<p>Anglia, 2016 rok. Apteka co tydzień dowozi pacjentce leki do domu. Kilka domów dalej, po tej samej stronie ulicy, mieszka osoba o&nbsp;bardzo podobnym imieniu i&nbsp;nazwisku.</p>
+
+  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy. Raport nie podaje, jak brzmiały oba nazwiska.</p>
  </div>
  <div class="dec">
   <h2 id="pytg">Przy okienku stoi starsza pani: „Nowicka, po leki”. Na półce czeka torba z&nbsp;takim nazwiskiem. Co robisz, zanim ją oddasz?</h2>
   <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-  
+  <div id="ciag" hidden><h3>Co się naprawdę wydarzyło</h3><p>Pewnego dnia u&nbsp;pacjentki z&nbsp;Anglii razem z&nbsp;jej lekami zostaje morfina dla osoby, która mieszka kilka domów dalej. Pomyłkę wykryto po ośmiu dniach.</p>
+<p>Dzień później pacjentkę znaleziono martwą. Cudzy lek był w&nbsp;jej domu i&nbsp;brakowało dziewięciu sztuk. <strong>Koroner powiązał śmierć z&nbsp;morfiną. Badanie wykazało też zapalenie płuc.</strong></p><div class="pic" id="pic0b"></div><p class="note">Rysunek poglądowy. Raport nie podaje, czy leki były podpisane ani co było z&nbsp;osobą, która na morfinę czekała.</p></div>
   <div class="dal"><button class="go" data-go="1" id="cta">Stań przy okienku apteki <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
  </div>
 </section>
@@ -407,12 +410,14 @@ const blat=(y,H)=>`<path d="M0 ${y}H400V${H}H0Z" fill="${G('#ffffff','#d9d0ea')}
 const prog=(x,y,w,h,kto,co,c)=>ekran(x,y,w,h,`${nap(x+w/2,y+62,kto,15.5)}<rect x="${x+16}" y="${y+h-40}" width="${w-32}" height="28" rx="14" fill="${c}"/>${nap(x+w/2,y+h-20,co,16.5,'#ffffff')}`,{pasek:'Lista',c:FI});
 const X3=[70,200,330];
 // --- krok 1 i karta A4
-const wstep=P=>scena(P,400,312,'Ulica z czterema domami. Przy pierwszym stoją dwie torby z apteki, jedna podpisana: jej leki, druga na czerwono: cudza morfina. Przy ostatnim domu jest puste miejsce z napisem: miała trafić tutaj.',
+// ulica jest wspólna; po=0: jedna torba i dwa podobne nazwiska, po=1: dalszy ciąg, pokazuje się po wyborze odpowiedzi
+const skrz=(x,y)=>wst(x,y,1,`${cien(0,0,22,4,.2)}<path d="M0 0V-34" stroke="#8d7fb5" stroke-width="8" stroke-linecap="round"/><rect x="-35" y="-82" width="70" height="50" rx="13" fill="${G('#7d6cc4','#5b4a9c')}"/><rect x="-27" y="-62" width="54" height="23" rx="6" fill="#ffffff"/>${linijki(-19,-54,[38,27],'#8d7fb5',8).replaceAll('stroke-width="6"','stroke-width="4"')}<path d="M-18-72H18" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity=".6"/>`);
+const wstep=(P,po)=>scena(P,400,312,po?'Ulica z czterema domami. Przy pierwszym stoją dwie torby z apteki, jedna podpisana: jej leki, druga na czerwono: cudza morfina. Przy ostatnim domu jest puste miejsce z napisem: miała trafić tutaj.':'Ulica z czterema domami. Przy pierwszym stoi torba z apteki i skrzynka na listy, podpis: leki co tydzień. Kilka domów dalej jest druga skrzynka na listy, podpis: bardzo podobne nazwisko.',
 `<circle cx="338" cy="50" r="24" fill="#ffe08a"/><path d="M40 52q8-18 28-12q14-18 32 0q18-2 18 14H36q-4 0 4-2Z" fill="#ffffff" opacity=".9"/>${dom(70,188,1.24)}<g opacity=".5">${dom(168,186,.86)}${dom(248,186,.86)}</g>${dom(334,188,1.12)}<path d="M0 186Q200 180 400 186V312H0Z" fill="${G('#e6d8ea','#bfa9cf')}"/><path d="M0 186Q200 180 400 186V197Q200 191 0 197Z" fill="#ffffff" opacity=".55"/>
-${torba(50,264,.56,[],{pus:1})}${torba(122,264,.56,[],{pus:1})}<rect x="86" y="172" width="72" height="99" rx="12" fill="none" stroke="${ZLE}" stroke-width="4"/>
+${po?`${torba(50,264,.56,[],{pus:1})}${torba(122,264,.56,[],{pus:1})}<rect x="86" y="172" width="72" height="99" rx="12" fill="none" stroke="${ZLE}" stroke-width="4"/>
 <rect x="300" y="182" width="68" height="84" rx="10" fill="#ffffff" fill-opacity=".45" stroke="${FI}" stroke-width="3" stroke-dasharray="5 7"/>${nap(334,234,'?',30,FI)}
 <path d="M168 226H284" stroke="${FI}" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 12"/>
-${nap(34,294,'jej leki',16,CIE)}<rect x="76" y="277" width="126" height="26" rx="13" fill="${ZLE}"/>${nap(139,295,'cudza morfina',16,'#ffffff')}<rect x="222" y="277" width="170" height="26" rx="13" fill="${FI}"/>${nap(307,295,'miała trafić tutaj',16,'#ffffff')}`,{tlo:['#dff1fb','#ffe3cf'],blask:[330,60,140]});
+${nap(34,294,'jej leki',16,CIE)}<rect x="76" y="277" width="126" height="26" rx="13" fill="${ZLE}"/>${nap(139,295,'cudza morfina',16,'#ffffff')}<rect x="222" y="277" width="170" height="26" rx="13" fill="${FI}"/>${nap(307,295,'miała trafić tutaj',16,'#ffffff')}`:`${torba(48,264,.56,[],{pus:1})}${skrz(120,264)}${skrz(342,264)}<path d="M174 236H288" stroke="${FI}" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 12"/>${nap(231,220,'kilka domów dalej',15.5,FI)}<rect x="18" y="277" width="144" height="26" rx="13" fill="#ffffff"/>${nap(90,295,'leki co tydzień',16,CIE)}<rect x="186" y="277" width="206" height="26" rx="13" fill="${FI}"/>${nap(289,295,'bardzo podobne nazwisko',16,'#ffffff')}`}`,{tlo:['#dff1fb','#ffe3cf'],blask:[330,60,140]});
 // --- okienko
 const okienko=(P,s)=>{const k=s.k,w=s.w;
 if(k===0)return scena(P,400,420,'Okienko apteki. Starsza kobieta mówi: po leki, Nowicka, z Lipowej. Na półce stoją trzy torby: Maria Nowicka, Lipowa 12. Maria Nowacka, Lipowa 7. Marta Nowicka, Lipowa 21.',
@@ -437,7 +442,7 @@ const SYT=[(P,o)=>`${o===1?`${dzwoni(92,104,1.14,{...SYN,us:'n'})}${chmura(176,2
 const OPS=[['Okienko apteki. Mężczyzna przyszedł po leki dla mamy. Na półce stoją torby Marii Nowickiej i Marii Nowackiej, obie ze znakiem: podobne nazwisko.',['Mężczyzna wziął torbę Marii Nowackiej, obok jest znak zapytania.','Mężczyzna dzwoni do mamy i podaje datę: 9 listopada 1960. Zgadza się z etykietą Marii Nowackiej.']],['Osoba z oddziału odbiera torbę z napisem: Krawczyk, sala 4. Na dole dwaj pacjenci, obaj nazywają się Krawczyk.',['Na torbie jest teraz: Józef Krawczyk, 5.02.1944. Pasuje do jednego z nich.','Obaj pacjenci mówią: to moje. Między nimi stoi torba ze znakami zapytania.']],['Dzwoni pacjentka.',['Pacjentka dostanie nową torbę, a jej pierwsza torba i wyjęte z niej tabletki są u innej osoby.','Osoba z apteki dzwoni do mężczyzny, który ma torbę Anny Lis, i mówi: proszę nic nie brać z tej torby.']]];
 OPS[2][0]='Dzwoni pacjentka: nie dostałam swoich leków. Na ekranie jest: Anna Lis, wydane wczoraj.';
 const syt=(P,s)=>{const o=s.o,ok=o===RP[s.n][2],H=o===null?404:448;return scena(P,400,H,o===null?OPS[s.n][0]:OPS[s.n][1][o],`${SYT[s.n](P,o)}${o===null?'':`<path d="M0 404H400V448H0Z" fill="${ok?DO:ZLE}"/>${nap(200,432,RP[s.n][4][ok?0:1],18,'#ffffff')}`}`,TL)};
-const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=s.f===0?okienko('b',s):s.f===1?(s.k?marie:pytania)('b',s):syt('b',s)}}}
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a',0);$('pic0b').innerHTML=wstep('c',1);$('pic1').innerHTML=s.f===0?okienko('b',s):s.f===1?(s.k?marie:pytania)('b',s):syt('b',s)}}}
 
 // ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
@@ -506,7 +511,7 @@ const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
  // zapis włączamy dopiero po odczycie; stan z innej wersji lekcji, którego nie da się narysować, odrzucamy
  zapisuj=1;try{draw()}catch{S=nowy();if(i>=0){S.step=i;S.byl[i]=1}draw()}};
 // Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
-const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=($('pic0b')?.innerHTML||$('pic0')?.innerHTML)?.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 // Największe litery, przy których karta mieści się na jednej stronie A4. Każdy komputer ma inną czcionkę, więc mierzymy tuż przed drukiem. 1003 px to około 265 mm z 271.
 const zmiesc=()=>{const K=$('karta');K.classList.add('mierz');for(let f=12.6;f>8;f-=.2){K.style.fontSize=f+'pt';K.classList.toggle('gk',f<11.7);if(K.scrollHeight<=1003)break}K.classList.remove('mierz')};

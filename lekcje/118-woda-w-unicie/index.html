@@ -40,7 +40,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
 @media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
 @media(max-width:759px){main{margin-top:10px}.hist{margin:0 -8px;padding:20px 20px 16px}.hist .meta{margin-bottom:8px}.hist h1{font-size:30px}.hist h1+p{margin-top:12px}.hist .art{margin-top:14px}.dec{padding-top:22px}.dec h2{font-size:23px}.dec .opt{margin-top:16px}}
-#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p{color:var(--ink)}
+#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p:not(.note){color:var(--ink)}#ciag .pic{margin-top:18px}#pic0b:empty{display:none}#ciag .note{margin-top:10px}
 #pytg,#hlis{scroll-margin-top:calc(var(--gora) + 16px)}
 #dopyt{display:none}@media(max-width:759px){#dopyt:not([hidden]){display:inline-flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));width:auto;z-index:4;white-space:nowrap;box-shadow:0 8px 28px -6px #0b152088}}
 .meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
@@ -90,8 +90,10 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #ktp{margin:0 0 12px;font-size:15px;color:var(--dim)}#ktore{display:flex;gap:8px;margin-bottom:12px}#ktore button{min-width:44px;border:0;border-radius:99px;white-space:nowrap;background:var(--soft);padding:0 13px;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
 .pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* trzy przyciski obok siebie: na wąskim telefonie dłuższe słowa ledwo się mieszczą, w Firefoksie litery są szersze */
+@media(max-width:400px){main #wyb .trzy button,main #wyb .para button{padding-left:10px!important;padding-right:10px!important;min-width:0;overflow-wrap:break-word}main #wyb .trzy button{font-size:15px;letter-spacing:-.01em;padding-left:5px!important;padding-right:5px!important;justify-content:center}}
 /* Krok 5 */
-#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
+#chk button{scroll-margin-bottom:76px}#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
 #chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 .txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
@@ -99,7 +101,7 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 /* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
 .pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
-#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+#pic0.pic,#pic0b.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
 @media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
 /* Stopka i okna */
@@ -119,7 +121,7 @@ footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta: ciaśniejszy układ. Rozmiar liter dobiera zmiesc() w silnik.js */
 #karta.gk{line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
-#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta.gk .ks{font-size:7pt;line-height:1.25}#karta a{text-decoration:none}
 /* Tylko ta lekcja */
 #wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
 :root{--hist0:#f9dcf3;--hist1:#d7c0e9;--hist2:#e5d6f1;--pole:#fbe9f7;--s1:#9a62c9;--s2:#f7cdee}
@@ -160,14 +162,15 @@ else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTime
  <div class="hist air">
   <p class="meta">Lekcja 118 · 5 minut · wersja próbna</p>
   <h1>Bakterie w&nbsp;wodzie z&nbsp;fotela dentystycznego</h1>
-<p>Stany Zjednoczone, 2015 rok. Szpital zgłasza dziewięcioro dzieci, u&nbsp;których stwierdzono lub podejrzewano zakażenie tą samą bakterią. Wszystkie leczyły zęby mleczne w&nbsp;jednym gabinecie. Bakteria jest tam w&nbsp;wodzie z&nbsp;każdego z&nbsp;siedmiu stanowisk. Według raportu to ta woda wywołała zakażenia.</p>
-<p>Raport opisuje 20 chorych dzieci: 11 zakażeń potwierdzono, 9 uznano za prawdopodobne. Wszystkie dzieci były w&nbsp;szpitalu, siedemnaścioro operowano. Do kwietnia 2016 nikt nie zmarł. Takie zakażenia są rzadkie, a&nbsp;nieleczona próchnica też szkodzi.</p>
-  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy. Unit to urządzenie przy fotelu, które podaje wodę do końcówek. Osad w&nbsp;jego przewodzie jest mocno powiększony.</p>
+<p>Stany Zjednoczone, 2015 rok. Do gabinetu, w&nbsp;którym jest siedem stanowisk, przychodzą dzieci na leczenie zębów mlecznych. Na każdym stanowisku płynie woda.</p>
+
+  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy. Unit to urządzenie przy fotelu, które podaje wodę do końcówek.</p>
  </div>
  <div class="dec">
   <h2 id="pytg">Poniedziałek rano, pierwsze dziecko siedzi już w&nbsp;fotelu. Woda w&nbsp;kubku jest przejrzysta, a&nbsp;na karcie unitu nie ma żadnych wpisów. Co robisz?</h2>
   <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-  
+  <div id="ciag" hidden><h3>Co się naprawdę wydarzyło</h3><p>Szpital w&nbsp;Stanach Zjednoczonych zgłasza dziewięcioro dzieci, u&nbsp;których stwierdzono lub podejrzewano zakażenie tą samą bakterią. Wszystkie leczyły zęby mleczne w&nbsp;jednym gabinecie. Bakteria jest tam w&nbsp;wodzie z&nbsp;każdego z&nbsp;siedmiu stanowisk. Według raportu to ta woda wywołała zakażenia.</p>
+<p>Raport opisuje 20 chorych dzieci: 11 zakażeń potwierdzono, 9 uznano za prawdopodobne. Wszystkie dzieci były w&nbsp;szpitalu, siedemnaścioro operowano. Do kwietnia 2016 nikt nie zmarł. Takie zakażenia są rzadkie, a&nbsp;nieleczona próchnica też szkodzi.</p><div class="pic" id="pic0b"></div><p class="note">Rysunek poglądowy. Osad w&nbsp;przewodzie unitu jest mocno powiększony.</p></div>
   <div class="dal"><button class="go" data-go="1" id="cta">Stań przy tym fotelu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
  </div>
 </section>
@@ -300,13 +303,13 @@ else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTime
 {
 // ===== Treść tej lekcji =====
 const INFO={nr:'118',lista:'Woda w unitach: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to teraz: podejdźcie do najbliższego unitu i znajdźcie datę ostatniego odkażania przewodów oraz ostatni wynik badania wody.',karta:'Karta dla gabinetu stomatologicznego',
-odprawa:`W USA po leczeniu zębów mlecznych w jednym gabinecie zachorowało 20 dzieci: 11 zakażeń potwierdzono, 9 uznano za prawdopodobne. Wszystkie były w szpitalu, 17 operowano, nikt nie zmarł (stan z kwietnia 2016). Według raportu źródłem była woda z unitów. Takie zakażenia są rzadkie. Nieleczona próchnica też szkodzi, więc leczenia zębów nie odkładamy.
+odprawa:`W USA po leczeniu zębów mlecznych w jednym gabinecie zachorowało 20 dzieci (11 zakażeń potwierdzonych, 9 prawdopodobnych). Wszystkie były w szpitalu, 17 operowano, nikt nie zmarł (stan z kwietnia 2016). Według raportu źródłem była woda z unitów. Takie zakażenia są rzadkie, a próchnica też szkodzi, więc leczenia nie odkładamy.
 
 Prosimy o sześć rzeczy:
-1. Zanim włączymy końcówkę, patrzymy na kartę unitu: kiedy odkażono przewody i zbadano wodę. Nie ma wpisu? Najpierw pytamy osobę odpowiedzialną.
-2. Przewody odkażamy według instrukcji producenta, gdy nie ma pacjenta, i wypłukujemy środek. Samo spuszczanie wody nie wystarczy.
+1. Przed włączeniem końcówki patrzymy na kartę unitu: kiedy odkażono przewody i zbadano wodę. Nie ma wpisu? Pytamy osobę odpowiedzialną.
+2. Przewody odkażamy bez pacjenta, według instrukcji producenta, i wypłukujemy środek. Samo spuszczanie wody nie wystarczy.
 3. Do zabiegu chirurgicznego: jałowy płyn i jałowy sprzęt, z pominięciem unitu. Przy leczeniu miazgi CDC radzi rozważyć płyn jałowy lub odkażający, decyduje dentysta.
-4. Dziecku po leczeniu zęba powoli rośnie guzek na szyi? Lekarz w najbliższych dniach. Trzeba mu powiedzieć o zębach, także po kilku miesiącach.
+4. Po leczeniu zęba powoli rośnie guzek na szyi? Lekarz w najbliższych dniach. Mówimy mu o zębie, także po kilku miesiącach.
 5. Twarz, szyja lub dno jamy ustnej szybko puchnie, trudno otworzyć usta lub połykać albo jest gorączka i senność? Lekarz od razu, poza szpitalem 112.
 6. Źle oddycha, nie może połknąć śliny, jest sine, trudno je obudzić albo po leku nagle spuchło lub ma wysypkę? Zespół resuscytacyjny, a gdy go nie ma, 112. Zostajemy przy dziecku. Po leku leży i nie wstaje, nawet gdy mu lepiej. Trudno mu oddychać? Może siedzieć. Nie reaguje i nie oddycha prawidłowo? Tak samo i od razu resuscytacja.
 
@@ -421,8 +424,9 @@ const wpis=(x,y,a,b,ok)=>`${nap(x,y,a,16,SZA,'start')}${nap(x,y+23,b,18,ok?DO:ZL
 // karta unitu z dwoma wpisami
 const karta=(x,y,w,a,b,oa,ob)=>kartka(x,y,w,166,wpis(x+16,y+64,'odkażanie',a,oa)+wpis(x+16,y+116,'badanie wody',b,ob),{tyt:'Karta unitu',klips:1});
 // krok 1
-const wstep=P=>scena(P,400,322,'Gabinet stomatologiczny. Dziecko leży w fotelu z otwartymi ustami, a stomatolog w maseczce trzyma końcówkę. Woda w kubku na unicie jest przejrzysta, a lupa pokazuje w przewodzie osad i bakterie.',
-`${lampaF(56,44,150)}${stoi(170,276,.88,ST)}${fotel(140,304,.92,D1)}${waz('M121 134C152 122 166 150 184 192C204 240 252 258 300 236')}${unit(338,304,.98)}${konc(66,166,.9,-14)}${reka('152 130','140 178',98,141,.88,-14)}${kubek(364,147,.8)}${lup(254,68,51,{zar:4})}`,{...TLO,podl:[238,...POD]});
+// po=0: zwykły zabieg i pusta karta unitu; po=1: dalszy ciąg, pokazuje się po wyborze odpowiedzi
+const wstep=(P,po)=>scena(P,400,322,'Gabinet stomatologiczny. Dziecko leży w fotelu z otwartymi ustami, a stomatolog w maseczce trzyma końcówkę. Woda w kubku na unicie jest przejrzysta'+(po?', a lupa pokazuje w przewodzie osad i bakterie.':'. Na ścianie wisi pusta karta unitu.'),
+`${lampaF(56,44,150)}${stoi(170,276,.88,ST)}${fotel(140,304,.92,D1)}${waz('M121 134C152 122 166 150 184 192C204 240 252 258 300 236')}${unit(338,304,.98)}${konc(66,166,.9,-14)}${reka('152 130','140 178',98,141,.88,-14)}${kubek(364,147,.8)}${po?lup(254,68,51,{zar:4}):kartka(206,30,124,104,[0,1].map(i=>`<rect x="220" y="${80+i*23}" width="96" height="16" rx="5" fill="#f4f6fa" stroke="#c3cfdd" stroke-width="2" stroke-dasharray="5 4"/>`).join(''),{tyt:'Karta unitu',klips:1})}`,{...TLO,podl:[238,...POD]});
 // ćwiczenie 1
 const zabieg=(o,c,uc)=>`${lampaF(56,50,160)}${stoi(172,292,.92,ST)}${fotel(142,322,.96,o,c)}${waz('M120 145C152 132 168 162 186 206C206 254 248 276 296 252')}${unit(334,322,1,uc)}${konc(66,178,.92,-14)}${reka('154 139','142 190',98,152,.92,-14)}${kubek(360,163,.8)}`;
 const gab=(o,d,c)=>`${zabieg(o,c)}${kal(346,60,1,d)}`;
@@ -457,7 +461,7 @@ t=>{const g=(x,y,s,u)=>osoba(x,y,s,{...MALA,us:u})+guzek(x,y,s);return t===1?`${
  :t===2?`${g(122,176,1.34,'s')}${kartka(236,74,140,122,`${nap(252,142,'kontrola',18,CIE,'start')}${nap(252,170,'za pół roku',18,ZLE,'start')}`,{tyt:'Wpis'})}`:`${osoba(84,152,1.14,LEK)}${g(258,176,1.36,'n')}${dymek(262,52,'„rośnie od 3 tygodni”',CIE,{w:192})}`}];
 const OP=[['Szafka w gabinecie. Na środkowej półce jest puste miejsce ze znakiem zapytania. Obok asystentka mówi: nie ma soli.','Asystentka przyniosła butelkę z napisem: jałowa sól.','Z końcówki w dłoni kapie woda. Lupa pokazuje przewód bez osadu, ale w wodzie są pojedyncze bakterie.'],['Pusty fotel i unit, który stał nieużywany. Kalendarz pokazuje 14 dni urlopu.','Lupa pokazuje przewód bez osadu. Obok stoi butelka ze środkiem do unitu.','Lupa pokazuje przewód, w którym płynie woda, a osad na ściankach został. Kubek z wodą jest przejrzysty.'],['Lekarz ogląda dziewczynkę, która ma mały guzek na szyi. Napis: rośnie od 3 tygodni.','Lekarz pyta: czy leczyła ostatnio zęby? Mama odpowiada: tak, latem. Między nimi siedzi dziewczynka z guzkiem na szyi.','Dziewczynka z guzkiem na szyi jest smutna. We wpisie jest: kontrola za pół roku.']];
 const trzecia=(P,s)=>{const R=RP[s.n],t=s.o===null?0:s.o===R[2]?1:2;return scena(P,400,340,OP[s.n][t],`${SC[s.n](t)}${t?pigula(s.n===1?148:200,316,R[4][t-1],t===1?DO:ZLE):''}`,{...TLO,podl:[252,...POD]})};
-const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=s.f===0?pierwsza('b',s):s.f===1?druga('b',s):trzecia('b',s)}}}
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a',0);$('pic0b').innerHTML=wstep('c',1);$('pic1').innerHTML=s.f===0?pierwsza('b',s):s.f===1?druga('b',s):trzecia('b',s)}}}
 
 // ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
@@ -526,7 +530,7 @@ const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
  // zapis włączamy dopiero po odczycie; stan z innej wersji lekcji, którego nie da się narysować, odrzucamy
  zapisuj=1;try{draw()}catch{S=nowy();if(i>=0){S.step=i;S.byl[i]=1}draw()}};
 // Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
-const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=($('pic0b')?.innerHTML||$('pic0')?.innerHTML)?.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 // Największe litery, przy których karta mieści się na jednej stronie A4. Każdy komputer ma inną czcionkę, więc mierzymy tuż przed drukiem. 1003 px to około 265 mm z 271.
 const zmiesc=()=>{const K=$('karta');K.classList.add('mierz');for(let f=12.6;f>8;f-=.2){K.style.fontSize=f+'pt';K.classList.toggle('gk',f<11.7);if(K.scrollHeight<=1003)break}K.classList.remove('mierz')};
