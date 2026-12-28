@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o noworodku, który stękał w nocy</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku dla położnych, pielęgniarek i lekarzy z oddziałów położniczych i noworodkowych. Noworodek zaczął stękać w nocy, a przy dwóch wizytach u mamy nikt nie dowiedział się, że rodzice się martwią. Uczestnik robi nocny obchód, pyta rodziców na różne sposoby, słucha oddechu dziecka, wzywa pomoc i składa meldunek. Krótki test i pytania o własny oddział. Szkolenie, e-learning, noworodek, stękanie, duszność, sepsa, paciorkowiec grupy B, GBS, położnictwo, obawy rodziców, neonatolog, bezpieczeństwo pacjenta.">
+<style>
+/* Na ekranie jedna myśl, reszta schodzi z drogi. */
+:root{color-scheme:light dark;--bg:#fff;--card:#fff;--ink:#0f2438;--text:#3a5063;--dim:#566b7d;--line:#8195a6;--faint:#e3e9ee;--soft:#f3f6f8;--focus:#1a62d8;--accent:#006f70;--btn:#007773;--btnt:#fff;--ok:#08614c;--okb:#e6f6ee;--bad:#a3301e;--badb:#fff1ec;--gora:64px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-.022em;line-height:1.16;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.5vw,56px);line-height:1.05;letter-spacing:-.035em}h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.03em}h2.m{font-size:clamp(25px,2.8vw,34px)}h3{font-size:19px}
+h1:focus,h2:focus,h3:focus{outline:0}
+p{margin:.8em 0 0;max-width:62ch;color:var(--text)}strong{color:var(--ink)}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+button{font-family:inherit;font-size:17px;font-weight:600;line-height:1.35;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+section[hidden],[hidden]{display:none!important}
+.ik{display:inline-block;flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+/* Jeden wiersz u góry: znak akademii i pięć kroków. Pozostałe strony portalu są na stronie startowej. */
+html .aka{position:absolute;left:0;right:0;z-index:6;background:none;color:var(--ink);pointer-events:none;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+html .aka div{width:min(1100px,100% - max(6vw,40px));max-width:none;padding:0}html .aka a{display:none}
+html .aka .dom{display:inline-flex;pointer-events:auto;color:var(--ink);font-size:17px;font-weight:650;letter-spacing:-.02em;gap:10px;border:0;min-height:var(--gora)}html .aka .dom:focus-visible{outline-color:var(--focus)}
+html .aka .dom::before{content:"";width:28px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23008581' d='M13 5Q13 2 16 2h8q3 0 3 3v8h8q3 0 3 3v8q0 3-3 3h-8v8q0 3-3 3h-8q-3 0-3-3v-8H5q-3 0-3-3v-8q0-3 3-3h8Z'/%3E%3Cpath d='M2 21H13l4-7 5 13 4-8 2 2h10' stroke='%23fff' stroke-linejoin='round' fill='none' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Pięć kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg)}
+nav div{width:min(1100px,100% - max(6vw,40px));margin:auto;display:flex;justify-content:flex-end;gap:26px}
+nav button{background:none;border:0;padding:0;min-height:var(--gora);font-size:15.5px;font-weight:500;color:var(--dim);box-shadow:inset 0 -2px transparent}
+nav button.byl{color:var(--ink)}nav button[aria-current]{color:var(--accent);font-weight:700;box-shadow:inset 0 -3px var(--btn)}
+@media(max-width:759px){html .aka{position:static}html .aka .dom{min-height:52px}nav div{gap:6px;padding-bottom:8px;display:grid;grid-template-columns:1.35fr 1.05fr 1.2fr .8fr .85fr;justify-content:stretch}nav button{min-height:44px;font-size:13.5px;letter-spacing:-.02em;text-align:center;border-top:3px solid var(--faint);box-shadow:none}nav button.byl{border-color:var(--line)}nav button[aria-current]{border-color:var(--btn);box-shadow:none}}
+/* Miejsce na treść */
+main{width:min(1100px,100% - max(6vw,40px));margin:18px auto 0}
+main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{from{opacity:0;transform:translateY(8px)}}
+.in{padding:0}.two{display:grid;gap:26px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center}.two.top{align-items:start}}
+.note{font-size:14.5px;color:var(--dim)}
+/* Krok 1: historia i jedno pytanie */
+.hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
+@media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
+@media(max-width:759px){.hist{margin:0 -8px}}
+.meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
+.dec h2{font-size:clamp(26px,2.8vw,36px)}.art{margin-top:28px}.art .pic svg{max-height:320px}@media(max-width:759px){.art .pic svg{max-height:270px}}
+.os{list-style:none;margin:20px 0 0;padding:0}.os li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 16px;padding-bottom:14px}.os b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* Przyciski */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:99px;padding:13px 26px;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px}
+#cta,#nast{scroll-margin:0 0 24px}
+.link{background:none;border:0;padding:0;color:var(--accent);text-align:left}
+.dal{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:28px}
+@media(max-width:759px){.go{width:100%}}
+@media(hover:hover){.link:hover{text-decoration:underline;text-underline-offset:4px}.go:hover{filter:brightness(.93)}}
+/* Odpowiedzi. Znaki ✓ i × są w stylu, żeby nie trafiały do tekstu przycisku. */
+.pic svg{display:block;width:100%;max-width:440px;max-height:460px;margin:auto}.pic text{font-size:17px;font-weight:600}.pic svg>rect:first-child{stroke:none;fill:var(--pole)}.art .pic svg>rect:first-child{fill:none}
+.opt{display:grid;gap:10px;margin-top:26px}
+.opt button{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;background:var(--soft);border:2px solid transparent;border-radius:16px;padding:16px 18px;min-height:64px;font-weight:550}
+.opt button.yes{background:var(--okb);color:var(--ok);border-color:var(--ok)}.opt button.yes::after{content:"✓"}.opt button.no{background:var(--badb);color:var(--bad);border-color:var(--bad)}.opt button.no::after{content:"×"}.opt button::after{font-size:21px;font-weight:700}
+@media(hover:hover){.opt button:not(.yes):not(.no):hover{border-color:var(--line)}}
+.fb{margin-top:22px;color:var(--text);scroll-margin:90px 0 20px}.fb:empty{display:none}.fb b{display:block;font-size:20px;letter-spacing:-.02em;color:var(--ink)}.fb.dobrze b{color:var(--ok)}.fb.zle b{color:var(--bad)}
+/* Krok 2: rysunek pierwszy, obok sterowanie */
+#s1 .air .in>h2{margin-bottom:22px}#s1>.in>p{max-width:70ch;margin-top:26px!important;font-size:14.5px;color:var(--dim)}
+#pic1.pic{background:var(--pole);border-radius:28px;padding:14px}
+.ctl,#s1 #wyb{display:grid;gap:9px}#s1 #wyb:not(:empty){margin:0 0 9px}
+.ctl button,#s1 #wyb button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--soft);border:2px solid transparent;border-radius:14px;padding:12px 16px;min-height:54px;text-align:left;font-weight:600}
+.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%;color:var(--accent)}.ctl button[aria-pressed=true],#s1 #wyb button[aria-pressed=true]{background:var(--okb);color:var(--ok);border-color:var(--ok)}.ctl button[aria-pressed=true] span{color:inherit}
+.fazy{display:flex;flex-wrap:wrap;gap:2px 20px;margin:-10px 0 20px;padding:0;list-style:none;font-size:15px;color:var(--dim)}.fazy li[aria-current]{color:var(--accent);font-weight:700}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:0 0 16px}.read dt{font-size:14.5px;color:var(--dim)}.read dd{margin:0;font-size:22px;font-weight:700;letter-spacing:-.03em;line-height:1.2}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+#s1 .fb{color:var(--ink);font-weight:550;margin-top:0}
+@media(max-width:759px){#s1 #pic1.pic{padding:10px;margin:0 -8px}#s1 #pic1.pic svg{max-height:42vh}}
+/* Krok 3: duże zdanie, wykres, stan nagły, cztery sytuacje */
+.hero{padding:clamp(14px,4vw,48px) 0 0}.hero{position:relative}.hero::before{content:"";position:absolute;z-index:-1;inset:-140px 0 -40px;background:radial-gradient(38% 50% at 40% 36%,var(--s1),transparent),radial-gradient(36% 46% at 63% 30%,var(--s2),transparent);opacity:.2;pointer-events:none}
+.hero h2{font-size:clamp(33px,5vw,58px);line-height:1.05;letter-spacing:-.036em;max-width:17ch}.hero p:not(.note){font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin-top:22px;max-width:56ch}
+.wykres{margin-top:34px}.wykres>.miara{margin-top:0}
+@media(min-width:960px){.hero.obok{display:grid;grid-template-columns:7fr 5fr;gap:0 72px;grid-template-rows:auto 1fr}.hero.obok>*{grid-column:1}.hero.obok .wykres{grid-column:2;grid-row:1/4;align-self:center;margin-top:0}.hero.obok .miara{margin:0}.hero.obok h2{font-size:52px}}
+.miara{margin:34px 0 0;display:grid;gap:20px;max-width:760px}.miara dt{font-weight:650}.miara dd{margin:7px 0 0;color:var(--text)}.miara i{display:block;height:26px;border-radius:8px;background:var(--btn);margin-bottom:5px}.miara .pusta{background:none;border:2.5px dashed var(--btn)}.miara .zle i{background:var(--bad)}.miara .zle i.pusta{background:none;border-color:var(--bad)}.miara .zle span{color:var(--bad);font-weight:700}
+.nagle{margin-top:clamp(44px,6vw,76px);border-radius:28px;background:var(--badb);padding:clamp(24px,4vw,48px)}.nagle h2{font-size:clamp(25px,2.8vw,34px);color:var(--bad);max-width:24ch}.nagle h2 .ik{display:block;width:34px;height:34px;margin-bottom:12px}.nagle h3{margin-top:30px}.nagle>p{font-size:15.5px;color:var(--ink)}
+@media(max-width:759px){.nagle{margin-left:-8px;margin-right:-8px}}
+.obj{list-style:none;margin:20px 0 0;padding:0;columns:2;column-gap:24px;font-weight:600}.obj li{break-inside:avoid;padding:4px 0;line-height:1.3}@media(min-width:900px){.obj{columns:3}}
+.kogo{margin:22px 0 0}.kogo div{display:grid;gap:2px 34px;padding:14px 0;border-top:1px solid var(--bad)}.kogo dt{color:var(--ink)}.kogo dd{margin:0;font-weight:700;color:var(--bad)}@media(min-width:760px){.kogo div{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.kroczki{margin:18px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:14px;max-width:66ch}.kroczki li{counter-increment:n;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}.kroczki li::before{content:counter(n);font-weight:700;font-size:20px;line-height:1.3;color:var(--bad)}
+.blok{margin-top:clamp(44px,6vw,76px)}
+.ikony{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:30px 52px}@media(min-width:680px){.ikony{grid-template-columns:1fr 1fr}}
+.ikony li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 16px;align-items:start}.ikony .ik{width:36px;height:36px;color:var(--accent);stroke-width:1.5}.ikony b{display:block;font-size:19px;line-height:1.3;letter-spacing:-.015em}.ikony span{display:block;color:var(--text)}.ikony strong{display:block;color:var(--accent);font-weight:650}
+.wiecej{border-bottom:1px solid var(--faint)}.zw{border-top:1px solid var(--faint)}.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:62px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font-size:28px;font-weight:300;color:var(--accent)}.zw[open] summary::after{content:"−"}.zw[open]{padding-bottom:22px}.zw summary+p{margin-top:0}
+.lista{margin:0;padding:0 0 0 1.1em;color:var(--text);max-width:66ch}.lista li{margin-top:.45em}.lista li:first-child{margin-top:0}
+/* Krok 4: jedno pytanie naraz */
+.quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ktore{display:flex;gap:8px;margin-bottom:26px}#ktore button{width:44px;border:0;border-radius:50%;background:var(--soft);padding:0;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
+.pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* Krok 5 */
+#chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
+.nastepna{display:flex;align-items:center;gap:20px;margin-top:clamp(44px,6vw,76px);color:var(--ink);text-decoration:none}.nastepna svg{width:112px;height:112px;border-radius:22px;flex:none}.nastepna small{display:block;font-size:15px;color:var(--dim)}.nastepna b{font-size:clamp(20px,2.4vw,27px);line-height:1.2;letter-spacing:-.022em}
+.konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+/* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
+.pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
+#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+@media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
+/* Stopka i okna */
+footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items:start;gap:4px 40px;font-size:14px}footer p{margin:0;color:var(--dim);max-width:78ch;padding-top:11px}footer .link{font-size:14.5px;flex:none}@media(max-width:759px){footer{flex-direction:column}}
+.gora{display:flex;justify-content:space-between;align-items:center;gap:14px}.gora h2{font-size:26px}dialog{background:var(--card);color:var(--ink);border:0;border-radius:28px;padding:28px;width:min(94%,620px);max-height:88vh;overflow:auto}dialog::backdrop{background:#071d32a6}dialog .gora button{background:none;border:0;width:44px;padding:0;display:grid;place-items:center}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis,footer,.licz{display:none!important}main,main>section{width:auto;margin:0;padding:0;border:0;box-shadow:none}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:12.6pt/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:10pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1,#karta h2{letter-spacing:-.02em}#karta p,#karta a{color:#000}#karta h1{font-size:28pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg[width]{width:auto;height:auto;max-width:100%;margin:auto}#karta svg text{font-size:17px;font-weight:600}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:16.5pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font-size:19pt;line-height:1;font-weight:700}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+/* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
+.kd #karta.gk{font-size:11.6pt;line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+:root{--hist0:#ffe4dd;--hist1:#efbfd2;--hist2:#f4d5e2;--pole:#ffede9;--s1:#d65f8f;--s2:#ffd8cf}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#331d3b;--hist1:#4e224e;--hist2:#402044}}
+:root[data-theme=dark]{--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#331d3b;--hist1:#4e224e;--hist2:#402044}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+.oc{position:relative;z-index:7;background:#ffe9a8;color:#3b2a05;margin:0;max-width:none;padding:8px max(4vw,16px);font:500 14.5px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;text-align:center}.oc a{color:inherit;text-underline-offset:3px}@media print{.oc{display:none!important}}
+</style>
+<p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div></div>
+<script>
+{const N='121',K='akademia-postep';
+if(window.name==='podglad'){for(const e of document.querySelectorAll('.aka,.oc'))e.hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+ <div class="hist air">
+  <p class="meta">Lekcja 121 · 5 minut · wersja próbna</p>
+  <h1>Noworodek stękał w&nbsp;nocy</h1>
+<p>Anglia. Dziewczynka rodzi się po południu przez cięcie cesarskie, w&nbsp;dobrym stanie. Kilka minut po północy, na oddziale położniczym, zaczyna stękać przy oddychaniu. Nie ma jeszcze dziesięciu godzin.</p>
+<p>Około 00:30 zagląda do mamy ktoś z&nbsp;zespołu położnych, około 02:30 położna. Rodziców martwi płacz i&nbsp;oddech córki, ale nikt nie pyta tak, żeby mogli o&nbsp;tym powiedzieć. Dopiero około 7:00 personel zauważa, że dziecko oddycha z&nbsp;wysiłkiem. To sepsa, a&nbsp;antybiotyk dziewczynka dostaje dopiero o&nbsp;10:00. Umiera przed upływem pierwszej doby.</p>
+  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy. Raport nie podaje, czy w&nbsp;czasie nocnych wizyt stękanie było słychać ani o&nbsp;co wtedy zapytano.</p>
+ </div>
+ <div class="dec">
+  <h2>Noc na położnictwie. Wchodzisz do mamy po cięciu cesarskim, dziecko leży obok. Co robisz?</h2>
+  <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+  <div class="dal"><button class="go" data-go="1" id="cta">Zacznij nocny obchód <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+ </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Nocny obchód</li><li>Zapytaj inaczej</li><li>Zawołaj pomoc</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rodzina i&nbsp;wszystkie rozmowy w&nbsp;ćwiczeniu są wymyślone. Z&nbsp;raportu pochodzą godziny wizyt: około 00:30 i&nbsp;02:30, i&nbsp;to, że około 7:00 zauważono, jak dziecko oddycha.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
+</section>
+
+<section id="s2">
+  <div class="hero obok">
+    <h2>Rodzice się martwili, a&nbsp;personel o&nbsp;tym nie wiedział</h2>
+    <p>Biegła położna mówiła przed koronerem o&nbsp;„otwartej przestrzeni”. Potrzebne są do niej trzy rzeczy: pytanie, które pozwala powiedzieć o&nbsp;obawie, czas na odpowiedź i&nbsp;zachowanie, przy którym rodzice nie boją się odezwać.</p>
+    <p>Nie wiemy, o&nbsp;co zapytano tamtej nocy. Raport mówi tylko, że rodzice nie mieli okazji powiedzieć o&nbsp;swoich obawach.</p>
+    <div class="wykres"><svg viewBox="0 0 340 176" width="340" style="display:block;width:100%;max-width:420px;height:auto;font-size:15px;font-weight:600" role="img" aria-label="Oś czasu od północy do godziny 10. Około 00:06 pierwszy objaw, około 00:30 i 02:30 wizyty u mamy, około 7:00 personel zauważa trudny oddech, o 10:00 dziecko dostaje antybiotyk."><path d="M20 88H326" style="stroke:var(--line);stroke-width:4;stroke-linecap:round"/><path d="M23 88H230" style="stroke:var(--bad);stroke-width:16;stroke-linecap:round;opacity:.5"/><circle cx="23" cy="88" r="10" style="fill:var(--bad)"/><g style="fill:var(--btn)"><circle cx="41" cy="88" r="8"/><circle cx="95" cy="88" r="8"/><circle cx="230" cy="88" r="10"/><circle cx="320" cy="88" r="10"/></g><g style="fill:var(--ink)"><text x="8" y="28">00:06</text><text x="8" y="48" style="fill:var(--bad)">pierwszy objaw</text><text x="230" y="28" text-anchor="middle">7:00</text><text x="230" y="48" text-anchor="middle">zauważono</text><text x="36" y="126">00:30 i&#160;02:30</text><text x="36" y="146">wizyty u&#160;mamy</text><text x="334" y="126" text-anchor="end">10:00</text><text x="334" y="146" text-anchor="end">antybiotyk</text></g><path d="M23 56V74M230 56V74" style="stroke:var(--line);stroke-width:3;stroke-linecap:round"/></svg>
+    <p class="note">Godziny z&nbsp;raportu, pierwsze cztery są przybliżone. Raport nie mówi, czy stękanie było słychać przez cały ten czas.</p></div>
+  </div>
+  <div class="nagle">
+    <h2><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg>Noworodek stęka albo oddycha z&nbsp;wysiłkiem</h2>
+    <p><strong>Zostań przy nim i&nbsp;wołaj pomoc dzwonkiem, telefonem albo głosem.</strong> Stękanie ma różne przyczyny. Nie musisz ich rozpoznać, żeby zadzwonić.</p>
+    <dl class="kogo">
+      <div><dt>Jest różowy i&nbsp;reaguje, ale stęka, wciąga klatkę piersiową lub brzuch pod żebra albo rusza skrzydełkami nosa</dt><dd>Natychmiast neonatolog lub pediatra dyżurny. Nie może przyjść od razu? Zespół resuscytacyjny, a&nbsp;gdy go nie ma, 112</dd></div>
+      <div><dt>Ma choć jeden cięższy objaw: jest siny, blady, szary lub wiotki, trudno go obudzić, ma drgawki albo przerwy w&nbsp;oddechu</dt><dd>Od razu zespół resuscytacyjny, a&nbsp;gdy go nie ma, 112</dd></div>
+      <div><dt>Nie oddycha, łapie tylko pojedyncze oddechy albo nie reaguje i&nbsp;nie oddycha prawidłowo</dt><dd>Wołaj zespół lub 112 i&nbsp;zacznij resuscytację</dd></div>
+      <div><dt>Nie chce jeść, jest ospały, ciągle płacze, ma 38°C lub więcej albo mniej niż 36°C</dt><dd>Lekarz od razu</dd></div>
+      <div><dt>Jest w&nbsp;domu i&nbsp;ma którykolwiek z&nbsp;tych objawów</dt><dd>112. Ma tylko taką temperaturę? Od razu do szpitala</dd></div>
+    </dl>
+    <p>Neonatologa lub pediatrę wołaj najpierw tylko tam, gdzie są na miejscu. Na innych oddziałach do dziecka, które stęka, od razu wołaj zespół resuscytacyjny, tak jak w&nbsp;lekcjach 86 i&nbsp;96.</p>
+    <ol class="kroczki"><li><span><strong>Odsłoń klatkę piersiową tylko na chwilę,</strong> żeby dziecko nie zmarzło. Na ciemnej skórze sprawdź kolor ust i&nbsp;języka.</span></li><li><span><strong>Patrz na dziecko, dopóki ktoś nie przyjdzie.</strong> Robi się gorzej? Zespół resuscytacyjny.</span></li><li><span><strong>Powiedz lekarzowi:</strong> ile godzin ma dziecko, co słychać i&nbsp;widać, od kiedy, co mówią rodzice.</span></li></ol>
+    <p>Objawy pochodzą z&nbsp;raportu, od CDC i&nbsp;NHS. Kogo wezwać, to nasza rada. Pierwszeństwo ma procedura oddziału.</p>
+  </div>
+  <div class="blok">
+    <h2 class="m">Dlaczego łatwo to przeoczyć</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 11v.1M15 11v.1M9 15c1.800 1.600 4.200 1.600 6 0M12 3c-2 1.500-.5 3.500 1.500 3"/></svg><div><b>Przychodzisz do mamy</b><span>Sprawdzasz opatrunek, krwawienie i&nbsp;ból. Dziecko leży obok i&nbsp;łatwo uznać, że śpi.</span><strong>Za każdym razem nachyl się też nad dzieckiem.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v13h-9l-5 4v-4H3zM8 9h8M8 12.500h5"/></svg><div><b>„Wszystko dobrze?”</b><span>Najłatwiej odpowiedzieć „tak”.</span><strong>Zapytaj: „Co Państwa niepokoi u&nbsp;dziecka?” i&nbsp;poczekaj w&nbsp;ciszy. Obawa rodzica wystarczy, żeby od razu obejrzeć dziecko.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><div><b>Rodzice mogą nie zadzwonić</b><span>Nie każdy wie, że stękanie to objaw. W&nbsp;nocy niektórzy nie chcą przeszkadzać.</span><strong>Powiedz: „Jeśli dziecko stęka, sinieje, ciężko oddycha albo trudno je obudzić, dzwońcie od razu”. Pokaż dzwonek. Za obserwację nadal odpowiada personel.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 10h5M6 14h8M17 9v4M15 11h4"/></svg><div><b>Dobry początek uspokaja</b><span>Wynik w&nbsp;skali Apgar był prawidłowy, a&nbsp;czynników ryzyka zakażenia nie znano. Choroby to nie wykluczyło.</span><strong>Oceniaj, jak dziecko oddycha teraz.</strong></div></li>
+    </ul>
+  </div>
+  <div class="blok wiecej">
+    <details class="zw" open><summary><h3>Ujemny posiew mamy nie wyklucza zakażenia</h3></summary>
+      <p>Sepsę wywołał paciorkowiec grupy B. Wykryto go w&nbsp;wymazie, który pobrano mamie dopiero po śmierci dziecka. Raport nie podaje, czy badano ją w&nbsp;ciąży.</p>
+      <p>W&nbsp;USA, gdy badano już wszystkie ciężarne, ponad 60% wczesnych zakażeń tym paciorkowcem dotyczyło dzieci kobiet z&nbsp;ujemnym wynikiem (CDC, 2010). Większość noworodków, które chorują przez niego w&nbsp;pierwszym tygodniu, ma objawy już w&nbsp;dniu urodzenia (CDC, 2025).</p></details>
+    <details class="zw"><summary><h3>Opóźnił się też antybiotyk</h3></summary>
+      <p>Dziecko powinno było dostać go w&nbsp;ciągu godziny, a&nbsp;dostało o&nbsp;10:00. Według koronera to opóźnienie też przyczyniło się do śmierci. Powodu raport nie podaje. Nie pisze też, że wcześniejsze wezwanie lekarza na pewno uratowałoby dziecko.</p></details>
+    <details class="zw"><summary><h3>Co zaleca się w&nbsp;Anglii</h3></summary>
+      <p>Przy każdym spotkaniu po porodzie trzeba zapytać rodziców, czy coś ich niepokoi, i&nbsp;obejrzeć dziecko (NICE, 2021). W&nbsp;szpitalu z&nbsp;raportu obawa o&nbsp;oddech ma od razu trafić do położnej lub neonatologa. Koroner obawia się, że osoby zatrudnione na zastępstwo nie przechodzą takiego szkolenia. Nie pisze, że to one były wtedy u&nbsp;mamy.</p></details>
+    <details class="zw"><summary><h3>W&nbsp;Polsce</h3></summary>
+      <p>Lekarz z&nbsp;oddziału neonatologicznego bada noworodka w&nbsp;pierwszych 12 godzinach życia, przy mamie lub tacie. Dziecko z&nbsp;raportu zaczęło stękać przed upływem dziesięciu, więc takie badanie mogłoby się odbyć, zanim pojawił się pierwszy objaw. W&nbsp;standardzie opieki okołoporodowej nie znaleźliśmy, żeby pytać rodziców o&nbsp;obawy przy każdej wizycie ani co ile sprawdzać oddech dziecka.</p>
+      <p>Przy objawach patologicznych standard każe położnej niezwłocznie przekazać kobietę i&nbsp;noworodka lekarzowi położnikowi. Do dziecka, które stęka, radzimy wołać neonatologa lub pediatrę. Ustalcie to w&nbsp;procedurze oddziału.</p></details>
+  </div>
+  <div class="dal"><button class="go" data-go="3">Przejdź do testu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+</section>
+
+<section id="s3">
+  <div class="quiz">
+    <div id="ktore" role="group" aria-label="Pytania testu"></div>
+    <h2 class="cichy">Test</h2>
+    <div id="quiz"></div>
+    <p id="score" aria-live="polite"></p>
+    <div class="dal"><button class="go" id="nast"></button></div>
+  </div>
+</section>
+
+<section id="s4">
+  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div id="chk"></div>
+  <div class="blok" id="lis">
+    <h2 class="m">Lista do wyjaśnienia</h2>
+    <div class="txt" id="out" tabindex="0"></div>
+    <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+  </div>
+  <div class="blok">
+    <h2 class="m">Opowiedz o&nbsp;tym na odprawie</h2>
+    <p>Mamy gotowy tekst na minutę i&nbsp;kartę A4 na tablicę.</p>
+    <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę</button><span id="cp2" aria-live="polite"></span></div>
+    <details class="zw" id="dodp"><summary><h3>Zobacz tekst</h3></summary><div class="txt" id="odp" tabindex="0"></div></details>
+  </div>
+  <a class="nastepna" href="../01-butla-z-tlenem/index.html"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="o01a" gradientTransform="rotate(47.8 .5 .5)"><stop stop-color="#3da9cf"/><stop offset="1" stop-color="#135f8c"/></linearGradient><linearGradient id="o01b" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cdf0f5"/></linearGradient><radialGradient id="o01c" cx="0.8" cy="0" r=".9"><stop stop-color="#cdf0f5" stop-opacity=".75"/><stop offset="1" stop-color="#cdf0f5" stop-opacity="0"/></radialGradient></defs><rect width="400" height="400" fill="url(#o01a)"/><rect width="400" height="400" fill="url(#o01c)"/><path d="M-20 70L-20 92.1L0 101.5L20 108.1L40 111.4L60 110.9L80 106.5L100 99.2L120 88.7L140 77.2L160 64.5L180 53.3L200 41.7L220 34.6L240 29.4L260 28.4L280 31.2L300 36.9L320 47.3L340 58.2L360 70.9L380 81.7L400 94.3L420 102.6V420H-20Z" fill="#3da9cf" opacity="0.3"/><path d="M-20 136L-20 176.2L0 177.6L20 175.3L40 169.3L60 160.5L80 149.4L100 136.8L120 125.3L140 113L160 104.5L180 97.5L200 94.6L220 95.1L240 99.2L260 106.8L280 117.4L300 128.3L320 141.7L340 154.1L360 162.8L380 172L400 176.1L420 177.3V420H-20Z" fill="#cdf0f5" opacity="0.4"/><path d="M-20 202L-20 238.8L0 231.3L20 221.3L40 209.4L60 197L80 184.7L100 174.6L120 166.5L140 161.7L160 160.4L180 163L200 169.1L220 178L240 189.6L260 201.7L280 213.9L300 224.1L320 233.8L340 240.5L360 243.4L380 242.6L400 238.2L420 229.5V420H-20Z" fill="#3da9cf" opacity="0.5"/><path d="M-20 268L-20 281.6L0 269.3L20 257L40 245.5L60 236.3L80 229.7L100 226.6L120 227.2L140 231.3L160 238.8L180 249.1L200 261.3L220 273L240 286.5L260 296.2L280 304L300 308.4L320 309.4L340 306.7L360 299.7L380 292.3L400 281.1L420 268V420H-20Z" fill="#cdf0f5" opacity="0.6"/><path d="M-20 334L-20 317.2L0 306.6L20 298.6L40 293.7L60 292.4L80 295L100 300.9L120 309.7L140 321.1L160 333.5L180 346.4L200 357.4L220 366L240 372.6L260 375.4L280 374.5L300 370L320 362.8L340 352.8L360 341L380 326.8L400 314.4L420 305.7V420H-20Z" fill="#3da9cf" opacity="0.7"/><circle cx="267.6" cy="93.8" r="42.1" fill="#fff" opacity=".85"/></svg><span><small>Następna lekcja</small><b>Butla pełna, a&nbsp;pacjent bez tlenu</b></span></a>
+  <div class="dal konc"><a class="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" href="../../powtorka.html">Pięć pytań na dziś</a><button class="link" data-okno="ono">Zacznij tę lekcję od nowa</button></div>
+</section>
+
+<footer><div><p id="nota">To prawdziwe zdarzenie. Opisał je w&nbsp;listopadzie 2025 roku angielski koroner, czyli urzędnik sądowy, który bada przyczyny śmierci. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić neonatolog oraz położna.</p><p id="notak" hidden>Wersja próbna. Przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista.</p><p>Pomysł i&nbsp;realizacja: Adam Birosz + AI</p></div><button class="link" data-okno="ozr">Źródła</button></footer>
+
+<dialog id="ozr" aria-labelledby="hzr"><div class="gora"><h2 id="hzr">Źródła i&nbsp;zastrzeżenia</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <div id="zrodla">
+    <p>Zdarzenie i&nbsp;jego przyczyny: raport koronera nr 2025-0597 (Regulation 28, Prevention of Future Deaths), listopad 2025. Znajdziesz go po numerze na <a href="https://www.judiciary.uk/prevention-of-future-death-reports/">liście raportów</a>. Nie dajemy bezpośredniego linku, bo zawiera nazwisko dziecka.</p>
+    <p>Objawy u&nbsp;noworodka: CDC, <a href="https://www.cdc.gov/group-b-strep/symptoms/index.html">„Symptoms of Group B Strep Disease”</a>, 1 maja 2025. Ujemny posiew u&nbsp;mamy: CDC, <a href="https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5910a1.htm">„Prevention of Perinatal Group B Streptococcal Disease”</a>, 2010. To materiały w&nbsp;domenie publicznej, dostępne bezpłatnie na cdc.gov. CDC nie popiera tej lekcji.</p>
+    <p>Stękanie i&nbsp;wciąganie brzucha pod żebra jako powód do wezwania pomocy: NHS, <a href="https://www.nhs.uk/baby/health/is-your-baby-or-toddler-seriously-ill/">„Is your baby or toddler seriously ill?”</a>, 6 sierpnia 2026, na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
+    <p>Brytyjskie zalecenia o&nbsp;opiece po porodzie: NICE, <a href="https://www.nice.org.uk/guidance/ng194">NG194</a>, 2021. Streszczamy je własnymi słowami za raportem koronera.</p>
+    <p>Polska: standard organizacyjny opieki okołoporodowej, tekst jednolity z&nbsp;18 sierpnia 2026, <a href="https://eli.gov.pl/eli/DU/2026/1140/ogl">Dz.U. 2026 poz. 1140</a>.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: pytanie z&nbsp;pierwszego kroku, słowa „Co Państwa niepokoi u&nbsp;dziecka?”, wyjaśnienie, dlaczego łatwo to przeoczyć, w&nbsp;czerwonym polu to, kogo i&nbsp;kiedy wezwać, treść meldunku, rozmowa z&nbsp;rodzicami o&nbsp;dzwonku, wstrzymanie karmienia do decyzji lekarza, pilnowanie godziny antybiotyku, całe ćwiczenie, sytuacje w&nbsp;teście i&nbsp;prośby na karcie. W&nbsp;lekcjach 86 i&nbsp;96 do dziecka, które źle oddycha, od razu wołamy zespół resuscytacyjny. Tutaj do różowego noworodka, który stęka i&nbsp;reaguje, najpierw neonatologa lub pediatrę dyżurnego, bo na oddziale położniczym zwykle jest najbliżej. Czy to właściwa kolejność, musi ocenić neonatolog.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. © Crown copyright. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. Autor raportu ani angielskie sądownictwo go nie zatwierdzili.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić neonatolog oraz położna. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+  </div>
+</dialog>
+<dialog id="ono" aria-labelledby="hno"><div class="gora"><h2 id="hno">Zacząć od nowa?</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p>Znikną odpowiedzi, wynik testu i&nbsp;lista z&nbsp;tej lekcji. Postęp w&nbsp;innych lekcjach zostanie.</p>
+  <div class="dal"><button class="go" id="nowa">Wyczyść i&nbsp;zacznij</button></div>
+</dialog>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="neonatolog oraz położna" data-zat=""></div>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'121',lista:'Noworodek w nocy: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to na najbliższym nocnym dyżurze: zapytajcie troje rodziców, z czym mają do Was zadzwonić.',karta:'Karta dla położnych, pielęgniarek i lekarzy',
+odprawa:`W Anglii niespełna dziesięciogodzinny noworodek zaczął w nocy stękać. Dwa razy ktoś był u mamy, ale nie dowiedział się, że rodziców martwi płacz i oddech dziecka. Trudny oddech zauważono około 7:00. Dziecko zmarło na sepsę przed upływem doby. Przyczynił się do tego także spóźniony antybiotyk.
+
+Prosimy o pięć rzeczy:
+1. Wchodzimy do mamy? Pytamy: „Co Państwa niepokoi u dziecka?”, czekamy na odpowiedź i sprawdzamy, jak dziecko oddycha. Odsłaniamy je tylko na chwilę, żeby nie zmarzło. Rodzice się martwią? Oglądamy je od razu.
+2. Stęka, wciąga klatkę lub brzuch pod żebra albo rusza skrzydełkami nosa, ale jest różowe i reaguje? Nie odchodzimy. Natychmiast neonatolog lub pediatra dyżurny. Nie ma go na oddziale albo nie może przyjść od razu? Zespół resuscytacyjny.
+3. Jest sine, blade, szare lub wiotkie, trudno je obudzić, ma drgawki albo przerwy w oddechu? Od razu zespół resuscytacyjny. Nie oddycha, łapie tylko pojedyncze oddechy albo nie reaguje i nie oddycha prawidłowo? Także resuscytacja. Nie ma zespołu? 112.
+4. Nie chce jeść, jest ospałe, ciągle płacze, ma 38°C lub więcej albo mniej niż 36°C? Od razu lekarz. W domu każdy objaw z tej karty to 112, a sama taka temperatura: od razu do szpitala.
+5. Lekarzowi mówimy, ile godzin ma dziecko, co słychać i widać, od kiedy i co mówią rodzice. Rodzicom mówimy, z czym dzwonić, i pokazujemy dzwonek.
+
+Kogo wołamy w nocy do noworodka, który stęka?`};
+const QS=[
+ {o:[['Sprawdzam opatrunek i wychodzę po cichu, żeby nie zbudzić dziecka',0,'Chcesz dać im odpocząć i to zrozumiałe.','Cisza nie mówi jednak, jak dziecko oddycha. W Anglii dwie nocne wizyty u mamy nie skończyły się badaniem dziecka.'],
+     ['Pytam rodziców o obawy i słucham, jak dziecko oddycha',1,'Tak.','Rodzice są przy dziecku cały czas i mogą zauważyć coś, czego w czasie krótkiej wizyty nie widać. Oddech sprawdzasz z bliska.'],
+     ['Pytam: „Wszystko dobrze?”, a gdy słyszę „tak”, idę dalej',0,'Pytasz i to dobrze.','Na takie pytanie najłatwiej odpowiedzieć „tak”, zwłaszcza w środku nocy. Obawa o dziecko może zostać niewypowiedziana.']]},
+ {q:'Dziecko ma osiem godzin. Mama mówi: „Jakoś tak pomrukuje”. Nachylasz się i słyszysz, że stęka przy oddychaniu. Jest różowe, rusza rączkami. Co robisz?',
+  o:[['Wracam za pół godziny, bo ma dobry kolor',0,'Dobry kolor cieszy, ale nie wystarczy.','Dziecko z raportu przez kilka godzin nie zostało zbadane, a stękanie było u niego pierwszym objawem zakażenia.'],['Proszę mamę, żeby spróbowała przystawić je do piersi',0,'To najpierw wygląda na dobry pomysł.','Dziecko, które z trudem oddycha, musi obejrzeć lekarz. Karmienie poczeka na jego decyzję.'],['Zostaję przy dziecku i od razu wołam neonatologa',1,'Tak.','Nie musisz wiedzieć, skąd bierze się stękanie. Zespół resuscytacyjny wołasz, gdy lekarz nie może przyjść od razu albo gdy dziecko sinieje, blednie, wiotczeje lub trudno je obudzić.']]},
+ {q:'Noworodek nie chce jeść i trudno go obudzić. W dokumentach: dobry wynik w skali Apgar, u mamy ujemny posiew w kierunku paciorkowca. Co robisz?',
+  o:[['Wołam zespół resuscytacyjny',1,'Tak.','Trudne wybudzanie to powód, żeby wołać od razu. Dobre wyniki z ciąży i porodu nie mówią, co dzieje się z dzieckiem teraz.'],['Czekam do następnego karmienia, bo zakażenie jest mało prawdopodobne',0,'Ujemny posiew uspokaja, ale nie wyklucza zakażenia.','CDC pisze, że objawy sepsy u każdego noworodka mogą oznaczać zakażenie paciorkowcem grupy B, niezależnie od wyniku mamy.'],['Zapisuję, że jest senny po porodzie, i mówię o tym rano na raporcie',0,'Noworodki dużo śpią, więc łatwo tak pomyśleć.','To dziecko trudno jednak obudzić nawet do jedzenia. Z tym nie czeka się do rana.']]},
+ {q:'Mama nie mówi po polsku. Gdy wchodzisz, pokazuje na dziecko i marszczy brwi. Co robisz najpierw?',
+  o:[['Dzwonię po tłumacza i czekam, aż powie, o co chodzi',0,'Tłumacz się przyda.','Mama już pokazała, że martwi ją dziecko. Jego oddech ocenisz bez słów, więc nie trzeba z tym czekać.'],['Od razu oglądam dziecko, a potem łączę się z tłumaczem',1,'Tak.','Obawa mamy wystarczy, żeby podejść i posłuchać. Przez tłumacza zapytasz, co zauważyła i od kiedy.'],['Uśmiecham się i pokazuję na migi, że dziecko śpi',0,'To miły gest.','Mama może uznać, że nie ma się czym martwić, a dziecka nikt nie obejrzał.']]}];
+const PO='położna oddziałowa',LE='lekarz kierujący oddziałem noworodkowym',DY='pielęgniarka lub położna naczelna';
+const CH=[['Czy przy każdym nocnym wejściu do mamy sprawdzamy też, jak oddycha dziecko?',PO],['Czy wiadomo, kogo wołamy w nocy do noworodka, który stęka, i kto przychodzi, gdy neonatolog jest przy porodzie?',LE],['Czy mówimy rodzicom, z jakimi objawami dziecka mają zadzwonić od razu, także w nocy?',PO],['Czy mama po cięciu cesarskim dosięga do dzwonka bez wstawania?',PO],['Czy osoby na zastępstwie wiedzą, jak u nas pytać rodziców i kogo wołać?',DY],['Czy widać, o której noworodkowi zlecono antybiotyk i o której go dostał?',LE]];
+
+// Ćwiczenie. f: 0 nocny obchód, 1 zapytaj inaczej, 2 zawołaj pomoc.
+// f0: g numer wizyty (0-1), k: 0 decyzja, 1 pytasz o dziecko, 2 jest siódma rano. f1: q ostatnia rozmowa ('', zam, ot, spi pospieszona, mow rodzic mówi), u dziecko wysłuchane z bliska.
+// f2: e: 0 co teraz, 1 meldunek, 2 lekarz zajęty, 3 zespół; r błędna droga (godz, pier, czek); m zebrane części meldunku, x ostatnia
+const ME={w:['Ma 10 godzin','„Dziewczynka ma dziesięć godzin”'],s:['Stęka, wciąga klatkę','„Stęka i wciąga klatkę piersiową”'],o:['Od północy','„Trwa to od północy, czyli od pół godziny”'],p:['Rodzice się martwią','„Rodzice mówią, że wieczorem oddychała inaczej”']};
+const sim={start:()=>({f:0,g:0,k:0,q:'',u:0,e:0,r:'',m:'',x:''}),
+act(s,t){
+ if(s.f===0){
+  if(t==='nic'&&!s.k){if(!s.g)s.g=1;else s.k=2}
+  else if(t==='pyt'&&!s.k)s.k=1;
+  else if(t==='od'&&s.k){s.g=0;s.k=0}
+  else if(t==='dal'&&s.k)s.f=1}
+ else if(s.f===1){
+  if(t==='zam'&&(s.q===''||s.q==='spi')&&!s.u)s.q='zam';
+  else if(t==='ot'&&s.q!=='ot'&&s.q!=='mow'&&!s.u)s.q='ot';
+  else if(t==='pocz'&&s.q==='ot')s.q='mow';
+  else if(t==='spi'&&s.q==='ot')s.q='spi';
+  else if(t==='uch'&&!s.u)s.u=1;
+  else if(t==='dal'&&s.u)s.f=2}
+ else if(s.e===0){if((t==='godz'||t==='pier')&&!s.r)s.r=t;else if(t==='cof')s.r='';else if(t==='wol'&&!s.r)s.e=1}
+ else if(s.e===1){if(ME[t]&&!s.m.includes(t)){s.m+=t;s.x=t}else if(t==='apg')s.x=t;else if(t==='pop'&&s.m.length===4)s.e=2}
+ else if(s.e===2){if(t==='czek'&&!s.r)s.r=t;else if(t==='cof')s.r='';else if(t==='zesp'&&!s.r)s.e=3}},
+draw(s){
+ const {f,g,k,q,u,e,r,m,x}=s,mow=q==='mow';
+ [...$('fazy').children].forEach((el,i)=>{el.classList.toggle('on',i<=f);i===f?el.setAttribute('aria-current','step'):el.removeAttribute('aria-current')});
+ const w=(i,a,t,c='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=c};
+ const B=(t,y,n)=>`<button data-t="${t}"${n?` data-f="${n}"`:''}>${y}</button>`,GO=(t,y,n)=>`<button class="go" data-t="${t}"${n?` data-f="${n}"`:''}>${y}</button>`,LI=(t,y,n)=>`<button class="link" data-t="${t}"${n?` data-f="${n}"`:''}>${y}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ $('tyt').textContent=f===0?k===2?'Siódma rano':k?'Zatrzymujesz się przy dziecku':g?'02:30, druga wizyta':'00:30, pierwsza wizyta'
+  :f===1?u?'Słyszysz, że dziecko stęka':mow?'Tata mówi, co go martwi':'Jak zapytasz rodziców?'
+  :e===0?r==='godz'?'Minęła godzina':r?'Dziecko nie chce ssać':'Dziecko stęka. Co teraz?':e===1?'Co mówisz lekarzowi?':e===2?r?'Dalej czekasz':'Lekarz nie może przyjść':'Zespół jest przy dziecku';
+ $('opis').textContent=f===0?k===2?'Dziecko oddycha z wysiłkiem i teraz ktoś to zauważa. Tata mówi, że stęka od północy.':k?'Mama ma się dobrze, więc teraz kolej na dziecko i rodziców.':g?'Mama prosiła o coś przeciwbólowego, dostała lek i mówi, że ból mija. Dziecko leży w łóżeczku, tata nie śpi.':'Mama jest po cięciu cesarskim. Opatrunek i krwawienie są w porządku, a na pytanie, czy wszystko dobrze, mama odpowiada „tak”. Dziecko leży w łóżeczku, tata stoi obok.'
+  :f===1?u?'Odchylasz kocyk na krótką chwilę, żeby dziecko nie zmarzło. Klatka piersiowa zapada się przy oddechu, skrzydełka nosa się poruszają.':q==='ot'?'Tata patrzy na mamę i zastanawia się, czy to w ogóle ważne.':mow?'Usłyszał to już wcześniej, ale nie wiedział, że trzeba komuś powiedzieć.':'Jest znowu 00:30. Tata stoi przy łóżeczku i coś go niepokoi.'
+  :e===0?r==='godz'?'Jest 01:30. Dziecko dalej stęka, a lekarz nic o tym nie wie.':r?'Mama próbuje, ale dziecko puszcza pierś i dalej stęka.':'Jest różowe i rusza rączkami, ale oddycha z wysiłkiem.'
+  :e===1?(mow?'Neonatolog odebrał. ':'Rodzice mówią Ci, że słyszą to od północy. Neonatolog odebrał. ')+'Zostajesz przy łóżeczku. Wybierz po kolei, co powiesz.':e===2?r?'Minęło dziesięć minut. Dziecko nadal stęka i zaczyna blednąć.':'Lekarz mówi: „Jestem przy porodzie. Będę za pół godziny”.':'Lekarz bada dziecko, a Ty mówisz rodzicom, co się dzieje.';
+ if(f===0){w(1,'Godzina',k===2?'07:00':g?'02:30':'00:30');w(2,'Oddech dziecka',k===2?'z wysiłkiem':'nikt nie sprawdził','b')}
+ else if(f===1){w(1,'Rodzice',mow?'mówią o obawie':q==='zam'||q==='spi'?'mówią „tak”':'milczą',mow?'g':'b');w(2,'Oddech dziecka',u?'stęka':'nie wiesz','b')}
+ else{w(1,'Dziecko',e===3?'pod opieką zespołu':'stęka',e===3?'g':'b');w(2,'Pomoc',e===3?'jest na miejscu':e===2?'lekarz zajęty':e===1?'lekarz słucha':'nikt nie wezwany',e===3||e===1?'g':'b')}
+ $('kom').textContent=f===0?k===2?'Dwie osoby były w pokoju, a o oddechu dziecka nikt się nie dowiedział. W Anglii minęło prawie siedem godzin, zanim personel to zauważył.'
+   :k?'Od tego, jak zapytasz, zależy, czy rodzice powiedzą, co ich martwi.'
+   :g?'Mama odpowiedziała „tak”, bo pytanie dotyczyło jej. Tata nic nie dodał.':'Tata ma zmarszczone czoło. Nikt go o nic nie pytał.'
+  :f===1?u?mow?'Rodzice powiedzieli to samo, co teraz słyszysz. Nie musisz znać przyczyny, żeby zawołać pomoc.':'To wystarczy, żeby wołać pomoc. O resztę zapytasz rodziców, gdy ktoś już będzie szedł.'
+    :q===''?'Możesz zapytać albo od razu nachylić się nad łóżeczkiem.'
+    :q==='zam'?'„Chyba tak”, mówi tata. Takie pytanie podpowiada odpowiedź, więc o stękaniu się nie dowiadujesz.'
+    :q==='ot'?'Zapadła cisza i trochę niezręcznie jest ją zostawić. Co robisz?'
+    :q==='spi'?'„Tak, tak”, mówi tata. Był o krok od powiedzenia, co słyszy. Zapytaj jeszcze raz.'
+    :'Kilka sekund ciszy wystarczyło. Teraz nachyl się i posłuchaj.'
+  :e===0?r==='godz'?'Przez tę godzinę nikt nie patrzył, jak dziecko oddycha. Stękanie nie jest czymś, z czym można poczekać do następnego obchodu.':r?'Najpierw dziecko musi obejrzeć lekarz i to on zdecyduje o karmieniu. To nasza rada, a nie treść raportu.':'Wybierz jedną odpowiedź.'
+  :e===1?x==='apg'?'To prawda, ale dotyczy pierwszych minut życia. Lekarz musi usłyszeć, co dzieje się teraz.':m.length===4?'Lekarz wie już wszystko, czego potrzebuje. Poproś wprost, żeby przyszedł.':x?`Dobrze. Zostało jeszcze: ${4-m.length}.`:'Zacznij od czegokolwiek. Ważne, żeby nic nie wypadło.'
+  :e===2?r?'Przez pół godziny może się dużo zmienić. Wezwij kogoś, kto przyjdzie teraz.':'Zostajesz z dzieckiem i nie wiesz, co będzie za pół godziny.'
+  :'Nie trzeba było czekać, aż dziecko zsinieje. Gdy neonatolog może przyjść od razu, czekasz na niego przy dziecku. Zespół wołasz jednak od razu, jeśli dziecko jest sine, blade, szare lub wiotkie, trudno je obudzić, ma drgawki albo przerwy w oddechu. To koniec ćwiczenia.';
+ pokaz('wyb',f===0?k?'':B('nic',g?'Ból mija, więc wychodzę':'Mama mówi, że jest dobrze, więc wychodzę',g?'dal':'')+B('pyt','Zostaję i pytam o dziecko','dal')
+  :f===1?u?'':(q==='ot'?B('pocz','Czekam w ciszy','uch')+B('spi','Dodaję: „Ale chyba śpi spokojnie?”','ot'):mow?'':(q==='zam'?'':B('zam','„Mała śpi spokojnie?”','ot'))+B('ot','„Co Państwa niepokoi u dziecka?”','pocz'))+B('uch','Nachylam się i słucham, jak oddycha','dal')
+  :e===0?r?'':B('godz','Zajrzę za godzinę','cof')+B('pier','Proszę mamę, żeby przystawiła je do piersi','cof')+B('wol','Zostaję i dzwonię do neonatologa','w')
+  :e===1?m.length===4?'':['w','apg','s','o','p'].filter(t=>t==='apg'?x!=='apg':!m.includes(t)).map((t,i,a)=>B(t,t==='apg'?'„Po porodzie miała dobry Apgar”':ME[t][1],m.length===3&&t!=='apg'?'pop':a[i+1]||a[0])).join('')
+  :e===2?r?'':B('czek','Czekam przy dziecku na lekarza','cof')+B('zesp','Wzywam zespół resuscytacyjny','reset'):'');
+ pokaz('ctl','');
+ pokaz('dalej',f===0?k===1?GO('dal','Wybierz, jak zapytać','ot')+LI('od',g?'Wróć do pierwszej wizyty':'Zobacz, co się dzieje, gdy nikt nie pyta','nic'):k===2?GO('dal','Cofnij zegar i zapytaj inaczej','ot')+LI('od','Wróć do pierwszej wizyty','pyt'):''
+  :f===1?u?GO('dal','Zdecyduj, co teraz','wol'):'':r?GO('cof','Wybierz inaczej',e?'zesp':'wol'):e===1&&m.length===4?GO('pop','„Proszę przyjść teraz”','zesp'):'');
+ $('reset').hidden=!f&&!k&&!g}};
+
+{const G=(a,b,k=0)=>`url(#~g${a.slice(1)}${b.slice(1)}${k})`;
+const BL=(a,o=90)=>`url(#~r${a.slice(1)}_${o})`;
+const scena=(P,w,h,opis,x,{tlo=['#fff4e8','#ffd9c4'],blask=[w*.3,h*.4,h*.55],podl}={})=>{const t=`<rect width="${w}" height="${h}" fill="${G(tlo[0],tlo[1],1)}"/>${blask?`<circle cx="${blask[0]}" cy="${blask[1]}" r="${blask[2]}" fill="${BL('#ffffff',90)}"/>`:''}${podl?`<path d="M0 ${podl[0]}Q${w/2} ${podl[0]-12} ${w} ${podl[0]}V${h}H0Z" fill="${G(podl[1],podl[2])}"/>`:''}`+x,d=[...new Set([...t.matchAll(/~(g[0-9a-f]{12}\d|r[0-9a-f]{6}_\d+)/g)].map(m=>m[1]))].map(i=>i[0]==='g'?`<linearGradient id="${P}${i}" x2="${[0,.35,1][i[13]]}" y2="${[1,1,0][i[13]]}"><stop stop-color="#${i.slice(1,7)}"/><stop offset="1" stop-color="#${i.slice(7,13)}"/></linearGradient>`:`<radialGradient id="${P}${i}"><stop stop-color="#${i.slice(1,7)}" stop-opacity="${i.split('_')[1]/100}"/><stop offset="1" stop-color="#${i.slice(1,7)}" stop-opacity="0"/></radialGradient>`).join('');return `<svg viewBox="0 0 ${w} ${h}" width="${w*3}" height="${h*3}" role="img" aria-label="${opis}"><defs>${d}</defs>${t.replaceAll('#~','#'+P).replaceAll('"~','"'+P)}</svg>`};
+const wst=(x,y,s,t,r=0)=>`<g transform="translate(${x} ${y})${r?` rotate(${r})`:''}${s!==1?` scale(${s})`:''}">${t}</g>`;
+const nap=(x,y,t,s=17,f='#0f2438',a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const cien=(x,y,rx,ry=rx*.15,o=.15)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#3b1730" opacity="${o}"/>`;
+const pigula=(x,y,t,f='#00706c',w=t.length*9.2+34)=>`<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="${f}"/>${nap(x,y+6,t,17,'#fff')}`;
+const dymek=(x,y,t,c='#0f2438',{w=t.length*9+28,og=1,ox=0}={})=>`${og?`<path d="M${x+ox-9} ${y+15}L${x+ox} ${y+31}L${x+ox+9} ${y+15}Z" fill="#fff"/>`:''}<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="#fff"/>${nap(x,y+6,t,16.5,c)}`;
+const SK={j:'#f6c6a0',s:'#e0a97e',c:'#a9714d',b:'#efcfba',z:'#dcd0cf'};
+const twarz=(oc='o',us='n',k='#5a3340',pol=.4)=>`<g fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round">${oc==='z'?'<path d="M-15 3q4 4 8 0M7 3q4 4 8 0"/>':`<circle cx="-11" cy="2" r="2.900" fill="${k}" stroke="none"/><circle cx="11" cy="2" r="2.900" fill="${k}" stroke="none"/>`}${us==='o'?'<ellipse cy="15" rx="6" ry="5" fill="#a5525f" stroke="none"/>':`<path d="${{n:'M-5 15H5',u:'M-7 12Q0 19 7 12',s:'M-7 17Q0 11 7 17'}[us]}"/>`}</g><circle cx="-18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/><circle cx="18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/>`;
+const WL={kr:'M-31-1Q-35-37 0-37Q35-37 31-1Q25-18 9-20Q-11-15-21-15Q-28-11-31-1Z',pr:'M-31 0Q-36-38 2-37Q35-36 31 0Q27-14 20-18Q0-10-22-18Q-28-12-31 0Z',ly:'M-31 4Q-34-8-29-14Q-28-4-27 4ZM31 4Q34-8 29-14Q28-4 27 4Z'};
+const glowa=(sk,wl,fr,tw)=>`<circle cx="-30" cy="4" r="6" fill="${sk}"/><circle cx="30" cy="4" r="6" fill="${sk}"/>${fr==='kok'?`<circle cx="4" cy="-39" r="13" fill="${wl}"/>`:''}<circle r="31" fill="${sk}"/><ellipse cx="-8" cy="-10" rx="20" ry="16" fill="#fff" opacity=".13"/><path d="${WL[fr]||WL.kr}" fill="${wl}"/>${tw}`;
+const buzia=({sk=SK.j,wl='#6b3b34',fr='kr',oc,us,pol,ms,ma,wa,cz}={})=>glowa(sk,wl,fr,twarz(oc,ms||ma?'n':us,undefined,pol))+(cz?'<path d="M-33-6Q-36-42 0-42Q36-42 33-6Q0-22-33-6Z" fill="#8fd0d6"/><path d="M-33-6Q0-22 33-6" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>':'')+(ms?'<path d="M-24 7Q0 1 24 7L20 24Q0 34-20 24Z" fill="#d9eff5"/><path d="M-24 8L-30 3M24 8L30 3M-15 14H15M-14 20H14" stroke="#a9d3df" stroke-width="2.200" stroke-linecap="round"/>':'')+(ma?'<path d="M-30 6Q0-2 30 6" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M-15 6Q0-6 15 6L17 20Q0 32-17 20Z" fill="#dff4f7" opacity=".9"/><path d="M-10 9Q-2 1 7 5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>':'')+(wa?'<path d="M-30 5Q-14 12-4 9M30 5Q14 12 4 9" fill="none" stroke="#9fd9e2" stroke-width="3.500" stroke-linecap="round"/>':'');
+const osoba=(x,y,s,o={})=>{const {sk=SK.j,wl='#6b3b34',fr='kr',ub='#5aa9c9',le}=o;return wst(x,y,s,`${fr==='dl'?`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L37 38Q0 54-37 38Z" fill="${wl}"/>`:''}<path d="M-58 200L-56 108Q-58 52-18 43H18Q58 52 56 108L58 200Z" fill="${le?'#fff':ub}"/><path d="M-11 20H11V44Q0 56-11 44Z" fill="${sk}"/><path d="M-11 30Q0 40 11 30V36Q0 46-11 36Z" fill="#8a3b3b" opacity=".16"/>${le?`<path d="M-18 43L-4 76L-10 200H10L4 76L18 43L8 49Q0 56-8 49Z" fill="${ub}"/><path d="M-20 45Q-26 78-8 84M20 45Q27 70 16 82" fill="none" stroke="#33495c" stroke-width="4" stroke-linecap="round"/><circle cx="15" cy="87" r="6" fill="#33495c"/>`:''}${buzia(o)}`)};
+const postac=(x,y,s,o={})=>{const {sk=SK.j,ub='#7b8fe0',sp='#4b578c',le,wg}=o;return wst(x,y,s,`${o.fr==='dl'?wst(0,-222,.74,`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L38 46Q0 56-38 46Z" fill="${o.wl||'#6b3b34'}"/>`):''}${cien(0,0,46,7,.2)}<path d="M-11-98L-14-18M11-98L14-18" stroke="${sp}" stroke-width="27" stroke-linecap="round"/><path d="M-20-6H-9M9-6H20" stroke="#fff" stroke-width="15" stroke-linecap="round"/><path d="M-20-168L-42-134L-49-110M20-168L${wg?'48-146L74-160':'42-134L49-110'}" fill="none" stroke="${le?'#fff':ub}" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-51" cy="-102" r="9" fill="${sk}"/><circle cx="${wg?80:51}" cy="${wg?-164:-102}" r="9" fill="${sk}"/><path d="M-32-170Q-30-190-11-192H11Q30-190 32-170L31-${le?62:102}Q30-${le?54:94} 20-${le?54:94}H-20Q-30-${le?54:94}-31-${le?62:102}Z" fill="${le?'#fff':ub}"/>${le?`<path d="M-11-192L0-160L11-192Z" fill="${ub}"/><path d="M-13-190Q-17-164-4-160" fill="none" stroke="#33495c" stroke-width="3.500" stroke-linecap="round"/>`:''}<path d="M-9-208H9V-190Q0-181-9-190Z" fill="${sk}"/>${wst(0,-222,.74,buzia(o))}`)};
+const lozko=(x,y,s,o={})=>{const {ko=['#5fb3b8','#2f7f93'],pot,brzuch=0}=o;return wst(x,y,s,`${cien(176,2,172,9,.16)}<path d="M34-24V-4M318-24V-4" stroke="#b9c6d2" stroke-width="8" stroke-linecap="round"/><circle cx="34" cy="0" r="7" fill="#5b6b7c"/><circle cx="318" cy="0" r="7" fill="#5b6b7c"/><rect x="0" y="-128" width="13" height="108" rx="6.500" fill="#fff"/><rect x="336" y="-94" width="13" height="74" rx="6.500" fill="#fff"/><rect x="6" y="-50" width="338" height="27" rx="12" fill="${G('#ffffff','#dfe9f1')}"/><g transform="rotate(-9 52 -78)"><rect x="14" y="-100" width="82" height="46" rx="20" fill="#fff"/></g>${wst(64,-92,.8,buzia(o)+(pot?'<path d="M-26-22q-6 9 0 11q6-2 0-11ZM29-16q-5 8 0 10q5-2 0-10Z" fill="#7cc3e6"/>':''),-7)}<path d="M80-38Q74-70 104-76Q152-80 184-${90+brzuch}Q206-${100+brzuch*2} 232-${92+brzuch}Q262-82 278-74Q302-68 326-66Q340-62 340-48Q340-36 330-36H92Q82-36 80-38Z" fill="${G(ko[0],ko[1],1)}"/><path d="M104-76Q94-70 94-56Q142-58 178-72Q172-82 168-84Q146-79 104-76Z" fill="#fff" opacity=".85"/><path d="M196-${84+brzuch*1.6}Q214-${92+brzuch*1.6} 234-82M280-56Q302-58 320-52" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".25"/>`)};
+const niemowle=(x,y,s=1,{sk='#f8d2b4',oc='z',us='n',ko='#ffffff',pas='#e7b7cf',pol=.4}={})=>wst(x,y,s,`<path d="M-28 6Q-34 60 14 74Q66 82 74 48Q76 16 34 0Z" fill="${ko}"/><path d="M-6 28Q22 54 66 48" fill="none" stroke="${pas}" stroke-width="5" stroke-linecap="round"/><g transform="rotate(-14) scale(.86)"><circle r="31" fill="${sk}"/><path d="M-8-30Q2-42 9-30" fill="none" stroke="#9a6a5a" stroke-width="4" stroke-linecap="round"/>${twarz(oc,us,'#5a3340',pol)}</g>`);
+const kartka=(x,y,w,h,t='',{tyt='',kat=0,klips=0}={})=>`<g${kat?` transform="rotate(${kat} ${x+w/2} ${y+h/2})"`:''}><rect x="${x+3}" y="${y+6}" width="${w}" height="${h}" rx="12" fill="#3b1730" opacity=".13"/>${klips?`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+18}" rx="16" fill="${G('#c98f5c','#a56a3c')}"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${klips?6:12}" fill="#fff"/>${klips?`<rect x="${x+w/2-26}" y="${y-18}" width="52" height="18" rx="7" fill="#8fa1b3"/>`:''}${tyt?`${nap(x+16,y+28,tyt,16.5,'#0f2438','start')}<path d="M${x+16} ${y+39}H${x+w-16}" stroke="#dbe3ec" stroke-width="3" stroke-linecap="round"/>`:''}${t}</g>`;
+const okno=(x,y,w,h,pora=0)=>{const [a,b]=[['#a9ddf5','#e6f6fb'],['#2c2a63','#7d4b8c'],['#ffb98a','#ffe5b8'],['#1f2152','#553a7c']][pora],m=x+w/2;return `<rect x="${x-7}" y="${y-7}" width="${w+14}" height="${h+14}" rx="18" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${G(a,b)}"/>${pora%2?`<path d="M${x+w*.76} ${y+h*.24}a16 16 0 1 0 9 25a14 14 0 0 1-9-25Z" fill="#fff3cf"/><g fill="#fff"><circle cx="${x+w*.18}" cy="${y+h*.26}" r="1.800"/><circle cx="${x+w*.38}" cy="${y+h*.5}" r="1.500"/><circle cx="${x+w*.24}" cy="${y+h*.76}" r="1.800"/></g>`:pora===2?`<circle cx="${x+w*.7}" cy="${y+h*.62}" r="${h*.24}" fill="#fff6d8"/>`:`<circle cx="${x+w*.76}" cy="${y+h*.3}" r="${h*.18}" fill="#fff3b8"/><g fill="#fff"><circle cx="${x+w*.22}" cy="${y+h*.66}" r="${h*.14}"/><circle cx="${x+w*.36}" cy="${y+h*.58}" r="${h*.18}"/></g>`}<path d="M${m} ${y}V${y+h}" stroke="#fff" stroke-width="5"/>`};
+const drzwi=(x,y,w,h,{ot=0,noc=0,szyld='',c=['#d9b48c','#b98a5e']}={})=>`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+9}" rx="10" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="5" fill="${ot?noc?G('#241c4e','#7d3f86'):G('#fff6e2','#ffe0b0'):G(c[0],c[1])}"/>${ot?`<path d="M${x} ${y}L${x+w*.34} ${y+14}V${y+h-8}L${x} ${y+h}Z" fill="${c[1]}"/>`:`<circle cx="${x+w-14}" cy="${y+h*.55}" r="5" fill="#fff"/>`}${szyld?`<rect x="${x+w/2-szyld.length*5-12}" y="${y-38}" width="${szyld.length*10+24}" height="28" rx="10" fill="#00706c"/>${nap(x+w/2,y-18,szyld,16,'#fff')}`:''}`;
+const dzwoni=(x,y,s,o={})=>osoba(x,y,s,o)+wst(x,y,s,`<path d="M38 72L61 98L44 23" fill="none" stroke="#3b1730" stroke-width="29" stroke-linecap="round" stroke-linejoin="round" opacity=".06"/><path d="M38 72L61 98L44 23" fill="none" stroke="${o.le?'#fff':o.ub||'#5aa9c9'}" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><rect x="25" y="-18" width="17" height="38" rx="6" fill="#1b2440" transform="rotate(10 33 1)"/><circle cx="41" cy="10" r="11.500" fill="${o.sk||SK.j}"/>`);
+const chmura=(x,y,w,l,ox=60)=>{const h=l.length*23+24;return `<path d="M${x+ox-12} ${y+h-4}L${x+ox-6} ${y+h+20}L${x+ox+16} ${y+h-4}Z" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="22" fill="#fff"/>${l.map((t,i)=>nap(x+w/2,y+29+i*23,t,17)).join('')}`};
+const fale=(x,y,n,c='#d9780f',d=1,q=1)=>Array.from({length:n},(_,i)=>`<path d="M${x+d*i*11*q} ${y-(7+i*6)*q}Q${x+d*(i*11+7+i*3)*q} ${y} ${x+d*i*11*q} ${y+(7+i*6)*q}" fill="none" stroke="${c}" stroke-width="${4.5*q}" stroke-linecap="round"/>`).join('');
+// Lekcja 121: nocna sala z mamą, tatą i noworodkiem w łóżeczku, zbliżenie na oddech dziecka i wołanie pomocy. Stan i teksty (ME) pochodzą z treści lekcji.
+{const DO='#00706c',ZL='#b8263c',CI='#0f2438';
+const NOC={tlo:['#8f83cd','#4f478f'],podl:[372,'#453d80','#2f285c'],blask:null},RAN={tlo:['#fff0dc','#f4b9a4'],podl:[372,'#d9958a','#b56f78'],blask:[150,150,200]};
+const PIE={wl:'#4a2f28',fr:'kok',ub:'#3a9aa0',sk:SK.j},ASY={wl:'#a5673f',fr:'pr',ub:'#6fa0d8',sk:SK.b},TATA={wl:'#5b3a2c',fr:'kr',ub:'#e0a15a',sk:SK.j},MAMA={wl:'#a8623a',fr:'kok',ub:'#d98fae',sk:SK.j},LEK={le:1,wl:'#3a2c34',fr:'kr',ub:'#7d62b8',sk:SK.s},ZES={wl:'#2f2a33',fr:'pr',ub:'#3f9a78',sk:SK.c};
+const cieplo=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${BL('#ffd59a',62)}"/>`;
+// osoba stojąca bliżej, ubranie sięga dolnej krawędzi obrazka
+const os=(x,y,s,o)=>`<rect x="${x-58*s}" y="${y+196*s}" width="${116*s}" height="${Math.max(0,450-y-196*s)}" fill="${o.le?'#ffffff':o.ub}"/>${o.le?`<rect x="${x-10*s}" y="${y+196*s}" width="${20*s}" height="${Math.max(0,450-y-196*s)}" fill="${o.ub}"/>`:''}${osoba(x,y,s,o)}`;
+// łóżeczko na szafce z kółkami, środek podstawy w (x,y), wysokość 168*s
+const loz=(x,y,s,o={})=>wst(x,y,s,`${cien(0,2,66,8,.28)}<circle cx="-46" cy="-5" r="7" fill="#5b6b7c"/><circle cx="46" cy="-5" r="7" fill="#5b6b7c"/><rect x="-60" y="-72" width="120" height="62" rx="12" fill="${G('#ffffff','#cfd6ea')}"/><path d="M-48-42H48M-9-56H9M-9-27H9" stroke="#aeb8d2" stroke-width="4" stroke-linecap="round"/><rect x="-70" y="-84" width="140" height="17" rx="8" fill="#ffffff"/>${niemowle(-22,-142,.8,{pas:'#e58aa6',...o})}<path d="M-72-146L-64-82H64L72-146Z" fill="#ffffff" opacity=".2"/><path d="M-78-146H-72L-64-80H64L72-146H78" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/>`);
+// dźwięk dziecka: 1 cichy, 2 wyraźny
+const yhh=(x,y,q)=>q===2?`<rect x="${x-46}" y="${y-19}" width="92" height="36" rx="18" fill="#ffe08a"/>${nap(x,y+5,'yhh… yhh',17,'#5a3200')}`:nap(x,y+5,'yhh…',16.5,'#efeaff');
+// myśl: dymek z kółkami do głowy w (tx,ty)
+const mysl=(x,y,w,l,tx,ty)=>{const h=l.length*22+22,cx=Math.max(x+20,Math.min(x+w-20,tx)),d=ty-(y+h);return `<circle cx="${cx}" cy="${y+h+d*.3}" r="6.500" fill="#e9e4ff"/><circle cx="${(cx+tx)/2}" cy="${y+h+d*.68}" r="4" fill="#e9e4ff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="24" fill="#e9e4ff"/>${l.map((t,i)=>nap(x+w/2,y+27+i*22,t,16.5,'#3d3370')).join('')}`};
+const czas=(x,y,t)=>`<rect x="${x-40}" y="${y}" width="80" height="36" rx="12" fill="#1b2044"/>${nap(x,y+25,t,20,'#ffe08a')}`;
+// sala nocą: nu personel za łóżkiem, nx jego miejsce, nd co mówi, m usta mamy, moc oczy mamy, md słowo mamy, t usta taty, tm myśl taty, td słowa taty, yh dźwięk
+const sala=(P,opis,{g='00:30',ran=0,nu=PIE,nx=132,nus='n',nd,no=60,mus='n',moc='o',md,tus='s',tm,td,yh=1,b={},x=''}={})=>scena(P,400,440,opis,`${ran?'':cieplo(200,190,210)}${okno(22,20,62,46,ran?2:3)}${czas(200,18,g)}
+${nu?osoba(nx,199,.93,{...nu,us:nd?'o':nus}):''}${osoba(318,200,.88,{...TATA,us:td?'o':tus})}
+${lozko(6,420,.68,{...MAMA,us:md?'o':mus,oc:moc,ko:['#e9a3ba','#b9628a']})}${loz(312,424,.98,{us:yh?'o':'n',...b})}${yh?yhh(yh===2?190:216,yh===2?300:290,yh):''}
+${nd?chmura(12,nd.length>1?74:84,nd.length>1?186:nd[0].length*9.4+30,nd,no+50):''}${md?`<path d="M84 334L66 344L92 350Z" fill="#ffffff"/><rect x="80" y="316" width="${md.length*9.5+30}" height="38" rx="19" fill="#ffffff"/>${nap(95+md.length*4.75,341,md,17)}`:''}
+${tm?mysl(212,64,176,tm,318,164):''}${td?chmura(206,td.length>1?68:92,182,td,104):''}${x}`,ran?RAN:NOC);
+const T1=['Dziwnie oddycha.','Czy to normalne?'];
+// krok 1: osoba z personelu w drzwiach, mama śpi, tata martwi się przy łóżeczku
+const wstep=P=>scena(P,400,330,'Noc na oddziale położniczym. W drzwiach stoi osoba z personelu i patrzy na mamę, która śpi. Obok łóżeczka stoi tata i myśli: dziwnie oddycha. Z łóżeczka słychać cichy dźwięk: yhh.',
+`${cieplo(70,150,150)}${cieplo(280,170,150)}${drzwi(26,46,92,226,{ot:1})}${postac(74,268,.86,{...PIE,sp:'#2f7f8a'})}${osoba(300,122,1,{...TATA,us:'s'})}${lozko(4,322,.58,{...MAMA,oc:'z',ko:['#e9a3ba','#b9628a']})}${loz(296,322,1.02,{us:'o'})}${yhh(178,196,2)}${mysl(142,14,140,['Dziwnie','oddycha…'],272,104)}`,{...NOC,podl:[274,'#453d80','#2f285c']});
+const obchod=(P,s)=>s.k===2?sala(P,'Siódma rano. Osoba z personelu stoi przy łóżeczku i patrzy na dziecko, które głośno stęka. Tata mówi: stęka od północy.',{g:'07:00',ran:1,nx:176,nus:'s',nu:ASY,td:['Stęka','od północy'],yh:2,b:{pol:.05,sk:'#f1d6c4'},mus:'s'})
+ :s.k?sala(P,`Godzina ${s.g?'02:30':'00:30'}. Osoba z personelu podchodzi do łóżeczka i taty. Tata myśli: dziwnie oddycha, czy to normalne?`,{g:s.g?'02:30':'00:30',nx:178,nu:s.g?ASY:PIE,tm:T1,yh:1,moc:s.g?'z':'o'})
+ :s.g?sala(P,'Godzina 02:30. Druga osoba z personelu pyta mamę: czy ból mija? Mama mówi: tak. Tata myśli: znowu tak oddycha. Z łóżeczka słychać cichy dźwięk.',{g:'02:30',nx:112,nu:ASY,nd:['Czy ból mija?'],md:'tak',tm:['Znowu tak','oddycha…']})
+ :sala(P,'Godzina 00:30. Osoba z personelu pyta mamę: wszystko dobrze? Mama mówi: tak. Tata myśli: dziwnie oddycha, czy to normalne? Z łóżeczka słychać cichy dźwięk.',{nx:112,nd:['Wszystko dobrze?'],md:'tak',tm:T1});
+// zbliżenie: dziecko z góry, odsłonięta klatka piersiowa, nachylona głowa z lewej
+const blisko=(P,mow)=>{const sk='#f8cfb2',ci='#dc9c7c';return scena(P,400,440,`Zbliżenie. Osoba z personelu nachyla się nad noworodkiem i słucha. Dziecko stęka, jego klatka piersiowa zapada się pod żebrami, a skrzydełka nosa się poruszają. Kocyk jest odchylony tylko na klatce.${mow?' Tata wskazuje na dziecko.':''}`,
+`${cieplo(250,190,220)}<rect x="112" y="46" width="300" height="420" rx="46" fill="${G('#ffffff','#dcdcf2')}"/><rect x="142" y="70" width="236" height="150" rx="60" fill="#f3effc"/>
+<path d="M190 236Q150 250 152 300M328 236Q368 250 366 300" fill="none" stroke="${sk}" stroke-width="30" stroke-linecap="round"/><circle cx="152" cy="306" r="17" fill="${sk}"/><circle cx="366" cy="306" r="17" fill="${sk}"/>
+<path d="M196 226Q259 206 322 226Q340 290 330 420H188Q178 290 196 226Z" fill="${G('#fbd8be','#f2bd9c')}"/>
+<path d="M214 312Q236 292 259 288Q282 292 304 312Q284 334 259 334T214 312Z" fill="${ci}" opacity=".42"/><path d="M212 310Q238 288 259 286Q280 288 306 310" fill="none" stroke="${ci}" stroke-width="5" stroke-linecap="round"/><path d="M208 268Q224 262 238 264M310 268Q294 262 280 264M206 288Q218 280 232 279M312 288Q300 280 286 279" fill="none" stroke="${ci}" stroke-width="4" stroke-linecap="round" opacity=".7"/><circle cx="226" cy="250" r="4.500" fill="#d98a78"/><circle cx="292" cy="250" r="4.500" fill="#d98a78"/>
+<path d="M259 356V372" stroke="${ci}" stroke-width="5" stroke-linecap="round"/><path d="M120 336Q150 316 186 366Q259 398 332 366Q368 316 400 336V440H120Z" fill="${G('#f3b2c6','#cf7a9d')}"/><path d="M136 348Q156 342 182 380Q259 412 336 380Q362 342 388 350" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+<circle cx="199" cy="152" r="12" fill="${sk}"/><circle cx="319" cy="152" r="12" fill="${sk}"/><circle cx="259" cy="146" r="63" fill="${sk}"/><ellipse cx="244" cy="118" rx="38" ry="28" fill="#ffffff" opacity=".18"/><path d="M243 86Q262 62 278 86M256 84Q268 70 286 90" fill="none" stroke="#9a6a5a" stroke-width="6" stroke-linecap="round"/>
+<path d="M224 142q9 7 18 0M276 142q9 7 18 0M226 128q8-5 15-1M277 127q8-4 15 1" fill="none" stroke="#5a3340" stroke-width="4" stroke-linecap="round"/><path d="M250 164Q259 156 268 164" fill="none" stroke="${ci}" stroke-width="5" stroke-linecap="round"/><path d="M242 156Q236 163 242 170M276 156Q282 163 276 170" fill="none" stroke="${ZL}" stroke-width="4" stroke-linecap="round"/><ellipse cx="259" cy="184" rx="13" ry="9" fill="#a5525f"/><circle cx="212" cy="168" r="11" fill="#f0606c" opacity=".22"/><circle cx="306" cy="168" r="11" fill="#f0606c" opacity=".22"/>
+${wst(66,196,1.3,`<path d="M-90 180L-70 60Q-52 34-14 38Q30 50 34 110L20 190Z" fill="${PIE.ub}"/><path d="M-12 18H12V46Q0 56-12 46Z" fill="${PIE.sk}"/>${buzia({...PIE,us:'n'})}`,16)}${fale(172,176,3,'#ffb02e',-1,1.15)}
+${yhh(206,30,2)}${pigula(318,30,'stęka',ZL,84)}${pigula(312,226,'skrzydełka nosa',ZL,158)}<path d="M285 172L306 204M259 338V368" stroke="${ZL}" stroke-width="3.500" stroke-linecap="round"/>${pigula(259,388,'wciąga klatkę',ZL,146)}`,NOC)};
+const pytam=(P,s)=>s.u?blisko(P,s.q==='mow'):
+ s.q==='zam'?sala(P,'Osoba z personelu pyta: mała śpi spokojnie? Tata odpowiada: chyba tak.',{nx:150,nd:['Mała śpi','spokojnie?'],td:['Chyba tak…']})
+ :s.q==='ot'?sala(P,'Osoba z personelu pyta: co Państwa niepokoi u dziecka? Tata milczy i myśli: czy to ważne?',{nx:150,nd:['Co Państwa','niepokoi u dziecka?'],tm:['Czy to ważne?']})
+ :s.q==='spi'?sala(P,'Osoba z personelu mówi: ale chyba śpi spokojnie? Tata odpowiada: tak, tak.',{nx:150,nd:['Ale chyba','śpi spokojnie?'],td:['Tak, tak']})
+ :s.q==='mow'?sala(P,'Osoba z personelu słucha. Tata mówi: przy każdym oddechu jakby stękała. Dźwięk z łóżeczka jest teraz wyraźny.',{nx:150,td:['Jakby stękała','przy oddychaniu'],yh:2,mus:'s'})
+ :sala(P,'Znowu 00:30. Osoba z personelu stoi między mamą a tatą. Tata myśli: dziwnie oddycha, czy to normalne?',{nx:150,tm:T1});
+// meldunek: kto dzwoni, łóżeczko i kartka z czterema częściami
+const tel=(P,s)=>scena(P,400,440,`Osoba z personelu dzwoni przy łóżeczku dziecka, które stęka. Na kartce ${s.m.length?`jest: ${[...s.m].map(t=>ME[t][0]).join(', ')}`:'są cztery puste miejsca'}.${s.e===2?' W słuchawce lekarz mówi: jestem przy porodzie, będę za pół godziny.':''}`,
+`${cieplo(150,220,220)}${okno(22,20,62,46,3)}${czas(138,18,s.e===2?'00:35':'00:32')}${dzwoni(104,186,1.3,{...PIE,us:s.x&&s.e===1?'o':'n'})}
+${s.e===2?chmura(182,72,206,['„Jestem przy porodzie.','Będę za pół godziny”'],24):kartka(196,18,188,206,['w','s','o','p'].map((t,i)=>s.m.includes(t)?`<rect x="203" y="${26+i*49}" width="174" height="42" rx="13" fill="#d8f3ec"/>${nap(290,52+i*49,ME[t][0],16,DO)}`:`<rect x="204" y="${27+i*49}" width="172" height="40" rx="13" fill="none" stroke="#b9b2dc" stroke-width="2.500" stroke-dasharray="6 6"/>${nap(290,52+i*49,['ile ma godzin','co widać i słychać','od kiedy','co mówią rodzice'][i],16,'#5f587f')}`).join(''))}
+${loz(276,424,1.12,{us:'o'})}${yhh(338,250,2)}`,NOC);
+// pierś: mama trzyma dziecko, które odwraca główkę
+const piers=P=>scena(P,400,440,'Mama trzyma dziecko przy piersi. Dziecko nie ssie, tylko dalej stęka. Mama i tata są zmartwieni.',
+`${cieplo(200,200,220)}${okno(22,20,62,46,3)}${czas(200,18,'00:40')}${os(330,176,.95,{...TATA,us:'s'})}${osoba(170,170,1.45,{...MAMA,us:'s'})}${wst(170,170,1.45,`<path d="M-50 122Q-40 88 16 94" fill="none" stroke="${MAMA.ub}" stroke-width="27" stroke-linecap="round"/>${niemowle(-14,70,.98,{us:'o',pas:'#e58aa6',ko:'#ffffff'})}<path d="M52 122Q52 108 30 106" fill="none" stroke="#c77a9b" stroke-width="25" stroke-linecap="round"/><circle cx="18" cy="108" r="12" fill="${SK.j}"/>`)}${yhh(66,232,2)}${pigula(200,410,'nie ssie i dalej stęka',ZL)}`,NOC);
+const zespol=P=>scena(P,400,440,'Lekarz i druga osoba z zespołu stoją nad łóżeczkiem. Obok osoba z personelu mówi do taty: lekarz już ją bada.',
+`${cieplo(170,200,230)}${okno(22,20,62,46,3)}${czas(138,18,'00:39')}${os(74,170,1.04,{...LEK,us:'n'})}${os(172,152,1,{...ZES,us:'n'})}${os(346,188,.88,{...TATA,us:'n'})}${os(266,184,.9,{...PIE,us:'o'})}${loz(150,424,1.16,{oc:'o',us:'o'})}<path d="M44 300Q66 344 128 306" fill="none" stroke="#dfe3f3" stroke-width="26" stroke-linecap="round"/><circle cx="138" cy="300" r="13" fill="${SK.s}"/>${chmura(204,74,184,['Lekarz już ją bada'],56)}`,NOC);
+const pomoc=(P,s)=>s.e===3?zespol(P):s.e===1||s.e===2&&!s.r?tel(P,s):s.e===2?sala(P,'Godzina 00:45. Osoba z personelu sama czeka przy łóżeczku. Dziecko jest bledsze i dalej stęka. Tata pyta: kiedy ktoś przyjdzie?',{g:'00:45',nx:170,nus:'s',td:['Kiedy ktoś','przyjdzie?'],yh:2,b:{pol:.04,sk:'#eed9cc'},mus:'s'})
+ :s.r==='godz'?sala(P,'Godzina 01:30. Przy łóżeczku nie ma nikogo z personelu. Tata myśli: nadal stęka. Dziecko stęka wyraźnie.',{g:'01:30',nu:null,tm:['Nadal stęka…'],yh:2,moc:'z'})
+ :s.r?piers(P):sala(P,'Osoba z personelu stoi przy łóżeczku i patrzy na dziecko, które wyraźnie stęka. Tata patrzy na nią.',{nx:174,yh:2,nus:'n',mus:'s'});
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=[obchod,pytam,pomoc][s.f]('b',s)}}}
+
+// ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,pyt:1,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('ktore').innerHTML=[1,2,3].map(i=>`<button data-p="${i}">${i}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt" id="pyt${i}"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+// najbliższe pytanie bez odpowiedzi, najpierw dalsze, potem pominięte; 4 to krok „U nas”
+const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||4;
+// przewija tylko tyle, żeby było widać wyjaśnienie
+const pokaz=e=>{if(!e||!e.getClientRects().length)return;const r=e.getBoundingClientRect(),g=document.querySelector('nav').getBoundingClientRect().bottom;if(r.bottom>innerHeight-12||r.top<g)e.scrollIntoView({block:'nearest'})};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h;e.className='fb '+(a===null?'':QS[i].o[a][1]?'dobrze':'zle')}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Wróć do pytań oznaczonych ×.`;
+ // Test pokazuje jedno pytanie naraz. Pozostałe są ukryte, ale zostają na stronie (czyta je katalog i powtórka).
+ [1,2,3].forEach(i=>{const a=S.q[i],w=a===null?0:QS[i].o[a][1]?1:2,b=$('ktore').children[i-1];$('pyt'+i).hidden=i!==S.pyt;b.textContent=[i,'✓','×'][w];b.className=['','yes','no'][w];b.setAttribute('aria-label',`Pytanie ${i}, ${['bez odpowiedzi','poprawnie','do poprawy'][w]}`);i===S.pyt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ const cel=dokad();$('nast').innerHTML=(cel>3?'Jak jest u was?':cel<=S.pyt?'Wróć do pominiętego':'Dalej')+' <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';$('nast').hidden=S.q[S.pyt]===null;
+ // Przycisk „dalej” pokazuje się dopiero po odpowiedzi. Kto chce pominąć pytanie, ma kroki u góry i numery pytań.
+ $('cta').hidden=S.q[0]===null;$('lis').hidden=!S.c.some(v=>v>0)&&S.c.includes(null);$('nota').hidden=S.step>0;$('notak').hidden=!S.step||!!$('karta').dataset.zat;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{const o=$(id).closest('details');if(o)o.open=true;getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k],[data-p],[data-okno],[data-zamknij]');if(!b)return;const d=b.dataset;
+ if(d.okno)return $(d.okno).showModal();
+ if('zamknij'in d)return b.closest('dialog').close();
+ if(d.p)return pytanie(+d.p);
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw();if(d.a){const w=$('fb'+b.parentNode.dataset.q),n=$(b.parentNode.dataset.q==='0'?'cta':'nast');pokaz(n.getBoundingClientRect().bottom-w.getBoundingClientRect().top<innerHeight-170?n:w)}if(d.t)pokaz($('kom'))});
+const pytanie=i=>{S.pyt=i;draw();const h=$('q'+i);h.tabIndex=-1;h.focus({preventScroll:true});scrollTo(0,0)};
+$('nast').onclick=()=>{const i=dokad();i>3?go(4,1):pytanie(i)};
+document.querySelectorAll('dialog').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.close()}));
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{$('ono').close();S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+<script data-goatcounter="https://ziemiaczarne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
