@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o leku, który miał zastąpić inny</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku dla oddziałów, zakładów opiekuńczych i aptek o nowym leku przeciwbólowym, który miał zastąpić stary, a pacjent dostał oba. Uczestnik przyjmuje pacjenta bez karty wypisowej, dopisuje lek, widzi skutek, dzwoni, wybiera „zamiast” albo „dodatkowo”, zmienia zasady w zespole i rozwiązuje trzy sytuacje. Krótki test i pytania o własny oddział. Szkolenie, e-learning, wypis, przyjęcie, karta wypisowa, zamiana leku, opioid, podwójne podanie, bezpieczeństwo pacjenta.">
+<style>
+/* Na ekranie jedna myśl, reszta schodzi z drogi. */
+:root{color-scheme:light dark;--bg:#fff;--card:#fff;--ink:#0f2438;--text:#3a5063;--dim:#566b7d;--line:#8195a6;--faint:#e3e9ee;--soft:#f3f6f8;--focus:#1a62d8;--accent:#006f70;--btn:#007773;--btnt:#fff;--ok:#08614c;--okb:#e6f6ee;--bad:#a3301e;--badb:#fff1ec;--gora:64px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-.022em;line-height:1.16;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.5vw,56px);line-height:1.05;letter-spacing:-.035em}h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.03em}h2.m{font-size:clamp(25px,2.8vw,34px)}h3{font-size:19px}
+h1:focus,h2:focus,h3:focus{outline:0}
+p{margin:.8em 0 0;max-width:62ch;color:var(--text)}strong{color:var(--ink)}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+button{font-family:inherit;font-size:17px;font-weight:600;line-height:1.35;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+section[hidden],[hidden]{display:none!important}
+.ik{display:inline-block;flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+/* Jeden wiersz u góry: znak akademii i pięć kroków. Pozostałe strony portalu są na stronie startowej. */
+html .aka{position:absolute;left:0;right:0;z-index:6;background:none;color:var(--ink);pointer-events:none;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+html .aka div{width:min(1100px,100% - max(6vw,40px));max-width:none;padding:0}html .aka a{display:none}
+html .aka .dom{display:inline-flex;pointer-events:auto;color:var(--ink);font-size:17px;font-weight:650;letter-spacing:-.02em;gap:10px;border:0;min-height:var(--gora)}html .aka .dom:focus-visible{outline-color:var(--focus)}
+html .aka .dom::before{content:"";width:28px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23008581' d='M13 5Q13 2 16 2h8q3 0 3 3v8h8q3 0 3 3v8q0 3-3 3h-8v8q0 3-3 3h-8q-3 0-3-3v-8H5q-3 0-3-3v-8q0-3 3-3h8Z'/%3E%3Cpath d='M2 21H13l4-7 5 13 4-8 2 2h10' stroke='%23fff' stroke-linejoin='round' fill='none' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Pięć kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg)}
+nav div{width:min(1100px,100% - max(6vw,40px));margin:auto;display:flex;justify-content:flex-end;gap:26px}
+nav button{background:none;border:0;padding:0;min-height:var(--gora);font-size:15.5px;font-weight:500;color:var(--dim);box-shadow:inset 0 -2px transparent}
+nav button.byl{color:var(--ink)}nav button[aria-current]{color:var(--accent);font-weight:700;box-shadow:inset 0 -3px var(--btn)}
+@media(max-width:759px){html .aka{position:static}html .aka .dom{min-height:52px}nav div{gap:6px;padding-bottom:8px;display:grid;grid-template-columns:1.35fr 1.05fr 1.2fr .8fr .85fr;justify-content:stretch}nav button{min-height:44px;font-size:13.5px;letter-spacing:-.02em;text-align:center;border-top:3px solid var(--faint);box-shadow:none}nav button.byl{border-color:var(--line)}nav button[aria-current]{border-color:var(--btn);box-shadow:none}}
+/* Miejsce na treść */
+main{width:min(1100px,100% - max(6vw,40px));margin:18px auto 0}
+main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{from{opacity:0;transform:translateY(8px)}}
+.in{padding:0}.two{display:grid;gap:26px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center}.two.top{align-items:start}}
+.note{font-size:14.5px;color:var(--dim)}
+/* Krok 1: historia i jedno pytanie */
+.hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
+@media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
+@media(max-width:759px){.hist{margin:0 -8px}}
+.meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
+.dec h2{font-size:clamp(26px,2.8vw,36px)}.art{margin-top:28px}.art .pic svg{max-height:320px}@media(max-width:759px){.art .pic svg{max-height:270px}}
+.os{list-style:none;margin:20px 0 0;padding:0}.os li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 16px;padding-bottom:14px}.os b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* Przyciski */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:99px;padding:13px 26px;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px}
+#cta,#nast{scroll-margin:0 0 24px}
+.link{background:none;border:0;padding:0;color:var(--accent);text-align:left}
+.dal{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:28px}
+@media(max-width:759px){.go{width:100%}}
+@media(hover:hover){.link:hover{text-decoration:underline;text-underline-offset:4px}.go:hover{filter:brightness(.93)}}
+/* Odpowiedzi. Znaki ✓ i × są w stylu, żeby nie trafiały do tekstu przycisku. */
+.pic svg{display:block;width:100%;max-width:440px;max-height:460px;margin:auto}.pic text{font-size:17px;font-weight:600}.pic svg>rect:first-child{stroke:none;fill:var(--pole)}.art .pic svg>rect:first-child{fill:none}
+.opt{display:grid;gap:10px;margin-top:26px}
+.opt button{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;background:var(--soft);border:2px solid transparent;border-radius:16px;padding:16px 18px;min-height:64px;font-weight:550}
+.opt button.yes{background:var(--okb);color:var(--ok);border-color:var(--ok)}.opt button.yes::after{content:"✓"}.opt button.no{background:var(--badb);color:var(--bad);border-color:var(--bad)}.opt button.no::after{content:"×"}.opt button::after{font-size:21px;font-weight:700}
+@media(hover:hover){.opt button:not(.yes):not(.no):hover{border-color:var(--line)}}
+.fb{margin-top:22px;color:var(--text);scroll-margin:90px 0 20px}.fb:empty{display:none}.fb b{display:block;font-size:20px;letter-spacing:-.02em;color:var(--ink)}.fb.dobrze b{color:var(--ok)}.fb.zle b{color:var(--bad)}
+/* Krok 2: rysunek pierwszy, obok sterowanie */
+#s1 .air .in>h2{margin-bottom:22px}#s1>.in>p{max-width:70ch;margin-top:26px!important;font-size:14.5px;color:var(--dim)}
+#pic1.pic{background:var(--pole);border-radius:28px;padding:14px}
+.ctl,#s1 #wyb{display:grid;gap:9px}#s1 #wyb:not(:empty){margin:0 0 9px}
+.ctl button,#s1 #wyb button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--soft);border:2px solid transparent;border-radius:14px;padding:12px 16px;min-height:54px;text-align:left;font-weight:600}
+.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%;color:var(--accent)}.ctl button[aria-pressed=true],#s1 #wyb button[aria-pressed=true]{background:var(--okb);color:var(--ok);border-color:var(--ok)}.ctl button[aria-pressed=true] span{color:inherit}
+.fazy{display:flex;flex-wrap:wrap;gap:2px 20px;margin:-10px 0 20px;padding:0;list-style:none;font-size:15px;color:var(--dim)}.fazy li[aria-current]{color:var(--accent);font-weight:700}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:0 0 16px}.read dt{font-size:14.5px;color:var(--dim)}.read dd{margin:0;font-size:22px;font-weight:700;letter-spacing:-.03em;line-height:1.2}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+#s1 .fb{color:var(--ink);font-weight:550;margin-top:0}
+@media(max-width:759px){#s1 #pic1.pic{padding:10px;margin:0 -8px}#s1 #pic1.pic svg{max-height:42vh}}
+/* Krok 3: duże zdanie, wykres, stan nagły, cztery sytuacje */
+.hero{padding:clamp(14px,4vw,48px) 0 0}.hero{position:relative}.hero::before{content:"";position:absolute;z-index:-1;inset:-140px 0 -40px;background:radial-gradient(38% 50% at 40% 36%,var(--s1),transparent),radial-gradient(36% 46% at 63% 30%,var(--s2),transparent);opacity:.2;pointer-events:none}
+.hero h2{font-size:clamp(33px,5vw,58px);line-height:1.05;letter-spacing:-.036em;max-width:17ch}.hero p:not(.note){font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin-top:22px;max-width:56ch}
+.wykres{margin-top:34px}.wykres>.miara{margin-top:0}
+@media(min-width:960px){.hero.obok{display:grid;grid-template-columns:7fr 5fr;gap:0 72px;grid-template-rows:auto 1fr}.hero.obok>*{grid-column:1}.hero.obok .wykres{grid-column:2;grid-row:1/4;align-self:center;margin-top:0}.hero.obok .miara{margin:0}.hero.obok h2{font-size:52px}}
+.miara{margin:34px 0 0;display:grid;gap:20px;max-width:760px}.miara dt{font-weight:650}.miara dd{margin:7px 0 0;color:var(--text)}.miara i{display:block;height:26px;border-radius:8px;background:var(--btn);margin-bottom:5px}.miara .pusta{background:none;border:2.5px dashed var(--btn)}.miara .zle i{background:var(--bad)}.miara .zle i.pusta{background:none;border-color:var(--bad)}.miara .zle span{color:var(--bad);font-weight:700}
+.nagle{margin-top:clamp(44px,6vw,76px);border-radius:28px;background:var(--badb);padding:clamp(24px,4vw,48px)}.nagle h2{font-size:clamp(25px,2.8vw,34px);color:var(--bad);max-width:24ch}.nagle h2 .ik{display:block;width:34px;height:34px;margin-bottom:12px}.nagle h3{margin-top:30px}.nagle>p{font-size:15.5px;color:var(--ink)}
+@media(max-width:759px){.nagle{margin-left:-8px;margin-right:-8px}}
+.obj{list-style:none;margin:20px 0 0;padding:0;columns:2;column-gap:24px;font-weight:600}.obj li{break-inside:avoid;padding:4px 0;line-height:1.3}@media(min-width:900px){.obj{columns:3}}
+.kogo{margin:22px 0 0}.kogo div{display:grid;gap:2px 34px;padding:14px 0;border-top:1px solid var(--bad)}.kogo dt{color:var(--ink)}.kogo dd{margin:0;font-weight:700;color:var(--bad)}@media(min-width:760px){.kogo div{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.kroczki{margin:18px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:14px;max-width:66ch}.kroczki li{counter-increment:n;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}.kroczki li::before{content:counter(n);font-weight:700;font-size:20px;line-height:1.3;color:var(--bad)}
+.blok{margin-top:clamp(44px,6vw,76px)}
+.ikony{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:30px 52px}@media(min-width:680px){.ikony{grid-template-columns:1fr 1fr}}
+.ikony li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 16px;align-items:start}.ikony .ik{width:36px;height:36px;color:var(--accent);stroke-width:1.5}.ikony b{display:block;font-size:19px;line-height:1.3;letter-spacing:-.015em}.ikony span{display:block;color:var(--text)}.ikony strong{display:block;color:var(--accent);font-weight:650}
+.wiecej{border-bottom:1px solid var(--faint)}.zw{border-top:1px solid var(--faint)}.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:62px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font-size:28px;font-weight:300;color:var(--accent)}.zw[open] summary::after{content:"−"}.zw[open]{padding-bottom:22px}.zw summary+p{margin-top:0}
+.lista{margin:0;padding:0 0 0 1.1em;color:var(--text);max-width:66ch}.lista li{margin-top:.45em}.lista li:first-child{margin-top:0}
+/* Krok 4: jedno pytanie naraz */
+.quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ktore{display:flex;gap:8px;margin-bottom:26px}#ktore button{width:44px;border:0;border-radius:50%;background:var(--soft);padding:0;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
+.pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* Krok 5 */
+#chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
+.nastepna{display:flex;align-items:center;gap:20px;margin-top:clamp(44px,6vw,76px);color:var(--ink);text-decoration:none}.nastepna svg{width:112px;height:112px;border-radius:22px;flex:none}.nastepna small{display:block;font-size:15px;color:var(--dim)}.nastepna b{font-size:clamp(20px,2.4vw,27px);line-height:1.2;letter-spacing:-.022em}
+.konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+/* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
+.pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
+#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+@media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
+/* Stopka i okna */
+footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items:start;gap:4px 40px;font-size:14px}footer p{margin:0;color:var(--dim);max-width:78ch;padding-top:11px}footer .link{font-size:14.5px;flex:none}@media(max-width:759px){footer{flex-direction:column}}
+.gora{display:flex;justify-content:space-between;align-items:center;gap:14px}.gora h2{font-size:26px}dialog{background:var(--card);color:var(--ink);border:0;border-radius:28px;padding:28px;width:min(94%,620px);max-height:88vh;overflow:auto}dialog::backdrop{background:#071d32a6}dialog .gora button{background:none;border:0;width:44px;padding:0;display:grid;place-items:center}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis,footer,.licz{display:none!important}main,main>section{width:auto;margin:0;padding:0;border:0;box-shadow:none}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:12.6pt/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:10pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1,#karta h2{letter-spacing:-.02em}#karta p,#karta a{color:#000}#karta h1{font-size:28pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg[width]{width:auto;height:auto;max-width:100%;margin:auto}#karta svg text{font-size:17px;font-weight:600}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:16.5pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font-size:19pt;line-height:1;font-weight:700}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+/* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
+.kd #karta.gk{font-size:11.6pt;line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Tylko ta lekcja */
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+:root{--hist0:#fff2cb;--hist1:#f9ddb0;--hist2:#fbe9cc;--pole:#fff6de;--s1:#f0a93a;--s2:#ffecb5}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#512d24;--hist1:#813e26;--hist2:#683525}}
+:root[data-theme=dark]{--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#512d24;--hist1:#813e26;--hist2:#683525}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+.oc{position:relative;z-index:7;background:#ffe9a8;color:#3b2a05;margin:0;max-width:none;padding:8px max(4vw,16px);font:500 14.5px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;text-align:center}.oc a{color:inherit;text-underline-offset:3px}@media print{.oc{display:none!important}}
+</style>
+<p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div></div>
+<script>
+{const N='107',K='akademia-postep';
+if(window.name==='podglad'){for(const e of document.querySelectorAll('.aka,.oc'))e.hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+ <div class="hist air">
+  <p class="meta">Lekcja 107 · 5 minut · wersja próbna</p>
+  <h1>Nowy lek miał zastąpić stary</h1>
+<p>Anglia, 2024 rok. Starszy mężczyzna z&nbsp;rakiem płuca wraca ze szpitala do domu opieki. Dawny silny lek przeciwbólowy szkodził jego nerkom, więc szpital zmienił go na inny. Karty wypisowej nikt nie może znaleźć. Nowy lek czeka w&nbsp;szafce, a&nbsp;pacjent dalej dostaje stary.</p>
+<p>Po dobie ktoś wpisuje nowy lek do karty jako dodatkowy i&nbsp;następnego dnia pacjent dostaje oba. Przedawkowanie udaje się wyleczyć w&nbsp;szpitalu. Pacjent umiera około pięciu tygodni później na niewydolność oddechową, po grypie, którą tam złapał. <strong>Koroner nie wskazał przedawkowania jako przyczyny śmierci.</strong></p>
+  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy. Raport nie podaje dawek, objawów pacjenta ani tego, co było napisane na opakowaniu nowego leku.</p>
+ </div>
+ <div class="dec">
+  <h2>Pacjent wrócił ze szpitala z&nbsp;nowym lekiem przeciwbólowym. Karty wypisowej nie ma, a&nbsp;w&nbsp;karcie leków jest stary lek. Co robisz?</h2>
+  <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+  <div class="dal"><button class="go" data-go="1" id="cta">Przyjmij tego pacjenta <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+ </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Pacjent wraca</li><li>Wasze zasady</li><li>Trzy sytuacje</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Pacjenci, rozmowy, godziny i&nbsp;objawy w&nbsp;ćwiczeniu są wymyślone. Fioletowy znak na rysunkach oznacza silny lek przeciwbólowy z&nbsp;grupy opioidów. Na prawdziwych opakowaniach takiego znaku nie ma.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
+</section>
+
+<section id="s2">
+  <div class="hero obok">
+    <h2>Łatwiej dopisać lek, niż go skreślić</h2>
+    <p>Do dopisania wystarczy nazwa z&nbsp;pudełka. Żeby skreślić stary lek, trzeba wiedzieć, że ktoś go odstawił. W&nbsp;domu opieki nie było tej pewności i&nbsp;w&nbsp;karcie zostały oba.</p>
+    <div class="wykres"><dl class="miara">
+      <div><dt>Plan szpitala</dt><dd><i style="width:50%"></i><span>tylko nowy lek</span></dd></div>
+      <div class="zle"><dt>Dzień powrotu</dt><dd><i style="width:50%"></i><span>tylko stary lek</span></dd></div>
+      <div class="zle"><dt>Drugi dzień</dt><dd><i style="width:50%"></i><span>tylko stary lek</span></dd></div>
+      <div class="zle"><dt>Trzeci dzień</dt><dd><i style="width:100%"></i><span>oba leki</span></dd></div>
+    </dl>
+    <p class="note">Pasek pokazuje, ile leków podano, a&nbsp;nie dawkę.</p></div>
+    <p>Po samych nazwach trudno też poznać dwa opioidy. Nie znasz którejś? Zapytaj farmaceutę. To nasze wnioski.</p>
+  </div>
+  <div class="nagle">
+    <h2><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg>Pacjent dostał oba silne leki przeciwbólowe</h2>
+    <p>Miał dostawać jeden albo nie wiesz, czy lekarz celowo zlecił dwa? <strong>Nie podawaj następnej dawki i&nbsp;od razu dzwoń do lekarza,</strong> nawet gdy pacjent czuje się dobrze. Śpi? Obudź go teraz. Nie zostawiaj go samego.</p>
+    <p>Podaj nazwy, dawki i&nbsp;godziny podania. Zapytaj, który lek zostaje i&nbsp;od kiedy. To krótka przerwa: <strong>nie odstawiaj obu na własną rękę.</strong> Nikt nie odbiera? Dzwoń do następnego lekarza, a&nbsp;poza szpitalem do nocnej i&nbsp;świątecznej opieki. Nadal nikt? 112.</p>
+    <ul class="obj"><li>trudno go obudzić</li><li>silna senność</li><li>splątanie</li><li>wolny lub płytki oddech</li><li>oddech nierówny lub chrapliwy</li><li>sinieje</li></ul>
+    <p>Wystarczy jeden z&nbsp;tych objawów. <strong>Zostań i&nbsp;wołaj pomoc, poza szpitalem dzwoń pod 112.</strong> Mów głośno, potrząśnij za ramię.</p>
+    <dl class="kogo">
+      <div><dt>Reaguje</dt><dd>Budź go i&nbsp;każ mu oddychać. Nic doustnie</dd></div>
+      <div><dt>Nie reaguje, ale oddycha. Albo oddycha bardzo wolno lub płytko</dt><dd>Wezwij zespół resuscytacyjny i&nbsp;udrożnij drogi oddechowe</dd></div>
+      <div><dt>Nie reaguje i&nbsp;nie oddycha prawidłowo albo masz wątpliwości</dt><dd>Wezwij zespół i&nbsp;zacznij resuscytację</dd></div>
+      <div><dt>Nie ma zespołu, np. w&nbsp;domu opieki</dt><dd>Dzwoń pod 112</dd></div>
+    </dl>
+    <ol class="kroczki"><li><span><strong>Najpierw oddech.</strong> Tlen według procedury, worek z&nbsp;maską pod ręką. Gdy pacjent oddycha bardzo wolno lub płytko, osoba przeszkolona wspomaga oddech.</span></li><li><span><strong>Niech ktoś przyniesie nalokson.</strong> To odtrutka na opioidy. O&nbsp;podaniu decyduje lekarz.</span></li><li><span><strong>Poprawił się? Obserwuj dalej.</strong> Lek o&nbsp;przedłużonym działaniu działa jeszcze wiele godzin, a&nbsp;nalokson krócej. Jak długo obserwować, ustala lekarz.</span></li></ol>
+    <p><strong>Pacjent w&nbsp;opiece paliatywnej?</strong> Też od razu wołaj lekarza i&nbsp;powiedz: „możliwe przedawkowanie”. Decyzja o&nbsp;niepodejmowaniu resuscytacji mogła nie przewidywać pomyłki w&nbsp;leku. Do przyjścia lekarza osoba przeszkolona wspomaga oddech.</p>
+    <p>To nasza rada, a&nbsp;nie treść raportu. Jest zgodna z&nbsp;lekcjami 43, 48 i&nbsp;87. Musi ją sprawdzić lekarz.</p>
+  </div>
+  <div class="blok">
+    <h2 class="m">Zamiast czy dodatkowo?</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7l-5-5v5h5M8 12h8M8 16h6"/></svg><div><b>Wypisujesz pacjenta</b><span>Nowy lek jest na karcie. O&nbsp;starym trzeba napisać osobno.</span><strong>Napisz i&nbsp;powiedz: „zamiast X, X odstawiony”. Dodaj, dlaczego.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h16v18H4zM12 3v18M9.500 11v2M14.500 11v2"/></svg><div><b>Przyjmujesz pacjenta</b><span>W&nbsp;Anglii nowy lek odłożono „do wyjaśnienia”, a&nbsp;stary podawano dalej.</span><strong>Zapytaj lekarza przed pierwszą dawką. Dopóki nie wiesz, nie podawaj obu.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h3.500l1.500 5-2.200 1.700a12 12 0 0 0 5.500 5.500L16 13l5 1.500V18a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg><div><b>Nie ma karty wypisowej</b><span>Według koronera nie było zasad na taką sytuację.</span><strong>Dzwoń od razu: oddział, lekarz dyżurny szpitala, Wasz lekarz lub rodzinny, nocna i&nbsp;świąteczna opieka. Zacznij od tego, czy pacjenta boli i&nbsp;o&nbsp;której wypada dawka. Nie wybieraj leku za lekarza. Boli mocno, a&nbsp;nikt nie odbiera? Poza szpitalem 112.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15.500 5a3.500 3.500 0 0 1 0 6.500M17 14.300c3 .6 5 2.500 5 5.700"/></svg><div><b>Kończysz dyżur, a&nbsp;sprawa trwa</b><span>Dom opieki przyznał, że słabo ją zapisano i&nbsp;przekazano.</span><strong>Zapisz, czego nie wiadomo, kto nie odebrał, co lekarz kazał podać do tego czasu i&nbsp;kto dzwoni dalej.</strong></div></li>
+    </ul>
+  </div>
+  <div class="blok wiecej">
+    <details class="zw" open><summary><h3>Kiedy dwa leki są celowe</h3></summary>
+      <p>Lekarz może zlecić dwa silne leki przeciwbólowe: jeden na stałe, drugi na nagły, mocniejszy ból. Na karcie powinno być napisane, który jest do czego. Nie ma tego? Zadzwoń. To nasza rada.</p></details>
+    <details class="zw"><summary><h3>Co zmienił dom opieki</h3></summary>
+      <p>Schemat na wypadek braku karty wypisowej zalaminowano i&nbsp;przypięto do kluczy od leków. Do szpitala jedzie z&nbsp;pacjentem kopia karty leków i&nbsp;telefony osób dyżurnych. We wrześniu 2025 ktoś znowu wrócił bez karty. Osoba dyżurna zadzwoniła od razu i&nbsp;dokumenty były tego samego dnia.</p></details>
+    <details class="zw"><summary><h3>Jak jest w&nbsp;Polsce</h3></summary>
+      <p>Szpital wydaje kartę informacyjną zwykle w&nbsp;dniu wypisu. Ma w&nbsp;niej być opis leczenia, wskazania na dalej i&nbsp;leki z&nbsp;dawkowaniem, w&nbsp;ilościach z&nbsp;wystawionych recept. O&nbsp;lekach odstawionych przepis wprost nie wspomina. Nie znaleźliśmy też przepisu, co ma zrobić placówka, gdy pacjent wraca bez karty. Przepisów o&nbsp;pomocy społecznej nie sprawdzaliśmy.</p>
+      <p>Lekarz nocnej i&nbsp;świątecznej opieki udziela porad także przez telefon. Może nie wiedzieć, co odstawił szpital, więc rano i&nbsp;tak zadzwoń na oddział.</p></details>
+  </div>
+  <div class="dal"><button class="go" data-go="3">Przejdź do testu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+</section>
+
+<section id="s3">
+  <div class="quiz">
+    <div id="ktore" role="group" aria-label="Pytania testu"></div>
+    <h2 class="cichy">Test</h2>
+    <div id="quiz"></div>
+    <p id="score" aria-live="polite"></p>
+    <div class="dal"><button class="go" id="nast"></button></div>
+  </div>
+</section>
+
+<section id="s4">
+  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div id="chk"></div>
+  <div class="blok" id="lis">
+    <h2 class="m">Lista do wyjaśnienia</h2>
+    <div class="txt" id="out" tabindex="0"></div>
+    <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+  </div>
+  <div class="blok">
+    <h2 class="m">Opowiedz o&nbsp;tym na odprawie</h2>
+    <p>Mamy gotowy tekst na minutę i&nbsp;kartę A4 na tablicę.</p>
+    <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę</button><span id="cp2" aria-live="polite"></span></div>
+    <details class="zw" id="dodp"><summary><h3>Zobacz tekst</h3></summary><div class="txt" id="odp" tabindex="0"></div></details>
+  </div>
+  <a class="nastepna" href="../108-swierzb-na-przedramionach/index.html"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="o108a" gradientTransform="rotate(23.9 .5 .5)"><stop stop-color="#9a62c9"/><stop offset="1" stop-color="#452a80"/></linearGradient><linearGradient id="o108b" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f7cdee"/></linearGradient><radialGradient id="o108c" cx="0.42000000000000004" cy="0" r=".9"><stop stop-color="#f7cdee" stop-opacity=".75"/><stop offset="1" stop-color="#f7cdee" stop-opacity="0"/></radialGradient></defs><rect width="400" height="400" fill="url(#o108a)"/><rect width="400" height="400" fill="url(#o108c)"/><g transform="translate(183.4 309.5)"><circle r="47.3" fill="#f7cdee" opacity="0.62"/><circle cx="-11.8" cy="-11.8" r="18" fill="#9a62c9" opacity=".5"/></g><g transform="translate(365.5 70.7)"><circle r="34" fill="#f7cdee" opacity="0.62"/><circle cx="-8.5" cy="-8.5" r="12.9" fill="#9a62c9" opacity=".5"/></g><g transform="translate(117.5 208.2)"><circle r="26.6" fill="url(#o108b)" opacity="0.62"/><circle cx="-6.7" cy="-6.7" r="10.1" fill="#fff" opacity=".5"/></g><g transform="translate(80.6 157.4)"><circle r="48" fill="#f7cdee" opacity="0.62"/><circle cx="-12" cy="-12" r="18.2" fill="#9a62c9" opacity=".5"/></g><g transform="translate(41.2 191.9)"><circle r="32" fill="#f7cdee" opacity="0.62"/><circle cx="-8" cy="-8" r="12.1" fill="#9a62c9" opacity=".5"/></g><g transform="translate(318.5 312.2)"><circle r="25.1" fill="url(#o108b)" opacity="0.62"/><circle cx="-6.3" cy="-6.3" r="9.5" fill="#fff" opacity=".5"/></g><g transform="translate(348.6 50)"><circle r="39.6" fill="#f7cdee" opacity="0.62"/><circle cx="-9.9" cy="-9.9" r="15.1" fill="#9a62c9" opacity=".5"/></g><g transform="translate(287.7 197.6)"><circle r="20.7" fill="#f7cdee" opacity="0.62"/><circle cx="-5.2" cy="-5.2" r="7.9" fill="#9a62c9" opacity=".5"/></g><g transform="translate(210.1 243.6)"><circle r="89.6" fill="url(#o108b)" opacity="1"/><circle cx="-22.4" cy="-22.4" r="34.1" fill="#fff" opacity=".5"/></g></svg><span><small>Następna lekcja</small><b>Świerzb rozpoznano dopiero u&nbsp;personelu</b></span></a>
+  <div class="dal konc"><a class="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" href="../../powtorka.html">Pięć pytań na dziś</a><button class="link" data-okno="ono">Zacznij tę lekcję od nowa</button></div>
+</section>
+
+<footer><div><p id="nota">Zdarzenie opisał w&nbsp;październiku 2025 roku angielski koroner, czyli urzędnik sądowy, który bada przyczyny śmierci. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić farmaceuta, lekarz zajmujący się leczeniem bólu oraz pielęgniarka oddziałowa lub pielęgniarz oddziałowy.</p><p id="notak" hidden>Wersja próbna. Przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista.</p><p>Pomysł i&nbsp;realizacja: Adam Birosz + AI</p></div><button class="link" data-okno="ozr">Źródła</button></footer>
+
+<dialog id="ozr" aria-labelledby="hzr"><div class="gora"><h2 id="hzr">Źródła i&nbsp;zastrzeżenia</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <div id="zrodla">
+    <p>Zdarzenie: raport koronera nr 2025-0515 („Regulation 28 Report to Prevent Future Deaths”), Anglia, październik 2025. Znajdziesz go po numerze na <a href="https://www.judiciary.uk/prevention-of-future-death-reports/">liście raportów na stronie judiciary.uk</a>. Nie dajemy bezpośredniego linku, bo zawiera nazwisko zmarłej osoby.</p>
+    <p>Polska: rozporządzenie o&nbsp;dokumentacji medycznej, <a href="https://api.sejm.gov.pl/eli/acts/DU/2026/1391/text.pdf">Dz.U. 2026 poz. 1391</a>, § 21 ust. 4 i&nbsp;6, i&nbsp;<a href="https://www.nfz.gov.pl/dla-pacjenta/informacje-o-swiadczeniach/nocna-i-swiateczna-opieka-zdrowotna/">NFZ o&nbsp;nocnej opiece</a>. Drugi opioid na nagły ból: <a href="https://www.mp.pl/bol/wytyczne/117522,postepowanie-w-przypadku-bolu-przebijajacego-u-chorych-na-nowotwory-zlosliwe">Medycyna Praktyczna</a>. Objawy i&nbsp;pomoc: źródła są w&nbsp;lekcjach 43, 48 i&nbsp;87. Odczyt 28 grudnia 2026.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: pytanie „zamiast czy dodatkowo?” i&nbsp;wpis „zamiast X, X odstawiony”, zdanie o&nbsp;tym, dlaczego łatwiej dopisać lek, niż go skreślić, polska kolejność telefonów, mówienie lekarzowi o&nbsp;bólu i&nbsp;porze dawki, 112 przy silnym bólu, gdy nikt nie odbiera, cała czerwona ramka, prośba, żeby na karcie było napisane, który z&nbsp;dwóch leków jest do czego, całe ćwiczenie, sytuacje w&nbsp;teście i&nbsp;prośby na karcie. Telefon tego samego dnia i&nbsp;przed podaniem leku, zapisywanie niejasności i&nbsp;przekazywanie jej na zmianie wprowadził angielski dom opieki. Opisał to w&nbsp;odpowiedzi z&nbsp;grudnia 2025, dołączonej do raportu.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. © Crown copyright. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. Autor raportu ani angielskie sądownictwo go nie zatwierdzili.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić farmaceuta, lekarz zajmujący się leczeniem bólu oraz pielęgniarka oddziałowa lub pielęgniarz oddziałowy. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+  </div>
+</dialog>
+<dialog id="ono" aria-labelledby="hno"><div class="gora"><h2 id="hno">Zacząć od nowa?</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p>Znikną odpowiedzi, wynik testu i&nbsp;lista z&nbsp;tej lekcji. Postęp w&nbsp;innych lekcjach zostanie.</p>
+  <div class="dal"><button class="go" id="nowa">Wyczyść i&nbsp;zacznij</button></div>
+</dialog>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="farmaceuta, lekarz zajmujący się leczeniem bólu oraz pielęgniarka oddziałowa lub pielęgniarz oddziałowy" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'107',ciasno:1,lista:'Zmiana leku przy wypisie: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to teraz: weźcie jedną dzisiejszą kartę wypisową i poszukajcie w niej leku, który pacjentowi odstawiono.',karta:'Karta do miejsca, w którym przygotowujecie leki',
+odprawa:`W Anglii szpital zmienił pacjentowi jeden silny lek przeciwbólowy na inny. W domu opieki nikt nie mógł znaleźć karty wypisowej. Nowy lek dopisano jako dodatkowy i pacjent dostał oba. Przedawkowanie wyleczono. Pacjent zmarł około pięciu tygodni później na niewydolność oddechową, po grypie złapanej w szpitalu. Koroner nie wskazał przedawkowania jako przyczyny śmierci.
+
+Prosimy o sześć rzeczy:
+1. Zmieniamy lek? Piszemy na wypisie i mówimy pacjentowi: „zamiast X, X odstawiony, bo…”.
+2. Przyjmujemy pacjenta z nowym lekiem? Przed pierwszą dawką pytamy lekarza: „zamiast czy dodatkowo?”. Dopóki nie wiemy, nie podajemy obu.
+3. Nie ma karty wypisowej? Od razu dzwonimy: oddział, lekarz dyżurny szpitala, nasz lekarz lub rodzinny, nocna i świąteczna opieka. Na początku mówimy, czy pacjenta boli i o której wypada dawka. Boli mocno, a nikt nie odbiera? Poza szpitalem 112.
+4. Zapisujemy i mówimy następnej zmianie, czego nie wiemy, co kazał lekarz i kto dzwoni.
+5. Pacjent dostał oba leki, a miał jeden albo tego nie wiemy? Nie podajemy następnej dawki i od razu dzwonimy do lekarza, także gdy czuje się dobrze. Śpi? Budzimy go. Nie zostaje sam. Nikt nie odbiera? Następny lekarz, poza szpitalem 112. Nie odstawiamy obu sami.
+6. Trudno go obudzić, jest bardzo senny lub splątany, sinieje, oddycha wolno, płytko albo nierówno? Zespół resuscytacyjny, poza szpitalem 112. Ktoś przynosi worek z maską i nalokson. Nie reaguje i nie oddycha prawidłowo? Od razu też resuscytacja. Jest decyzja o jej niepodejmowaniu? Natychmiast lekarz, do tego czasu worek z maską. Poprawił się? Obserwujemy dalej, lek może działać wiele godzin.
+
+Kto u nas odbiera wieczorem telefon w sprawie wypisanego pacjenta?`};
+const QS=[
+ {o:[['Podaję lek z karty, a nowy odkładam do wyjaśnienia',0,'Karta może być nieaktualna.','W Anglii przez dwa dni podawano w ten sposób lek, który szpital odstawił, bo szkodził nerkom pacjenta.'],
+     ['Dopisuję nowy lek do karty, skoro szpital go dał',0,'Wtedy w karcie będą oba.','Tak doszło do przedawkowania. W domu opieki nie było wiadomo, który lek obowiązuje.'],
+     ['Dzwonię, zanim podam lek: „zamiast czy dodatkowo?”',1,'Tak.','Od razu powiedz, czy pacjenta boli i o której wypada dawka. Oddział nie odbiera? Dzwoń do następnego lekarza. Pacjent z bólem nie może czekać do jutra.']]},
+ {q:'Lekarz nocnej opieki powiedział, co podać pacjentowi dziś w nocy. Szpital nadal nie odbiera, więc nie wiadomo, czy stary lek odstawiono. Kończysz dyżur. Co robisz?',
+  o:[['Zapisuję i mówię następnej osobie, czego nie wiemy i do kogo ma dzwonić',1,'Tak.','Zapisz też, kto nie odebrał i co lekarz kazał podać do tego czasu.'],['Przyklejam do pudełka karteczkę „do wyjaśnienia” i odkładam je do szafki',0,'Z karteczki nie wynika, kto ma dzwonić.','W Anglii nowy lek czekał tak dobę. Potem ktoś dopisał go do karty, choć niczego nie wyjaśniono.'],['Nic więcej nie robię, bo dawkę na noc lekarz już ustalił',0,'Rano sprawa wróci.','Następna osoba zobaczy dwa leki i nie będzie wiedziała, że ktoś już o nie pytał.']]},
+ {q:'Szpital zmienia pacjentce lek A na lek B. Który wpis na karcie wypisowej wystarczy komuś, kto jej nie zna?',
+  o:[['„Włączono lek B, kontrola w poradni za dwa tygodnie”',0,'O leku A nie ma ani słowa.','Kto ma go w karcie albo w domu, będzie podawał go dalej.'],['„Zmodyfikowano leczenie przeciwbólowe, dalej według lekarza rodzinnego”',0,'Nie wiadomo, co się zmieniło.','Lekarz rodzinny też musiałby zadzwonić na oddział.'],['„Lek B zamiast leku A. Lek A odstawiony, bo szkodził nerkom”',1,'Tak.','Widać, co odstawiono i dlaczego. Powiedz to też pacjentce, bo stare opakowanie pewnie czeka w domu.']]},
+ {q:'Pacjent od wczoraj dostaje dwa silne leki przeciwbólowe, a miał dostawać jeden. Rozmawia z Tobą i czuje się dobrze. Za kwadrans następna dawka. Co robisz?',
+  o:[['Podaję tylko nowy lek, bo to pewnie on miał zostać, i obserwuję',0,'To zgadywanie.','Dawki, które już wziął, mogą jeszcze działać. Który lek zostaje i od kiedy, decyduje lekarz.'],['Nie podaję dawki, dzwonię do lekarza i zostaję przy pacjencie',1,'Tak.','Nie czekaj na objawy. Trudno go obudzić albo oddycha wolno? Zespół resuscytacyjny, poza szpitalem 112.'],['Wykreślam oba leki z karty, a resztę wyjaśnimy na obchodzie',0,'Nie odstawiaj obu na własną rękę.','Ból może wrócić, a nagłe odstawienie takich leków też szkodzi. Dzwoń teraz.']]}];
+const OR='lekarz kierujący oddziałem',KO='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',IT='osoba odpowiedzialna za system informatyczny';
+const CH=[['Czy na karcie wypisowej piszemy, który lek odstawiono, dlaczego i co go zastąpiło?',OR],['Czy przy wypisie mówimy pacjentowi, co zrobić ze starym lekiem, który ma w domu?',KO],['Czy przy przyjęciu pytamy o każdy nowy lek: „zamiast czy dodatkowo?”',KO],['Czy wiadomo, do kogo dzwonić po kolei, gdy pacjent przyjedzie bez karty wypisowej, także w nocy?',OR],['Czy niewyjaśniony lek zapisujemy i omawiamy przy zmianie dyżuru?',KO],['Czy program ostrzega, gdy pacjent ma w karcie dwa leki z tej samej grupy?',IT]];
+
+// Ćwiczenie. f: 0 pacjent wraca, 1 zasady w zespole, 2 sytuacje.
+// k: 0 wieczór, 1 podany stary lek, 2 dopisany nowy, 3 rano dwa kubeczki, 4 podane oba, 5 pomoc, 6 program pyta (druga próba), 7 telefon, 8 wyjaśnione;
+// r = druga próba, d = już rano, a = wieczorem podano lek A, p = w karcie są oba, t = ktoś odebrał, j = pudełko odłożone do szafki, w = wiadomo, z = zgadnięte słowo;
+// wyp, kop, kol, zap = zasady; n = numer sytuacji, o = odpowiedź
+const gotowe=s=>!!(s.wyp&&s.kol&&s.zap),GODZ=s=>s.d?'8:20':'20:40';
+const RP=[
+ ['Pacjent leży u Was i od wczoraj dostaje lek B. Córka przynosi z domu lek A: „Tata brał to na ból”.',['Wkładam lek A do szafki przy łóżku, na wszelki wypadek','Pytam lekarza, czy B jest zamiast A, i nie zostawiam pudełka przy łóżku'],1,['Pacjent może sam sięgnąć po lek, który zna z domu. Dostanie wtedy oba.','Dobrze. Lekarz potwierdza: A jest odstawiony. Zapisz to w karcie i powiedz córce, żeby nie dawała go też po powrocie do domu.'],['A odstawiony, B zostaje','oba leki pod ręką']],
+ ['Przygotowujesz wypis. Lekarz wpisał na kartę lek B. O leku A, który pacjentka brała przed przyjęciem, nie ma ani słowa.',['Proszę lekarza o dopisek: „zamiast A, A odstawiony”','Mówię o tym pacjentce przy drzwiach, karty już nie ruszam'],0,['Dobrze. Teraz wie to pacjentka i każdy, kto przeczyta kartę: rodzina, lekarz rodzinny, zakład opiekuńczy, apteka.','Pacjentka jest zmęczona i czeka na transport. Może zapomnieć, a na karcie nie ma nic o leku A.'],['widać, co odstawiono','widać tylko lek B']],
+ ['Apteka. Pan odbiera lek B, wypisany w szpitalu, i mówi: „Dobrze, bo tamten jeszcze mam”.',['Radzę najpierw zużyć stary lek, żeby się nie zmarnował','Pytam, jaki to lek i czy lekarz kazał go odstawić'],1,['Szpital mógł go odstawić, bo szkodził. Nie wiadomo też, czy pan nie zacznie brać obu.','Dobrze. To lek A, z tej samej grupy, a pan nie wie, czy ma go brać. Dzwonicie do lekarza, zanim weźmie następną dawkę.'],['najpierw telefon do lekarza','w domu będą oba']]];
+const sim={start:()=>({f:0,k:0,r:0,d:0,a:0,p:0,t:0,j:0,w:0,z:'',wyp:0,kop:0,kol:0,zap:0,n:0,o:null}),
+act(s,t){const k=s.k;
+ if(s.f===0){
+  if(t==='sta'&&k===0){s.k=1;s.a=1}
+  else if(t==='dop'&&k<2){s.k=2;s.p=1;s.a=1}
+  else if(t==='dzw'&&[0,1,2,3,6].includes(k)&&!s.w){s.k=7;s.t=0;s.z=''}
+  else if(t==='rano'&&k===2){s.k=3;s.d=1}
+  else if(t==='pod'&&k===3)s.k=4;
+  else if(t==='pom'&&k===4)s.k=5;
+  else if(t==='cofk'&&k===5)Object.assign(s,sim.start(),{k:6,r:1});
+  else if((t==='zam'||t==='dod')&&k===6){if(t==='zam'&&s.w)s.k=8;else s.z=t}
+  else if(t==='jut'&&k===7&&!s.t&&!s.j&&!s.p)s.j=1;
+  else if(t==='nas'&&k===7&&!s.t)s.t=1;
+  else if(t==='wpi'&&k===7&&s.t){s.w=1;s.z='';s.k=s.r?6:8}
+  else if(t==='raz'&&k===8&&!s.r)Object.assign(s,sim.start(),{k:2,p:1,a:1});
+  else if(t==='dal'&&k===8)s.f=1}
+ else if(s.f===1){if(['wyp','kop','kol','zap'].includes(t))s[t]=s[t]?0:1;else if(t==='dal'&&gotowe(s)){s.f=2;s.n=0;s.o=null}}
+ else{const ok=s.o===RP[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ const f=s.f,k=s.k,R=RP[f===2?s.n:0],dob=s.o===R[2];
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x)=>`<button data-t="${t}">${x}</button>`,GO=(t,x)=>`<button class="go" data-t="${t}">${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?['W torbie jest nowy lek','Podany lek z karty','W karcie są dwa leki','Dwa kubeczki','Trudno go obudzić','Pomoc jest na miejscu',s.w?'Teraz już wiadomo':'Program pyta o jedno słowo',s.t?'Odebrał lekarz dyżurny':s.j?'Pudełko leży w szafce':'Oddział nie odbiera','Został jeden lek'][k]
+  :f===1?'Co ustalicie w zespole?':'Co robisz?';
+ $('opis').textContent=f===0?['Wieczorny dyżur w domu opieki. Pacjent wrócił ze szpitala z lekiem B. W Waszej karcie leków jest lek A. Karty wypisowej nie ma, na oddziale nikt nie odbiera. Jest pora leków i pacjenta zaczyna boleć.',
+   'Pacjent dostał lek A, bo tylko on jest w karcie. Lek B dalej leży w torbie.',
+   'Lek B jest wpisany od jutra rana. Na noc pacjent dostał jeszcze lek A.',
+   'Poranny dyżur. Szykujesz leki z karty: A do jednego kubeczka, B do drugiego. Stoją obok siebie.',
+   'Po południu pacjent znowu dostał oba leki. Teraz śpi w fotelu, oddycha wolno i nierówno. Na głośne „dzień dobry” tylko mruczy.',
+   'Budzisz go, każesz mu oddychać i ani na chwilę nie odchodzisz. Ratownicy podają mu tlen. Dostają od Ciebie oba opakowania i godziny podania.',
+   s.w?'Lekarz powiedział: „zamiast”. Zostało wpisać to do karty.':'Ten sam wieczór, ale program jest inny. Przy nowym leku trzeba wybrać „zamiast” albo „dodatkowo” i wpisać, kto to potwierdził.',
+   s.t?'„Lek B jest zamiast A. Lek A odstawiliśmy, bo szkodził nerkom”. '+(s.a?'':'Mówisz od razu, że pacjenta boli. ')+'Podajesz, co i o której dostał ostatnio, i pytasz, kiedy podać pierwszą dawkę B.':s.j?'Na leku B jest karteczka „do wyjaśnienia”. Nikt już dziś nie dzwoni.':'Telefon na oddziale dzwoni i dzwoni. Możesz jeszcze poprosić centralę szpitala o lekarza dyżurnego.',
+   'Lekarz przysyła kartę wypisową i podaje godzinę pierwszej dawki leku B.'][k]
+  :f===1?'Następny pacjent też może wrócić bez karty, późnym wieczorem. Szpital i dom opieki ustalają razem, co zmienić.':R[0];
+ if(f===0){w(1,'W karcie leków',k===8?'tylko lek B':s.p?'A i B':'tylko lek A',k===8?'g':s.p?'b':'');
+  w(2,'Pacjent',k===3?'ma dostać oba':k===4?'dostał oba':k===5?'ma pomoc':k===8?'dostanie jeden lek':s.a&&!s.d?'dostał lek A':s.d?'czeka na leki':'czeka, boli go',k===3||k===4||s.j&&!s.a&&!s.t?'b':k===5||k===8?'g':'')}
+ else if(f===1){w(1,'Karta dotarła',s.wyp?'widać, co odstawiono':'widać tylko nowy lek',s.wyp?'g':'b');w(2,'Karta zginęła',s.kol&&s.zap?'wyjaśnicie to dziś':s.kol?'rano nikt o tym nie wie':s.zap?'nie wiadomo, gdzie dzwonić':'pudełko trafia do szafki',s.kol&&s.zap?'g':'b')}
+ else{w(1,'Sytuacja',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':dob?'dobra':'do zmiany',s.o===null?'':dob?'g':'b')}
+ $('kom').textContent=f===0?['Nikt nie napisał, co mają ze sobą wspólnego lek A i lek B.',
+   'Wszystko zgadza się z kartą, więc nikt nic nie zauważy. W Anglii pacjent przez dwa dni dostawał lek, który szpital odstawił, bo szkodził nerkom.',
+   'Program zapisał i nie ostrzegł, choć oba leki mają ten sam fioletowy znak: to silne leki przeciwbólowe.',
+   'Nazwy i kolory są inne, a znak ten sam. Karta każe podać oba.',
+   'To mogą być objawy przedawkowania. Raport z Anglii nie mówi, jakie objawy miał tamten pacjent.',
+   'W Anglii przedawkowanie też udało się wyleczyć. Cofnij się do wieczoru i spróbuj inaczej.',
+   s.w?(s.z?'Lekarz powiedział co innego. Przy „dodatkowo” rano znowu będą dwa kubeczki.':'Masz odpowiedź i nazwisko osoby, która jej udzieliła.'):s.z?'Program pyta, kto to potwierdził. Na razie nikt, więc leku nie zapisze.':'Bez tego wyboru lek się nie zapisze.',
+   s.t?'Zapisz nazwisko lekarza i godzinę rozmowy.':s.j?(s.a?'':'Pacjent nic nie dostał i boli go coraz bardziej. ')+'Rano ktoś znajdzie pudełko i też nie będzie wiedział, co z nim zrobić. W Anglii nowy lek leżał tak dobę.':s.d?'Jest pora leków, a w karcie nadal są oba.':s.a?'Następna pora leków jest rano, więc trzeba to wyjaśnić jeszcze dziś.':'Pacjenta boli i jest pora leków, więc to pytanie nie może czekać do jutra.',
+   'Przy leku A jest słowo „odstawiony” i powód. Następna zmiana i lekarz rodzinny zobaczą to samo co Ty.'][k]
+  :f===1?(!s.wyp&&!s.kol&&!s.zap?'Na razie jest tak jak wtedy w Anglii: nie było zasad, co robić bez karty wypisowej.'
+    :!s.wyp?'Nawet gdy karta dotrze, nie będzie z niej wiadomo, co odstawiono. Dopiszcie to na wypisie.'
+    :!s.kol?'Karta czasem ginie. Kto zostaje bez niej wieczorem, musi wiedzieć, do kogo dzwonić po kolei.'
+    :!s.zap?'Wieczorem ktoś dzwoni, a rano przychodzi następna zmiana i nic o tym nie wie. Zapiszcie to i powiedzcie.'
+    :!s.kop?'Dobrze. Gdy karta zginie, ktoś zadzwoni jeszcze dziś. Kopia listy leków pomoże też szpitalowi.'
+    :'Angielski dom opieki przypiął swój schemat do kluczy od leków. Kopia karty leków jedzie tam z pacjentem do szpitala i ma z nim wrócić.')
+  :s.o===null?'Wybierz jedną odpowiedź.':R[3][s.o]+(dob&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?[B('sta','Podaję stary lek A, bo jest w karcie')+B('dop','Dopisuję nowy lek B do karty')+B('dzw','Dzwonię dalej'),
+   B('dop','Dopisuję nowy lek B do karty')+B('dzw','Dzwonię i pytam o lek B'),
+   B('rano','Przechodzę do porannego rozdawania leków')+B('dzw','Dzwonię i pytam, czy lek A ma zostać'),
+   B('pod','Podaję oba kubeczki')+B('dzw','Nie podaję, dzwonię i pytam o oba leki'),
+   B('pom','Zostaję przy nim i dzwonię pod 112'),'',
+   s.w?B('zam','Wybieram „zamiast leku A”')+(s.z?'':B('dod','Wybieram „dodatkowo”')):(s.z==='zam'?'':B('zam','Wybieram „zamiast leku A”'))+(s.z==='dod'?'':B('dod','Wybieram „dodatkowo”'))+B('dzw','Nie wiem, dzwonię do szpitala'),
+   s.t?'':B('nas','Proszę centralę o lekarza dyżurnego')+(s.j||s.p?'':B('jut','Odkładam lek B do jutra')),''][k]
+  :f===2&&s.o===null?R[1].map((x,j)=>B('o'+j,x)).join(''):'');
+ if(f===1)zmiany({wyp:['Karta wypisowa','tylko nowy lek','też odstawiony i powód'],kop:['Kopia listy leków','zostaje na miejscu','jedzie w obie strony'],kol:['Do kogo dzwonić','każdy szuka sam','schemat przy kluczach'],zap:['Niejasny lek','odkładamy do szafki','zapis i rozmowa na zmianie']},s);else pokaz('ctl','');
+ pokaz('dalej',f===0?k===5?GO('cofk','Wróć do wieczoru'):k===7&&s.t?GO('wpi',s.r?'Wracam do karty leków':'Wpisuję: „zamiast A, A odstawiony”'):k===8?GO('dal','Ustal zasady w zespole')+(s.r?'':'<button class="link" data-t="raz">Zobacz, co by było bez telefonu</button>'):'':f===1?gotowe(s)?GO('dal','Przejdź do trzech sytuacji'):'':s.o===null?'':!dob?GO('cof','Wybierz inną odpowiedź'):s.n<2?GO('nast','Następna sytuacja'):'');
+ $('reset').hidden=!f&&!k&&!s.r}};
+
+{const G=(a,b,k=0)=>`url(#~g${a.slice(1)}${b.slice(1)}${k})`;
+const BL=(a,o=90)=>`url(#~r${a.slice(1)}_${o})`;
+const scena=(P,w,h,opis,x,{tlo=['#fff4e8','#ffd9c4'],blask=[w*.3,h*.4,h*.55],podl}={})=>{const t=`<rect width="${w}" height="${h}" fill="${G(tlo[0],tlo[1],1)}"/>${blask?`<circle cx="${blask[0]}" cy="${blask[1]}" r="${blask[2]}" fill="${BL('#ffffff',90)}"/>`:''}${podl?`<path d="M0 ${podl[0]}Q${w/2} ${podl[0]-12} ${w} ${podl[0]}V${h}H0Z" fill="${G(podl[1],podl[2])}"/>`:''}`+x,d=[...new Set([...t.matchAll(/~(g[0-9a-f]{12}\d|r[0-9a-f]{6}_\d+)/g)].map(m=>m[1]))].map(i=>i[0]==='g'?`<linearGradient id="${P}${i}" x2="${[0,.35,1][i[13]]}" y2="${[1,1,0][i[13]]}"><stop stop-color="#${i.slice(1,7)}"/><stop offset="1" stop-color="#${i.slice(7,13)}"/></linearGradient>`:`<radialGradient id="${P}${i}"><stop stop-color="#${i.slice(1,7)}" stop-opacity="${i.split('_')[1]/100}"/><stop offset="1" stop-color="#${i.slice(1,7)}" stop-opacity="0"/></radialGradient>`).join('');return `<svg viewBox="0 0 ${w} ${h}" width="${w*3}" height="${h*3}" role="img" aria-label="${opis}"><defs>${d}</defs>${t.replaceAll('#~','#'+P).replaceAll('"~','"'+P)}</svg>`};
+const wst=(x,y,s,t,r=0)=>`<g transform="translate(${x} ${y})${r?` rotate(${r})`:''}${s!==1?` scale(${s})`:''}">${t}</g>`;
+const nap=(x,y,t,s=17,f='#0f2438',a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const cien=(x,y,rx,ry=rx*.15,o=.15)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#3b1730" opacity="${o}"/>`;
+const znak=(x,y,ok,r=13)=>`<circle cx="${x}" cy="${y}" r="${r+3}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${r}" fill="${ok?'#00807a':'#c22f3d'}"/><path d="${ok?`M${x-6} ${y+.5}l4 4.500 8-9`:`M${x-4.5} ${y-4.5}l9 9M${x+4.5} ${y-4.5}l-9 9`}" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+const pigula=(x,y,t,f='#00706c',w=t.length*9.2+34)=>`<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="${f}"/>${nap(x,y+6,t,17,'#fff')}`;
+const dymek=(x,y,t,c='#0f2438',{w=t.length*9+28,og=1,ox=0}={})=>`${og?`<path d="M${x+ox-9} ${y+15}L${x+ox} ${y+31}L${x+ox+9} ${y+15}Z" fill="#fff"/>`:''}<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="#fff"/>${nap(x,y+6,t,16.5,c)}`;
+const plytka=(x,y,w,h,t='',f='#ffffff')=>`<rect x="${x+2}" y="${y+5}" width="${w}" height="${h}" rx="${Math.min(22,h/3)}" fill="#3b1730" opacity=".1"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${Math.min(22,h/3)}" fill="${f}"/>${t}`;
+const SK={j:'#f6c6a0',s:'#e0a97e',c:'#a9714d',b:'#efcfba',z:'#dcd0cf'};
+const twarz=(oc='o',us='n',k='#5a3340',pol=.4)=>`<g fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round">${oc==='z'?'<path d="M-15 3q4 4 8 0M7 3q4 4 8 0"/>':`<circle cx="-11" cy="2" r="2.900" fill="${k}" stroke="none"/><circle cx="11" cy="2" r="2.900" fill="${k}" stroke="none"/>`}${us==='o'?'<ellipse cy="15" rx="6" ry="5" fill="#a5525f" stroke="none"/>':`<path d="${{n:'M-5 15H5',u:'M-7 12Q0 19 7 12',s:'M-7 17Q0 11 7 17'}[us]}"/>`}</g><circle cx="-18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/><circle cx="18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/>`;
+const WL={kr:'M-31-1Q-35-37 0-37Q35-37 31-1Q25-18 9-20Q-11-15-21-15Q-28-11-31-1Z',pr:'M-31 0Q-36-38 2-37Q35-36 31 0Q27-14 20-18Q0-10-22-18Q-28-12-31 0Z',ly:'M-31 4Q-34-8-29-14Q-28-4-27 4ZM31 4Q34-8 29-14Q28-4 27 4Z'};
+const glowa=(sk,wl,fr,tw)=>`<circle cx="-30" cy="4" r="6" fill="${sk}"/><circle cx="30" cy="4" r="6" fill="${sk}"/>${fr==='kok'?`<circle cx="4" cy="-39" r="13" fill="${wl}"/>`:''}<circle r="31" fill="${sk}"/><ellipse cx="-8" cy="-10" rx="20" ry="16" fill="#fff" opacity=".13"/><path d="${WL[fr]||WL.kr}" fill="${wl}"/>${tw}`;
+const buzia=({sk=SK.j,wl='#6b3b34',fr='kr',oc,us,pol,ms,ma,wa,cz}={})=>glowa(sk,wl,fr,twarz(oc,ms||ma?'n':us,undefined,pol))+(cz?'<path d="M-33-6Q-36-42 0-42Q36-42 33-6Q0-22-33-6Z" fill="#8fd0d6"/><path d="M-33-6Q0-22 33-6" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>':'')+(ms?'<path d="M-24 7Q0 1 24 7L20 24Q0 34-20 24Z" fill="#d9eff5"/><path d="M-24 8L-30 3M24 8L30 3M-15 14H15M-14 20H14" stroke="#a9d3df" stroke-width="2.200" stroke-linecap="round"/>':'')+(ma?'<path d="M-30 6Q0-2 30 6" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M-15 6Q0-6 15 6L17 20Q0 32-17 20Z" fill="#dff4f7" opacity=".9"/><path d="M-10 9Q-2 1 7 5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>':'')+(wa?'<path d="M-30 5Q-14 12-4 9M30 5Q14 12 4 9" fill="none" stroke="#9fd9e2" stroke-width="3.500" stroke-linecap="round"/>':'');
+const osoba=(x,y,s,o={})=>{const {sk=SK.j,wl='#6b3b34',fr='kr',ub='#5aa9c9',le}=o;return wst(x,y,s,`${fr==='dl'?`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L37 38Q0 54-37 38Z" fill="${wl}"/>`:''}<path d="M-58 200L-56 108Q-58 52-18 43H18Q58 52 56 108L58 200Z" fill="${le?'#fff':ub}"/><path d="M-11 20H11V44Q0 56-11 44Z" fill="${sk}"/><path d="M-11 30Q0 40 11 30V36Q0 46-11 36Z" fill="#8a3b3b" opacity=".16"/>${le?`<path d="M-18 43L-4 76L-10 200H10L4 76L18 43L8 49Q0 56-8 49Z" fill="${ub}"/><path d="M-20 45Q-26 78-8 84M20 45Q27 70 16 82" fill="none" stroke="#33495c" stroke-width="4" stroke-linecap="round"/><circle cx="15" cy="87" r="6" fill="#33495c"/>`:''}${buzia(o)}`)};
+const postac=(x,y,s,o={})=>{const {sk=SK.j,ub='#7b8fe0',sp='#4b578c',le,wg}=o;return wst(x,y,s,`${o.fr==='dl'?wst(0,-222,.74,`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L38 46Q0 56-38 46Z" fill="${o.wl||'#6b3b34'}"/>`):''}${cien(0,0,46,7,.2)}<path d="M-11-98L-14-18M11-98L14-18" stroke="${sp}" stroke-width="27" stroke-linecap="round"/><path d="M-20-6H-9M9-6H20" stroke="#fff" stroke-width="15" stroke-linecap="round"/><path d="M-20-168L-42-134L-49-110M20-168L${wg?'48-146L74-160':'42-134L49-110'}" fill="none" stroke="${le?'#fff':ub}" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-51" cy="-102" r="9" fill="${sk}"/><circle cx="${wg?80:51}" cy="${wg?-164:-102}" r="9" fill="${sk}"/><path d="M-32-170Q-30-190-11-192H11Q30-190 32-170L31-${le?62:102}Q30-${le?54:94} 20-${le?54:94}H-20Q-30-${le?54:94}-31-${le?62:102}Z" fill="${le?'#fff':ub}"/>${le?`<path d="M-11-192L0-160L11-192Z" fill="${ub}"/><path d="M-13-190Q-17-164-4-160" fill="none" stroke="#33495c" stroke-width="3.500" stroke-linecap="round"/>`:''}<path d="M-9-208H9V-190Q0-181-9-190Z" fill="${sk}"/>${wst(0,-222,.74,buzia(o))}`)};
+const lozko=(x,y,s,o={})=>{const {ko=['#5fb3b8','#2f7f93'],pot,brzuch=0}=o;return wst(x,y,s,`${cien(176,2,172,9,.16)}<path d="M34-24V-4M318-24V-4" stroke="#b9c6d2" stroke-width="8" stroke-linecap="round"/><circle cx="34" cy="0" r="7" fill="#5b6b7c"/><circle cx="318" cy="0" r="7" fill="#5b6b7c"/><rect x="0" y="-128" width="13" height="108" rx="6.500" fill="#fff"/><rect x="336" y="-94" width="13" height="74" rx="6.500" fill="#fff"/><rect x="6" y="-50" width="338" height="27" rx="12" fill="${G('#ffffff','#dfe9f1')}"/><g transform="rotate(-9 52 -78)"><rect x="14" y="-100" width="82" height="46" rx="20" fill="#fff"/></g>${wst(64,-92,.8,buzia(o)+(pot?'<path d="M-26-22q-6 9 0 11q6-2 0-11ZM29-16q-5 8 0 10q5-2 0-10Z" fill="#7cc3e6"/>':''),-7)}<path d="M80-38Q74-70 104-76Q152-80 184-${90+brzuch}Q206-${100+brzuch*2} 232-${92+brzuch}Q262-82 278-74Q302-68 326-66Q340-62 340-48Q340-36 330-36H92Q82-36 80-38Z" fill="${G(ko[0],ko[1],1)}"/><path d="M104-76Q94-70 94-56Q142-58 178-72Q172-82 168-84Q146-79 104-76Z" fill="#fff" opacity=".85"/><path d="M196-${84+brzuch*1.6}Q214-${92+brzuch*1.6} 234-82M280-56Q302-58 320-52" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".25"/>`)};
+const linia=(d,c='#4aa3d2',rusza=1)=>`<path d="${d}" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path${rusza?' class="plyn"':''} d="${d}" fill="none" stroke="${c}" stroke-width="3.500" stroke-dasharray="9 9" stroke-linejoin="round"/>`;
+const fiolka=(x,y,s=1,{ek='#ffffff',ety='',ka='#5b8fd0',pl='#cfe6f5'}={})=>wst(x,y,s,`${cien(0,50,34,5,.18)}<rect x="-17" y="-52" width="34" height="18" rx="6" fill="${ka}"/><rect x="-13" y="-36" width="26" height="12" fill="#e8eff5"/><path d="M-15-26H15Q32-20 32-4V38Q32 50 20 50H-20Q-32 50-32 38V-4Q-32-20-15-26Z" fill="${G('#ffffff',pl,1)}"/><path d="M-25-8V40" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".6"/><rect x="-32" y="-6" width="64" height="38" fill="${ek}"/>${ety?nap(0,18,ety,14):'<path d="M-20 5H20M-20 14H10M-20 23H15" stroke="#0f2438" stroke-width="3" stroke-linecap="round" opacity=".3"/>'}`);
+const butelka=(x,y,s=1,{ko=['#d98a4e','#a8552e'],ek='#ffffff',ety='',e2='',ka='#f4f7fa',pompka=0}={})=>wst(x,y,s,`${cien(0,72,42,6,.18)}${pompka?'<path d="M0-72V-92H-26V-84" fill="none" stroke="#c3d2de" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>':''}<rect x="-19" y="-78" width="38" height="24" rx="7" fill="${ka}"/><path d="M-16-56H16V-44Q38-36 38-14V56Q38 72 22 72H-22Q-38 72-38 56V-14Q-38-36-16-44Z" fill="${G(ko[0],ko[1],1)}"/><rect x="-38" y="-14" width="76" height="62" fill="${ek}"/>${ety?nap(0,e2?12:23,ety,16)+(e2?nap(0,33,e2,14.5,'#3a5063'):''):'<path d="M-24 2H24M-24 14H12M-24 26H18" stroke="#0f2438" stroke-width="3.500" stroke-linecap="round" opacity=".3"/>'}<path d="M-29-20V58" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".35"/>`);
+const pudelko=(x,y,s=1,{ko=['#ffffff','#e9eef6'],pas='#5b8fd0',ety='',e2='',w=112,h=72}={})=>wst(x,y,s,`${cien(0,h/2+2,w*.5,6,.18)}<path d="M${-w/2} ${-h/2}L${-w/2+12} ${-h/2-14}H${w/2+12}L${w/2} ${-h/2}Z" fill="${ko[1]}"/><path d="M${w/2} ${-h/2}L${w/2+12} ${-h/2-14}V${h/2-14}L${w/2} ${h/2}Z" fill="#3b1730" opacity=".16"/><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="4" fill="${G(ko[0],ko[1])}"/><rect x="${-w/2}" y="${h/2-15}" width="${w}" height="15" fill="${pas}"/>${ety?nap(0,e2?-10:0,ety,16.5)+(e2?nap(0,10,e2,14.5,'#3a5063'):''):''}`);
+const kapsulka=(x,y,s=1,{a='#ee6a7c',b='#ffe3d8',kat=0}={})=>wst(x,y,s,`<rect x="-26" y="-12" width="52" height="24" rx="12" fill="${b}"/><path d="M0-12H-14a12 12 0 0 0 0 24H0Z" fill="${a}"/><path d="M-14-5H12" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/>`,kat);
+const listek=(x,y,s=1,{n=4,m=2,puste=[],a='#eef2f7',b='#c3cfdd',t='#ffffff'}={})=>{const w=n*34+14,h=m*34+14;return wst(x,y,s,`<rect x="${-w/2+2}" y="${-h/2+5}" width="${w}" height="${h}" rx="12" fill="#3b1730" opacity=".12"/><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="12" fill="${G(a,b,1)}"/>${Array.from({length:n*m},(_,i)=>{const cx=-w/2+24+i%n*34,cy=-h/2+24+(i/n|0)*34;return `<circle cx="${cx}" cy="${cy}" r="13" fill="${puste.includes(i)?'#7d8b9c':t}" opacity="${puste.includes(i)?.4:1}"/>${puste.includes(i)?'':`<path d="M${cx-7} ${cy}H${cx+7}" stroke="#c98292" stroke-width="2.500" stroke-linecap="round" opacity=".6"/>`}`}).join('')}`)};
+const kieliszek=(x,y,s=1,{tab=0,pl=''}={})=>wst(x,y,s,`${cien(0,33,34,6,.18)}<path d="M-32-29L-24 27Q-23 34-15 34H15Q23 34 24 27L32-29Z" fill="${G('#ffffff','#e6dfee')}"/>${pl?`<path d="M-28-4L-24 27Q-23 34-15 34H15Q23 34 24 27L28-4Z" fill="${pl}"/>`:''}${tab?'<rect x="-19" y="8" width="38" height="20" rx="10" fill="#fff"/><path d="M0 10V26" stroke="#ec7f8b" stroke-width="2.500"/>':''}<ellipse cy="-29" rx="32" ry="8" fill="#fff" opacity=".95"/><ellipse cy="-28" rx="26" ry="5" fill="#8a6a8c" opacity=".25"/><path d="M-22-14L-17 22" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/>`);
+const ekran=(x,y,w,h,t='',{pasek='',c='#00706c',nozka=1}={})=>`${nozka?`<path d="M${x+w/2-14} ${y+h}h28l6 22h-40Z" fill="#b9c6d2"/><rect x="${x+w/2-42}" y="${y+h+20}" width="84" height="9" rx="4.500" fill="#a9b8c6"/>`:''}<rect x="${x+2}" y="${y+6}" width="${w}" height="${h}" rx="16" fill="#3b1730" opacity=".14"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="16" fill="#24364f"/><rect x="${x+7}" y="${y+7}" width="${w-14}" height="${h-14}" rx="10" fill="#fff"/>${pasek?`<path d="M${x+7} ${y+39}V${y+17}a10 10 0 0 1 10-10H${x+w-17}a10 10 0 0 1 10 10V${y+39}Z" fill="${c}"/>${nap(x+20,y+29,pasek,15.5,'#fff','start')}`:''}${t}`;
+const kartka=(x,y,w,h,t='',{tyt='',kat=0,klips=0}={})=>`<g${kat?` transform="rotate(${kat} ${x+w/2} ${y+h/2})"`:''}><rect x="${x+3}" y="${y+6}" width="${w}" height="${h}" rx="12" fill="#3b1730" opacity=".13"/>${klips?`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+18}" rx="16" fill="${G('#c98f5c','#a56a3c')}"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${klips?6:12}" fill="#fff"/>${klips?`<rect x="${x+w/2-26}" y="${y-18}" width="52" height="18" rx="7" fill="#8fa1b3"/>`:''}${tyt?`${nap(x+16,y+28,tyt,16.5,'#0f2438','start')}<path d="M${x+16} ${y+39}H${x+w-16}" stroke="#dbe3ec" stroke-width="3" stroke-linecap="round"/>`:''}${t}</g>`;
+const linijki=(x,y,ws,c='#cfd9e4',o=17)=>ws.map((w,i)=>`<path d="M${x} ${y+i*o}h${w}" stroke="${c}" stroke-width="6" stroke-linecap="round"/>`).join('');
+const telefon=(x,y,s=1,{t='',t2='',tlo=['#fff0f4','#f2bfdb'],sluch='#00807a',kat=0}={})=>wst(x,y,s,`<rect x="-60" y="-110" width="124" height="232" rx="26" fill="#3b1730" opacity=".16"/><rect x="-62" y="-116" width="124" height="232" rx="26" fill="#0d1330"/><rect x="-55" y="-109" width="110" height="218" rx="20" fill="${G(tlo[0],tlo[1],1)}"/><rect x="-20" y="-101" width="40" height="9" rx="4.500" fill="#0d1330"/>${t?nap(0,-34,t,t.length>5?24:40):''}${t2?nap(0,-8,t2,15.5):''}${sluch?`<circle cy="60" r="25" fill="${sluch}"/><path d="M-10 50c2 12 8 18 20 20l3-7-7-4-3 3c-4-2-6-4-8-8l3-3-4-7Z" fill="#fff"/>`:''}`,kat);
+const okno=(x,y,w,h,pora=0)=>{const [a,b]=[['#a9ddf5','#e6f6fb'],['#2c2a63','#7d4b8c'],['#ffb98a','#ffe5b8'],['#1f2152','#553a7c']][pora],m=x+w/2;return `<rect x="${x-7}" y="${y-7}" width="${w+14}" height="${h+14}" rx="18" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${G(a,b)}"/>${pora%2?`<path d="M${x+w*.76} ${y+h*.24}a16 16 0 1 0 9 25a14 14 0 0 1-9-25Z" fill="#fff3cf"/><g fill="#fff"><circle cx="${x+w*.18}" cy="${y+h*.26}" r="1.800"/><circle cx="${x+w*.38}" cy="${y+h*.5}" r="1.500"/><circle cx="${x+w*.24}" cy="${y+h*.76}" r="1.800"/></g>`:pora===2?`<circle cx="${x+w*.7}" cy="${y+h*.62}" r="${h*.24}" fill="#fff6d8"/>`:`<circle cx="${x+w*.76}" cy="${y+h*.3}" r="${h*.18}" fill="#fff3b8"/><g fill="#fff"><circle cx="${x+w*.22}" cy="${y+h*.66}" r="${h*.14}"/><circle cx="${x+w*.36}" cy="${y+h*.58}" r="${h*.18}"/></g>`}<path d="M${m} ${y}V${y+h}" stroke="#fff" stroke-width="5"/>`};
+const stol=(x,y,w,c=['#ffffff','#d5e0ea'],nogi=46)=>`${nogi?`<path d="M${x+22} ${y+14}V${y+nogi}M${x+w-22} ${y+14}V${y+nogi}" stroke="#b9c6d2" stroke-width="9" stroke-linecap="round"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="17" rx="8.500" fill="${G(c[0],c[1])}"/>`;
+const szafka=(x,y,w,h,n=3,{c=['#ffffff','#dfe7f0'],wn='#eef3f8'}={})=>`${cien(x+w/2,y+h+4,w*.52,7,.16)}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="${G(c[0],c[1])}"/><rect x="${x+8}" y="${y+8}" width="${w-16}" height="${h-16}" rx="8" fill="${wn}"/>${Array.from({length:n-1},(_,i)=>`<rect x="${x+8}" y="${y+h/n*(i+1)-4}" width="${w-16}" height="8" fill="${c[1]}"/>`).join('')}`;
+const dom=(x,y,s=1)=>wst(x,y,s,`<rect x="-39" y="-76" width="78" height="76" rx="8" fill="${G('#ffe1cf','#f0a88f',1)}"/><path d="M-49-70L-6-110Q0-115 6-110L49-70Q52-64 45-64H-45Q-52-64-49-70Z" fill="#a8446f"/><rect x="-27" y="-52" width="22" height="22" rx="5" fill="#ffe08a"/><path d="M-16-52V-30M-27-41H-5" stroke="#e8a27f" stroke-width="2.500"/><path d="M7 0V-38a10 10 0 0 1 20 0V0Z" fill="#8a3a62"/>`);
+const szpital=(x,y,s=1,{szyld='szpital',c='#00706c'}={})=>wst(x,y,s,`<rect x="-52" y="-106" width="104" height="106" rx="12" fill="${G('#ffffff','#d9d4ee',1)}"/>${[0,1,2,3].map(i=>`<rect x="${-40+i*21.5}" y="-62" width="14" height="17" rx="4" fill="#ffe08a"/>`).join('')}<path d="M-16 0V-26a8 8 0 0 1 8-8h16a8 8 0 0 1 8 8V0Z" fill="#7fb7cc"/><path d="M0-32V0" stroke="#fff" stroke-width="2.500"/><rect x="-53" y="-98" width="106" height="28" rx="10" fill="${c}"/>${nap(0,-78,szyld,16.5,'#fff')}`);
+const dzwoni=(x,y,s,o={})=>osoba(x,y,s,o)+wst(x,y,s,`<path d="M38 72L61 98L44 23" fill="none" stroke="#3b1730" stroke-width="29" stroke-linecap="round" stroke-linejoin="round" opacity=".06"/><path d="M38 72L61 98L44 23" fill="none" stroke="${o.le?'#fff':o.ub||'#5aa9c9'}" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><rect x="25" y="-18" width="17" height="38" rx="6" fill="#1b2440" transform="rotate(10 33 1)"/><circle cx="41" cy="10" r="11.500" fill="${o.sk||SK.j}"/>`);
+const chmura=(x,y,w,l,ox=60)=>{const h=l.length*23+24;return `<path d="M${x+ox-12} ${y+h-4}L${x+ox-6} ${y+h+20}L${x+ox+16} ${y+h-4}Z" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="22" fill="#fff"/>${l.map((t,i)=>nap(x+w/2,y+29+i*23,t,17)).join('')}`};
+const fale=(x,y,n,c='#d9780f',d=1,q=1)=>Array.from({length:n},(_,i)=>`<path d="M${x+d*i*11*q} ${y-(7+i*6)*q}Q${x+d*(i*11+7+i*3)*q} ${y} ${x+d*i*11*q} ${y+(7+i*6)*q}" fill="none" stroke="${c}" stroke-width="${4.5*q}" stroke-linecap="round"/>`).join('');
+const siedzi=(x,y,s,o={})=>{const {sk='#efcfba',wl='#d9d6dc',ub='#8fa7d8',sp='#5d6a9c'}=o;return wst(x,y,s,`${cien(0,0,56,7,.2)}<rect x="-44" y="-176" width="88" height="110" rx="18" fill="#c78a5c"/><path d="M-38-60V-4M38-60V-4" stroke="#a86a40" stroke-width="9" stroke-linecap="round"/><path d="M-32-170Q-30-190-11-192H11Q30-190 32-170L31-70H-31Z" fill="${ub}"/><rect x="-48" y="-72" width="96" height="16" rx="8" fill="#a86a40"/><path d="M-17-70V-52M17-70V-52M-19-50L-20-18M19-50L20-18" stroke="${sp}" stroke-width="27" stroke-linecap="round"/><path d="M-26-6H-15M15-6H26" stroke="#ffffff" stroke-width="15" stroke-linecap="round"/><path d="M-21-169L-37-126L-26-84M21-169L37-126L26-84" fill="none" stroke="${ub}" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/><path d="M-19-152L-26-124L-17-90M19-152L26-124L17-90" fill="none" stroke="#3b1730" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" opacity=".16"/><circle cx="-23" cy="-72" r="9" fill="${sk}"/><circle cx="23" cy="-72" r="9" fill="${sk}"/><path d="M-9-208H9V-190Q0-181-9-190Z" fill="${sk}"/>${wst(0,-222,.74,buzia({sk,wl,fr:'pr',pol:.3,...o}))}`)};
+const wyjscie=(x,y,w,h,noc,szyld='wyjście')=>`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+9}" rx="12" fill="#ffffff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${noc?G('#241c4e','#7d3f86'):G('#d9f0f7','#fff0c9')}"/>${noc?`<path d="M${x+22} ${y+18}a12 12 0 1 0 9 19a10 10 0 0 1-9-19Z" fill="#fff0c8"/><g fill="#ffffff"><circle cx="${x+w-16}" cy="${y+22}" r="1.800"/><circle cx="${x+w-30}" cy="${y+48}" r="1.500"/></g>`:''}${szyld?`<rect x="${x+w/2-46}" y="${y-40}" width="92" height="28" rx="10" fill="#00706c"/>${nap(x+w/2,y-20,szyld,16,'#fff')}`:''}`;
+const grot=(x,y,r,c,s=1)=>`<path d="M-8-8L2 0L-8 8" transform="translate(${x} ${y}) rotate(${r}) scale(${s})" fill="none" stroke="${c}" stroke-width="6.500" stroke-linecap="round" stroke-linejoin="round"/>`;
+// Lekcja 107: torba ze szpitala i karta leków, dwa kubeczki rano, senny pacjent, program z pytaniem, telefon, cztery zasady zespołu i trzy sytuacje. Stan i teksty (RP, GODZ) pochodzą z treści lekcji.
+{const DO='#00706c',ZLE='#b8263c',CIE='#0f2438',SZ='#6d5a45',KR='#b98a4e',FI='#7446ad',LK={A:['#2f8f97','#dff1f1'],B:['#d8692a','#ffeadb']};
+const TLO=(y,k=0)=>({tlo:[['#fff8e2','#fbd99a'],['#f3e6f3','#c8a9d2'],['#fdeee6','#f1bfa8']][k],podl:[y,...[['#ecbd74','#c98a45'],['#cfa074','#98683f'],['#e8b184','#bf7a4c']][k]]});
+const PAN={sk:SK.b,wl:'#d3d6de',fr:'pr',ub:'#8fa7d8',sp:'#5d6a9c'},PIE={wl:'#6a3f2a',fr:'kok',ub:'#2f8f97',sp:'#2a6f78',sk:SK.s},RAN={wl:'#3a2c34',fr:'kr',ub:'#4f86c6',sp:'#355f94'},LEK={le:1,wl:'#5a3a2c',fr:'kr',ub:'#d8692a',sp:'#4b4a78',sk:SK.j};
+const pil=(x,y,t,f,w=t.length*9+26,s=16.5)=>`<rect x="${x-w/2}" y="${y-16}" width="${w}" height="32" rx="16" fill="${f}"/>${nap(x,y+6,t,s,'#ffffff')}`;
+const puste=(x,y,w,h,t='',c=SZ,s=16)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#ffffff" fill-opacity=".6" stroke="${c===SZ?KR:c}" stroke-width="2.200" stroke-dasharray="5 5" stroke-linecap="round"/>${t?nap(x+w/2,y+h/2+6,t,s,c):''}`;
+// fioletowy znak: silny lek przeciwbólowy
+const grupa=(x,y,s=1)=>wst(x,y,s,`<circle r="13" fill="#ffffff"/><circle r="11" fill="${FI}"/><path d="M2-7L-4 1H4L-2 8" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`);
+const pud=(x,y,s,L)=>`${pudelko(x,y,s,{pas:LK[L][0],w:100,h:70})}${nap(x,y-6*s+3,'lek '+L,17)}${grupa(x+36*s,y+20*s,.95)}`;
+const kub=(x,y,s,L,pelny=1)=>`${pelny?kapsulka(x+2*s,y-38*s,s,{a:'#ffffff',b:LK[L][0],kat:-62}):''}${kieliszek(x,y,s)}${nap(x,y+12*s,L,18*s,LK[L][0])}`;
+// wiersz karty leków; st: '' godzina, ok podany, sk skreślony
+const rz=(x,y,w,L,st,t='')=>`<rect x="${x}" y="${y}" width="${w}" height="38" rx="11" fill="${st==='sk'?'#eceff2':LK[L][1]}"/><rect x="${x}" y="${y}" width="9" height="38" rx="4.500" fill="${st==='sk'?'#a9b8c6':LK[L][0]}"/>${grupa(x+28,y+19)}${nap(x+47,y+25,'lek '+L,18,st==='sk'?'#5b6b7c':CIE,'start')}${st==='sk'?`<path d="M${x+45} ${y+19}H${x+94}" stroke="${ZLE}" stroke-width="3" stroke-linecap="round"/>`:''}${t?nap(x+w-(st==='ok'?38:12),y+25,t,16,st==='sk'?ZLE:SZ,'end'):''}${st==='ok'?znak(x+w-19,y+19,1,10):''}`;
+const torba=(x,y,s,t='')=>`<path d="M${x-22*s} ${y-62*s}Q${x-20*s} ${y-96*s} ${x} ${y-96*s}T${x+22*s} ${y-62*s}" fill="none" stroke="#a86a40" stroke-width="${6*s}" stroke-linecap="round"/>${t}${wst(x,y,s,`${cien(0,2,54,6,.2)}<path d="M-50-64H50L44 0Q43 4 38 4H-38Q-43 4-44 0Z" fill="${G('#f0bd84','#d08f52')}"/><path d="M-50-64H50L49-52H-49Z" fill="#ffffff" opacity=".3"/>`)}${szpitalik(x,y-26*s,s)}`;
+const szpitalik=(x,y,s)=>`<rect x="${x-34*s}" y="${y-13}" width="${68*s}" height="26" rx="9" fill="#ffffff"/>${nap(x,y+5,'szpital',15,CIE)}`;
+const kartaL=(P,s,x=150,y=14,w=238)=>{const pod=s.k===1;return ekran(x,y,w,146,`${s.k===2?`${nap(x+w-46,y+29,'zapisano',15.5,'#ffffff','end')}${znak(x+w-28,y+24,1,8)}`:''}${rz(x+16,y+50,w-32,'A',pod||s.k===2?'ok':'',pod||s.k===2?'podany':s.d?'8:00':'20:00')}${s.p?rz(x+16,y+94,w-32,'B','','8:00'):puste(x+16,y+94,w-32,38)}`,{pasek:'karta leków',nozka:0})};
+// --- krok 1 i karta A4: oba leki w karcie, dwa kubeczki, brak karty wypisowej
+const wstep=P=>scena(P,400,322,'Karta leków na ekranie ma dwie pozycje: lek A i lek B, obie z tym samym fioletowym znakiem. Na stoliku stoją obok siebie dwa pełne kubeczki: A i B. Starszy mężczyzna siedzi w fotelu. W miejscu karty wypisowej jest pusta ramka ze znakiem zapytania.',
+`${ekran(150,12,238,142,`${rz(166,62,206,'A','','stary')}${rz(166,106,206,'B','','nowy')}`,{pasek:'karta leków',nozka:0})}${puste(14,14,116,58)}${nap(72,38,'karta',15.500,SZ)}${nap(72,58,'wypisowa: ?',15.500,SZ)}
+${siedzi(80,306,.88,{...PAN,us:'n'})}${stol(164,264,226,['#ffffff','#e6d3b8'],50)}${kub(226,226,1.06,'A')}${kub(326,226,1.06,'B')}`,{...TLO(284),blask:[210,190,170]});
+// --- ćwiczenie 1
+const wieczor=(P,s)=>{const k=s.k;return scena(P,400,384,`Wieczór. Karta leków: lek A${s.p?' i lek B od jutra rana, program pokazuje tylko: zapisano':''}. ${['Na stoliku torba ze szpitala z lekiem B, obok pudełko leku A i telefon, którego nikt nie odbiera. Karty wypisowej nie ma.','Lek A jest podany, kubeczek jest pusty. Lek B dalej leży w torbie ze szpitala.','Na stoliku stoją oba pudełka z tym samym fioletowym znakiem.'][k]} Starszy mężczyzna siedzi w fotelu${k?'':' i ma smutną minę, bo go boli'}.`,
+`${okno(20,22,96,72,1)}${kartaL(P,s)}${siedzi(80,366,.98,{...PAN,us:k?'n':'s'})}${stol(166,322,226,['#ffffff','#e6d3b8'],52)}
+${k===2?`${pud(226,290,.84,'A')}${pud(334,290,.84,'B')}`:`${torba(222,320,.98,pud(222,246,.78,'B'))}${k===0?`${pud(310,294,.78,'A')}${wst(377,288,.27,telefon(0,0,1,{sluch:'#c22f3d'}))}${pil(338,222,'nie odbiera',ZLE,112,16)}${puste(152,167,122,32,'wypis: ?')}`:`${pud(306,294,.78,'A')}${kieliszek(368,301,.62)}`}`}`,{...TLO(336,1),blask:[230,240,180]})};
+const rano=(P,s)=>scena(P,400,384,'Poranek. W karcie leków są dwie pozycje, lek A i lek B, obie na ósmą. Na stoliku stoją obok siebie dwa duże pełne kubeczki, A i B. Fioletowe znaki łączy napis: ta sama grupa. Starszy mężczyzna czeka w fotelu.',
+`${okno(20,22,96,72,2)}${kartaL(P,s)}${siedzi(80,366,.98,{...PAN,us:'n'})}${stol(160,334,232,['#ffffff','#e6d3b8'],40)}${kub(226,288,1.32,'A')}${kub(330,288,1.32,'B')}
+<path d="M226 200V186H330V200" fill="none" stroke="${FI}" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>${pil(278,186,'ta sama grupa',FI,138,16)}${grupa(226,212)}${grupa(330,212)}`,{...TLO(348),blask:[230,240,180]});
+const fotel=(x,y,s)=>wst(x,y,s,`<rect x="-86" y="-70" width="172" height="250" rx="44" fill="${G('#d99a6a','#a8663c')}"/><rect x="-68" y="-54" width="136" height="180" rx="34" fill="#ffffff" opacity=".14"/>`);
+const oddech=(x,y,w,t,c,d)=>`${plytka(x,y,w,82)}${nap(x+w/2,y+27,t,16,CIE)}<path d="${d}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+const senny=P=>scena(P,400,384,'Po południu. Starszy mężczyzna śpi w fotelu, jest blady i ma przechyloną głowę. Zapis oddechu ma długie przerwy. Na stoliku stoją dwa puste kubeczki, A i B.',
+`${okno(286,22,92,68,0)}${fotel(138,176,1.24)}<g transform="rotate(-9 138 320)">${osoba(138,176,1.42,{...PAN,sk:'#e4d3cb',oc:'z',us:'o',pol:.12})}</g>${nap(222,118,'z',26,'#6b5f86')}${nap(244,94,'z',34,'#6b5f86')}
+${oddech(246,142,142,'oddech',ZLE,'M260 206H284Q292 206 297 192T310 206H350Q357 206 361 197T372 206')}${stol(244,322,150,['#ffffff','#e6d3b8'],50)}${kub(282,284,1.04,'A',0)}${kub(357,284,1.04,'B',0)}`,{...TLO(340,2),blask:[140,170,190]});
+const pomoc=P=>scena(P,400,384,'Starszy mężczyzna siedzi w fotelu w masce z tlenem i ma otwarte oczy. Obok jest ratownik. Na stoliku przed nim leżą oba opakowania, lek A i lek B, a na kartce są godziny podania.',
+`${fotel(118,176,1.24)}${osoba(118,176,1.42,{...PAN,ma:1,pol:.3})}${linia('M118 214C150 250 214 214 252 246')}${osoba(310,150,1.24,{...RAN,ub:'#d8452e',us:'n'})}<path d="M242 262Q310 246 378 262" fill="none" stroke="#ffe08a" stroke-width="11"/>
+${stol(164,340,230,['#ffffff','#e6d3b8'],34)}${pud(208,309,.82,'A')}${pud(300,309,.82,'B')}${kartka(352,268,44,70,'')}${nap(374,294,'8:00',15)}${nap(374,318,'14:00',15)}`,{...TLO(350),blask:[230,150,190]});
+// druga próba: program pyta
+const wybor=(P,s,live)=>{const v=s.z,chip=(t,y,n)=>{const on=v===t,zle=on;return `<g${live&&!on?` data-t="${t}" style="cursor:pointer"`:''}><rect x="34" y="${y}" width="332" height="44" rx="14" fill="${on?'#fde4e3':'#f1f4f7'}"/><circle cx="60" cy="${y+22}" r="12" fill="#ffffff" stroke="${on?ZLE:'#8fa1b3'}" stroke-width="3"/>${on?`<circle cx="60" cy="${y+22}" r="6.500" fill="${ZLE}"/>`:''}${nap(84,y+28,n,18,CIE,'start')}${zle?znak(344,y+22,0,11):''}</g>`};
+return scena(P,400,384,`Ekran programu: dopisujesz lek B. Do wyboru: zamiast leku A albo dodatkowo.${v?` Zaznaczone: ${v==='zam'?'zamiast leku A':'dodatkowo'}, na czerwono.`:' Nic nie jest zaznaczone.'} Pole kto potwierdził: ${s.w?'lekarz dyżurny, godzina '+GODZ(s):'puste, ze znakiem zapytania'}. Niżej pudełka obu leków i mężczyzna w fotelu.`,
+`${ekran(14,12,372,212,`${chip('zam',58,'zamiast leku A')}${chip('dod',108,'dodatkowo')}${nap(36,188,'potwierdza:',16.5,SZ,'start')}${s.w?`<rect x="134" y="164" width="232" height="38" rx="12" fill="#def3ec"/>${nap(238,189,'lekarz dyżurny, '+GODZ(s),16.5,'#08614c')}`:puste(134,164,232,38,v?'nikt':'?',v?ZLE:SZ,17)}`,{pasek:'dopisujesz: lek B',nozka:0})}
+${wst(78,379,.58,siedzi(0,0,1,{...PAN,us:'n'}))}${stol(160,336,232,['#ffffff','#e6d3b8'],40)}${s.w&&v?`${kub(238,300,.98,'A')}${kub(322,300,.98,'B')}`:`${pud(224,304,.84,'A')}${pud(330,304,.84,'B')}`}`,{...TLO(346,1),blask:[230,260,170]})};
+const tel=(P,s)=>{const kw=(y,n,q)=>`<rect x="222" y="${y}" width="158" height="42" rx="12" fill="${q===0?'#fde4e3':q===1?'#def3ec':'#f1f4f7'}"/>${nap(236,y+27,n,16.5,CIE,'start')}${q<2?znak(360,y+21,q,10):''}`,
+OK=s.d?okno(18,20,80,60,2):okno(18,20,80,60,1);
+if(s.t)return scena(P,400,384,`Rozmowa przez telefon. Lekarz dyżurny szpitala mówi: B zamiast A, lek A odstawiony. Osoba na dyżurze słucha. Godzina ${GODZ(s)}.`,
+`${OK}${pil(58,112,GODZ(s),FI,78,17)}${dzwoni(94,238,1.24,{...PIE,us:'n'})}${wst(310,232,1.2,`<g transform="scale(-1 1)">${dzwoni(0,0,1,{...LEK,us:'n'})}</g>`)}${chmura(168,20,216,['„Lek B zamiast A.','Lek A odstawiony,','szkodził nerkom”'],150)}`,{...TLO(352,s.d?0:1),blask:[230,220,190]});
+if(s.j)return scena(P,400,384,'Szafka z lekami wieczorem. Na środkowej półce stoi samotnie pudełko leku B z żółtą karteczką: do wyjaśnienia. Starszy mężczyzna czeka w fotelu'+(s.a?'.':' i ma smutną minę, bo go boli.'),
+`${OK}${szafka(134,26,214,322,3)}${pud(240,202,1.16,'B')}<g transform="rotate(-5 240 156)"><rect x="176" y="138" width="130" height="34" rx="4" fill="#ffe27a"/>${nap(241,161,'do wyjaśnienia',16.5,'#5a3f00')}</g>${butelka(180,96,.42)}${listek(250,104,.62)}${fiolka(310,100,.52)}${butelka(184,312,.42)}${pudelko(260,308,.62)}
+${siedzi(64,366,.7,{...PAN,us:s.a?'n':'s'})}`,{...TLO(352,1),blask:[240,190,190]});
+return scena(P,400,384,`Osoba na dyżurze dzwoni. Na kartce trzy numery: oddział nie odbiera, następny jest centrala, potem lekarz rodzinny. Godzina ${GODZ(s)}.`,
+`${OK}${dzwoni(108,214,1.4,{...PIE,us:'s'})}${fale(181,190,2,'#d8692a',1,.8)}${kartka(208,44,186,204,`${kw(98,'oddział',0)}${kw(148,'centrala',2)}${kw(198,'rodzinny',2)}`,{tyt:'numery'})}${pil(300,276,GODZ(s),FI,82,17)}${pud(300,342,.8,'B')}`,{...TLO(352,s.d?0:1),blask:[150,200,190]})};
+const jasne=(P,s)=>scena(P,400,384,`Karta leków. Lek A jest skreślony, obok napis: odstawiony, nerki. Lek B: zamiast A. Potwierdził lekarz dyżurny o ${GODZ(s)}. Starszy mężczyzna uśmiecha się, na stoliku stoi jeden kubeczek z lekiem B.`,
+`${ekran(14,12,372,188,`${rz(32,60,336,'A','sk','odstawiony: nerki')}${rz(32,104,336,'B','ok','zamiast A')}${nap(36,174,'potwierdził: lekarz dyżurny, '+GODZ(s),16,'#08614c','start')}`,{pasek:'karta leków',nozka:0})}
+${wst(86,376,.7,siedzi(0,0,1,{...PAN,us:'u'}))}${stol(170,334,220,['#ffffff','#e6d3b8'],42)}${kub(280,286,1.36,'B')}`,{...TLO(346,s.d?0:1),blask:[260,260,170]});
+// --- ćwiczenie 2: cztery pokoje, każdy to jedna zasada
+const klucz=(x,y,kat)=>wst(x,y,1,`<circle r="12" fill="none" stroke="#c9942f" stroke-width="7"/><path d="M0 13V52M0 38H11M0 50H13" fill="none" stroke="#c9942f" stroke-width="7" stroke-linecap="round"/>`,kat);
+const zasady=(P,s)=>{const pok=(i,t,x,y,ty,a,b,z)=>`<g data-t="${t}" style="cursor:pointer"><clipPath id="~z${i}"><rect x="${x}" y="${y}" width="186" height="190" rx="20"/></clipPath><g clip-path="url(#~z${i})"><rect x="${x}" y="${y}" width="186" height="190" fill="${G(a,b)}"/>${z}</g>${nap(x+14,y+26,ty,16,CIE,'start')}</g>`;
+return scena(P,400,404,`Cztery zasady. Karta wypisowa: ${s.wyp?'lek B zamiast A, lek A odstawiony':'tylko lek B, przy leku A znak zapytania'}. Lista leków: ${s.kop?'jedzie z pacjentem do szpitala i wraca':'zostaje na miejscu'}. Klucze od leków: ${s.kol?'z przypiętym schematem, oddział, dyżurny, rodzinny':'bez schematu'}. Zmiana dyżuru: ${s.zap?'dwie osoby rozmawiają nad zapisem':'pudełko leku B stoi w szafce, a osoba z rana nie wie, o co chodzi'}.`,
+`<rect x="2" y="2" width="396" height="400" rx="26" fill="#ffffff"/>
+${pok(0,'wyp',9,9,'karta wypisowa','#fff4d9','#f9d695',`${kartka(28,48,148,136,`${nap(44,80,'lek B',18,LK.B[0],'start')}${s.wyp?`${nap(44,106,'zamiast A',17,CIE,'start')}<rect x="38" y="118" width="128" height="54" rx="10" fill="#def3ec"/>${nap(102,140,'A odstawiony:',15.5,'#08614c')}${nap(102,161,'nerki',16,'#08614c')}`:`${linijki(44,100,[96,70],'#d9e0e7',16)}${puste(40,132,124,38,'a lek A?',ZLE)}`}`)}`)}
+${pok(1,'kop',205,9,'lista leków','#f1e8f7','#cdb3dc',`<path d="M205 170H391V199H205Z" fill="#3b1730" opacity=".12"/>${wst(248,172,.66,szpital(0,0,1,{szyld:''}))}${dom(350,172,.66)}${s.kop?`<path d="M322 76Q298 60 274 76" fill="none" stroke="${DO}" stroke-width="5" stroke-linecap="round"/>${grot(272,77,148,DO,.8)}<path d="M274 182Q298 196 322 182" fill="none" stroke="${DO}" stroke-width="5" stroke-linecap="round"/>${grot(324,181,-32,DO,.8)}<rect x="283" y="98" width="32" height="42" rx="5" fill="#ffffff"/>${linijki(289,108,[20,14,20],'#8fa1b3',11)}`:`<path d="M322 76Q298 60 274 76" fill="none" stroke="#8b7599" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 9"/><rect x="336" y="136" width="30" height="38" rx="5" fill="#ffffff"/>${linijki(341,145,[20,14,20],'#8fa1b3',10)}`}`)}
+${pok(2,'kol',9,205,'klucze od leków','#e4f1f0','#a9d3cf',`${s.kol?`<path d="M56 264L94 260" stroke="#8fa1b3" stroke-width="4" stroke-linecap="round"/><g transform="rotate(2 140 306)"><rect x="90" y="242" width="100" height="130" rx="12" fill="#ffffff"/><rect x="90" y="242" width="100" height="130" rx="12" fill="none" stroke="#7fc0ba" stroke-width="3"/>${nap(97,270,'nie ma karty',15,ZLE,'start')}${nap(98,300,'1 oddział',15.5,CIE,'start')}${nap(98,326,'2 dyżurny',15.5,CIE,'start')}${nap(98,352,'3 rodzinny',15.5,CIE,'start')}</g>`:''}<circle cx="${s.kol?42:102}" cy="272" r="22" fill="none" stroke="#8fa1b3" stroke-width="5"/>${klucz(s.kol?34:88,308,s.kol?10:14)}${klucz(s.kol?52:118,306,s.kol?-4:-16)}${s.kol?'':`<circle cx="160" cy="262" r="18" fill="#ffffff"/>${nap(160,271,'?',24,ZLE)}`}`)}
+${pok(3,'zap',205,205,'zmiana dyżuru','#fff0e2','#f5c49c',s.zap?`${osoba(250,318,.82,{...PIE,us:'n'})}${osoba(346,318,.82,{...RAN,us:'n'})}${kartka(258,338,80,60,`${nap(298,360,'lek B',15.5,LK.B[0])}${nap(298,380,'zamiast?',15.5,CIE)}`)}${dymek(298,260,'„dzwoń dalej”',CIE,{w:130,ox:-32})}`:`${szafka(217,242,92,150,2)}${pud(262,288,.7,'B')}<rect x="243" y="240" width="38" height="24" rx="3" fill="#ffe27a"/>${nap(262,258,'?',18,ZLE)}${osoba(350,302,.86,{...RAN,us:'s'})}${nap(350,258,'?',26,ZLE)}`)}`,{tlo:['#ffffff','#efe6d6'],blask:null})};
+// --- ćwiczenie 3: przed decyzją (t 0), po dobrej (1) i po złej (2)
+const CORKA={wl:'#8a4f2c',fr:'dl',ub:'#c86a8a',sp:'#5a4a78'},PANI={sk:SK.b,wl:'#cfd2db',fr:'kok',ub:'#a58fd0',sp:'#6a5a94'},FAR={le:1,wl:'#3a2c34',fr:'kr',ub:'#3f9f7d',sk:SK.s};
+const SC=[t=>`${okno(20,20,74,56,0)}${kartka(112,16,130,t===1?104:84,`${nap(128,78,'lek B',18,LK.B[0],'start')}${znak(218,72,1,10)}${t===1?`${nap(128,106,'A odstawiony',16,ZLE,'start')}`:''}`,{tyt:'karta leków'})}${lozko(8,272,.66,{...PAN,oc:'o',us:t===1?'u':'n',ko:['#f0b45a','#c97a38']})}
+${t===2?`${szafka(240,196,150,76,1)}${pud(276,172,.66,'B')}${pud(350,172,.66,'A')}${dymek(98,142,'„ten lek znam”',CIE,{w:142,ox:-36})}`:`${postac(326,272,.84,{...CORKA,us:'n'})}${pud(320,194,.8,'A')}${t===1?znak(358,164,0,14):dymek(320,32,'„brał to na ból”',CIE,{w:140,ox:4})}`}`,
+t=>t===2?`${wyjscie(246,58,120,208,0)}${postac(306,270,.84,{...PANI,us:'n'})}${kartka(275,164,62,60,`${nap(306,200,'lek B',16,LK.B[0])}`)}${chmura(34,28,184,['„tamten lek…','brać czy nie?”'],158)}${dom(76,264,1)}${pud(138,238,.72,'A')}`
+:`${kartka(24,20,206,218,`${nap(42,94,'lek B',21,LK.B[0],'start')}${t===1?`${nap(42,126,'zamiast A',18,CIE,'start')}<rect x="38" y="146" width="178" height="66" rx="12" fill="#def3ec"/>${nap(127,173,'A odstawiony,',17,'#08614c')}${nap(127,197,'szkodził nerkom',17,'#08614c')}`:`${linijki(42,116,[150,110],'#d9e0e7',20)}${puste(38,160,178,48,'lek A: ?',ZLE,18)}`}`,{tyt:'karta wypisowa'})}${osoba(312,136,1.22,{...LEK,us:t===1?'u':'n'})}${t===1?'<path d="M262 236L232 214" stroke="#ffffff" stroke-width="26" stroke-linecap="round"/><circle cx="226" cy="209" r="12" fill="#f6c6a0"/><path d="M216 184L228 214" stroke="#1b2440" stroke-width="6" stroke-linecap="round"/>':''}`,
+t=>t===2?`${okno(22,24,82,62,1)}${szafka(136,40,232,222,2)}${pud(198,114,.9,'A')}${pud(302,114,.9,'B')}${kub(198,218,.9,'A')}${kub(302,218,.9,'B')}${znak(250,206,0,15)}`
+:`${t===1?dzwoni(92,128,1.12,{...FAR,us:'n'}):osoba(92,128,1.12,{...FAR,us:'n'})}${osoba(306,134,1.12,{sk:SK.j,wl:'#9a8f8a',fr:'pr',ub:'#6f8fc4',us:'n'})}<rect x="-6" y="226" width="412" height="24" rx="8" fill="${G('#ffffff','#e6d3b8')}"/><rect x="0" y="248" width="400" height="100" fill="${G('#f3d3a4','#d9a662')}"/>${pud(206,198,.84,'B')}${t===1?`${chmura(150,16,150,['„A czy B?','A może oba?”'],22)}${fale(150,112,2,'#d8692a',1,.8)}`:chmura(166,14,196,['„Dobrze, bo tamten','jeszcze mam”'],130)}`];
+const OPI=['Pacjent leży w łóżku, w karcie leków jest lek B. Córka przyniosła z domu lek A','Karta wypisowa z lekiem B, obok lekarz','Apteka. Mężczyzna odbiera lek B i mówi: dobrze, bo tamten jeszcze mam'];
+const syt=(P,s)=>{const R=RP[s.n],t=s.o===null?0:s.o===R[2]?1:2;return scena(P,400,t?344:300,`${OPI[s.n]}.${t?` Skutek decyzji: ${R[4][t-1]}.`:''}`,SC[s.n](t)+(t?pigula(200,314,R[4][t-1],t===1?DO:ZLE):''),{...TLO(258),blask:[180,150,170]})};
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=s.f===0?[wieczor,wieczor,wieczor,rano,senny,pomoc,wybor,tel,jasne][s.k]('b',s,1):[0,zasady,syt][s.f]('b',s)}}}
+
+// ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,pyt:1,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('ktore').innerHTML=[1,2,3].map(i=>`<button data-p="${i}">${i}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt" id="pyt${i}"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+// najbliższe pytanie bez odpowiedzi, najpierw dalsze, potem pominięte; 4 to krok „U nas”
+const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||4;
+// przewija tylko tyle, żeby było widać wyjaśnienie
+const pokaz=e=>{if(!e||!e.getClientRects().length)return;const r=e.getBoundingClientRect(),g=document.querySelector('nav').getBoundingClientRect().bottom;if(r.bottom>innerHeight-12||r.top<g)e.scrollIntoView({block:'nearest'})};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h;e.className='fb '+(a===null?'':QS[i].o[a][1]?'dobrze':'zle')}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Wróć do pytań oznaczonych ×.`;
+ // Test pokazuje jedno pytanie naraz. Pozostałe są ukryte, ale zostają na stronie (czyta je katalog i powtórka).
+ [1,2,3].forEach(i=>{const a=S.q[i],w=a===null?0:QS[i].o[a][1]?1:2,b=$('ktore').children[i-1];$('pyt'+i).hidden=i!==S.pyt;b.textContent=[i,'✓','×'][w];b.className=['','yes','no'][w];b.setAttribute('aria-label',`Pytanie ${i}, ${['bez odpowiedzi','poprawnie','do poprawy'][w]}`);i===S.pyt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ const cel=dokad();$('nast').innerHTML=(cel>3?'Jak jest u was?':cel<=S.pyt?'Wróć do pominiętego':'Dalej')+' <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';$('nast').hidden=S.q[S.pyt]===null;
+ // Przycisk „dalej” pokazuje się dopiero po odpowiedzi. Kto chce pominąć pytanie, ma kroki u góry i numery pytań.
+ $('cta').hidden=S.q[0]===null;$('lis').hidden=!S.c.some(v=>v>0)&&S.c.includes(null);$('nota').hidden=S.step>0;$('notak').hidden=!S.step||!!$('karta').dataset.zat;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{const o=$(id).closest('details');if(o)o.open=true;getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k],[data-p],[data-okno],[data-zamknij]');if(!b)return;const d=b.dataset;
+ if(d.okno)return $(d.okno).showModal();
+ if('zamknij'in d)return b.closest('dialog').close();
+ if(d.p)return pytanie(+d.p);
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw();if(d.a){const w=$('fb'+b.parentNode.dataset.q),n=$(b.parentNode.dataset.q==='0'?'cta':'nast');pokaz(n.getBoundingClientRect().bottom-w.getBoundingClientRect().top<innerHeight-170?n:w)}if(d.t)pokaz($('kom'))});
+const pytanie=i=>{S.pyt=i;draw();const h=$('q'+i);h.tabIndex=-1;h.focus({preventScroll:true});scrollTo(0,0)};
+$('nast').onclick=()=>{const i=dokad();i>3?go(4,1):pytanie(i)};
+document.querySelectorAll('dialog').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.close()}));
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{$('ono').close();S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+<script data-goatcounter="https://ziemiaczarne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
