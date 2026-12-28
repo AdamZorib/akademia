@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o wyniku, który nie dotarł do lekarzy</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku dla chirurgii, interny, anestezjologii i apteki szpitalnej o pacjencie, który po operacji dostawał lek z potasem mimo zbyt wysokiego wyniku. Uczestnik rozdaje tabletki dzień po dniu, szuka wyniku i ustawia zapory. Krótki test i pytania o własny oddział. Fioletowe tło, pięć kroków u góry. Szkolenie, e-learning, potas, hiperkaliemia, wyniki badań, farmaceuta, efekt tunelu, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+/* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
+.kd #karta.gk{font-size:12.4pt;line-height:1.3}#karta.gk h1{font-size:28pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#d5d9ff}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#2b3163;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#2b3163;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='74',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Wynik był w&nbsp;komputerze. Nie dotarł do lekarzy</h1>
+      <p>Francja. Pacjent po siedemdziesiątce ma kamienie w&nbsp;drogach żółciowych. Od miesiąca bierze tabletki z&nbsp;potasem. Przed usunięciem pęcherzyka żółciowego jego potas wynosi 5,2 mmol/l. To za dużo: lek trzeba przerwać.</p>
+      <p>Wyniku nie widzi ani chirurg, ani anestezjolog. Lek z&nbsp;potasem zostaje na liście. W&nbsp;badaniach po operacji nikt nie zleca potasu.</p>
+      <p>W&nbsp;siódmej dobie stan pacjenta się pogarsza. <strong>Następnego dnia serce się zatrzymuje. Pacjent umiera.</strong> Dostawał lek z&nbsp;potasem, choć jego potas wynosił już 7,1 mmol/l.</p>
+    </div>
+    <div><div class="pic" id="pic0"></div><p class="note">Rysunek poglądowy. HAS nie podaje, ile tabletek dostał pacjent ani co dokładnie było na ekranie.</p></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Wyobraź sobie, że rozdajesz leki. Pacjent po operacji ma dostać tabletkę z&nbsp;potasem. W&nbsp;dzisiejszych badaniach nie ma potasu. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Rozdaj leki</button></div>
+    <p class="note">Zdarzenie opisał w&nbsp;grudniu 2024 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić farmaceuta szpitalny, internista lub chirurg oraz anestezjolog.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Tydzień z&nbsp;tabletką</li><li>Zapory</li><li>Trzy sytuacje</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Ekran, jedna tabletka na dobę i&nbsp;zapory są wymyślone. Ze zdarzenia pochodzą dni badań i&nbsp;oba wyniki potasu. HAS nie podaje, którego dnia zmierzono 7,1. Trzy sytuacje na końcu też są wymyślone.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Wynik chroni dopiero wtedy, gdy ktoś go przeczyta</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i>potas 5,2</i><i class="x">lekarze nie widzą</i><i class="x">lek zostaje</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>wynik</i><i>osoba, która go czyta</i><i>decyzja o&nbsp;leku</i></div></div>
+    </div>
+    <p>Zespół skupił się na kamieniu, który wciąż tkwił w&nbsp;drogach żółciowych. HAS pisze, że to prawdopodobnie efekt tunelu: uwaga idzie na jeden cel, a&nbsp;sygnały obok znikają. Przepadły dwa sygnały: wynik sprzed operacji i&nbsp;uwaga farmaceuty. A&nbsp;potasu nikt ponownie nie zlecił.</p>
+  </div></div>
+  <div class="in two top">
+    <div class="pl"><h3>Potas jest za wysoki: od razu</h3><ol class="lista"><li><strong>Nie podawaj następnej dawki</strong> leku z&nbsp;potasem do decyzji lekarza. Zadzwoń teraz. Nie odbiera? Dzwoń do następnego.</li><li><strong>Leci kroplówka z&nbsp;potasem?</strong> Zatrzymaj ją i&nbsp;powiedz o&nbsp;tym lekarzowi. Nie przepłukuj drenu i&nbsp;zostaw wenflon.</li><li><strong>Poproś o&nbsp;EKG</strong> i&nbsp;podłącz monitor, także gdy pacjent czuje się dobrze.</li><li><strong>Zapytaj o&nbsp;pilne powtórne badanie.</strong> Uszkodzona próbka może zawyżyć wynik. Dopóki tego nie wiadomo, traktuj go jak prawdziwy.</li><li><strong>Powiedz lekarzowi,</strong> czy pacjent ma chore nerki, czy bierze digoksynę i&nbsp;inne leki, które podnoszą potas. Zapytaj, które z&nbsp;nich też wstrzymać.</li></ol>
+    <p><strong>Słabe mięśnie lub kołatanie serca?</strong> Wołaj lekarza natychmiast i&nbsp;podłącz monitor. <strong>Lekarz nie może przyjść od razu albo pacjent mdleje, źle oddycha, ma niskie ciśnienie lub nieprawidłowe EKG?</strong> Zespół resuscytacyjny, a&nbsp;gdy go nie ma, 112. Nie reaguje i&nbsp;nie oddycha normalnie? Zacznij resuscytację i&nbsp;powiedz zespołowi o&nbsp;potasie.</p>
+    <p>To nasza rada. O&nbsp;leczeniu decyduje lekarz.</p></div>
+    <div><h2 class="m">Zanim podasz tabletkę z&nbsp;potasem</h2>
+    <ol class="lista"><li><strong>Kiedy</strong> ostatnio badano potas? Zajrzyj też do badań sprzed operacji.</li><li><strong>Ile</strong> wynosił? Porównaj z&nbsp;normą na wydruku z&nbsp;laboratorium.</li><li><strong>Po co</strong> pacjent bierze ten lek? Czy powód jeszcze trwa?</li><li><strong>Co jeszcze</strong> podnosi mu potas: chore nerki, odwodnienie, inne leki?</li></ol>
+    <p>Nie znasz odpowiedzi na dwa pierwsze pytania? Zapytaj lekarza przed podaniem.</p>
+    <p>Nie odstawiaj leku na stałe bez lekarza. Za mało potasu też jest groźne. To nasza rada.</p></div>
+  </div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Nic nie świeci na czerwono”</h3><p>Program pokazywał tylko ostatnio zlecone badania: z&nbsp;pierwszej, a&nbsp;potem z&nbsp;trzeciej doby. Wyniku sprzed operacji na nich nie było. Potasu nikt ponownie nie zlecił.</p></div>
+      <div><h3>„Lek jest na liście, więc jest potrzebny”</h3><p>W&nbsp;dniu operacji lek przedłużono automatycznie. Nikt nie zapytał, czy pacjent nadal go potrzebuje. Już przy pierwszej recepcie nie zbadano krwi.</p></div>
+      <div><h3>„Farmaceuta już o&nbsp;tym napisał”</h3><p>Zauważył wynik i&nbsp;w&nbsp;pierwszej dobie wpisał uwagę do komputerowego planu opieki. Nie zadzwonił na oddział.</p></div>
+      <div><h3>„To na pewno przez kamienie”</h3><p>Gdy stan się pogorszył, zespół nie dotarł do wyniku sprzed operacji. Wszyscy myśleli o&nbsp;drogach żółciowych.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>5,2 → 7,1</b>mmol/l: potas przed operacją i&nbsp;potas, przy którym pacjent wciąż dostawał lek.</div>
+    <div><b>0 z&nbsp;2</b>lekarzy zobaczyło wynik sprzed operacji. Zlecił go anestezjolog, a&nbsp;nie widział ani on, ani chirurg.</div>
+  </div></div>
+  <div class="in two top">
+    <div class="pl"><h3>Widzisz coś groźnego w&nbsp;cudzej karcie?</h3><ol class="lista"><li><strong>Zadzwoń.</strong> Uwaga w&nbsp;systemie to ślad, a&nbsp;nie rozmowa.</li><li>Powiedz krótko: pacjent, wynik, lek, prośba. „Potas 5,2, dostaje potas w&nbsp;tabletkach. Proszę wstrzymać i&nbsp;zdecydować”.</li><li>Poproś o&nbsp;powtórzenie na głos.</li><li>Wpisz, z&nbsp;kim i&nbsp;o&nbsp;której była rozmowa.</li><li>Sprawdź potem, czy zlecenie się zmieniło.</li></ol><p>To nasza rada. HAS zaleca, żeby mówić na głos o&nbsp;swoich trudnościach, pytać innych o&nbsp;zdanie i&nbsp;odezwać się, gdy kolega lub koleżanka ma kłopot. Zaleca też podważyć rozpoznanie, gdy stan pacjenta się nie poprawia.</p></div>
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Potas w&nbsp;kapsułkach to na przykład Kaldyum. Charakterystyka leku zaleca regularnie badać potas i&nbsp;co jakiś czas robić EKG, zwłaszcza przy chorobach serca i&nbsp;nerek. Leku nie wolno stosować między innymi przy za wysokim potasie, przy ostrym odwodnieniu i&nbsp;w&nbsp;niewydolności nerek z&nbsp;mocznicą, a&nbsp;w&nbsp;ostrej także wtedy, gdy pacjent oddaje bardzo mało moczu lub wcale.</p><p>Potas podnoszą też między innymi inhibitory ACE, sartany, aliskiren i&nbsp;leki moczopędne oszczędzające potas. Przy heparynie trzeba regularnie badać potas. Gdy pacjent bierze digoksynę, nagłe odstawienie potasu wymaga szczególnej ostrożności. Tak podaje ta sama charakterystyka.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Brak wyniku</b>to nie dobry wynik, szukaj poprzedniego</li><li><b>Dzień operacji</b>przy każdym leku z&nbsp;listy zapytaj: po co?</li><li><b>Groźny wynik</b>telefon, a&nbsp;nie tylko wpis</li><li><b>Potas za wysoki</b>wstrzymaj dawkę, lekarz, EKG</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenie, przyczyny i&nbsp;rady o&nbsp;efekcie tunelu: HAS, Flash sécurité patient: <a href="https://www.has-sante.fr/upload/docs/application/pdf/2024-12/fsp_effet_tunnel.pdf">„Effet tunnel en santé. L’appel à un ami peut sauver des vies”</a>, 12 grudnia 2024, zdarzenie 3 (<a href="https://www.has-sante.fr/jcms/p_3563493">strona dokumentu</a>).</p>
+    <p>Kontrola potasu, przeciwwskazania, inne leki i&nbsp;objawy: <a href="https://receptomat.pl/wp-content/uploads/2024/09/Kaldyum-charakterystyka-produktu-leczniczego-chpl.pdf">charakterystyka leku Kaldyum</a>, punkty 4.3, 4.4, 4.5 i&nbsp;4.9, opisana własnymi słowami. Odczyt 28 grudnia 2026.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść źródeł: pytanie z&nbsp;pierwszego kroku, słowa w&nbsp;cudzysłowach przy pułapkach, uwaga o&nbsp;uszkodzonej próbce, całe ćwiczenie, sytuacje w&nbsp;teście, listy oznaczone jako nasza rada i&nbsp;prośby na karcie.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić farmaceuta szpitalny, internista lub chirurg oraz anestezjolog. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="farmaceuta szpitalny, internista lub chirurg oraz anestezjolog" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'74',lista:'Potas i wyniki badań: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to teraz: wybierzcie pacjenta, który dostaje potas, i zmierzcie, ile czasu zajmuje znalezienie ostatniego wyniku.',karta:'Karta dla oddziału i apteki',ciasno:1,
+odprawa:`We Francji pacjent brał tabletki z potasem. Przed operacją potas był za wysoki, ale ani chirurg, ani anestezjolog nie zobaczyli wyniku. Farmaceuta go zauważył i wpisał uwagę do systemu, ale nie zadzwonił. Lek podawano dalej. Osiem dni po operacji pacjent zmarł z powodu zatrzymania krążenia.
+
+Prosimy o pięć rzeczy:
+1. Przed podaniem potasu sprawdzamy, kiedy był ostatni wynik i ile wynosił. Nie ma go albo jest stary? Pytamy lekarza, zanim podamy.
+2. Potas za wysoki? Do decyzji lekarza nie podajemy następnej dawki i zatrzymujemy kroplówkę z potasem. Od razu lekarz, EKG i monitor, także gdy pacjent czuje się dobrze.
+3. Potas za wysoki, a pacjent ma słabe mięśnie lub kołatanie serca? Wołamy lekarza natychmiast. Nie może przyjść od razu albo pacjent mdleje, źle oddycha, ma niskie ciśnienie lub nieprawidłowe EKG? Zespół resuscytacyjny, a gdy go nie ma, 112. Nie reaguje i nie oddycha normalnie? Resuscytacja.
+4. W dniu operacji lekarz czyta ostatnie wyniki i przegląda każdy lek z listy: po co jest i czy trzeba zbadać krew.
+5. Widzisz groźny wynik? Dzwonisz do lekarza, prosisz o powtórzenie na głos, a potem sprawdzasz, czy zlecenie się zmieniło.
+
+Kto u nas czyta wyniki zlecone tuż przed operacją?`};
+const QS=[
+ {o:[['Podaję, bo gdyby coś było nie tak, komputer by ostrzegł',0,'Komputer pokazuje tylko to, co zlecono.','We Francji na ekranie nie było wyniku sprzed operacji. Farmaceuta znał ten wynik, ale lekarze nie.'],
+     ['Szukam ostatniego wyniku potasu i pytam lekarza, zanim podam',1,'Tak.','To chwila pracy. We Francji ostatni wynik był z badań przed operacją i był za wysoki.'],
+     ['Pomijam tabletkę i nikomu o tym nie mówię',0,'Nie bez lekarza.','O pominięciu dawki decyduje lekarz. Za mało potasu też jest groźne, a następna osoba może podać kolejną tabletkę.']]},
+ {q:'Na liście dzisiejszych badań nie ma potasu. Co to znaczy?',
+  o:[['Nie wiem, ile wynosi. Sprawdzam zlecenia i poprzedni wynik',1,'Tak.','Może nikt go nie zlecił, a może laboratorium odrzuciło próbkę. Poprzedni wynik może być na innym ekranie.'],['Jest w normie, bo inaczej byłby zaznaczony',0,'Tak łatwo pomyśleć.','Program zaznacza tylko to, co laboratorium zbadało.'],['Laboratorium jeszcze go liczy, poczekam do jutra',0,'Możesz czekać na coś, czego nikt nie zlecił.','Sprawdź listę zleceń. Jeśli potasu na niej nie ma, zapytaj lekarza.']]},
+ {q:'Potas wynosi 5,9 mmol/l, powyżej normy. Tabletka z potasem leży w kieliszku, a lekarz prowadzący jest na bloku. Co robisz?',
+  o:[['Podaję. Lekarz wiedział, co zleca',0,'Zlecenie mogło powstać przed wynikiem.','Lekarz może tej liczby w ogóle nie znać.'],['Podaję połowę i zapisuję to w karcie',0,'To nadal potas.','Dawkę zmienia lekarz. Teraz nie podawaj nic z potasem.'],['Nie podaję. Dzwonię do innego lekarza i proszę o EKG',1,'Tak.','Wstrzymanie jednej dawki daje czas na decyzję. Lekarz musi podjąć ją teraz, a nie po operacji.']]},
+ {q:'W aptece ktoś zauważył groźny wynik i wpisał uwagę do systemu. Kiedy sprawa jest zamknięta?',
+  o:[['Gdy lekarz zdecydował o leku, a zlecenie jest zmienione',1,'Tak.','Uwaga dotarła do osoby, która decyduje. Przy za wysokim potasie potrzebne są jeszcze EKG i ponowne badanie.'],['Gdy uwaga jest zapisana z datą i podpisem',0,'Tak było we Francji.','Uwaga była w systemie od pierwszej doby. Lek podawano dalej.'],['Gdy ktoś na oddziale odebrał telefon i podziękował',0,'Blisko, ale to jeszcze nie koniec.','Sprawdź, kto podejmie decyzję, i zobacz potem, czy zlecenie się zmieniło.']]}];
+const OR='ordynator lub lekarz kierujący oddziałem',KO='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',AP='apteka szpitalna',IT='dział informatyki';
+const CH=[['Czy wiadomo, kto czyta wyniki zlecone tuż przed operacją i do której godziny?',OR],['Czy w dniu operacji lekarz przegląda każdy lek, zanim go przedłuży?',OR],['Czy pacjent, który dostaje potas, ma zlecone badania potasu z datą?',OR],['Czy na jednym ekranie widać też poprzednie wyniki, a nie tylko dzisiejsze?',IT],['Czy apteka dzwoni na oddział, gdy zauważy groźny wynik?',AP],['Czy osoba, która rozdaje leki, wie, przy jakim potasie ma wstrzymać dawkę i dzwonić?',KO]];
+
+// Ćwiczenie. f: 0 tydzień, 1 zapory, 2 sytuacje. d = doba po operacji, uw = otwarta uwaga, st = stare wyniki; zl, ek, ba, te = zapory; n, o = sytuacje
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y)=>`<rect x="35" y="${y-22}" width="340" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const tabl=(x,y,on)=>`<ellipse cx="${x}" cy="${y}" rx="15" ry="9" fill="${on?'#fff':'none'}" stroke="${on?k:'#9aa9b0'}" stroke-width="4" ${on?'':'stroke-dasharray="4 5"'}/>${on?`<path d="M${x} ${y-8}V${y+8}" stroke="${k}" stroke-width="3"/>`:''}`;
+const paski=d=>[1,2,3,4,5,6,7].map(i=>{const X=22+(i-1)*53,j=i<=d;return `<rect x="${X}" y="18" width="48" height="64" rx="8" fill="${j?'#e6e8ff':'#eef1f2'}" stroke="${j?k:'#a9b7bd'}" stroke-width="${i===d?5.5:3}"/>${T(X+24,38,'doba '+i,13,j?k:'#5d7078')}${tabl(X+24,61,i<d)}`}).join('');
+const jest=s=>s.uw||s.st;
+const tydz=s=>{const zle=s.d===7&&!jest(s),b=s.d<3?1:3,v=zle?'7,1':jest(s)?'5,2':'?',c=zle?CZ:jest(s)?'#8a5a00':k;return rama(330,`Doba ${s.d} po operacji. Na ekranie: potas nie zlecono. ${jest(s)?'Znaleziony wynik sprzed operacji: potas 5,2.':zle?'Potas wynosi 7,1.':'Na ekranie nie widać, ile wynosi potas.'}`,
+ paski(s.d)+`<path d="M110 288h70l10 26H100Z" fill="#c9d6db" stroke="${k}" stroke-width="4.5" stroke-linejoin="round"/><rect x="22" y="98" width="246" height="190" rx="12" fill="#0b2a33" stroke="${k}" stroke-width="5"/>${T(145,126,'badania: doba '+b,18,'#ffd75e')}<path d="M40 140H250" stroke="#3f6a78" stroke-width="3"/>${T(40,168,'potas',19,'#fff','start')}${T(250,168,'nie zlecono',18,'#9fc4cf','end')}`
+ +(s.st?`<rect x="36" y="184" width="218" height="42" rx="7" fill="#fff"/>${T(145,211,'przed operacją: 5,2',19,CZ)}`:`<rect x="36" y="184" width="218" height="42" rx="7" fill="none" stroke="#9fc4cf" stroke-width="3" stroke-dasharray="6 6"/>${T(145,211,'starsze wyniki: ukryte',17,'#9fc4cf')}`)
+ +(s.uw?`<rect x="36" y="236" width="218" height="42" rx="7" fill="#ffd75e"/>${T(145,263,'apteka: potas 5,2!',18)}`:`<rect x="36" y="236" width="218" height="42" rx="7" fill="#173e49" stroke="#ffd75e" stroke-width="3"/><circle cx="58" cy="257" r="11" fill="#ffd75e"/>${T(58,263,'1',16)}${T(160,263,'nowa uwaga',17,'#ffd75e')}`)
+ +`${T(334,122,'potas',18)}<rect x="306" y="134" width="56" height="150" rx="28" fill="#fff" stroke="${k}" stroke-width="5"/>${v==='?'?`<path d="M334 160V262" stroke="#a9b7bd" stroke-width="6" stroke-dasharray="3 12" stroke-linecap="round"/>`:`<path d="M334 ${zle?162:206}V256" stroke="${zle?CZ:'#e0a100'}" stroke-width="36" stroke-linecap="round"/>`}${T(334,v==='?'?222:zle?222:238,v,v==='?'?40:25,zle?'#fff':k)}${zle?T(334,308,'za dużo',18,CZ):jest(s)?T(334,308,'przed operacją',14,c):T(334,308,'nie wiadomo',16)}`)};
+const BR=[['zl','lista leków'],['ek','ekran'],['ba','badania'],['te','telefon']];
+const zap=s=>{const i=BR.findIndex(([z])=>s[z]),kon=i<0?346:78+i*66;return rama(268,`Wynik 5,2 ${i<0?'nikogo nie zatrzymał. Pacjent dostaje tabletkę.':'zatrzymał lek na zaporze: '+BR[i][1]+'.'} Zamknięte zapory: ${ile(s)} z 4.`,
+ T(44,64,'5,2',26,CZ)+T(44,84,'za dużo',14,CZ)+`<path d="M20 122H${kon}" stroke="${i<0?CZ:'#e0a100'}" stroke-width="9" stroke-linecap="round"/><path d="M${kon-3} 108l18 14 -18 14Z" fill="${i<0?CZ:'#e0a100'}"/>`
+ +BR.map(([z,t],j)=>{const x=104+j*66;return s[z]?`<rect x="${x-9}" y="60" width="18" height="124" rx="5" fill="${TE}" stroke="${k}" stroke-width="4"/>`:`<path d="M${x} 62V96M${x} 148V182" stroke="${k}" stroke-width="5" stroke-dasharray="7 7"/>`}).join('')+BR.map(([z,t],j)=>T(104+j*66,j%2?46:204,t,15,s[z]?TE:k)).join('')
+ +`<g transform="translate(378 122)">${i<0?`<circle r="19" fill="#fff" stroke="${CZ}" stroke-width="4"/>`:''}<ellipse rx="13" ry="8" fill="#fff" stroke="${k}" stroke-width="4"/></g>`+pasek(i<0?'pacjent dostaje potas':'lek zatrzymany',i<0?CZ:ile(s)>1?TE:'#5b6b12',236))};
+const ile=s=>s.zl+s.ek+s.ba+s.te;
+const dym=(y,a,c)=>`<rect x="24" y="${y}" width="362" height="44" rx="10" fill="#fff" stroke="${c||k}" stroke-width="4.5"/>${T(205,y+29,a,18,c||k)}`;
+const os=(x,c='#fff')=>`<g transform="translate(${x} 128)"><path d="M-28 48V24Q-28 4 0 4T28 24V48Z" fill="${c}" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-12" r="17" fill="${SK}" stroke="${k}" stroke-width="5"/></g>`;
+const OB=[(ok,z)=>os(110,'#fff')+`<rect x="196" y="88" width="160" height="88" rx="10" fill="#0b2a33" stroke="${k}" stroke-width="5"/>${T(276,122,'potas',17,'#ffd75e')}${T(276,156,'6,3',32,'#fff')}`,
+ (ok,z)=>os(90,'#dfe7d0')+os(320,ok?'#8fd3c4':'#fff')+(ok?`<path d="M128 132Q205 84 282 132" fill="none" stroke="${TE}" stroke-width="7" stroke-linecap="round"/>${T(205,150,'telefon',18,TE)}`:`<rect x="150" y="96" width="110" height="66" rx="6" fill="#ffd75e" stroke="${k}" stroke-width="4.5"/>${T(205,124,'uwaga',18)}${T(205,148,z?'nr 2':'nr 1',18)}<path d="M268 130h14" stroke="${k}" stroke-width="5" stroke-dasharray="3 9" stroke-linecap="round"/>`),
+ (ok,z)=>`<rect x="110" y="82" width="190" height="98" rx="8" fill="#fff" stroke="${k}" stroke-width="5"/>${T(205,110,'lista leków',17)}<path d="M130 122H280" stroke="${k}" stroke-width="3"/>${T(130,150,'potas',18,k,'start')}${T(282,150,ok?'badanie':z?'przepisany':'po co?',18,ok?TE:CZ,'end')}`];
+const RP=[
+ ['Laboratorium dzwoni: potas 6,3 mmol/l. Pacjent siedzi, je śniadanie i mówi, że czuje się świetnie.',['Powtarzam badanie jutro, bo próbka mogła się zepsuć','Wołam lekarza teraz, proszę o EKG i monitor'],1,['Próbka czasem zawodzi, ale do jutra serce może stanąć. Powtórne badanie robi się pilnie, od razu.','Dobrze. Wstrzymaj też wszystko, co zawiera potas. Dobre samopoczucie nie wyklucza zagrożenia.'],'czuje się świetnie',['EKG, monitor, lekarz','czekanie do jutra']],
+ ['W aptece widzisz, że pacjent ma za wysoki potas i dostaje potas. Wczoraj wpisano uwagę. Zlecenie się nie zmieniło.',['Dzwonię na oddział i proszę lekarza o decyzję','Wpisuję drugą uwagę, tym razem wielkimi literami'],0,['Dobrze. Poproś o powtórzenie na głos i sprawdź potem, czy zlecenie się zmieniło.','Po pierwszej uwadze nic się nie zmieniło. Druga może skończyć tak samo.'],'uwaga bez odpowiedzi',['lekarz zdecydował','dwie uwagi, zero decyzji']],
+ ['Przyjmujesz pacjenta na planową operację. Od miesiąca bierze potas. Nikt od tego czasu nie badał mu krwi.',['Przepisuję leki z domu bez zmian','Pytam lekarza o powód i o badanie potasu dziś'],1,['We Francji lek przeszedł dalej automatycznie.','Dobrze. Wynik musi mieć też czytelnika: ustalcie, kto go sprawdzi przed operacją.'],'potas od miesiąca',['badanie przed operacją','lek idzie dalej']]];
+const syt=s=>{const R=RP[s.n],ok=s.o===R[2];return rama(262,'Sytuacja: '+R[4]+'.',dym(20,R[4])+OB[s.n](s.o!==null&&ok,s.o!==null&&!ok)+(s.o===null?'':dym(200,R[5][ok?0:1],ok?TE:CZ)))};
+const sim={start:()=>({f:0,d:1,uw:0,st:0,zl:0,ek:0,ba:0,te:0,n:0,o:null}),
+act(s,t){
+ if(s.f===0){const z=s.d===7;if(t==='daj'&&!jest(s)&&!z)s.d++;else if((t==='uw'||t==='st')&&!z&&!jest(s))s[t]=1;else if(t==='cof'&&z)s.d=1;else if(t==='dal'&&jest(s))s.f=1}
+ else if(s.f===1){if(BR.some(([z])=>z===t))s[t]=s[t]?0:1;else if(t==='dal'&&ile(s)>1){s.f=2;s.n=0;s.o=null}}
+ else{const ok=s.o===RP[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=tydz({d:3,uw:0,st:0});
+ const f=s.f,R=RP[f===2?s.n:0],dob=s.o===R[2],je=jest(s),zle=s.d===7&&!je,n=ile(s);
+ $('pic1').innerHTML=f===0?tydz(s):f===1?zap(s):syt(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x)=>`<button data-t="${t}">${x}</button>`,G=(t,x)=>`<button class="go" data-t="${t}">${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?zle?'Siódma doba':je?'Wynik się znalazł':'Kolejna tabletka?':f===1?'Zamknij drogę do tabletki':'Co robisz?';
+ $('opis').textContent=f===0?zle?'Stan pacjenta się pogorszył. Potas wynosi 7,1 mmol/l.':je?'Potas był za wysoki jeszcze przed operacją. Dziś może być wyższy. Nie podawaj tabletki.':'Pacjent po operacji ma na liście tabletkę z potasem. Podajesz ją czy najpierw czegoś szukasz?'
+  :f===1?'Za wysoki wynik idzie w stronę tabletki. Każda zmiana to zapora, która może go zatrzymać. Ustaw co najmniej dwie.':R[0];
+ if(f===0){w(1,'Tabletki po operacji',String(s.d-1),s.d>1?'b':'');w(2,je?'Potas przed operacją':'Potas',zle?'7,1':je?'5,2':'nie wiadomo','b')}
+ else if(f===1){w(1,'Zapory',n+' z 4',n>1?'g':n?'':'b');w(2,'Tabletka',n?'zatrzymana':'podana',n?'g':'b')}
+ else{w(1,'Sytuacja',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':dob?'dobra':'do zmiany',s.o===null?'':dob?'g':'b')}
+ $('kom').textContent=f===0?(zle?'We Francji pacjent zmarł następnego dnia. Wynik sprzed operacji i uwaga farmaceuty były w systemie przez cały czas.':je?(s.uw?'Farmaceuta zauważył to już w pierwszej dobie, ale tylko wpisał uwagę.':'Wynik był na starszej karcie. Program go nie pokazywał.')+(s.d>1?` Od operacji podano ${s.d-1} ${s.d===2?'tabletkę':s.d<6?'tabletki':'tabletek'}.`:' Po operacji pacjent nie dostał ani jednej tabletki.'):['Na ekranie nie ma potasu. Czy to znaczy, że jest dobry?','Druga doba. Ekran wygląda tak samo.','Nowe badania, a potasu znów nie zlecono.','Czwarta doba. Zespół zajmuje się kamieniem w drogach żółciowych.','Piąta doba. W rogu ekranu wciąż jest nowa uwaga.','Szósta doba. Potasu nadal nikt nie zlecił.'][s.d-1])
+  :f===1?(n===0?'Nic nie zatrzymało tabletki. Tak było we Francji.':n===1?'Tym razem jedna zapora wystarczyła, bo ktoś przeczytał wynik i zadziałał. W weekend albo w tłoku może zawieść. Dodaj drugą.':n<4?'Dobrze. Gdy jedna zawiedzie, zatrzyma następna.':'Cztery zapory. Pomyłka musiałaby przejść przez wszystkie.')
+  :s.o===null?'Co robisz?':R[3][s.o]+(dob&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?(je||zle?'':B('daj','Podaję tabletkę, następna doba')+B('uw','Otwieram nową uwagę')+B('st','Szukam starszych wyników')):f===2&&s.o===null?R[1].map((x,j)=>B('o'+j,x)).join(''):'');
+ if(f===1)zmiany({zl:['Lista leków w dniu operacji','przedłużona sama','przejrzana'],ek:['Ekran z wynikami','tylko ostatnie','także starsze'],ba:['Potas po operacji','nie zlecony','zlecony'],te:['Farmaceuta','tylko wpisuje','dzwoni']},s);else pokaz('ctl','');
+ pokaz('dalej',f===0?(zle?G('cof','Wróć do pierwszej doby'):je?G('dal','Dzwonię do lekarza: EKG i pilne badanie potasu'):''):f===1?(n>1?G('dal','Trzy sytuacje'):''):s.o===null?'':!dob?G('cof','Zrób to inaczej'):s.n<2?G('nast','Dalej'):'');
+ $('reset').hidden=!f&&s.d===1&&!je}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
