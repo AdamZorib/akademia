@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o wymiotach i przepuklinie udowej</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku dla SOR, interny, gastroenterologii i chirurgii o pacjentce z uwięźniętą przepukliną udową, u której przez kilka dni szukano nietolerancji pokarmowej. Uczestnik zdejmuje etykietę z rozpoznania, bada pacjentkę i ćwiczy trzy sytuacje. Krótki test i pytania o własny oddział. Pomarańczowe tło, pięć kroków u góry. Szkolenie, e-learning, wymioty, niedrożność, przepuklina udowa, efekt tunelu, baryt, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+/* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
+.kd #karta.gk{font-size:12.4pt;line-height:1.3}#karta.gk h1{font-size:28pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#ffd2ba}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#53301c;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#53301c;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='73',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Gastroskopia była w&nbsp;normie. Pacjentka nadal wymiotowała</h1>
+      <p>Francja, SOR. Kobieta po siedemdziesiątce, bez poważnych chorób, wciąż wymiotuje. Zostaje przyjęta na „diagnostykę nietolerancji pokarmowej”. Gastroskopia niczego nie pokazuje.</p>
+      <p>Objawy trwają, ale przez cztery dni nikt nie zleca kolejnych badań ani nie prosi chirurga. Piątego dnia, na początku badania jelita z&nbsp;kontrastem, pacjentka wpada we wstrząs.</p>
+      <p>Chirurg operuje od razu. Jelito jest martwe i&nbsp;przedziurawione. <strong>Uwięzło w&nbsp;przepuklinie udowej. Pacjentka umiera w&nbsp;czasie operacji.</strong></p>
+    </div>
+    <div><div class="pic" id="pic0"></div><p class="note">Rysunek poglądowy. HAS nie podaje, od którego dnia nie było gazów i&nbsp;stolca, czy ktoś badał pachwiny ani czy guzek było widać.</p></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Wyobraź sobie trzeci dzień na oddziale. Gastroskopia jest w&nbsp;normie. Pacjentka nadal wymiotuje, nie ma gazów ani stolca. W&nbsp;karcie: „nietolerancja pokarmowa”. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Zajrzyj pod etykietę</button></div>
+    <p class="note">Zdarzenie opisał w&nbsp;grudniu 2024 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić chirurg, internista lub lekarz medycyny ratunkowej oraz radiolog.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Etykieta</li><li>Badanie</li><li>Trzy sytuacje</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Pacjentka z&nbsp;ćwiczenia, wynik jej badania i&nbsp;tempo zmian w&nbsp;jelicie są wymyślone.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Rozpoznanie w&nbsp;karcie kończy szukanie</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i>wymioty</i><i>gastroskopia w&nbsp;normie</i><i class="x">4 dni bez nowych badań</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>wymioty trwają</i><i>rozpoznanie pod znakiem zapytania</i><i>pachwiny, chirurg, tomografia</i></div></div>
+    </div>
+    <p>Przepuklina udowa to mały guzek u&nbsp;góry uda, tuż pod pachwiną. Jelito wchodzi tam w&nbsp;wąski otwór i&nbsp;może się zakleszczyć. Wtedy nie przepuszcza treści i&nbsp;traci dopływ krwi. NHS podaje, że taka przepuklina zdarza się głównie u&nbsp;kobiet po pięćdziesiątce, ale może ją mieć każdy. Większość z&nbsp;nich z&nbsp;czasem się zakleszcza. Guzek bywa wielkości winogrona.</p>
+    <p>HAS uważa, że prawdopodobnie zadziałał tu efekt tunelu: zespół tak skupia się na jednym celu, że nie widzi sygnałów, które powinny zmienić plan.</p>
+  </div></div>
+  <div class="in two top">
+    <div class="pl"><h3>Wymioty i&nbsp;brak gazów lub stolca? Działaj od razu</h3><p>Tak samo, gdy do wymiotów dochodzi wzdęty brzuch albo guzek w&nbsp;pachwinie. Pacjent oddaje jeszcze gazy lub stolec? To nie wyklucza niedrożności.</p><ol class="lista"><li><strong>Lekarz bada teraz</strong> brzuch i&nbsp;obie pachwiny. Odsłońcie skórę do połowy uda. Zadbajcie o&nbsp;parawan i&nbsp;zgodę. Nie może przyjść od razu? Dzwoń do następnej osoby.</li><li><strong>Nic do ust</strong>, także tabletek, dopóki lekarz nie zdecyduje inaczej. Od razu zapytaj, jak podać leki, których nie wolno pominąć, na przykład przeciwpadaczkowe, na chorobę Parkinsona i&nbsp;sterydy brane na stałe. Pacjent bierze insulinę? Zapytaj też o&nbsp;nią.</li><li><strong>Jest guzek w&nbsp;pachwinie?</strong> Nie wciskaj go. Wołaj chirurga, nawet gdy nie boli.</li><li><strong>Nie ma guzka?</strong> To nie wyklucza niedrożności. Najczęstszą przyczyną w&nbsp;jelicie cienkim są zrosty po operacjach. Chirurg i&nbsp;tomografia jak najszybciej, nie jutro.</li><li><strong>Żadnych środków przeczyszczających</strong>, czopków, lewatyw ani leków przeciw wymiotom bez decyzji lekarza.</li><li><strong>Zostań przy pacjencie.</strong> Mierz parametry, unieś wezgłowie. Jest senny? Połóż go na boku.</li></ol>
+    <p><strong>Blednie, jest spocony, splątany, ma gorączkę, niskie ciśnienie, szybkie tętno lub silny ból?</strong> Od razu zespół wczesnego reagowania lub anestezjolog i&nbsp;chirurg. Nie ma ich na miejscu albo jesteś poza szpitalem? 112. Nie reaguje i&nbsp;nie oddycha normalnie? Zacznij resuscytację.</p>
+    <p>W&nbsp;szpitalu nie ma chirurga? Lekarz organizuje pilny transport.</p>
+    <p>To nasza rada. Zrosty i&nbsp;szybką tomografię z&nbsp;kontrastem dożylnym podaje brytyjski raport NCEPOD z&nbsp;2020 roku. O&nbsp;badaniu i&nbsp;kontraście decyduje lekarz.</p></div>
+    <div><h2 class="m">Pacjent nie zdrowieje? Zatrzymajcie się na chwilę</h2>
+    <ol class="lista"><li><strong>Podważcie rozpoznanie.</strong> „Co to może być, jeśli się mylimy?”</li><li><strong>Powiedz na głos,</strong> co się nie zgadza: „Gastroskopia w&nbsp;normie, a&nbsp;ona dalej wymiotuje”.</li><li><strong>Zapytaj kogoś spoza zespołu.</strong> Świeże oko nie zna etykiety.</li><li><strong>Ustalcie jedną osobę,</strong> która dziś prowadzi pacjenta i&nbsp;zbiera wszystkie wyniki.</li><li><strong>Wpiszcie termin:</strong> co robimy, jeśli jutro rano nie będzie lepiej.</li></ol>
+    <p>Pierwsze trzy punkty opierają się na zaleceniach HAS. Przykłady i&nbsp;rada, żeby pytać kogoś spoza zespołu, są nasze. Dwa ostatnie dodajemy od siebie, bo we Francji nikt nie czuł się odpowiedzialny za całość.</p></div>
+  </div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Badanie wyszło dobrze”</h3><p>Gastroskopia pokazuje przełyk, żołądek i&nbsp;początek dwunastnicy. Reszty jelita nie widać. Dobry wynik zawęża szukanie, ale go nie kończy.</p></div>
+      <div><h3>„Prawie nic jej nie dolega”</h3><p>Poza brakiem gazów i&nbsp;stolca pacjentka miała mało typowych objawów. HAS przyznaje, że rozpoznanie było trudne.</p></div>
+      <div><h3>„Ktoś to prowadzi”</h3><p>Pacjentkę widział lekarz SOR, lekarz oddziału, dwoje gastroenterologów i&nbsp;radiolog. Nikt nie czuł się za nią szczególnie odpowiedzialny.</p></div>
+      <div><h3>„Na barycie lepiej widać”</h3><p>Zlecono kontrast rozpuszczalny w&nbsp;wodzie. Radiolog wybrał baryt, choć nie wolno go podawać przy podejrzeniu niedrożności lub przedziurawienia jelita. Chirurg znalazł baryt w&nbsp;jamie brzusznej.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>35 z&nbsp;57 (61%)</b>pacjentów z&nbsp;niedrożnością, u&nbsp;których opóźniło się badanie obrazowe, miało też opóźnione rozpoznanie. Bez opóźnienia badania: 14 z&nbsp;219 (6%). To 276 przypadków ocenionych przez ekspertów NCEPOD.</div>
+    <div><b>ponad 100</b>zdarzeń z&nbsp;efektem tunelu przeanalizował HAS. Może się zdarzyć każdemu i&nbsp;w&nbsp;każdej chwili.</div>
+  </div></div>
+  <div class="in two top">
+    <div class="pl"><h3>Niedrożność zdarza się też na internie</h3><p>W&nbsp;raporcie NCEPOD tomografia z&nbsp;kontrastem dożylnym opóźniała się częściej u&nbsp;osób przyjętych pod opiekę oddziału zachowawczego: u&nbsp;24% (18 z&nbsp;74). U&nbsp;przyjętych pod opiekę chirurgów: u&nbsp;9% (33 z&nbsp;351).</p><p>Nasza rada: nie czekaj na przeniesienie. Chirurg przychodzi do pacjenta tam, gdzie pacjent leży.</p></div>
+    <div class="pl"><h3 data-zwin>W&nbsp;Polsce</h3><p>Pacjent ma prawo żądać, żeby lekarz zapytał o&nbsp;opinię innego lekarza lub zwołał konsylium. Lekarz może odmówić, gdy uzna to za bezzasadne. Żądanie i&nbsp;odmowę wpisuje się do dokumentacji. Mówi o&nbsp;tym art. 6 ustawy o&nbsp;prawach pacjenta.</p><p>To dobra wskazówka także dla zespołu: gdy rodzina pyta „a&nbsp;może ktoś jeszcze by na to spojrzał?”, potraktujcie to jako przerwę na myślenie.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Wymioty i&nbsp;brak gazów lub stolca</b>niedrożność, dopóki jej nie wykluczymy</li><li><b>Obie pachwiny</b>odsłoń i&nbsp;obejrzyj, także u&nbsp;osób bez bólu</li><li><b>Nie jest lepiej</b>podważ rozpoznanie jeszcze dziś</li><li><b>Jedna osoba</b>zbiera wyniki i&nbsp;decyduje, co dalej</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenie, przyczyny i&nbsp;rady o&nbsp;efekcie tunelu: HAS, Flash sécurité patient: <a href="https://www.has-sante.fr/upload/docs/application/pdf/2024-12/fsp_effet_tunnel.pdf">„Effet tunnel en santé. L’appel à un ami peut sauver des vies”</a>, 12 grudnia 2024, zdarzenie 1 (<a href="https://www.has-sante.fr/jcms/p_3563493">strona dokumentu</a>).</p>
+    <p>Własnymi słowami opisujemy: przepuklinę udową za <a href="https://www.nhs.uk/conditions/femoral-hernia/">NHS, Femoral hernia</a>, 15 października 2026, oraz opóźnienia i&nbsp;tomografię za <a href="https://www.ncepod.org.uk/2020abo.html">NCEPOD, „Delay in Transit”</a>, styczeń 2020, i <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8996099/">omówieniem raportu</a>.</p>
+    <p>Metoklopramid, lek przeciw wymiotom, przeciwwskazany przy niedrożności: <a href="https://www.ema.europa.eu/pl/documents/referral/metoclopramide-article-31-referral-annex-iii_pl.pdf">EMA, aneks III</a>, punkt 4.3.</p>
+    <p>Polska: <a href="https://api.sejm.gov.pl/eli/acts/DU/2024/581/text.pdf">ustawa o&nbsp;prawach pacjenta i&nbsp;Rzeczniku Praw Pacjenta</a>, Dz.U. 2024 poz. 581, art. 6 ust. 3–5. Odczyt 28 grudnia 2026.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść źródeł: pytanie z&nbsp;pierwszego kroku, słowa w&nbsp;cudzysłowach przy pułapkach, uwaga o&nbsp;tym, co pokazuje gastroskopia, całe ćwiczenie, sytuacje w&nbsp;teście, listy oznaczone jako nasza rada i&nbsp;prośby na karcie. „Brak gazów i&nbsp;stolca” to nasze tłumaczenie słów „absence de transit”, a&nbsp;„gastroskopia” słowa „fibroscopie”. HAS nie podaje rodzaju badania.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić chirurg, internista lub lekarz medycyny ratunkowej oraz radiolog. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="chirurg, internista lub lekarz medycyny ratunkowej oraz radiolog" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'73',lista:'Wymioty i niedrożność: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to teraz: wybierzcie pacjenta, któremu od dwóch dni nie jest lepiej, i zapytajcie, co by to było, gdyby rozpoznanie było błędne.',karta:'Karta dla oddziału i SOR',
+odprawa:`We Francji kobieta po siedemdziesiątce trafiła do szpitala z wymiotami. Gastroskopia była w normie. Przez cztery dni nie zrobiono nowych badań i nie wezwano chirurga. Zmarła. Jelito uwięzło w przepuklinie udowej.
+
+Prosimy o pięć rzeczy:
+1. Wymioty i brak gazów lub stolca, wzdęty brzuch albo guzek w pachwinie? Lekarz bada teraz brzuch i obie pachwiny. Nie może przyjść? Dzwonimy do następnego.
+2. Do decyzji lekarza nic do ust. Od razu pytamy, jak podać leki, których nie wolno pominąć, i co z insuliną. Żadnych środków przeczyszczających, czopków, lewatyw ani leków przeciw wymiotom bez lekarza.
+3. Guzka nie wciskamy, od razu chirurg, nawet gdy nie boli. Nie ma guzka? To nie wyklucza niedrożności: chirurg i tomografia jak najszybciej. Nie ma chirurga na miejscu? Lekarz organizuje pilny transport.
+4. Blady, spocony, splątany, gorączka, niskie ciśnienie, szybkie tętno lub silny ból? Zespół wczesnego reagowania lub anestezjolog i chirurg. Nie ma ich w szpitalu? 112. Nie reaguje i nie oddycha normalnie? Resuscytacja.
+5. Podejrzenie niedrożności lub przedziurawienia jelita? Bez barytu. Piszemy podejrzenie na skierowaniu i mówimy o nim pracowni.
+
+U kogo dziś leczymy rozpoznanie, choć pacjent nie zdrowieje?`};
+const QS=[
+ {o:[['Proszę lekarza, żeby teraz zbadał brzuch i pachwiny i wezwał chirurga',1,'Tak.','Wymioty i brak gazów mogą oznaczać niedrożność. Dobra gastroskopia jej nie wyklucza.'],
+     ['Podaję zlecony lek przeciw wymiotom i czekam na wyniki testów w kierunku nietolerancji',0,'Lek może ukryć objaw.','Niektórych leków przeciw wymiotom nie wolno podać przy niedrożności. We Francji przez cztery dni nic nowego nie zlecono, a jelito obumarło.'],
+     ['Umawiam dietetyka, skoro żołądek jest zdrowy',0,'Żołądek to nie całe jelita.','Dietetyk pomoże, gdy ktoś wykluczy niedrożność. Teraz nic do ust, także picia i tabletek.']]},
+ {q:'Pacjent wymiotuje. Gastroskopia jest w normie. Co na pewno z tego wynika?',
+  o:[['Jelita są drożne, więc przyczyna jest w diecie',0,'Tego nie wiadomo.','Gastroskopia kończy się na początku dwunastnicy. Dalej może być przeszkoda.'],['W przełyku, żołądku i na początku dwunastnicy nie widać przyczyny',1,'Tak.','Teraz trzeba szukać dalej: brzuch, pachwiny, badanie obrazowe.'],['Wymioty mają podłoże nerwowe',0,'To rozpoznanie stawia się na końcu.','Najpierw trzeba wykluczyć stany, które zabijają w kilka dni.']]},
+ {q:'Podczas mycia widzisz u pacjentki mały guzek pod pachwiną. „Mam to od lat, nie boli”. Od wczoraj wymiotuje. Co robisz?',
+  o:[['Wciskam go delikatnie i sprawdzam, czy wymioty miną',0,'Można zaszkodzić.','W guzku może być jelito bez dopływu krwi. Wciśnięcie ukryje problem albo uszkodzi jelito.'],['Zapisuję i zgłaszam na porannej wizycie, bo guzek nie boli',0,'Do rana może być za późno.','Nowe są wymioty. Stary guzek mógł się właśnie zakleszczyć.'],['Zgłaszam to teraz i pilnuję, żeby nic nie jadła i nie piła',1,'Tak.','Powiedz lekarzowi: wymioty od wczoraj, guzek pod pachwiną, potrzebny chirurg.']]},
+ {q:'Na skierowaniu jest „podejrzenie niedrożności, kontrast rozpuszczalny w wodzie”. W pracowni ktoś przygotował baryt, bo „lepiej widać”. Co robisz?',
+  o:[['Podaję baryt, bo decyduje pracownia',0,'Baryt jest tu przeciwwskazany.','Przez dziurę w jelicie może trafić do jamy brzusznej. Tak stało się we Francji.'],['Zatrzymuję badanie. Radiolog i lekarz zlecający ustalają, co dalej',1,'Tak.','Kontrastu w wodzie też nie podawaj do picia bez ich decyzji: wymiotujący pacjent może się zachłysnąć. Zapytaj o tomografię i chirurga.'],['Podaję mniejszą ilość barytu i patrzę, jak pacjent się czuje',0,'Ilość tego nie rozwiązuje.','Przy podejrzeniu niedrożności lub przedziurawienia barytu się nie podaje.']]}];
+const OR='ordynator lub lekarz kierujący oddziałem',KO='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',RT='kierownik pracowni rentgenowskiej';
+const CH=[['Czy przy wymiotach zawsze pytamy o gazy i stolec i zapisujemy odpowiedź?',KO],['Czy przy podejrzeniu niedrożności bada się i opisuje w karcie obie pachwiny?',OR],['Czy chirurg przychodzi na internę i SOR od razu, gdy podejrzewamy niedrożność?',OR],['Czy tomografię brzucha da się u nas zrobić także w nocy i w weekend?',RT],['Czy pracownia sprawdza przed badaniem, czy nie ma podejrzenia niedrożności lub przedziurawienia?',RT],['Czy każdy pacjent ma jedną osobę, która zbiera wyniki wszystkich konsultacji?',OR]];
+
+// Ćwiczenie. f: 0 etykieta, 1 badanie, 2 sytuacje. d = dzień, zd = etykieta zdjęta; gaz, brz, pach = sprawdzone; w: 0 brak decyzji, 1 czekanie, 2 chirurg; n, o = sytuacje
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y)=>`<rect x="35" y="${y-22}" width="340" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const JK=['#f3b1a6','#e58f8c','#b96c8a','#80506f','#43303f'];
+const tabela=(d,y)=>`${T(20,y+52,'wymioty',16,k,'start')}${T(20,y+88,'gazy i stolec',16,k,'start')}`+[1,2,3,4,5].map(i=>{const x=124+(i-1)*54,j=i<=d;return `<rect x="${x}" y="${y}" width="49" height="98" rx="8" fill="${j?'#fff':'#eef1f2'}" stroke="${j?k:'#a9b7bd'}" stroke-width="${i===d?5.5:3}"/>${T(x+24.5,y+22,'dz. '+i,15,j?k:'#5d7078')}${j?T(x+24.5,y+54,'są',17,CZ)+T(x+24.5,y+88,'brak',17,CZ):''}`}).join('');
+// jelito zakleszczone w wąskim otworze
+const petla=(d,y)=>{const c=JK[d-1],P=`M191 ${y}V${y+62}Q142 ${y+72} 142 ${y+106}Q142 ${y+142} 205 ${y+142}Q268 ${y+142} 268 ${y+106}Q268 ${y+72} 219 ${y+62}V${y}`,G=`M191 ${y}Q191 ${y+14} 60 ${y+14}M219 ${y}Q219 ${y+14} 350 ${y+14}`;return `<path d="${P}" fill="none" stroke="${k}" stroke-width="30" stroke-linejoin="round"/><path d="${P}" fill="none" stroke="${c}" stroke-width="20" stroke-linejoin="round"/><path d="M52 ${y+10}H206" stroke="${k}" stroke-width="42" stroke-linecap="round"/><path d="M52 ${y+10}H206" stroke="#f3b1a6" stroke-width="32" stroke-linecap="round"/><path d="M219 ${y+10}H354" stroke="${k}" stroke-width="26" stroke-linecap="round"/><path d="M219 ${y+10}H354" stroke="#f3b1a6" stroke-width="16" stroke-linecap="round"/><path d="M191 ${y+20}V${y+60}M219 ${y+16}V${y+60}" stroke="${c}" stroke-width="20"/><path d="M26 ${y+48}H178V${y+64}H26ZM232 ${y+48}H384V${y+64}H232Z" fill="#d8b48c" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>${T(80,y+92,'wąski otwór',16)}${T(334,y+92,d>3?'jelito':'mało krwi',16,CZ)}${d>3?T(334,y+112,'obumiera',16,CZ):''}`};
+const etyk=s=>rama(330,`Dzień ${s.d}. Wymioty są, gazów i stolca brak. ${s.zd?'Pod etykietą widać jelito zakleszczone w wąskim otworze.':'Resztę karty zasłania etykieta: nietolerancja pokarmowa.'}`,tabela(s.d,18)+(s.zd?petla(s.d,150):`<g transform="rotate(-2 205 222)"><rect x="34" y="136" width="342" height="168" rx="6" fill="#ffd75e" stroke="${k}" stroke-width="5"/><path d="M168 126h74v26h-74Z" fill="#cfe3e8" stroke="${k}" stroke-width="3.5"/>${T(205,186,'rozpoznanie z dnia 1',17)}${T(205,226,'nietolerancja',33)}${T(205,262,'pokarmowa',33)}</g>`));
+const cialo=s=>{const m=s.w===1,c=m?'#b4bfc6':SK;return `<path d="M76 98L52 178M154 98L178 178" stroke="${k}" stroke-width="27" stroke-linecap="round"/><path d="M76 98L52 178M154 98L178 178" stroke="${c}" stroke-width="17" stroke-linecap="round"/><path d="M66 186H112L110 318H78ZM118 186H164L152 318H120Z" fill="${c}" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M78 88Q115 74 152 88L166 192H64Z" fill="#cfe3e8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>${s.brz?`<ellipse cx="115" cy="150" rx="37" ry="27" fill="${c}" stroke="${k}" stroke-width="4"/><path d="M115 156h.1" stroke="${k}" stroke-width="7" stroke-linecap="round"/>`:''}<path d="M62 184H168L166 206L126 238H104L64 206Z" fill="#fff" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>${s.pach?`<circle cx="91" cy="246" r="10" fill="#e58f8c" stroke="${k}" stroke-width="4"/><circle cx="91" cy="246" r="23" fill="none" stroke="${CZ}" stroke-width="5"/>`:`<path d="M40 194Q115 178 190 194V312Q115 324 40 312Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>`}<circle cx="115" cy="50" r="29" fill="${c}" stroke="${k}" stroke-width="5"/><path d="M86 52Q82 18 115 18T144 52Q136 34 115 34T86 52Z" fill="#e6e6e6" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M105 52h.1M125 52h.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M107 66Q115 ${m?60:62} 123 66" fill="none" stroke="${k}" stroke-width="3.5" stroke-linecap="round"/>`};
+const kaf=(y,a,z,t,c)=>`<rect x="214" y="${y}" width="178" height="62" rx="9" fill="#fff" stroke="${z?c:k}" stroke-width="4.5" ${z?'':'stroke-dasharray="8 7"'}/>${T(303,y+25,a,16)}${T(303,y+50,z?t:'?',18,z?c:k)}`;
+const bad=s=>rama(330,s.w===1?'Dzień piąty. Pacjentka jest szara i ma niskie ciśnienie.':`Pacjentka ${s.pach?'z odsłoniętymi pachwinami':'przykryta kołdrą'}. Gazy i stolec: ${s.gaz?'brak od trzech dni':'nie wiadomo'}. Brzuch: ${s.brz?'lekko wzdęty':'nie wiadomo'}. Pachwiny: ${s.pach?'mały guzek pod prawą pachwiną':'przykryte'}.${s.w===2?' Chirurg jest w drodze.':''}`,cialo(s)+kaf(22,'gazy i stolec',s.gaz,'brak od 3 dni',CZ)+kaf(94,'brzuch',s.brz,'lekko wzdęty',CZ)+kaf(166,'pachwiny',s.pach,'guzek z prawej',CZ)+(s.w?`<rect x="214" y="246" width="178" height="62" rx="9" fill="${s.w===1?CZ:TE}"/>${T(303,271,s.w===1?'dzień 5':'chirurg',18,'#fff')}${T(303,295,s.w===1?'wstrząs':'idzie teraz',18,'#fff')}`:s.pach?`<path d="M212 212Q160 226 118 242" fill="none" stroke="${CZ}" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>`:''));
+const dym=(y,a,c)=>`<rect x="24" y="${y}" width="362" height="44" rx="10" fill="#fff" stroke="${c||k}" stroke-width="4.5"/>${T(205,y+29,a,18,c||k)}`;
+const kub=(x,t,c,X)=>`<path d="M${x} 96H${x+96}L${x+84} 176H${x+12}Z" fill="${c}" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>${T(x+48,142,t,18)}${X?`<path d="M${x+4} 94L${x+92} 178M${x+92} 94L${x+4} 178" stroke="${CZ}" stroke-width="7" stroke-linecap="round"/>`:''}`;
+const lek=(x,c='#fff')=>`<g transform="translate(${x} 132)"><path d="M-24 42V22Q-24 4 0 4T24 22V42Z" fill="${c}" stroke="${k}" stroke-width="4.5" stroke-linejoin="round"/><circle cy="-10" r="15" fill="${SK}" stroke="${k}" stroke-width="4.5"/></g>`;
+const OB=[(s,ok)=>kub(78,'wodny','#cfeef0')+kub(236,'baryt','#f1f1ea',ok),(s,ok)=>[65,135,205,275,345].map((x,i)=>lek(x,ok&&i===1?'#8fd3c4':'#fff')).join(''),(s,ok)=>!ok?`<path d="M52 88Q205 76 358 88V180Q205 192 52 180Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>${T(205,142,'pachwiny przykryte',19)}`:`<path d="M60 90H196L176 184H84ZM214 90H350L326 184H234Z" fill="${SK}" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M52 84H358L352 104L232 128H178L58 104Z" fill="#fff" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cx="140" cy="146" r="13" fill="#e58f8c" stroke="${k}" stroke-width="4.5"/>`];
+const RP=[
+ ['Na skierowaniu: „podejrzenie niedrożności, kontrast rozpuszczalny w wodzie”. W pracowni stoi przygotowany baryt.',['Zatrzymuję badanie i dzwonię do radiologa','Podaję baryt, bo jest już gotowy'],0,['Dobrze. Radiolog i lekarz zlecający ustalają badanie. Kontrastu w wodzie też nie podajemy do picia bez ich decyzji, bo pacjent może się zachłysnąć. Może od razu potrzebna jest tomografia.','Przy podejrzeniu niedrożności lub przedziurawienia baryt jest przeciwwskazany. We Francji trafił do jamy brzusznej.'],'podejrzenie niedrożności',['badanie zatrzymane','baryt może wyciec']],
+ ['Pacjent wymiotuje czwarty dzień. Widziało go pięcioro lekarzy. Każdy napisał: „z mojej strony bez uwag”.',['Odhaczam konsultacje, wszystko sprawdzono','Pytam: „Kto go dziś prowadzi i co dalej?”'],1,['Każdy sprawdził swój kawałek. Nikt nie powiedział, dlaczego pacjent wymiotuje.','Dobrze. Jedna osoba zbiera wyniki i decyduje o następnym kroku jeszcze dziś.'],'5 konsultacji',['jedna osoba prowadzi','nikt nie prowadzi']],
+ ['Lekarz mówi: „Pachwiny są na pewno w porządku, nic jej tam nie boli”. Pacjentka wymiotuje i nie ma gazów.',['Zgadzam się, brak bólu wystarcza','„Zobaczmy je teraz, pomogę odsłonić”'],1,['Francuska pacjentka też miała mało objawów. Guzek można zobaczyć tylko po odsłonięciu.','Dobrze. To zajmuje minutę. HAS zachęca, żeby odezwać się, gdy kolega lub koleżanka ma trudność.'],'„nic jej tam nie boli”',['guzek się znalazł','nikt nie zajrzał']]];
+const syt=s=>{const R=RP[s.n],ok=s.o===R[2];return rama(262,'Sytuacja: '+R[4]+'.',dym(20,R[4])+OB[s.n](s,ok)+(s.o===null?'':dym(198,R[5][ok?0:1],ok?TE:CZ)))};
+const sim={start:()=>({f:0,d:1,zd:0,gaz:0,brz:0,pach:0,w:0,n:0,o:null}),
+act(s,t){
+ if(s.f===0){if(t==='dzien'&&!s.zd&&s.d<5)s.d++;else if(t==='zdj'&&!s.zd)s.zd=1;else if(t==='dal'&&s.zd)s.f=1}
+ else if(s.f===1){if((t==='gaz'||t==='brz'||t==='pach')&&(!s.w||t==='pach'&&s.w===2))s[t]=1;else if(t==='czek'&&!s.w)s.w=1;else if(t==='chir'&&!s.w)s.w=2;else if(t==='cof'&&s.w===1)s.w=0;else if(t==='dal'&&s.w===2){s.f=2;s.n=0;s.o=null}}
+ else{const ok=s.o===RP[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=etyk({d:4,zd:0});
+ const f=s.f,R=RP[f===2?s.n:0],dob=s.o===R[2],il=s.gaz+s.brz+s.pach;
+ $('pic1').innerHTML=f===0?etyk(s):f===1?bad(s):syt(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x)=>`<button data-t="${t}">${x}</button>`,G=(t,x)=>`<button class="go" data-t="${t}">${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ $('tyt').textContent=f===0?s.zd?'Pod etykietą jest jelito':'Rozpoznanie już jest':f===1?['Poszukaj przyczyny','Dzień piąty','Chirurg idzie'][s.w]:'Co robisz?';
+ $('opis').textContent=f===0?s.zd?'Jelito utknęło w wąskim otworze. Treść nie przechodzi, a krew nie dopływa.':'Pacjentka wymiotuje, nie ma gazów ani stolca. W karcie jest już wyjaśnienie. Czekasz czy zdejmujesz etykietę?'
+  :f===1?['Inna pacjentka, trzeci dzień wymiotów, gastroskopia w normie. Co sprawdzasz i kogo wołasz?','Czekaliście dalej. Zaczęło się badanie jelita i pacjentka wpadła we wstrząs.',`Chirurg usłyszał: wymioty trzeci dzień, gastroskopia w normie${s.gaz?', brak gazów i stolca':''}${s.brz?', wzdęty brzuch':''}${s.pach?', guzek pod pachwiną':''}.`][s.w]:R[0];
+ if(f===0){w(1,'Dzień',String(s.d));w(2,'Szukacie dalej?',s.zd?'tak':'nie',s.zd?'g':'b')}
+ else if(f===1){w(1,'Sprawdzone',il+' z 3',il===3?'g':'');w(2,'Chirurg',['nie wie','za późno','w drodze'][s.w],s.w===2?'g':'b')}
+ else{w(1,'Sytuacja',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':dob?'dobra':'do zmiany',s.o===null?'':dob?'g':'b')}
+ $('kom').textContent=f===0?(s.zd?(s.d<3?'Dobrze, że teraz. Uwięźnięte jelito może obumrzeć szybko, więc każda godzina się liczy.':s.d<5?'Liczą się godziny. Jelito traci krew, choć objawów jest mało.':'Jelito jest martwe. We Francji piątego dnia było już przedziurawione.'):['Etykieta brzmi rozsądnie. Nic nie każe szukać dalej.','Gastroskopia w normie. Etykieta zostaje, objawy też.','Trzeci dzień to samo. Czy etykieta jeszcze pasuje?','Czwarty dzień. Każdy, kto otwiera kartę, najpierw czyta etykietę.','Piąty dzień. Zdejmij ją teraz.'][s.d-1])
+  :f===1?(s.w===1?'We Francji chirurg operował od razu, ale pacjentka zmarła w czasie operacji.':s.w===2?(s.pach?'Dobrze. Nikt nie wciska guzka. Nic do ust, także leków. O tomografii i operacji decyduje chirurg.':'Dobrze, że już idzie. Zanim dotrze, odsłońcie pachwiny. Nic do ust, także leków.'):s.pach?'Guzek wielkości winogrona, tuż pod pachwiną. Nie wciskaj go.':s.gaz&&s.brz?'To wygląda na niedrożność. Pachwiny wciąż są przykryte.':s.brz?'Brzuch jest lekko wzdęty i prawie nie boli. To nie uspokaja.':s.gaz?'Trzy dni bez gazów i stolca. To ważniejsze niż nazwa w karcie.':'Zacznij od tego, co wydaje się najważniejsze.')
+  :s.o===null?'Co robisz?':R[3][s.o]+(dob&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?(s.zd?'':(s.d<5?B('dzien','Czekam do jutra'):'')+B('zdj','Zdejmuję etykietę i czytam objawy od nowa')):f===1?(s.w===2&&!s.pach?B('pach','Odsłaniam obie pachwiny'):s.w?'':(s.gaz?'':B('gaz','Pytam o gazy i stolec'))+(s.brz?'':B('brz','Oglądam brzuch i dotykam go'))+(s.pach?'':B('pach','Odsłaniam obie pachwiny'))):s.o===null?R[1].map((x,j)=>B('o'+j,x)).join(''):'');
+ pokaz('ctl','');
+ pokaz('dalej',f===0?(s.zd?G('dal','Zbadaj pacjentkę'):''):f===1?(s.w===1?G('cof','Cofnij i popraw'):s.w===2?G('dal','Trzy sytuacje'):il?G('chir','Wołam chirurga')+'<button class="link" data-t="czek">Czekam na dalsze badania</button>':''):s.o===null?'':!dob?G('cof','Zrób to inaczej'):s.n<2?G('nast','Dalej'):'');
+ $('reset').hidden=!f&&s.d===1&&!s.zd}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
