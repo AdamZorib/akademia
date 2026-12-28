@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o ampułce z lodówki</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku dla oddziałów, bloku i porodówki o leku zwiotczającym podanym zamiast leku do testu. Uczestnik wybiera pudełko z lodówki, ustawia zapory i rozwiązuje trzy sytuacje. Krótki test i pytania o własny oddział. Jasnoniebieskie tło, pięć kroków u góry. Szkolenie, e-learning, leki zwiotczające, suksametonium, podobne nazwy, lodówka na leki, pomyłka lekowa, zatrzymanie oddechu, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+/* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
+.kd #karta.gk{font-size:12.4pt;line-height:1.3}#karta.gk h1{font-size:28pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#d3ebf0}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#1f4a55;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#1f4a55;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='78',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Zła ampułka z&nbsp;lodówki. Pacjentka przestała oddychać</h1>
+      <p>Francja, oddział żywieniowy. Pacjentka po trzydziestce ma zaplanowany test z&nbsp;lekiem Synacthen. Test robi pielęgniarka na zastępstwie, nowa na tym oddziale.</p>
+      <p>Na lekach w&nbsp;lodówce raz jest nazwa handlowa, a&nbsp;raz międzynarodowa. Pielęgniarka bierze ampułkę z&nbsp;nazwą Célocurine. Myśli, że to inna nazwa leku do testu.</p>
+      <p><strong>To lek zwiotczający mięśnie. Pacjentka przestaje oddychać.</strong> Trafia pod opiekę sali pooperacyjnej.</p>
+    </div>
+    <div><div class="pic" id="pic0"></div><p class="note">Rysunek poglądowy. HAS nie podaje, jak wyglądały pudełka ani jak pacjentka czuła się później.</p></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Wyobraź sobie, że masz podać lek, którego nie znasz. W&nbsp;lodówce stoją dwa pudełka. Żadna z&nbsp;dwóch nazw nie zgadza się ze zleceniem. Lek nie jest pilny. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Otwórz lodówkę</button></div>
+    <p class="note">Zdarzenie opisał w&nbsp;kwietniu 2022 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog, farmaceuta szpitalny oraz pielęgniarka lub pielęgniarz oddziału.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Lodówka</li><li>Zapory</li><li>Trzy sytuacje</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Wygląd pudełek, telefon do apteki, myśl pacjentki i&nbsp;trzy sytuacje na końcu są wymyślone. Ze zdarzeń pochodzą oba leki, dwa sposoby opisu i&nbsp;ampułka w&nbsp;złym pudełku.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Dwa sposoby opisu, jedna lodówka</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i class="x">raz nazwa handlowa, raz międzynarodowa</i><i class="x">groźny lek bez osobnego pudełka</i><i class="x">ampułka nieporównana ze zleceniem</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>jeden sposób opisu</i><i>osobne pudełko</i><i>ampułkę czytają dwie osoby</i></div></div>
+    </div>
+    <p>Tej ampułki nie dało się porównać ze zleceniem w&nbsp;komputerze. Test był tam wpisany jako badanie krwi, a&nbsp;nie jako lek. Zlecenie nie mówiło też, jak go zrobić, a&nbsp;oddział nie miał instrukcji.</p>
+    <p>Pielęgniarka nie dowiedziała się o&nbsp;teście przy przekazaniu dyżuru. Pracowała w&nbsp;pośpiechu, bo kilka osób wychodziło do domu.</p>
+  </div></div>
+  <div class="in two top">
+    <div class="pl"><h3>Po zastrzyku pacjent wiotczeje i&nbsp;nie oddycha</h3><p>Wcześniej mogą drżeć mięśnie, opadać powieki i&nbsp;słabnąć głos, a&nbsp;oddech robi się płytki. Wołaj pomoc już wtedy.</p><ol class="lista"><li><strong>Przerwij podawanie i&nbsp;wołaj pomoc:</strong> zespół resuscytacyjny, a&nbsp;gdy go nie ma, 112. Nie odchodź od pacjenta.</li><li><strong>Udrożnij drogi oddechowe. Sprawdź oddech i&nbsp;tętno,</strong> najwyżej 10 sekund. Tętna nie ma albo nie masz pewności? Zacznij resuscytację.</li><li><strong>Wyraźnie czujesz tętno, a&nbsp;oddechu nie ma?</strong> Wentyluj workiem z&nbsp;maską i&nbsp;tlenem, aż zespół przejmie pacjenta. Tętno sprawdzaj co minutę. Nie ma worka pod ręką? Użyj maski kieszonkowej, a&nbsp;ktoś niech biegnie po worek.</li><li><strong>Od razu powiedz zespołowi:</strong> „możliwy lek zwiotczający, pacjent może być przytomny”.</li><li><strong>Mów do pacjenta.</strong> Może wszystko słyszeć. Powiedz, że za niego oddychacie i&nbsp;że to minie.</li><li><strong>Nie usuwaj wkłucia i&nbsp;sam z&nbsp;siebie go nie płucz:</strong> może w&nbsp;nim być reszta leku. Kroplówkę zamknij i&nbsp;odłącz od wkłucia. Gdy potrzebne są leki ratujące życie, zespół używa wkłucia od razu.</li><li><strong>Zachowaj ampułkę i&nbsp;strzykawkę,</strong> zapisz godzinę. Potem zgłoście zdarzenie.</li></ol>
+    <p><strong>Duszność, wysypka, obrzęk lub spadek ciśnienia po zastrzyku?</strong> To może być anafilaksja. Wezwij zespół i&nbsp;od razu działaj według szpitalnej procedury. Nie czekaj na ustalenie, co było w&nbsp;ampułce.</p>
+    <p>To nasza rada. Polska charakterystyka suksametonium mówi, że po przypadkowym podaniu trzeba od razu prowadzić oddech za pacjenta i&nbsp;jednocześnie go uśpić. Lek wybiera i&nbsp;zleca lekarz.</p></div>
+    <div><h2 class="m">Nie rusza się, ale może wszystko czuć</h2>
+    <p>Lek zwiotczający zatrzymuje mięśnie, także te, którymi oddychamy. Nie usypia i&nbsp;nie znosi bólu. Tak mówi amerykańska ulotka suksametonium, leku z&nbsp;tego zdarzenia.</p>
+    <p>Dlatego anestezjolog zwykle najpierw usypia pacjenta, a&nbsp;dopiero potem go zwiotcza. Przy pomyłce tego pierwszego kroku nie ma.</p>
+    <p>Pacjent bez pomocy udusi się, choć serce jeszcze bije. Z&nbsp;pomocą, czyli z&nbsp;oddechem z&nbsp;worka, może przetrwać do końca działania leku.</p></div>
+  </div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Ta nazwa brzmi znajomo”</h3><p>Célocurine to nazwa handlowa leku zwiotczającego. Pielęgniarka wzięła ją za międzynarodową nazwę leku do testu.</p></div>
+      <div><h3>„W&nbsp;tym pudełku zawsze jest oksytocyna”</h3><p>Na porodówce ktoś przez pomyłkę odłożył tam lek zwiotczający, wyjęty z&nbsp;blistra. Dostała go rodząca. Przestała oddychać tuż po porodzie.</p></div>
+      <div><h3>„Lek nabrał ktoś inny, na pewno sprawdził”</h3><p>Na tej samej porodówce jedna osoba nabrała lek, a&nbsp;druga go podała. Strzykawka nie miała opisu.</p></div>
+      <div><h3>„Znam tę ampułkę z&nbsp;wyglądu”</h3><p>Po kolonoskopii pacjent miał dostać lek rozkurczowy, a&nbsp;dostał zwiotczający. Oba stały w&nbsp;lodówce razem. Nikt nie przeczytał nazwy na ampułce. Pacjenta zaintubowano.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>4 pomyłki</b>opisuje ten dokument HAS. W&nbsp;trzech podano lek zwiotczający zamiast innego. W&nbsp;czwartej było odwrotnie: zamiast niego noradrenalina.</div>
+    <div><b>20 ze 177</b>pomyłek z&nbsp;lekami we francuskiej bazie ciężkich zdarzeń, od marca 2017 do końca 2019, dotyczyło leków zwiotczających. Ponad połowa wynikała ze złego przechowywania.</div>
+    <div><b>około 1 minuty</b>po podaniu dożylnym suksametonium zatrzymuje mięśnie. Zwykle puszcza po kilku minutach, ale u&nbsp;niektórych osób trwa to dużo dłużej. Inne leki zwiotczające też działają dłużej.</div>
+  </div></div>
+  <div class="in two top">
+    <div class="pl"><h3>Porządek w&nbsp;lodówce i&nbsp;w&nbsp;szafce</h3><ol class="lista"><li><strong>Czy ten lek jest tu potrzebny?</strong> Trzymajcie jak najmniej rodzajów i&nbsp;sztuk. O&nbsp;tym, co zostaje, decydują razem ordynator, anestezjolog i&nbsp;apteka. Z&nbsp;zestawu ratunkowego i&nbsp;wózka anestezjologicznego nikt niczego nie zabiera sam.</li><li><strong>Osobne, opisane pudełko</strong> dla leków zwiotczających, z&nbsp;dopiskiem „zatrzymuje oddech”.</li><li><strong>Jeden sposób opisu:</strong> nazwa międzynarodowa na każdym pudełku, a&nbsp;obok handlowa.</li><li><strong>Ampułka zostaje w&nbsp;swoim opakowaniu.</strong> Luźnej nie wkładaj do cudzego pudełka.</li><li><strong>Czytajcie nazwę na ampułce lub fiolce</strong> we dwie osoby: przed nabraniem i&nbsp;przed podaniem. W&nbsp;nagłym stanie nie czekajcie na drugą osobę: jedna czyta nazwę na głos i&nbsp;podaje lek.</li><li><strong>Opisz strzykawkę</strong> od razu po nabraniu.</li></ol><p>HAS zaleca mały zapas, osobny system przechowywania, nazwę międzynarodową, podwójną kontrolę i&nbsp;kolorowe etykiety na strzykawki. Dopisek na pudełku, nazwa handlowa obok i&nbsp;zakaz cudzego pudełka to nasza rada.</p><p><strong>Na bloku, intensywnej terapii, SOR, porodówce i&nbsp;w&nbsp;zestawie ratunkowym te leki muszą być dostępne od razu.</strong> Osobne pudełko nie może tego opóźniać. To nasza rada.</p></div>
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Nazwy są inne. Suksametonium to u&nbsp;nas <strong>Chlorsuccillin</strong>: proszek w&nbsp;fiolce, przechowywany poniżej 25°C. Może więc stać w&nbsp;zwykłej szafce.</p><p>Inne leki zwiotczające, na przykład <strong>Tracrium</strong> i <strong>Nimbex</strong>, muszą być w&nbsp;lodówce, w&nbsp;temperaturze 2–8°C. Osobne pudełko też stoi wtedy w&nbsp;lodówce. W&nbsp;jednym ze zdarzeń HAS lek zwiotczający trzymano poza lodówką i&nbsp;pomylono go z&nbsp;noradrenaliną.</p><p><strong>Nie szukajcie więc tylko w&nbsp;lodówce.</strong> Sprawdźcie, gdzie te leki stoją: szafka, wózek anestezjologiczny, zestaw ratunkowy. Nie przenoście ich bez zgody apteki.</p><p>Nie sprawdziliśmy, jakiego preparatu do tego testu używają polskie szpitale. O&nbsp;podobnych ampułkach mówią też nasze lekcje 08 i&nbsp;41.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Osobno</b>lek, który zatrzymuje oddech</li><li><b>Czytaj ampułkę</b>w&nbsp;nagłym stanie na głos, bez czekania</li><li><b>Obca nazwa?</b>najpierw pytanie, potem lek</li><li><b>Nie oddycha?</b>pomoc, worek z&nbsp;maską, mów do pacjenta</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenia, przyczyny i&nbsp;zalecenia: HAS, Flash sécurité patient: „Le stockage des curares. Des erreurs pas si rares”, 28 kwietnia 2022 (<a href="https://www.has-sante.fr/jcms/p_3338991">strona dokumentu z&nbsp;liczbami</a>, <a href="https://has-sante.fr/upload/docs/application/pdf/2022-07/flash_curares_version_anglaise_2022-07-06_21-54-32_981.pdf">wersja angielska w&nbsp;PDF</a>).</p>
+    <p>Działanie suksametonium: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb08161e-7711-406d-e7b3-ea4515c07983">amerykańska ulotka leku Quelicin</a>, wersja z&nbsp;sierpnia 2026. Postępowanie po przypadkowym podaniu i&nbsp;przechowywanie w&nbsp;Polsce: charakterystyki leków Chlorsuccillin, Tracrium i&nbsp;Nimbex <a href="https://leki.pl/substancja-czynna/suksametonium/">przytoczone w&nbsp;serwisie leki.pl</a>. Opisane własnymi słowami. Odczyt 28 grudnia 2026.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść źródeł: pytanie z&nbsp;pierwszego kroku, słowa w&nbsp;cudzysłowach przy pułapkach, całe ćwiczenie, sytuacje w&nbsp;teście, większość postępowania po pomyłce, zdania oznaczone jako nasza rada i&nbsp;prośby na karcie.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog, farmaceuta szpitalny oraz pielęgniarka lub pielęgniarz oddziału. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="anestezjolog, farmaceuta szpitalny oraz pielęgniarka lub pielęgniarz oddziału" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'78',lista:'Leki zwiotczające i lodówka: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to teraz: otwórzcie lodówkę i szafkę z lekami i poszukajcie leku, który może zatrzymać oddech.',karta:'Karta przy lodówce z lekami',ciasno:1,
+odprawa:`We Francji pacjentka miała mieć test z lekiem Synacthen. Dostała lek zwiotczający mięśnie i przestała oddychać. Leki w lodówce były opisane na dwa sposoby.
+
+Prosimy o pięć rzeczy:
+1. Leki zwiotczające trzymamy osobno, w pudełku „zatrzymuje oddech”, w temperaturze z ulotki. Z zestawu ratunkowego nikt ich nie zabiera bez zgody apteki i anestezjologa.
+2. Luźnej ampułki nie wkładamy do cudzego pudełka. Strzykawkę opisujemy od razu.
+3. Nazwę na ampułce lub fiolce czytamy we dwie osoby. Obca nazwa? Najpierw pytamy aptekę lub lekarza. W nagłym stanie nie czekamy: jedna osoba czyta nazwę na głos i podaje lek.
+4. Po zastrzyku pacjent wiotczeje i nie oddycha? Przerywamy. Zespół resuscytacyjny, a gdy go nie ma, 112. Udrażniamy drogi oddechowe, tętno sprawdzamy najwyżej 10 sekund. Wyraźne? Wentylujemy workiem lub maską kieszonkową, tętno co minutę. Nie ma go albo nie mamy pewności? Resuscytacja.
+5. Zespołowi mówimy: „możliwy lek zwiotczający, pacjent może być przytomny”. Mówimy też do pacjenta. Wkłucia nie usuwamy i sami nie płuczemy, zespół może go użyć od razu. Duszność, wysypka, obrzęk? Możliwa anafilaksja: zespół i szpitalna procedura.
+
+Które leki w naszej lodówce i szafce mogą zatrzymać oddech?`};
+const QS=[
+ {o:[['Biorę lek o nazwie, która brzmi najbliżej. Leki mają często po dwie nazwy',0,'Tak samo pomyślano we Francji.','Nazwa handlowa i międzynarodowa mogą być zupełnie różne. Podobne brzmienie nic nie znaczy.'],
+     ['Podaję bardzo powoli i patrzę, czy z pacjentem coś się dzieje',0,'Przy niektórych lekach to za późno.','Lek zwiotczający działa w około minutę. Gdy zobaczysz objawy, pacjent już nie oddycha.'],
+     ['Czytam nazwę na ampułce i dzwonię do apteki. Do tego czasu nie podaję',1,'Tak.','Farmaceuta powie, jakie nazwy ma ten lek. Apteka jest zamknięta? Zapytaj lekarza. Potem ampułkę i zlecenie czyta z tobą druga osoba.']]},
+ {q:'Tuż po zastrzyku pacjent wiotczeje i przestaje oddychać. Tętno jest dobrze wyczuwalne. Co robisz?',
+  o:[['Wołam zespół i wentyluję workiem z maską',1,'Tak.','Serce bije, ale bez oddechu wkrótce stanie. Mów do pacjenta: może być przytomny. Tętno sprawdzaj co minutę.'],['Układam go na boku i czekam, bo lek zaraz przestanie działać',0,'Kilka minut bez oddechu to za długo.','Pozycja na boku jest dla osoby, która oddycha. Ta osoba potrzebuje oddechu z worka teraz.'],['Biegnę do lodówki sprawdzić, co to była za ampułka',0,'Najpierw oddech.','Nazwa leku jest ważna dla zespołu, ale może ją sprawdzić ktoś inny, gdy ty wentylujesz.']]},
+ {q:'Gdzie na oddziale powinien stać lek zwiotczający?',
+  o:[['Alfabetycznie między innymi ampułkami, żeby każdy szybko go znalazł',0,'Wtedy łatwo wziąć go zamiast sąsiada.','W jednym ze zdarzeń lek zwiotczający i rozkurczowy stały w lodówce razem.'],['W osobnym, opisanym pudełku, jeśli w ogóle jest tu potrzebny',1,'Tak.','Leku, którego nie ma na oddziale, nikt nie poda przez pomyłkę. Jeśli musi być, niech stoi osobno.'],['Na najniższej półce, z dala od wzroku',0,'Tam też sięgnie ktoś w pośpiechu.','Liczy się osobne pudełko i wyraźny opis, a nie wysokość półki.']]},
+ {q:'W pudełku z napisem „oksytocyna” leżą trzy podobne ampułki. Potrzebujesz jednej. Co sprawdzasz?',
+  o:[['Napis na pudełku i datę ważności',0,'Pudełko mówi, co powinno być w środku.','Na francuskiej porodówce w takim pudełku leżał lek zwiotczający.'],['Kolor i kształt, bo znam te ampułki',0,'Różne leki miewają prawie takie same ampułki.','HAS podaje podobny wygląd wśród przyczyn dwóch pomyłek.'],['Nazwę na tej ampułce, którą biorę',1,'Tak.','Czytaj ją przed nabraniem i przed podaniem, najlepiej z drugą osobą.']]}];
+const OR='ordynator lub lekarz kierujący oddziałem',KO='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',AP='kierownik apteki szpitalnej';
+const CH=[['Czy wiemy, które leki u nas mogą zatrzymać oddech i gdzie stoją?',KO],['Czy leki zwiotczające stoją osobno, w opisanym pudełku?',KO],['Czy wszystkie leki w lodówce są opisane w ten sam sposób?',AP],['Czy wiadomo, co zrobić z ampułką wyjętą z blistra i niezużytą?',AP],['Czy każdy test z użyciem leku ma instrukcję i zlecenie z nazwą tego leku?',OR],['Czy worek z maską i tlen są tam, gdzie podajemy leki dożylnie, i czy każdy umie ich użyć?',KO]];
+
+// Ćwiczenie. f: 0 lodówka, 1 zapory, 2 sytuacje. w: 0 nic, 1 Célocurine, 2 tetrakozaktyd; spr = nazwy sprawdzone; os, na, cz, st = zapory; n, o = sytuacje
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6',NI='#9cc9e8',CE='#e8785c',SZ='#5d7078';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y)=>`<rect x="35" y="${y-22}" width="340" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const amp=(x,y,c,q=1)=>`<g transform="translate(${x} ${y}) scale(${q})"><path d="M-10 32V4Q-10-4-4-8V-13Q-7-17-7-23Q-7-31 0-31T7-23Q7-17 4-13V-8Q10-4 10 4V32Q10 37 5 37H-5Q-10 37-10 32Z" fill="#fff" stroke="${k}" stroke-width="${3.6/q}" stroke-linejoin="round"/><rect x="-8.5" y="6" width="17" height="17" fill="${c}"/></g>`;
+const pud=(x,y,w,t,c='#fff',f=k,s=18)=>`<rect x="${x}" y="${y}" width="${w}" height="48" rx="6" fill="${c}" stroke="${k}" stroke-width="4.5"/>${t?T(x+w/2,y+30,t,s,f):''}`;
+const twarz=(x,y,q,ot,maska)=>`<g transform="translate(${x} ${y}) scale(${q})"><rect x="-62" y="-40" width="124" height="76" rx="18" fill="#fff" stroke="${k}" stroke-width="5"/><circle r="31" fill="${SK}" stroke="${k}" stroke-width="5"/>${ot?`<circle cx="-11" cy="-5" r="6.5" fill="#fff" stroke="${k}" stroke-width="2.5"/><circle cx="11" cy="-5" r="6.5" fill="#fff" stroke="${k}" stroke-width="2.5"/><circle cx="-11" cy="-5" r="2.6" fill="${k}"/><circle cx="11" cy="-5" r="2.6" fill="${k}"/>`:`<path d="M-17-5H-6M6-5H17" stroke="${k}" stroke-width="4" stroke-linecap="round"/>`}${maska?`<path d="M14 10Q40-6 58-24" fill="none" stroke="${k}" stroke-width="7"/><ellipse cy="13" rx="17" ry="13" fill="#c9ecf2" stroke="${k}" stroke-width="4"/><ellipse cx="74" cy="-34" rx="27" ry="17" fill="#8fd3c4" stroke="${k}" stroke-width="5" transform="rotate(-24 74 -34)"/>`:`<path d="M-8 15H8" stroke="${k}" stroke-width="4" stroke-linecap="round"/>`}<path d="M-72 80V52Q-72 32-46 32H46Q72 32 72 52V80Z" fill="#cfe3ea" stroke="${k}" stroke-width="5" stroke-linejoin="round"/></g>`;
+const strz=(x,y,q,lab,c)=>`<g transform="translate(${x} ${y}) scale(${q})"><path d="M-78 0H-46M-78-15V15M60 0H96" stroke="${k}" stroke-width="5" stroke-linecap="round"/><rect x="-46" y="-19" width="98" height="38" rx="6" fill="#fff" stroke="${k}" stroke-width="5"/>${c?`<rect x="-20" y="-16" width="69" height="32" fill="${c}"/>`:''}<rect x="52" y="-7" width="11" height="14" fill="#fff" stroke="${k}" stroke-width="4"/>${lab?`<rect x="-42" y="-13" width="88" height="26" rx="3" fill="#ffd75e" stroke="${k}" stroke-width="3"/>${T(2,6,lab,15)}`:''}</g>`;
+const lod=s=>{const sp=s.spr;return rama(306,`Zlecenie: test, Synacthen. W lodówce dwa pudełka: Célocurine${sp?', lek zwiotczający,':''} i tetrakozaktyd${sp?', czyli Synacthen':''}.`,
+ `<rect x="100" y="16" width="210" height="46" rx="6" fill="#fff" stroke="${k}" stroke-width="4"/>${T(205,46,'test: Synacthen',20)}<rect x="20" y="74" width="370" height="162" rx="12" fill="#d9ebf1" stroke="${k}" stroke-width="5"/>`
+ +[58,90,122,154].map(x=>amp(x,118,CE)).join('')+[256,288,320,352].map(x=>amp(x,118,NI)).join('')
+ +[[32,'Célocurine','zwiotcza mięśnie',CZ,1],[214,'tetrakozaktyd','to Synacthen',TE,2]].map(([x,a,b,c,w])=>`<rect x="${x}" y="134" width="164" height="76" rx="7" fill="#fff" stroke="${s.w===w?TE:k}" stroke-width="${s.w===w?8:4.5}"/>${T(x+82,sp?166:179,a,21)}${sp?T(x+82,192,b,17,c):''}`).join('')
+ +`<path d="M24 216H386" stroke="${k}" stroke-width="5"/>`
+ +pasek(s.w===2?sp?'to właściwe pudełko':'to był właściwy lek':sp?'już wiesz, co jest czym':'która to nazwa Synacthenu?',s.w===2||sp?TE:'#44606b',268))};
+const cisza=()=>rama(306,'Pacjentka leży z otwartymi oczami. Nie oddycha i nie może się ruszyć. Myśli: słyszę was, nie mogę oddychać.',
+ twarz(116,120,1.25,1)+`<path d="M236 34H376Q392 34 392 50V122Q392 138 376 138H236Q220 138 220 122V50Q220 34 236 34Z" fill="#fff" stroke="${k}" stroke-width="4.5"/><circle cx="208" cy="146" r="8" fill="#fff" stroke="${k}" stroke-width="4"/>${T(306,68,'„Słyszę was.',19)}${T(306,94,'Nie mogę',19)}${T(306,120,'oddychać”',19)}${T(306,176,'oczy otwarte,',16,SZ)}${T(306,198,'mięśnie nie działają',16,SZ)}`+pasek('nie oddycha',CZ,268));
+const ile=s=>s.os+s.na+s.cz+s.st;
+const por=s=>rama(306,`Lodówka. Leki zwiotczające ${s.os?'w osobnym pudełku':'razem z innymi'}, jedna ampułka w złym pudełku. Ampułka ${s.cz?'przeczytana i zatrzymana':'nieprzeczytana'}. Strzykawka ${s.st?'opisana':'bez opisu'}.`,
+ `<rect x="16" y="18" width="176" height="212" rx="12" fill="#d9ebf1" stroke="${k}" stroke-width="5"/>`
+ +[44,74,104,134,164].map((x,i)=>amp(x,62,s.os?i===3?CE:NI:i%2?CE:NI,.95)).join('')+pud(26,76,156,s.na?'obie nazwy':'jedna nazwa','#fff',s.na?TE:CZ,17)+`<path d="M20 128H188" stroke="${k}" stroke-width="5"/>`
+ +(s.os?[68,104,140].map(x=>amp(x,164,CE,.9)).join('')+pud(26,172,156,'zatrzymuje oddech',CZ,'#fff',17):`<rect x="30" y="158" width="148" height="58" rx="6" fill="none" stroke="#7f97a1" stroke-width="3.5" stroke-dasharray="8 7"/>${T(104,193,'puste miejsce',16,SZ)}`)
+ +T(250,44,s.cz?'przeczytana':'nikt nie czyta',15,s.cz?TE:CZ)+amp(250,124,CE,1.75)+(s.cz?T(250,222,'„to nie ta”',16,TE):T(250,222,'jaka to?',16,SZ))
+ +(s.cz?`<path d="M300 58V212" stroke="${TE}" stroke-width="10" stroke-linecap="round"/>`:`<path d="M282 130H308M299 119L311 130 299 141" fill="none" stroke="${CZ}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>`)
+ +T(352,44,s.st?'opisana':'bez opisu',15,s.st?TE:CZ)+`<g transform="rotate(90 352 134)">${strz(346,134,.88,s.st?'lek, ile':'',s.cz?'':CE)}</g>`
+ +pasek(s.cz?'zła ampułka zatrzymana':'zła ampułka idzie do pacjenta',s.cz?TE:CZ,268));
+const dym=(y,a,c)=>`<rect x="24" y="${y}" width="362" height="44" rx="10" fill="#fff" stroke="${c||k}" stroke-width="4.5"/>${T(205,y+29,a,18,c||k)}`;
+const OB=[(ok,z)=>twarz(108,126,.8,0,1)+(ok?T(300,122,'„Oddychamy',18,TE)+T(300,146,'za panią”',18,TE):z?T(300,122,'nikt nic',18,CZ)+T(300,146,'nie mówi',18,CZ):T(300,122,'nie rusza się,',18)+T(300,146,'nie odpowiada',18)),
+ (ok,z)=>(z?'':amp(88,114,CE,1.15)+T(88,184,ok?'do apteki':'bez blistra',17,ok?TE:k))+[222,258].map(x=>amp(x,122,NI)).join('')+(z?amp(294,122,CE):'')+amp(330,122,NI)+pud(196,136,160,'oksytocyna'),
+ (ok,z)=>strz(150,130,1.25,ok?'oksytocyna':'',NI)+(ok?amp(330,126,NI,1.2):T(330,126,z?'co było':'co jest',18,z?CZ:k)+T(330,150,'w środku?',18,z?CZ:k))];
+const RP=[
+ ['Pacjentka dostała przez pomyłkę lek zwiotczający. Zespół oddycha za nią workiem z maską. Nie rusza się i nie otwiera oczu.',['Mówię do niej: co się stało, że oddychamy za nią i że to minie','Nic nie mówię. Nie reaguje, więc nie słyszy'],0,['Dobrze. Ten lek zatrzymuje mięśnie, a nie myślenie. Od razu powiedz też lekarzowi, że może być przytomna i potrzebuje leku nasennego.','Nie reaguje, bo mięśnie nie działają. Może wszystko słyszeć i czuć.'],'nie rusza się',['wie, że nie jest sama','słyszy, a nikt do niej nie mówi']],
+ ['Zostaje ci jedna ampułka leku zwiotczającego, już bez blistra. W lodówce jest miejsce w pudełku z oksytocyną.',['Wkładam ją tam. Napis na ampułce jest przecież czytelny','Nie wkładam jej do cudzego pudełka. Pytam farmaceutę, co z nią zrobić'],1,['Na francuskiej porodówce ampułka też trafiła do pudełka z oksytocyną. Nikt nie przeczytał napisu i dostała ją rodząca.','Dobrze. Bez blistra łatwo ją pomylić z inną. Ustalcie na stałe, gdzie odkładać takie ampułki.'],'luźna ampułka',['cudze pudełko zostaje czyste','lek zwiotczający wśród oksytocyny']],
+ ['Zaraz po porodzie ktoś z zespołu podaje ci strzykawkę bez opisu: „To oksytocyna, szybko”.',['Proszę o ampułkę. Czytamy nazwę razem, potem podaję','Podaję. Ta osoba sama ją przed chwilą nabrała'],0,['Dobrze. To kilka sekund. Nie ma ampułki? Nabierzcie lek od nowa i od razu opiszcie strzykawkę.','Na francuskiej porodówce też jedna osoba nabrała lek, a druga go podała. Strzykawka nie miała opisu.'],'strzykawka bez opisu',['nazwa przeczytana i opisana','podane w ciemno']]];
+const syt=s=>{const R=RP[s.n],ok=s.o===R[2];return rama(262,'Sytuacja: '+R[4]+'.',dym(20,R[4])+OB[s.n](s.o!==null&&ok,s.o!==null&&!ok)+(s.o===null?'':dym(200,R[5][ok?0:1],ok?TE:CZ)))};
+const sim={start:()=>({f:0,w:0,spr:0,os:0,na:0,cz:0,st:0,n:0,o:null}),
+act(s,t){
+ if(s.f===0){if(t==='cel'&&!s.w)s.w=1;else if(t==='tet'&&!s.w)s.w=2;else if(t==='apt')s.spr=1;else if(t==='cof'&&(s.w===1||!s.spr))s.w=0;else if(t==='dal'&&s.w===2&&s.spr)s.f=1}
+ else if(s.f===1){if(['os','na','cz','st'].includes(t))s[t]=s[t]?0:1;else if(t==='dal'&&s.os&&s.cz){s.f=2;s.n=0;s.o=null}}
+ else{const ok=s.o===RP[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=lod({w:0,spr:0});
+ const f=s.f,R=RP[f===2?s.n:0],dob=s.o===R[2],n=ile(s),W=s.w,sp=s.spr;
+ $('pic1').innerHTML=f===0?W===1?cisza():lod(s):f===1?por(s):syt(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x)=>`<button data-t="${t}">${x}</button>`,G=(t,x)=>`<button class="go" data-t="${t}">${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?W===1?'Pacjentka nie oddycha':W===2&&!sp?'Tym razem się udało':sp?'Teraz wiesz':'Które pudełko?':f===1?'Zatrzymaj złą ampułkę':'Co robisz?';
+ $('opis').textContent=f===0?W===1?'W ampułce był lek zwiotczający. Zatrzymuje wszystkie mięśnie, także te do oddychania. Nie usypia.':W===2&&!sp?'W pudełku był lek do testu. Ale tego jeszcze nie wiesz.':sp?'Farmaceuta mówi: tetrakozaktyd to międzynarodowa nazwa Synacthenu. Célocurine to lek zwiotczający mięśnie.':'To twój pierwszy dzień na tym oddziale. Masz podać Synacthen do testu. Na żadnym pudełku nie ma tej nazwy.'
+  :f===1?'Ktoś odłożył lek zwiotczający do złego pudełka. Ustaw zapory tak, żeby ta ampułka nie dotarła do pacjenta.':R[0];
+ if(f===0){w(1,'Szukasz','Synacthen');w(2,'Wiesz, co jest w pudełkach?',sp?'tak':'nie',sp?'g':'b')}
+ else if(f===1){w(1,'Leki zwiotczające',s.os?'osobno':'obok innych',s.os?'g':'b');w(2,'Zła ampułka',s.cz?'zatrzymana':'przechodzi',s.cz?'g':'b')}
+ else{w(1,'Sytuacja',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':dob?'dobra':'do zmiany',s.o===null?'':dob?'g':'b')}
+ $('kom').textContent=f===0?W===1?sp?'Farmaceuta uprzedził, że to lek zwiotczający. Sama wiedza nie wystarczy, trzeba jeszcze przeczytać ampułkę.':'Nazwa brzmiała jak nazwa leku do testu. We Francji pomyłka zaczęła się tak samo.':W===2?sp?'Dobrze. Przed nabraniem przeczytaj jeszcze nazwę na samej ampułce, razem z drugą osobą.':'To był strzał, pół na pół. Drugie pudełko zatrzymałoby oddech.':sp?'Jeden telefon i obie nazwy są jasne.':'Pacjentka czeka. Dwie nazwy, obie obce.'
+  :f===1?!n?'We Francji zawodziły różne zapory. W każdym z tych zdarzeń nikt nie sprawdził nazwy na ampułce.':!s.os&&!s.cz?'To pomaga, ale nikt nie czyta ampułki, a groźny lek leży pod ręką.':!s.cz?'Groźny lek stoi osobno, ale jedna ampułka leży w złym pudełku. Bez czytania nikt jej nie zauważy. Tak było na porodówce.':!s.os?'Czytanie zatrzymało tę ampułkę. Ale w pośpiechu ktoś kiedyś nie przeczyta. Zabierz groźny lek spod ręki.':n<4?'Dobrze. Groźny lek stoi osobno, a ampułkę ktoś czyta. Możesz dodać resztę.':'Cztery zapory. Tę ampułkę zatrzymało czytanie. Pozostałe sprawiają, że groźny lek rzadziej trafia pod rękę.'
+  :s.o===null?'Co robisz?':R[3][s.o]+(dob&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?W?'':B('cel','Biorę Célocurine')+B('tet','Biorę tetrakozaktyd')+(sp?'':B('apt','Dzwonię do apteki i pytam o nazwy')):f===2&&s.o===null?R[1].map((x,j)=>B('o'+j,x)).join(''):'');
+ if(f===1)zmiany({os:['Leki zwiotczające','razem z innymi','osobne pudełko'],na:['Nazwy na pudełkach','raz jedna, raz druga','zawsze obie'],cz:['Przed nabraniem','patrzę na pudełko','dwie osoby czytają ampułkę'],st:['Strzykawka','bez opisu','opisana od razu']},s);else pokaz('ctl','');
+ pokaz('dalej',f===0?W===2&&sp?G('dal','Zrób porządek w lodówce'):W?G('cof','Wróć do lodówki'):'':f===1?(s.os&&s.cz?G('dal','Trzy sytuacje'):''):s.o===null?'':!dob?G('cof','Zrób to inaczej'):s.n<2?G('nast','Dalej'):'');
+ $('reset').hidden=!f&&!W&&!sp}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
