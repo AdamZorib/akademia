@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o zapaleniu opon wziętym za grypę</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku dla SOR, pediatrii, nocnej pomocy lekarskiej, ratownictwa i dyspozytorni o bakteryjnym zapaleniu opon i sepsie wziętych za grypę. Uczestnik ogląda skórę, przykłada szklankę, poprawia trasę nocnej karetki i rozwiązuje trzy sytuacje. Krótki test i pytania o własne miejsce pracy. Różowe tło, pięć kroków u góry. Szkolenie, e-learning, meningokoki, plamica, wysypka, gorączka, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+/* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
+.kd #karta.gk{font-size:12.4pt;line-height:1.3}#karta.gk h1{font-size:28pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#f6c3dd}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#66234a;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#66234a;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='80',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Zapalenie opon wzięte za grypę</h1>
+      <p>We Francji, w&nbsp;czasie epidemii grypy, dwudziestokilkuletni mężczyzna dostał gorączki i&nbsp;wyraźnie opadł z&nbsp;sił. Około 22:00 jego matka zadzwoniła na numer alarmowy. Lekarz, który z&nbsp;nią rozmawiał, uznał, że to choroba podobna do grypy, i&nbsp;powiedział, jak ją leczyć.</p>
+      <p>O&nbsp;trzeciej nad ranem matka zadzwoniła znowu, bo na ciele syna pojawiły się rozsiane czerwone plamy. Inny lekarz obejrzał je przez kamerę i&nbsp;prawidłowo rozpoznał bakteryjne zapalenie opon. Wysłał jednak zwykłą karetkę transportową, a&nbsp;przez pomyłkę w&nbsp;programie pacjent trafił na konsultacje kardiologiczne zamiast na SOR.</p>
+      <p>Antybiotyk dostał dopiero o&nbsp;5:30, gdy szpital wezwał do niego zespół ratunkowy. Zmarł na intensywnej terapii.</p>
+    </div>
+    <div><div class="pic" id="pic0"></div><p class="note">Rysunek poglądowy. Źródło nie podaje, na jakiej części ciała były plamy.</p></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Odbierasz telefon o&nbsp;22:00. Trwa epidemia grypy, a&nbsp;matka mówi, że jej syn ma gorączkę i&nbsp;jest coraz słabszy. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Obejrzyj pacjenta</button></div>
+    <p class="note">Zdarzenie opisał w&nbsp;listopadzie 2026 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz medycyny ratunkowej, pediatra lub specjalista chorób zakaźnych oraz ratownik lub dyspozytor medyczny.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Obejrzyj</li><li>Nocna karetka</li><li>Trzy sytuacje</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Godziny i&nbsp;błędy w&nbsp;drodze pochodzą ze zdarzenia. Temperaturę, ból głowy, miejsce plamek, lepszą trasę i&nbsp;trzy sytuacje na końcu wymyśliliśmy.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Dlaczego rozpoznanie przyszło tak późno</h2>
+    <p>W&nbsp;regionie chorowało wtedy na grypę dużo osób, więc gorączka i&nbsp;osłabienie od razu do niej pasowały. W&nbsp;pierwszej rozmowie nie padło pytanie o&nbsp;wysypkę ani o&nbsp;inne objawy, które mogłyby świadczyć o&nbsp;czymś groźniejszym.</p>
+    <p>Przy drugim telefonie rozpoznanie było już trafne, ale ani rodzina, ani szpital nie dowiedzieli się, na co pacjent choruje i&nbsp;jak bardzo trzeba się spieszyć. W&nbsp;drodze jego saturacja wynosiła 89% i&nbsp;ta informacja też nie wróciła do dyspozytorni. Według HAS osoby, które zajmowały się tym pacjentem, nie wiedziały, jak szybko ta choroba potrafi się rozwinąć.</p>
+  </div></div>
+  <div class="in two top">
+    <div class="pl"><h3>Gdy pacjent z&nbsp;gorączką ma groźny objaw</h3><p>Chodzi o&nbsp;plamki, które nie bledną, silny ból głowy, sztywny lub bolesny kark, światłowstręt, wymioty, splątanie, senność, drgawki, zimne dłonie i&nbsp;stopy albo szybki oddech. Niemowlę może nie chcieć jeść, być wiotkie lub bardzo drażliwe, płakać inaczej niż zwykle albo mieć wypukłe ciemiączko.</p><ol class="lista"><li><strong>Od razu wołaj lekarza,</strong> a&nbsp;poza szpitalem dzwoń pod 112. Zespół karetki dzwoni do dyspozytora i&nbsp;na SOR. Załóż maseczkę, ale nie odkładaj przez to wołania pomocy.</li><li><strong>Powiedz wprost, że podejrzewasz zapalenie opon lub sepsę.</strong> Podaj godzinę pierwszych objawów i&nbsp;to, czy pacjent miał ciężkie uczulenie na antybiotyk.</li><li><strong>Jeśli są plamki, które nie bledną,</strong> lekarz zleca antybiotyk natychmiast i&nbsp;nie czeka na nakłucie lędźwiowe, posiew ani tomografię. Można go podać jeszcze przed szpitalem, o&nbsp;ile nie opóźni to wyjazdu. Przy ciężkim uczuleniu na ceftriakson lub penicylinę poza szpitalem się go nie podaje, tylko od razu jedzie.</li><li><strong>Jeśli plamek nie ma albo bledną,</strong> to nadal może być stan nagły. Nakłucie powinno się odbyć w&nbsp;ciągu godziny. Gdy nie można go zrobić albo potrwa to dłużej, pobiera się krew na posiew. Zaraz potem pacjent dostaje antybiotyk, najlepiej w&nbsp;ciągu godziny od przyjazdu. Trzy godziny to ostateczna granica. U&nbsp;osoby splątanej, bladej, z&nbsp;drgawkami lub niskim ciśnieniem badania nie powinny opóźniać leczenia.</li><li><strong>Gdy do szpitala jest ponad 90 minut</strong> i&nbsp;podejrzenie jest silne, HAS zaleca podać antybiotyk od razu.</li><li><strong>Zadzwoń na SOR, zanim pacjent dojedzie,</strong> i&nbsp;poproś, żeby czekał na niego doświadczony lekarz.</li><li><strong>Zostań przy pacjencie.</strong> Mierz tętno, oddechy, ciśnienie, saturację, temperaturę, przytomność i&nbsp;cukier. Jeśli jest senny lub wymiotuje, nie dawaj mu nic do ust.</li></ol>
+    <p><strong>Plamki nie bledną albo pacjent jest splątany, blady lub ma zimne dłonie i&nbsp;stopy?</strong> Wezwij zespół wczesnego reagowania lub anestezjologa. <strong>Trudno go obudzić, ma drgawki albo źle oddycha?</strong> Wezwij zespół resuscytacyjny, a&nbsp;gdy go nie ma, 112.</p>
+    <p>Nie reaguje i&nbsp;nie oddycha normalnie? Wołaj zespół lub 112 i&nbsp;zacznij resuscytację.</p>
+    <p>Czas podania antybiotyku podaje HAS. Pisze o&nbsp;piorunującej plamicy (purpura fulminans), a&nbsp;my upraszczamy to do gorączki i&nbsp;plamek, które nie bledną. Uczulenie, transport, telefon na SOR i&nbsp;maseczkę podaje brytyjski urząd UKHSA. Reszta, także zdanie o&nbsp;tomografii, to nasza rada. O&nbsp;leczeniu decyduje lekarz.</p></div>
+    <div><h2 class="m">Jak obejrzeć skórę</h2>
+    <p>HAS zaleca, żeby każdego pacjenta z&nbsp;gorączką zbadać bez ubrania. Zajrzyj też pod skarpety, a&nbsp;u&nbsp;małego dziecka pod pieluchę.</p>
+    <p>Gdy zobaczysz plamki, dociśnij do nich bok przezroczystej szklanki. Jeśli widać je dalej przez szkło, potrzebna jest natychmiastowa pomoc. Na ciemnej skórze łatwiej je zauważyć na dłoniach, podeszwach, podniebieniu, białkach oczu i&nbsp;po wewnętrznej stronie powiek.</p>
+    <p><strong>Brak wysypki niczego nie wyklucza,</strong> bo część chorych nigdy jej nie ma. Wysypka może się też szybko zmienić, dlatego radzimy oglądać skórę przy każdym pomiarze. Jeśli pacjent zostaje w&nbsp;domu, on i&nbsp;jego bliscy powinni wiedzieć, przy jakich objawach od razu dzwonić pod 112.</p>
+    <p>Dziecko poniżej trzech miesięcy z&nbsp;gorączką 38°C lub wyższą powinno pilnie trafić do szpitala, nawet jeśli poza tym wygląda dobrze. Tak zaleca brytyjska służba zdrowia NHS.</p>
+    <h2 class="m" style="margin-top:28px">Dwoje innych pacjentów</h2>
+    <p>W&nbsp;tym samym dokumencie HAS opisuje czteromiesięczne niemowlę. Lekarz rozpoznał najpierw katar, a&nbsp;potem, już na SOR, grypę. Wykryto wirusa paragrypy i&nbsp;pomylono go z&nbsp;wirusem grypy. Posiew krwi wyszedł dodatni, ale laboratorium nie zadzwoniło z&nbsp;wynikiem. Gdy rodzice wrócili z&nbsp;dzieckiem dwa dni po tamtej wizycie, na nakłucie i&nbsp;antybiotyk czekało jeszcze dwie i&nbsp;pół godziny.</p>
+    <p>Drugi pacjent miał około trzydziestu lat. Zgłosił się z&nbsp;gorączką, bólem głowy, mięśni i&nbsp;stawów oraz wymiotami. Kark nie był sztywny, więc wrócił do domu z&nbsp;rozpoznaniem nieżytu żołądka i&nbsp;jelit. W&nbsp;nocy żona znalazła go nieprzytomnego.</p>
+    <p>Oboje zmarli.</p></div>
+  </div>
+  <div class="in">
+    <h2 class="m">Co najłatwiej wprowadza w&nbsp;błąd</h2>
+    <p><strong>Epidemia grypy.</strong> Zapalenie opon może zaczynać się dokładnie tak samo jak grypa. HAS zaleca, żeby o&nbsp;groźne objawy pytać zawsze, także wtedy, gdy wszyscy dookoła chorują na to samo.</p>
+    <p><strong>Miękki kark.</strong> U&nbsp;trzydziestolatka też nie był sztywny. Gorączka z&nbsp;bólem głowy wystarczy, żeby lekarz wziął pod uwagę zapalenie opon.</p>
+    <p><strong>Dodatni test na wirusa.</strong> Niemowlę miało infekcję wirusową i&nbsp;bakteryjne zapalenie opon jednocześnie. HAS przypomina, że wysokie CRP może wskazywać na zakażenie bakteryjne.</p>
+    <p><strong>Wcześniejsza porada.</strong> Kiedy rodzina dzwoni albo przyjeżdża drugi raz, bo jest gorzej, pierwsze rozpoznanie trzeba sprawdzić od nowa. HAS chce, żeby dyspozytornie miały na to z&nbsp;góry ustalone zasady.</p>
+    <p>Pośpiech ma tu sens. Amerykański urząd CDC podaje, że choroba meningokokowa potrafi zabić w&nbsp;ciągu kilku godzin, a&nbsp;10 do 15 osób na 100 umiera mimo antybiotyku.</p>
+  </div>
+  <div class="in two top">
+    <div class="pl"><h3>Co warto ustalić wcześniej</h3><ol class="lista"><li>O&nbsp;co pytamy przy każdej gorączce: o&nbsp;głowę, kark, światło, wymioty, senność i&nbsp;skórę.</li><li>Kto ocenia pacjenta, gdy rodzina dzwoni lub wraca drugi raz i&nbsp;jest gorzej.</li><li>Kogo wysyłamy przy podejrzeniu zapalenia opon, dokąd jedzie i&nbsp;kto dzwoni na SOR.</li><li>W&nbsp;jaki sposób laboratorium zawiadamia o&nbsp;dodatnim posiewie, także w&nbsp;nocy.</li><li>Który doświadczony lekarz jest dostępny o&nbsp;każdej porze i&nbsp;kiedy lekarz w&nbsp;trakcie szkolenia ma się z&nbsp;nim skontaktować.</li></ol><p>Pytania o&nbsp;groźne objawy, zasady dla drugiego telefonu i&nbsp;dostęp do doświadczonego lekarza zaleca HAS. Resztę dopisaliśmy na podstawie przyczyn tych zdarzeń i&nbsp;wytycznych UKHSA.</p></div>
+    <div class="pl"><h3>Ochrona personelu i&nbsp;zasady w&nbsp;Polsce</h3><p>Sama opieka nad chorym nie wymaga antybiotyku zapobiegawczego. Według UKHSA potrzebuje go osoba, której wydzielina z&nbsp;dróg oddechowych chorego trafiła prosto do ust lub nosa, na przykład podczas odsysania albo intubacji bez maseczki. Polskie źródło z&nbsp;2019 roku wymienia szerszą grupę, w&nbsp;tym domowników i&nbsp;osoby, które udrażniały drogi oddechowe. Lek najlepiej podać w&nbsp;ciągu doby od rozpoznania, ale zgłoś się także później. Decyduje lekarz.</p><p>Na liście leków, które ratownik medyczny w&nbsp;Polsce podaje samodzielnie, nie ma antybiotyku (stan z&nbsp;kwietnia 2025). Może go podać na zlecenie lekarza. Sprawdźcie, kto u&nbsp;was wydaje takie zlecenie i&nbsp;czy lek jest w&nbsp;karetce.</p><p>Zachorowanie zgłasza się do sanepidu. O&nbsp;wyniku z&nbsp;laboratorium, który nie dotarł do pacjentki, mówi lekcja 49, a&nbsp;o&nbsp;teleporadach lekcja 69.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Co z&nbsp;tego zapamiętać</h2>
+    <p>Pacjenta z&nbsp;gorączką trzeba rozebrać i&nbsp;obejrzeć, nawet w&nbsp;środku epidemii grypy. Jeśli plamki nie bledną pod szklanką albo chory szybko słabnie, antybiotyk ma pierwszeństwo przed badaniami. Każdy, kto przejmuje pacjenta, musi usłyszeć, że podejrzewasz zapalenie opon.</p>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenia, przyczyny i&nbsp;zalecenia: HAS, Flash sécurité patient: „Erreurs de diagnostic des méningites bactériennes”, listopad 2026 (<a href="https://www.has-sante.fr/jcms/p_4627083">strona dokumentu</a>, <a href="https://www.has-sante.fr/upload/docs/application/pdf/2026-12/fsp_erreurs_de_diagnostic_des_meningites_bacteriennes_nov2026.pdf">pełny tekst w&nbsp;PDF</a>).</p>
+    <p>Objawy i&nbsp;szklanka: <a href="https://www.nhs.uk/conditions/meningitis/">NHS, Meningitis</a>, 12 czerwca 2026. Ochrona personelu, uczulenie, transport i&nbsp;telefon do szpitala: <a href="https://www.gov.uk/government/publications/meningococcal-disease-guidance-on-public-health-management">UKHSA, Meningococcal disease</a>, 30 listopada 2026. Oba źródła na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Liczba zgonów i&nbsp;szybki oddech: <a href="https://www.cdc.gov/meningococcal/symptoms/index.html">CDC</a>, 6 marca 2026. CDC nie popiera tej lekcji, a&nbsp;oryginał jest bezpłatny. Zgłaszanie do sanepidu i&nbsp;szersza grupa po kontakcie: <a href="https://www.mp.pl/ratownictwo/na-dyzurze/204722,kiedy-ratownicy-medyczni-powinni-podejrzewac-sepse-u-dziecka">Medycyna Praktyczna</a>, 2019. Uprawnienia ratowników: <a href="https://api.sejm.gov.pl/eli/acts/DU/2025/576/text.pdf">Dz.U. 2025 poz. 576</a>. Odczyt 28 grudnia 2026.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść źródeł: pytanie z&nbsp;pierwszego kroku, słowa w&nbsp;cudzysłowach, badanie skóry i&nbsp;trasa w&nbsp;ćwiczeniu, sytuacje w&nbsp;teście, wzywanie zespołów w&nbsp;szpitalu, zdania oznaczone jako dodane przez nas i&nbsp;prośby na karcie.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz medycyny ratunkowej, pediatra lub specjalista chorób zakaźnych oraz ratownik lub dyspozytor medyczny. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="lekarz medycyny ratunkowej, pediatra lub specjalista chorób zakaźnych oraz ratownik lub dyspozytor medyczny" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'80',lista:'Zapalenie opon i gorączka: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to teraz: zapytajcie trzy osoby, co robią, gdy plamki nie bledną pod szklanką.',karta:'Karta: gorączka i plamki',ciasno:1,
+odprawa:`We Francji młody mężczyzna miał gorączkę w czasie epidemii grypy. O 22:00 lekarz uznał przez telefon, że to choroba podobna do grypy. O 3:00 pojawiły się czerwone plamy. Pojechała zwykła karetka i zawiozła go w złe miejsce. Antybiotyk dostał o 5:30. Zmarł.
+
+Prosimy o pięć rzeczy:
+1. Przy gorączce pytamy o ból głowy, kark, światło, wymioty i senność. Rozbieramy pacjenta i oglądamy całą skórę, także stopy i pod pieluchą. Jest gorzej niż wczoraj? Oceniamy od nowa.
+2. Silny ból głowy, sztywny kark, światłowstręt, senność lub plamki, które nie bledną pod szklanką? Niemowlę nie chce jeść, jest wiotkie, drażliwe lub inaczej płacze? Od razu lekarz, a poza szpitalem 112. Także bez plamek i gdy bledną.
+3. Plamki nie bledną albo pacjent jest splątany, blady lub ma zimne dłonie i stopy? Zespół wczesnego reagowania lub anestezjolog. Trudno go obudzić, ma drgawki lub źle oddycha? Zespół resuscytacyjny. Nie ma zespołu? 112. Nie reaguje i nie oddycha normalnie? Wołamy zespół i resuscytujemy.
+4. Mówimy: „Podejrzenie zapalenia opon lub sepsy” i podajemy uczulenia. Lekarz od razu decyduje o antybiotyku, badania go nie opóźniają. Dzwonimy na SOR, zanim pacjent dojedzie.
+5. Od początku nosimy maseczkę. Wydzielina trafiła do ust lub nosa? Zgłaszamy od razu.
+
+Kto dziś gorączkuje, a nikt nie obejrzał jego skóry?`};
+const QS=[
+ {o:[['Radzę leki na gorączkę, picie i telefon rano, jeśli nie będzie poprawy',0,'Do rana może być za późno.','Tak mniej więcej skończył się pierwszy telefon. Pięć godzin później syn miał plamy na ciele.'],
+     ['Pytam o ból głowy, kark i senność. Proszę, żeby go rozebrać i obejrzeć skórę',1,'Tak.','Te pytania trwają minutę. Groźny znak oznacza pilną pomoc, a nie poradę.'],
+     ['Pytam, czy ktoś w domu ma grypę. Jeśli tak, wszystko jest jasne',0,'Grypa w domu niczego nie wyklucza.','Epidemia wpłynęła na pierwsze rozpoznanie. O zmiany na skórze nie zapytano.']]},
+ {q:'Pacjent ma gorączkę i silny ból głowy. Kark jest miękki, wysypki nie ma. Co to znaczy?',
+  o:[['Zapalenie opon nadal jest możliwe. Lekarz ma go zbadać teraz',1,'Tak.','HAS pisze, że gorączka z bólem głowy wystarczy, żeby o nim myśleć, także bez innych objawów.'],['Zapalenie opon jest wykluczone. Można szukać innej przyczyny',0,'Niczego to nie wyklucza.','U trzydziestolatka z tego dokumentu kark też nie był sztywny.'],['Trzeba poczekać kilka godzin i sprawdzić, czy pojawi się wysypka',0,'Wysypka bywa późno albo wcale.','Czekanie na nią zabiera czas, w którym działa leczenie.']]},
+ {q:'Pacjent ma gorączkę i jest coraz słabszy, a czerwone plamki nie bledną pod szklanką. Co jest teraz najważniejsze?',
+  o:[['Tomografia głowy, potem nakłucie, a na końcu antybiotyk',0,'Antybiotyk przyszedłby za późno.','Przy podejrzeniu piorunującej plamicy HAS zaleca podać go natychmiast.'],['Lek przeciw uczuleniu i ponowne obejrzenie skóry za godzinę',0,'To nie wygląda na uczulenie.','Plamki widoczne przez szkło i gorączka oznaczają stan nagły.'],['Lekarz teraz i antybiotyk bez czekania na inne badania',1,'Tak.','Liczy się każda chwila. O leku i dawce decyduje lekarz.']]},
+ {q:'Rodzina dzwoni drugi raz tej samej nocy. Pacjent czuje się gorzej. Jak to traktujesz?',
+  o:[['Powtarzam poprzednią radę, bo rozpoznanie już jest w systemie',0,'Rozpoznanie mogło być błędne.','Pogorszenie to nowa informacja.'],['Jak nową, pilniejszą sprawę. Pytam o wszystko od początku',1,'Tak.','HAS zaleca jasną procedurę dla powtórnych telefonów i zmianę ścieżki, gdy jest gorzej.'],['Łączę z tym samym lekarzem, bo najlepiej zna tę sprawę',0,'Może patrzeć przez pierwsze rozpoznanie.','Lepiej, gdy pacjenta oceni ktoś od nowa.']]}];
+const OR='ordynator lub lekarz kierujący',KO='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',DY='kierownik zespołów ratownictwa lub dyspozytorni';
+const CH=[['Czy każdego pacjenta z gorączką oglądamy bez ubrania, także nogi i stopy?',KO],['Czy mamy stałe pytania o groźne objawy, także w czasie epidemii grypy?',OR],['Czy drugi telefon lub druga wizyta oznacza ocenę od nowa?',OR],['Czy wiemy, kto i gdzie może podać antybiotyk, zanim pacjent dojedzie na SOR?',DY],['Czy laboratorium dzwoni z każdym dodatnim posiewem krwi, także w nocy?','kierownik laboratorium'],['Czy maseczki są pod ręką i wiadomo, komu zgłosić kontakt z wydzieliną?',KO]];
+
+// Ćwiczenie. f: 0 oglądanie, 1 karetka, 2 sytuacje. b, p, g = bluza, spodnie, szklanka; z = noc; ze, dk, sz, ro = trasa; n, o = sytuacje
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6',SZ='#5d7078',PL='#a3123a';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y)=>`<rect x="35" y="${y-22}" width="340" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(L,q=1)=>L.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r*q}" fill="${PL}"/>`).join('');
+const NOGI=[[86,176,3],[94,190,4],[84,204,3],[92,214,3],[128,172,3],[134,186,4],[126,198,3],[136,210,4],[90,162,2.5]];
+const cialo=(b,p)=>`<g stroke="${k}" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"><path d="M80 84L54 132M140 84L166 132" stroke="${k}" stroke-width="25" fill="none"/><path d="M80 84L54 132M140 84L166 132" stroke="${b?SK:'#8fb0dc'}" stroke-width="16" fill="none"/><circle cx="51" cy="139" r="8" fill="${SK}"/><circle cx="169" cy="139" r="8" fill="${SK}"/><path d="M74 146H146V${p?218:212}H115V160H105V${p?218:212}H74Z" fill="${p?SK:'#66788f'}"/>${p?`<path d="M74 146H146V160H74Z" fill="#dfe7ea"/>`:''}<path d="M74 76Q74 66 86 66H134Q146 66 146 76V146H74Z" fill="${b?SK:'#8fb0dc'}"/><path d="M72 ${p?218:212}H106V226H66Q64 ${p?218:212} 72 ${p?218:212}ZM114 ${p?218:212}H148Q156 ${p?218:212} 154 226H114Z" fill="${p?SK:'#fff'}"/><circle cx="110" cy="42" r="21" fill="${SK}"/></g><path d="M102 40h1M117 40h1" stroke="${k}" stroke-width="5" stroke-linecap="round"/><path d="M103 52q7-5 14 0" fill="none" stroke="${k}" stroke-width="3.5" stroke-linecap="round"/><path d="M92 38q4 3 4 7M128 38q-4 3-4 7" stroke="#d9674f" stroke-width="3" fill="none"/>`+(b?`<path d="M103 118q7 5 14 0" fill="none" stroke="#c99a74" stroke-width="3"/>`:'')+(p?kropki(NOGI):'');
+const LUP=[[270,86,6],[296,70,5],[322,92,7],[284,114,7],[312,122,5],[338,112,5],[300,96,4],[262,108,4],[330,72,4]];
+const lupa=s=>s.p?`<circle cx="302" cy="98" r="58" fill="${SK}" stroke="${k}" stroke-width="5"/>`+(s.g?`<circle cx="302" cy="98" r="47" fill="#d5ecf1" stroke="#fff" stroke-width="5"/><circle cx="302" cy="98" r="50" fill="none" stroke="#3c8299" stroke-width="3.5"/>`:'')+kropki(LUP)+T(302,186,s.g?'przez szkło':'z bliska',17,SZ)+T(302,212,s.g?'nadal czerwone':'czerwone plamki',18,CZ):`<circle cx="302" cy="98" r="58" fill="#eef2f3" stroke="#a9b7bd" stroke-width="4" stroke-dasharray="9 8"/>${T(302,110,s.b?'czysto':'?',s.b?20:42,SZ)}${T(302,186,s.b?'na brzuchu':'gorączka 39°C',17,SZ)}${T(302,212,s.b?'i na plecach':'w bluzie i spodniach',17,SZ)}`;
+const ogl=s=>rama(306,`Pacjent z gorączką. Bluza ${s.b?'zdjęta':'założona'}, spodnie ${s.p?'zdjęte, na nogach czerwone plamki':'założone'}.${s.g?' Plamki nie bledną pod szklanką.':''}`,cialo(s.b,s.p)+lupa(s)+pasek(s.g?'nie bledną: stan nagły':s.p?'plamki na nogach':s.b?'a nogi?':'„to pewnie grypa”',s.g||s.p?CZ:'#44606b',268));
+const noc=()=>rama(306,'Godzina 3:00. Plamy na nogach i brzuchu.',`<rect x="24" y="22" width="362" height="206" rx="12" fill="#16243f"/>${T(302,96,'3:00',46,'#fff')}${T(302,132,'drugi telefon',19,'#fff')}${T(302,160,'„ma plamy”',19,'#ffb3a1')}<g transform="translate(8 8) scale(.94)">${cialo(1,1).replaceAll(`stroke="${k}"`,'stroke="#050d18"')}${kropki([[90,90,4],[104,82,3],[122,96,5],[134,84,3],[96,108,4],[112,126,4],[130,116,3],[86,130,3],[60,114,3],[158,112,3]])}</g>`+pasek('pięć godzin później',CZ,268));
+const DR=[['ze','Kto jedzie'],['dk','Dokąd'],['sz','Szpital'],['ro','Rodzina']],lu=s=>DR.filter(([z])=>!s[z]).length;
+const chm=(x,y,w,a,c)=>`<path d="M${x-w/2+10} ${y-18}H${x+w/2-10}Q${x+w/2} ${y-18} ${x+w/2} ${y-8}V${y+8}Q${x+w/2} ${y+18} ${x+w/2-10} ${y+18}H${x+8}L${x} ${y+30}L${x-8} ${y+18}H${x-w/2+10}Q${x-w/2} ${y+18} ${x-w/2} ${y+8}V${y-8}Q${x-w/2} ${y-18} ${x-w/2+10} ${y-18}Z" fill="#fff" stroke="${c}" stroke-width="4"/>${T(x,y+6,a,16,c)}`;
+const kar=(x,y,d)=>`<g stroke="${k}" stroke-width="4.5" stroke-linejoin="round"><path d="M${x-44} ${y-34}H${x+18}V${y+14}H${x-44}Z" fill="${d?'#ffd84d':'#fff'}"/><path d="M${x+18} ${y-20}H${x+34}L${x+46} ${y-2}V${y+14}H${x+18}Z" fill="#cfe9f2"/><circle cx="${x-24}" cy="${y+16}" r="9" fill="${k}"/><circle cx="${x+26}" cy="${y+16}" r="9" fill="${k}"/></g>`+(d?`<path d="M${x-13} ${y-26}V${y+4}M${x-28} ${y-11}H${x+2}" stroke="${CZ}" stroke-width="8"/>`:'');
+const trasa=s=>{const n=lu(s),ok=s.ze&&s.dk&&s.sz;return rama(306,`Trasa z domu do szpitala. Jedzie ${s.ze?'zespół, który może leczyć':'karetka bez leczenia'}. Cel: ${s.dk?'SOR':'konsultacje kardiologiczne'}. Szpital ${s.sz?'czeka':'nic nie wie'}. Rodzina ${s.ro?'wie, że to pilne':'nie zna rozpoznania'}.`,
+ `<path d="M24 208H386" stroke="${k}" stroke-width="5"/><path d="M34 218H376" stroke="#a9b7bd" stroke-width="4" stroke-dasharray="16 12"/><path d="M36 206V134L74 102L112 134V206Z" fill="#fff" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M64 206V166H84V206" fill="#dfe7ea" stroke="${k}" stroke-width="4"/>`+chm(76,52,122,s.ro?'„to pilne”':'„co mu jest?”',s.ro?TE:CZ)
+ +kar(194,188,s.ze)+T(196,s.ze?116:116,s.ze?'zespół':'transport',17,s.ze?TE:CZ)+T(196,138,s.ze?'może leczyć':'bez lekarza',17,s.ze?TE:CZ)
+ +`<rect x="270" y="102" width="112" height="104" fill="#fff" stroke="${k}" stroke-width="5"/><rect x="278" y="112" width="96" height="30" rx="5" fill="${s.dk?TE:CZ}"/>${T(326,133,s.dk?'SOR':'kardiologia',16,'#fff')}<path d="M310 206V164H342V206" fill="#dfe7ea" stroke="${k}" stroke-width="4"/>`+chm(326,52,130,s.sz?'„czekamy”':'„kto to jest?”',s.sz?TE:CZ)
+ +pasek(ok?'leczenie zaczyna się wcześniej':n===4?'antybiotyk dopiero o 5:30':s.ze?'lek wcześniej, ale to nie wszystko':'nadal bez leczenia w drodze',ok?TE:s.ze?'#8a5a00':CZ,268))};
+const dym=(y,a,c)=>`<rect x="24" y="${y}" width="362" height="44" rx="10" fill="#fff" stroke="${c||k}" stroke-width="4.5"/>${T(205,y+29,a,18,c||k)}`;
+const glo=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M${x-r*.38} ${y-2}h1M${x+r*.38} ${y-2}h1" stroke="${k}" stroke-width="6" stroke-linecap="round"/>`;
+const OB=[(ok,z)=>`<path d="M62 176Q58 140 108 138T156 176Z" fill="#f7d774" stroke="${k}" stroke-width="5"/>${glo(108,116,32)}<path d="M98 132q10-8 20 0" fill="none" stroke="${k}" stroke-width="4" stroke-linecap="round"/><path d="M92 86q16-12 32 0" fill="none" stroke="${CZ}" stroke-width="5" stroke-linecap="round"/>${T(222,118,'blade,',18)}${T(222,142,'jęczy',18)}${ok?T(326,118,'badanie',18,TE)+T(326,142,'od nowa',18,TE):z?T(326,118,'czeka',18,CZ)+T(326,142,'w kolejce',18,CZ):T(326,118,'wczoraj:',17)+T(326,142,'„grypa”',18)}`,
+ (ok,z)=>`<path d="M62 186Q62 156 104 156T146 186Z" fill="#8fb0dc" stroke="${k}" stroke-width="5"/>${glo(104,118,34)}<path d="M94 134q10-7 20 0" fill="none" stroke="${k}" stroke-width="4" stroke-linecap="round"/><path d="M82 84l-7-10M104 78V68M126 84l7-10" stroke="${CZ}" stroke-width="5" stroke-linecap="round"/>${T(228,118,'gorączka,',18)}${T(228,142,'ból głowy',18,CZ)}${ok?T(332,118,'lekarz',18,TE)+T(332,142,'teraz',18,TE):z?T(332,118,'do domu',18,CZ)+T(332,142,'z lekami',18,CZ):T(332,118,'kark',18)+T(332,142,'miękki',18)}`,
+ (ok,z)=>`<path d="M44 186Q44 156 84 156T124 186Z" fill="#fff" stroke="${k}" stroke-width="5"/>${glo(84,120,30)}<path d="M118 130l26-6M118 138h28M118 146l26 6" stroke="#4fa3c4" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="4 9"/><path d="M142 186Q142 156 184 156T226 186Z" fill="#8fd3c4" stroke="${k}" stroke-width="5"/>${glo(184,120,30)}${ok?T(318,118,'zgłoszone',18,TE)+T(318,142,'od razu',18,TE):z?T(318,118,'nikt',18,CZ)+T(318,142,'nie wie',18,CZ):T(318,118,'kaszel w twarz,',17)+T(318,142,'bez maseczki',17)}`];
+const RP=[
+ ['Niemowlę było wczoraj na SOR. Test wykazał wirusa, rozpoznanie: grypa. Dziś rodzice wracają. Dziecko jest blade, jęczy i wymiotuje. Poczekalnia jest pełna.',['Od razu wołam lekarza. Dziecko trzeba zbadać od nowa','Rozpoznanie już jest, więc czekają na swoją kolej'],0,['Dobrze. Powrót z pogorszeniem to sygnał alarmowy. Zapytaj też laboratorium o posiew krwi z wczoraj.','Wirus nie wyklucza zakażenia bakteryjnego. We Francji nakłucie zrobiono dopiero dwie i pół godziny po przyjeździe.'],'druga wizyta na SOR',['lekarz bada dziecko od nowa','wczorajsza diagnoza zostaje']],
+ ['Trzydziestolatek ma gorączkę, ból głowy, mięśni i wymioty. Kark jest miękki, plamek nie widać. Ktoś mówi: „To żołądek, niech idzie do domu”.',['Kark jest miękki, więc zapalenie opon odpada. Wypis','Proszę starszego lekarza o ocenę, zanim pacjent wyjdzie'],1,['Miękki kark niczego nie wyklucza. We Francji pacjent z takimi objawami wrócił do domu i zmarł jeszcze tej samej nocy.','Dobrze. Gorączka z bólem głowy wystarczy, żeby pomyśleć o zapaleniu opon. O nakłuciu decyduje lekarz.'],'„to pewnie żołądek”',['ocena przed wypisem','wraca nieprzytomny']],
+ ['Pomagasz przy odsysaniu pacjenta z podejrzeniem meningokoków. Zakaszlał ci prosto w twarz. Maseczki nie było.',['Zgłaszam to od razu i pytam o antybiotyk zapobiegawczy','Myję twarz i czekam, czy pojawi się gorączka'],0,['Dobrze. Wydzielina w ustach lub nosie może oznaczać, że potrzebujesz antybiotyku zapobiegawczego. Decyduje lekarz. Sama opieka nad chorym go nie wymaga.','Zachorowanie jest rzadkie, ale groźne. Antybiotyk zapobiegawczy najlepiej podać w ciągu doby od rozpoznania u chorego.'],'wydzielina na twarzy',['lekarz decyduje dziś','lekarz nic nie wie']]];
+const syt=s=>{const R=RP[s.n],ok=s.o===R[2];return rama(262,'Sytuacja: '+R[4].replace(/[„”]/g,'')+'.',dym(20,R[4])+OB[s.n](s.o!==null&&ok,s.o!==null&&!ok)+(s.o===null?'':dym(200,R[5][ok?0:1],ok?TE:CZ)))};
+const sim={start:()=>({f:0,b:0,p:0,g:0,z:0,ze:0,dk:0,sz:0,ro:0,n:0,o:null}),
+act(s,t){
+ if(s.f===0){if(s.z){if(t==='cof')s.z=0}else if(t==='b'||t==='p'){s[t]=s[t]?0:1;if(!s.p)s.g=0}else if(t==='g'&&s.p)s.g=s.g?0:1;else if(t==='gry'&&!s.g)s.z=1;else if(t==='dal'&&s.g)s.f=1}
+ else if(s.f===1){if(['ze','dk','sz','ro'].includes(t))s[t]=s[t]?0:1;else if(t==='dal'&&s.ze&&s.dk&&s.sz){s.f=2;s.n=0;s.o=null}}
+ else{const ok=s.o===RP[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=noc();
+ const f=s.f,R=RP[f===2?s.n:0],dob=s.o===R[2],n=lu(s),ok=s.ze&&s.dk&&s.sz;
+ $('pic1').innerHTML=f===0?s.z?noc():ogl(s):f===1?trasa(s):syt(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x)=>`<button data-t="${t}">${x}</button>`,G=(t,x,f)=>`<button class="go" data-t="${t}"${f?` data-f="${f}"`:''}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?s.z?'Pięć godzin później':s.g?'Stan nagły':'Czy to grypa?':f===1?'Popraw trasę':'Co robisz?';
+ $('opis').textContent=f===0?s.z?'Rodzina dzwoni drugi raz. Teraz plamy widać wszędzie.':'22:00, trwa epidemia grypy. Pacjent ma 39 stopni, boli go głowa i jest coraz słabszy. Zdecyduj, co obejrzeć, zanim powiesz „grypa”.'
+  :f===1?'Tak wyglądała ta noc we Francji po telefonie o plamach. Napraw po kolei to, co zawiodło.':R[0];
+ if(f===0){w(1,'Obejrzane',(s.z?0:s.b+s.p)+' z 2',s.z?'b':s.b&&s.p?'g':'');w(2,'Plamki',s.z?'wszędzie':s.g?'nie bledną':s.p?'są':'?',s.z||s.p?'b':'')}
+ else if(f===1){w(1,'Do poprawy',n+' z 4',n?'b':'g');w(2,'Antybiotyk',s.ze?'wcześniej':n===4?'o 5:30':'nadal późno',s.ze?'g':'b')}
+ else{w(1,'Sytuacja',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':dob?'dobra':'do zmiany',s.o===null?'':dob?'g':'b')}
+ $('kom').textContent=f===0?s.z?s.p?'Plamki było już widać na nogach. Wystarczyło przyłożyć szklankę.':'Na początku plamek może być mało i mogą być pod ubraniem. W ćwiczeniu były na nogach.'
+   :s.g?'Plamki widać przez szkło. To może być ciężkie zakażenie krwi. Pomoc jest potrzebna teraz.':s.p?'Małe czerwone plamki. Sprawdź, czy bledną pod uciskiem.':s.b?'Brzuch i plecy są czyste. To jeszcze nie cała skóra.':'Gorączka, ból głowy i osłabienie pasują do grypy. Pasują też do czegoś groźniejszego.'
+  :f===1?ok?s.ro?'Leczenie zaczyna się przed szpitalem, a SOR i rodzina wiedzą, co się dzieje.':'Leczenie ruszyło. Powiedz jeszcze rodzinie, że to pilne i kiedy dzwonić ponownie.':n===4?'Karetka przyjechała po 40 minutach i zawiozła pacjenta na konsultacje kardiologiczne zamiast na SOR.'
+   :!s.ze?'Zwykła karetka tylko wiezie. Pacjent nadal nie dostaje leczenia.':!s.dk?'Pacjent dostanie lek wcześniej, ale nadal jedzie w złe miejsce.':'SOR nie wie, kogo się spodziewać i jak pilna jest sprawa.'
+  :s.o===null?'Co robisz?':R[3][s.o]+(dob&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?s.z||s.g?'':B('gry','To grypa. Zostaje w domu'):f===2&&s.o===null?R[1].map((x,j)=>B('o'+j,x)).join(''):'');
+ if(f===0&&!s.z)zmiany({b:['Bluza','założona','zdjęta'],p:['Spodnie i skarpety','założone','zdjęte'],...(s.p?{g:['Szklanka','przyłóż do plamek','dociśnięta']}:{})},s);
+ else if(f===1)zmiany({ze:['Kto jedzie','karetka transportowa','zespół, który może leczyć'],dk:['Dokąd','konsultacje kardiologiczne','SOR'],sz:['Szpital','nie zna podejrzenia','uprzedzony telefonem'],ro:['Rodzina','nie zna rozpoznania','wie, że to pilne']},s);else pokaz('ctl','');
+ pokaz('dalej',f===0?s.z?G('cof','Wróć do 22:00','b'):s.g?G('dal','Kto ma przyjechać?'):'':f===1?(ok?G('dal','Trzy sytuacje'):''):s.o===null?'':!dob?G('cof','Zrób to inaczej'):s.n<2?G('nast','Dalej'):'');
+ $('reset').hidden=!f&&!s.b&&!s.p&&!s.z}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
