@@ -6,87 +6,126 @@
 <title>Lekcja o brakującym gaziku</title>
 <meta name="robots" content="noindex">
 <meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o gaziku zostawionym w brzuchu po cięciu cesarskim. Uczestnik liczy gaziki w stosie, szuka brakującego, przesuwa zdjęcie rentgenowskie i zmienia zasady na bloku. Krótki test i pytania o własny oddział. Jasnozielone tło, pięć kroków u góry. Szkolenie, e-learning, blok operacyjny, liczenie materiału, bezpieczeństwo pacjenta.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+/* Na ekranie jedna myśl, reszta schodzi z drogi. */
+:root{color-scheme:light dark;--bg:#fff;--card:#fff;--ink:#0f2438;--text:#3a5063;--dim:#566b7d;--line:#8195a6;--faint:#e3e9ee;--soft:#f3f6f8;--focus:#1a62d8;--accent:#006f70;--btn:#007773;--btnt:#fff;--ok:#08614c;--okb:#e6f6ee;--bad:#a3301e;--badb:#fff1ec;--gora:64px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
-h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
-h1:focus,h2:focus{outline:0}
-.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
-button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
-:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-.022em;line-height:1.16;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.5vw,56px);line-height:1.05;letter-spacing:-.035em}h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.03em}h2.m{font-size:clamp(25px,2.8vw,34px)}h3{font-size:19px}
+h1:focus,h2:focus,h3:focus{outline:0}
+p{margin:.8em 0 0;max-width:62ch;color:var(--text)}strong{color:var(--ink)}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+button{font-family:inherit;font-size:17px;font-weight:600;line-height:1.35;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 section[hidden],[hidden]{display:none!important}
-.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
-/* Przyciski dalej i wstecz */
-.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
-.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
-.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
-.note{font-size:15px}
-/* Pasek kroków */
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
-nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
-nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
-/* Pytania i wyjaśnienia */
-.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
-.opt{display:grid;gap:10px;margin-top:16px}
-.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
-.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
-.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
-.air .fb{background:var(--card)}
-.pyt{margin-bottom:34px}
-/* Ćwiczenie */
-.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
-.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
-.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
-/* Dlaczego */
-.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
-.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
-.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
-.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
-.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
-/* U nas */
-.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
-.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
-.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
-.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.ik{display:inline-block;flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+/* Jeden wiersz u góry: znak akademii i pięć kroków. Pozostałe strony portalu są na stronie startowej. */
+html .aka{position:absolute;left:0;right:0;z-index:6;background:none;color:var(--ink);pointer-events:none;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+html .aka div{width:min(1100px,100% - max(6vw,40px));max-width:none;padding:0}html .aka a{display:none}
+html .aka .dom{display:inline-flex;pointer-events:auto;color:var(--ink);font-size:17px;font-weight:650;letter-spacing:-.02em;gap:10px;border:0;min-height:var(--gora)}html .aka .dom:focus-visible{outline-color:var(--focus)}
+html .aka .dom::before{content:"";width:28px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23008581' d='M13 5Q13 2 16 2h8q3 0 3 3v8h8q3 0 3 3v8q0 3-3 3h-8v8q0 3-3 3h-8q-3 0-3-3v-8H5q-3 0-3-3v-8q0-3 3-3h8Z'/%3E%3Cpath d='M2 21H13l4-7 5 13 4-8 2 2h10' stroke='%23fff' stroke-linejoin='round' fill='none' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Pięć kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg)}
+nav div{width:min(1100px,100% - max(6vw,40px));margin:auto;display:flex;justify-content:flex-end;gap:26px}
+nav button{background:none;border:0;padding:0;min-height:var(--gora);font-size:15.5px;font-weight:500;color:var(--dim);box-shadow:inset 0 -2px transparent}
+nav button.byl{color:var(--ink)}nav button[aria-current]{color:var(--accent);font-weight:700;box-shadow:inset 0 -3px var(--btn)}
+@media(max-width:759px){html .aka{position:static}html .aka .dom{min-height:52px}nav div{gap:6px;padding-bottom:8px;display:grid;grid-template-columns:1.35fr 1.05fr 1.2fr .8fr .85fr;justify-content:stretch}nav button{min-height:44px;font-size:13.5px;letter-spacing:-.02em;text-align:center;border-top:3px solid var(--faint);box-shadow:none}nav button.byl{border-color:var(--line)}nav button[aria-current]{border-color:var(--btn);box-shadow:none}}
+/* Miejsce na treść */
+main{width:min(1100px,100% - max(6vw,40px));margin:18px auto 0}
+main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{from{opacity:0;transform:translateY(8px)}}
+.in{padding:0}.two{display:grid;gap:26px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center}.two.top{align-items:start}}
+.note{font-size:14.5px;color:var(--dim)}
+/* Krok 1: historia i jedno pytanie */
+.hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
+@media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
+@media(max-width:759px){.hist{margin:0 -8px}}
+.meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
+.dec h2{font-size:clamp(26px,2.8vw,36px)}.art{margin-top:28px}.art .pic svg{max-height:320px}@media(max-width:759px){.art .pic svg{max-height:270px}}
+.os{list-style:none;margin:20px 0 0;padding:0}.os li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 16px;padding-bottom:14px}.os b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* Przyciski */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:99px;padding:13px 26px;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px}
+#cta,#nast{scroll-margin:0 0 24px}
+.link{background:none;border:0;padding:0;color:var(--accent);text-align:left}
+.dal{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:28px}
+@media(max-width:759px){.go{width:100%}}
+@media(hover:hover){.link:hover{text-decoration:underline;text-underline-offset:4px}.go:hover{filter:brightness(.93)}}
+/* Odpowiedzi. Znaki ✓ i × są w stylu, żeby nie trafiały do tekstu przycisku. */
+.pic svg{display:block;width:100%;max-width:440px;max-height:460px;margin:auto}.pic text{font-size:17px;font-weight:600}.pic svg>rect:first-child{stroke:none;fill:var(--pole)}.art .pic svg>rect:first-child{fill:none}
+.opt{display:grid;gap:10px;margin-top:26px}
+.opt button{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;background:var(--soft);border:2px solid transparent;border-radius:16px;padding:16px 18px;min-height:64px;font-weight:550}
+.opt button.yes{background:var(--okb);color:var(--ok);border-color:var(--ok)}.opt button.yes::after{content:"✓"}.opt button.no{background:var(--badb);color:var(--bad);border-color:var(--bad)}.opt button.no::after{content:"×"}.opt button::after{font-size:21px;font-weight:700}
+@media(hover:hover){.opt button:not(.yes):not(.no):hover{border-color:var(--line)}}
+.fb{margin-top:22px;color:var(--text);scroll-margin:90px 0 20px}.fb:empty{display:none}.fb b{display:block;font-size:20px;letter-spacing:-.02em;color:var(--ink)}.fb.dobrze b{color:var(--ok)}.fb.zle b{color:var(--bad)}
+/* Krok 2: rysunek pierwszy, obok sterowanie */
+#s1 .air .in>h2{margin-bottom:22px}#s1>.in>p{max-width:70ch;margin-top:26px!important;font-size:14.5px;color:var(--dim)}
+#pic1.pic{background:var(--pole);border-radius:28px;padding:14px}
+.ctl,#s1 #wyb{display:grid;gap:9px}#s1 #wyb:not(:empty){margin:0 0 9px}
+.ctl button,#s1 #wyb button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--soft);border:2px solid transparent;border-radius:14px;padding:12px 16px;min-height:54px;text-align:left;font-weight:600}
+.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%;color:var(--accent)}.ctl button[aria-pressed=true],#s1 #wyb button[aria-pressed=true]{background:var(--okb);color:var(--ok);border-color:var(--ok)}.ctl button[aria-pressed=true] span{color:inherit}
+.fazy{display:flex;flex-wrap:wrap;gap:2px 20px;margin:-10px 0 20px;padding:0;list-style:none;font-size:15px;color:var(--dim)}.fazy li[aria-current]{color:var(--accent);font-weight:700}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:0 0 16px}.read dt{font-size:14.5px;color:var(--dim)}.read dd{margin:0;font-size:22px;font-weight:700;letter-spacing:-.03em;line-height:1.2}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+#s1 .fb{color:var(--ink);font-weight:550;margin-top:0}
+@media(max-width:759px){#s1 #pic1.pic{padding:10px;margin:0 -8px}#s1 #pic1.pic svg{max-height:42vh}}
+/* Krok 3: duże zdanie, wykres, stan nagły, cztery sytuacje */
+.hero{padding:clamp(14px,4vw,48px) 0 0}.hero{position:relative}.hero::before{content:"";position:absolute;z-index:-1;inset:-140px 0 -40px;background:radial-gradient(38% 50% at 40% 36%,var(--s1),transparent),radial-gradient(36% 46% at 63% 30%,var(--s2),transparent);opacity:.2;pointer-events:none}
+.hero h2{font-size:clamp(33px,5vw,58px);line-height:1.05;letter-spacing:-.036em;max-width:17ch}.hero p:not(.note){font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin-top:22px;max-width:56ch}
+.wykres{margin-top:34px}.wykres>.miara{margin-top:0}
+@media(min-width:960px){.hero.obok{display:grid;grid-template-columns:7fr 5fr;gap:0 72px;grid-template-rows:auto 1fr}.hero.obok>*{grid-column:1}.hero.obok .wykres{grid-column:2;grid-row:1/4;align-self:center;margin-top:0}.hero.obok .miara{margin:0}.hero.obok h2{font-size:52px}}
+.miara{margin:34px 0 0;display:grid;gap:20px;max-width:760px}.miara dt{font-weight:650}.miara dd{margin:7px 0 0;color:var(--text)}.miara i{display:block;height:26px;border-radius:8px;background:var(--btn);margin-bottom:5px}.miara .pusta{background:none;border:2.5px dashed var(--btn)}.miara .zle i{background:var(--bad)}.miara .zle span{color:var(--bad);font-weight:700}
+.nagle{margin-top:clamp(44px,6vw,76px);border-radius:28px;background:var(--badb);padding:clamp(24px,4vw,48px)}.nagle h2{font-size:clamp(25px,2.8vw,34px);color:var(--bad);max-width:24ch}.nagle h2 .ik{display:block;width:34px;height:34px;margin-bottom:12px}.nagle h3{margin-top:30px}.nagle>p{font-size:15.5px;color:var(--ink)}
+@media(max-width:759px){.nagle{margin-left:-8px;margin-right:-8px}}
+.obj{list-style:none;margin:20px 0 0;padding:0;columns:2;column-gap:24px;font-weight:600}.obj li{break-inside:avoid;padding:4px 0;line-height:1.3}@media(min-width:900px){.obj{columns:3}}
+.kogo{margin:22px 0 0}.kogo div{display:grid;gap:2px 34px;padding:14px 0;border-top:1px solid var(--bad)}.kogo dt{color:var(--ink)}.kogo dd{margin:0;font-weight:700;color:var(--bad)}@media(min-width:760px){.kogo div{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.kroczki{margin:18px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:14px;max-width:66ch}.kroczki li{counter-increment:n;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}.kroczki li::before{content:counter(n);font-weight:700;font-size:20px;line-height:1.3;color:var(--bad)}
+.blok{margin-top:clamp(44px,6vw,76px)}
+.ikony{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:30px 52px}@media(min-width:680px){.ikony{grid-template-columns:1fr 1fr}}
+.ikony li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 16px;align-items:start}.ikony .ik{width:36px;height:36px;color:var(--accent);stroke-width:1.5}.ikony b{display:block;font-size:19px;line-height:1.3;letter-spacing:-.015em}.ikony span{display:block;color:var(--text)}.ikony strong{display:block;color:var(--accent);font-weight:650}
+.wiecej{border-bottom:1px solid var(--faint)}.zw{border-top:1px solid var(--faint)}.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:62px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font-size:28px;font-weight:300;color:var(--accent)}.zw[open] summary::after{content:"−"}.zw[open]{padding-bottom:22px}.zw summary+p{margin-top:0}
+.lista{margin:0;padding:0 0 0 1.1em;color:var(--text);max-width:66ch}.lista li{margin-top:.45em}.lista li:first-child{margin-top:0}
+/* Krok 4: jedno pytanie naraz */
+.quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ktore{display:flex;gap:8px;margin-bottom:26px}#ktore button{width:44px;border:0;border-radius:50%;background:var(--soft);padding:0;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
+.pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* Krok 5 */
+#chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
+.nastepna{display:flex;align-items:center;gap:20px;margin-top:clamp(44px,6vw,76px);color:var(--ink);text-decoration:none}.nastepna svg{width:112px;height:112px;border-radius:22px;flex:none}.nastepna small{display:block;font-size:15px;color:var(--dim)}.nastepna b{font-size:clamp(20px,2.4vw,27px);line-height:1.2;letter-spacing:-.022em}
+.konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+/* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
+.pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
+#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+@media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
+/* Stopka i okna */
+footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items:start;gap:4px 40px;font-size:14px}footer p{margin:0;color:var(--dim);max-width:78ch;padding-top:11px}footer .link{font-size:14.5px;flex:none}@media(max-width:759px){footer{flex-direction:column}}
+.gora{display:flex;justify-content:space-between;align-items:center;gap:14px}.gora h2{font-size:26px}dialog{background:var(--card);color:var(--ink);border:0;border-radius:28px;padding:28px;width:min(94%,620px);max-height:88vh;overflow:auto}dialog::backdrop{background:#071d32a6}dialog .gora button{background:none;border:0;width:44px;padding:0;display:grid;place-items:center}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @page{size:A4;margin:13mm 14mm}
 #karta{display:none}
-@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+@media print{nav,button,.seg,.spis,footer,.licz{display:none!important}main,main>section{width:auto;margin:0;padding:0;border:0;box-shadow:none}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
 /* Karta na tablicę: klasa kd na czas druku */
-.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
-#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
-#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
-#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
-#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:12.6pt/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:10pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1,#karta h2{letter-spacing:-.02em}#karta p,#karta a{color:#000}#karta h1{font-size:28pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg[width]{width:auto;height:auto;max-width:100%;margin:auto}#karta svg text{font-size:17px;font-weight:600}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:16.5pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font-size:19pt;line-height:1;font-weight:700}
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
 /* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
-.kd #karta.gk{font-size:12.4pt;line-height:1.3}#karta.gk h1{font-size:28pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+.kd #karta.gk{font-size:11.6pt;line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
 #karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
-/* Odczyty i porównania */
-.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
-.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
-.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
-.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
-.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
-.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
 /* Tylko ta lekcja */
 :root{--air:#d0f0b0}
 #wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 #wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
 .lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
-:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+:root{--hist0:#dcf3f5;--hist1:#b1d2df;--hist2:#cce2ea;--pole:#e9f7f8;--s1:#3b8fb0;--s2:#cdeef0}
+#s1 #wyb .para{grid-template-columns:repeat(3,1fr);gap:9px}#s1 #wyb .para button{justify-content:center}
 /* Ciemny motyw */
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#2c4f10;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
-:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#2c4f10;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--air:#2c4f10;--hist0:#10253d;--hist1:#133050;--hist2:#112a46}}
+:root[data-theme=dark]{--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--air:#2c4f10;--hist0:#10253d;--hist1:#133050;--hist2:#112a46}
 </style>
 </head>
 <body>
@@ -117,21 +156,18 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 <main>
 
 <section id="s0">
-  <div class="air"><div class="in two">
-    <div>
-      <h1>Brakowało jednego gazika. Zdjęcie go nie pokazało</h1>
-      <p>Noc, pilne cięcie cesarskie, silne krwawienie. Na koniec zespół liczy gaziki. Jednego brakuje.</p>
-      <p>Chirurg szuka ręką w&nbsp;brzuchu. Potem zespół robi zdjęcie rentgenowskie. Gazika nie widać, więc zapada decyzja: zamykamy.</p>
-      <p><strong>Gazik był w&nbsp;brzuchu, z&nbsp;boku. Zdjęcie obcięło to miejsce. Po kilku dniach doszło do zapalenia otrzewnej i&nbsp;drugiej operacji.</strong></p>
-    </div>
-    <div class="pic" id="pic0"></div>
-  </div></div>
-  <div class="in">
-    <h2 class="m">Brakuje gazika. Szukanie ręką i&nbsp;zdjęcie nic nie dały. Chirurg chce zamykać. Stan pacjentki pozwala poczekać. Co robisz?</h2>
-    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
-    <div class="dal"><button class="go" data-go="1">Policz gaziki</button></div>
-    <p class="note">Zdarzenie z&nbsp;Francji opisał w&nbsp;2024 roku HAS, urząd do spraw jakości opieki zdrowotnej. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić chirurg i&nbsp;pielęgniarka operacyjna lub pielęgniarz operacyjny.</p>
-  </div>
+ <div class="hist air">
+  <p class="meta">Lekcja 38 · 5 minut · wersja próbna</p>
+  <h1>Zgubiony gazik był poza kadrem</h1>
+<p>Francja, noc. Pilne cięcie cesarskie i&nbsp;silne krwawienie. Na koniec zespół liczy gaziki i&nbsp;jednego brakuje. Chirurg szuka go ręką w&nbsp;brzuchu, potem zespół robi zdjęcie rentgenowskie. Gazika nie widać, więc zapada decyzja: zamykamy.</p>
+<p>Zdjęcie nie objęło boków brzucha, a&nbsp;gazik leżał właśnie tam. Po kilku dniach doszło do zapalenia otrzewnej i&nbsp;drugiej operacji.</p>
+  <div class="art"><div class="pic" id="pic0"></div></div>
+ </div>
+ <div class="dec">
+  <h2>Brakuje gazika. Szukanie ręką i&nbsp;zdjęcie nic nie dały, a&nbsp;chirurg chce zamykać. Stan pacjentki pozwala poczekać. Co robisz?</h2>
+  <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+  <div class="dal"><button class="go" data-go="1" id="cta">Policz gaziki <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+ </div>
 </section>
 
 <section id="s1">
@@ -152,87 +188,94 @@ else addEventListener('click',()=>setTimeout(()=>{try{
     </div>
   </div></div>
   <div class="in"><p style="margin:0">Rysunki są uproszczone. Liczba gazików i&nbsp;miejsce, w&nbsp;którym leży zgubiony, to nasz przykład.</p>
-  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
 </section>
 
 <section id="s2">
-  <div class="air"><div class="in">
-    <h2>„Nie widać” to nie to samo co „nie ma”</h2>
-    <div class="cmp">
-      <div><b>W&nbsp;zdarzeniu</b><div><i>brakuje gazika</i><i>zdjęcie bez boków</i><i class="x">zamykamy</i></div></div>
-      <div><b>Bezpieczniej</b><div><i>brakuje gazika</i><i>czy zdjęcie objęło całe pole?</i><i>szukamy dalej</i></div></div>
-    </div>
+  <div class="hero obok">
+    <h2>Ani zdjęcie, ani liczenie nie dają pewności</h2>
+    <p>Pacjentka miała otyłość, a&nbsp;stół operacyjny nie był do tego dopasowany. Dlatego boki brzucha nie zmieściły się na zdjęciu.</p>
+    <div class="wykres"><svg viewBox="0 0 300 130" width="300" style="display:block;width:100%;max-width:340px;height:auto" role="img" aria-label="Dziesięć przypadków, osiem z nich zaznaczonych. W około ośmiu na dziesięć liczenie uznano za poprawne, choć coś zostało w ciele."><g style="fill:var(--btn)"><path id="lg" d="M10 8Q20 2 30 6T50 7Q54 18 50 27T49 47Q38 52 28 48T9 48Q5 38 9 28T10 8Z"/><use href="#lg" x="60"/><use href="#lg" x="120"/><use href="#lg" x="180"/><use href="#lg" x="240"/><use href="#lg" y="68"/><use href="#lg" x="60" y="68"/><use href="#lg" x="120" y="68"/></g><g style="fill:none;stroke:var(--line);stroke-width:2.5"><path id="lk" d="M190 76Q200 70 210 74T230 75Q234 86 230 95T229 115Q218 120 208 116T189 116Q185 106 189 96T190 76Z"/><use href="#lk" x="60"/></g></svg>
+    <p class="note">W&nbsp;około <strong>8 na 10</strong> przypadków, w&nbsp;których coś zostało w&nbsp;ciele, liczenie na końcu operacji uznano za poprawne. To przybliżona liczba, którą podaje HAS.</p></div>
     <p>HAS zaleca: gdy podejrzewasz, że coś zostało w&nbsp;ciele, zawsze wyjaśnij tę wątpliwość do końca.</p>
-  </div></div>
-  <div class="in">
-    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
-    <div class="traps">
-      <div><h3>„Na zdjęciu nic nie ma”</h3><p>Pacjentka miała otyłość, a&nbsp;stół operacyjny nie był do tego dopasowany. Dlatego zdjęcie miało obcięte boki, a&nbsp;gazik leżał właśnie tam.</p></div>
-      <div><h3>„Sprawdziłem, tu go nie ma”</h3><p>Chirurg był przekonany, że gazika nie ma w&nbsp;polu operacyjnym. Gaziki były małe, zużyto ich bardzo dużo, a&nbsp;zespół źle się ze sobą porozumiewał.</p></div>
-      <div><h3>„Przecież liczba się zgadza”</h3><p>Tu brak wykryto. Często jest odwrotnie: materiał zostaje w&nbsp;ciele, choć końcowe liczenie uznano za poprawne.</p></div>
-      <div><h3>„Nie ma na to czasu”</h3><p>Pośpiech, krwotok i&nbsp;zmiana planu operacji sprzyjają takim pomyłkom. HAS radzi rozpoznawać te sytuacje i&nbsp;mówić o&nbsp;nich w&nbsp;zespole.</p></div>
-    </div>
   </div>
-  <div class="soft"><div class="in num">
-    <div><b>8 na 10</b>razy, gdy coś zostało w&nbsp;ciele, liczenie na końcu operacji uznano za poprawne. To przybliżona liczba, którą podaje HAS.</div>
-    <div><b>3 z 3</b>pacjentki z&nbsp;opisanych zdarzeń musiały mieć kolejną operację. Zostawiono gazik, narzędzie i&nbsp;serwetę.</div>
-  </div></div>
-  <div class="in two top">
-    <div><h2 class="m">Przed zamknięciem</h2>
-    <ul class="lista"><li><strong>Liczcie przed operacją, w&nbsp;trakcie i&nbsp;na końcu, zanim zamkniecie ranę.</strong> W&nbsp;trakcie, czyli po każdym dołożeniu, przed zamknięciem macicy lub otrzewnej i&nbsp;zawsze, gdy ktoś o&nbsp;to poprosi.</li><li><strong>Nie tylko gaziki:</strong> także serwety, tupfery, setony, narzędzia, igły i&nbsp;ostrza.</li><li><strong>Mówcie na głos.</strong> Kto coś wkłada do ciała, mówi o&nbsp;tym. Kto wyjmuje, też.</li><li><strong>Każdy dołożony gazik zapisujcie od razu</strong> na tablicy, którą wszyscy widzą.</li><li><strong>Rozkładajcie zużyte gaziki po kilka,</strong> zamiast liczyć je w&nbsp;stosie.</li><li><strong>Używajcie jednakowych gazików ze znacznikiem,</strong> który widać na zdjęciu.</li><li><strong>Zmienia się osoba przy stole?</strong> Policzcie razem i&nbsp;przekażcie, co jest w&nbsp;ciele.</li></ul>
-    <p>HAS zaleca liczyć gaziki, serwety i&nbsp;narzędzia przed, w&nbsp;trakcie i&nbsp;na końcu, potwierdzać na głos informacje o&nbsp;użytym materiale i&nbsp;używać jednakowych gazików ze znacznikiem. Reszta to nasze rady.</p>
-    <h2 class="m" style="margin-top:28px">Na oddziale, po operacji</h2>
-    <ul class="lista"><li><strong>Gorączka, narastający ból, wymioty, coraz bardziej wzdęty brzuch, szybkie tętno lub gorszy stan?</strong> Każdy z&nbsp;tych objawów od razu zgłoś lekarzowi. Przyczyn może być wiele, a&nbsp;zostawiony materiał to jedna z&nbsp;rzadszych.</li><li><strong>Zapytaj też, czy mógł zostać materiał,</strong> nawet gdy w&nbsp;protokole jest „liczenie zgodne”.</li></ul>
-    <p>To nasza rada. W&nbsp;opisanych zdarzeniach objawy było widać po 48 godzinach albo po kilku dniach.</p></div>
-    <div><h2 class="m">Gdy liczba się nie zgadza</h2>
-    <ul class="lista"><li><strong>Powiedz to od razu i&nbsp;na głos.</strong> Operator przerywa zamykanie, jeśli stan pacjenta na to pozwala. Ocenia to razem z&nbsp;anestezjologiem.</li><li><strong>Operator przeszukuje ranę.</strong> W&nbsp;tym czasie dwie osoby liczą jeszcze raz i&nbsp;sprawdzają zapisy.</li><li><strong>Szukajcie też poza ciałem:</strong> obłożenie, podłoga, kosze, sklejone gaziki. Nie wynoście z&nbsp;sali żadnych worków.</li><li><strong>Zróbcie i&nbsp;oceńcie zdjęcie przed zamknięciem rany.</strong> Ma objąć każde miejsce, do którego gazik mógł się przesunąć. Po operacji brzucha to cały brzuch i&nbsp;miednica, także boki. Czasem trzeba kilku zdjęć. Powiedzcie osobie, która je robi i&nbsp;ocenia, czego szukacie.</li><li><strong>Nie widać go?</strong> To nie wyklucza, że został. Gazika bez znacznika zdjęcie nie pokaże. Operator decyduje, czy szukać dalej.</li><li><strong>Operator kończy mimo braku?</strong> Mówi to na głos. Zapiszcie, czego brakuje i&nbsp;co sprawdzono, i&nbsp;przekażcie to następnemu zespołowi. Od razu ustalcie, kto i&nbsp;kiedy zleci dalsze badanie, na przykład tomografię.</li><li><strong>Lekarz mówi o&nbsp;tym pacjentowi,</strong> gdy tylko można z&nbsp;nim rozmawiać. Zgłoście zdarzenie w&nbsp;szpitalu.</li></ul>
-    <p>To nasza rada. HAS zaleca ogólnie, żeby zawsze wyjaśnić wątpliwość. Pierwszeństwo ma procedura szpitala.</p></div>
+  <div class="nagle">
+    <h2><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg>Gdy liczba się nie zgadza</h2>
+    <ol class="kroczki"><li><span><strong>Powiedz to od razu i&nbsp;na głos.</strong> Operator przerywa zamykanie, jeśli stan pacjenta na to pozwala. Ocenia to razem z&nbsp;anestezjologiem.</span></li><li><span><strong>Operator przeszukuje ranę.</strong> W&nbsp;tym czasie dwie osoby liczą jeszcze raz i&nbsp;sprawdzają zapisy.</span></li><li><span><strong>Szukajcie też poza ciałem:</strong> obłożenie, podłoga, kosze, sklejone gaziki. Nie wynoście z&nbsp;sali żadnych worków.</span></li><li><span><strong>Zróbcie i&nbsp;oceńcie zdjęcie przed zamknięciem rany.</strong> Ma objąć każde miejsce, do którego gazik mógł się przesunąć. Po operacji brzucha to cały brzuch i&nbsp;miednica, także boki. Czasem trzeba kilku zdjęć. Powiedzcie osobie, która je robi i&nbsp;ocenia, czego szukacie.</span></li><li><span><strong>Nie widać go? To nie wyklucza, że został.</strong> Gazika bez znacznika zdjęcie nie pokaże. Operator decyduje, czy szukać dalej.</span></li><li><span><strong>Operator kończy mimo braku?</strong> Mówi to na głos. Zapiszcie, czego brakuje i&nbsp;co sprawdzono, i&nbsp;przekażcie to następnemu zespołowi. Od razu ustalcie, kto i&nbsp;kiedy zleci dalsze badanie, na przykład tomografię.</span></li><li><span><strong>Lekarz mówi o&nbsp;tym pacjentowi,</strong> gdy tylko można z&nbsp;nim rozmawiać. Zgłoście zdarzenie w&nbsp;szpitalu.</span></li></ol>
+    <h3>Na oddziale, po operacji</h3>
+    <ul class="obj"><li>gorączka</li><li>narastający ból</li><li>wymioty</li><li>coraz bardziej wzdęty brzuch</li><li>szybkie tętno</li><li>gorszy stan</li></ul>
+    <p><strong>Każdy z&nbsp;tych objawów od razu zgłoś lekarzowi. Zapytaj też, czy mógł zostać materiał,</strong> nawet gdy w&nbsp;protokole jest „liczenie zgodne”. Przyczyn może być wiele, a&nbsp;ta jest jedną z&nbsp;rzadszych. W&nbsp;opisanych zdarzeniach objawy było widać po 48 godzinach albo po kilku dniach.</p>
+    <p>Rady w&nbsp;tej ramce są nasze, a&nbsp;nie HAS. Pierwszeństwo ma procedura szpitala.</p>
   </div>
-  <div class="in" style="padding-top:0">
-    <div class="pl"><h3>Brakuje narzędzia w&nbsp;zestawie?</h3><p>W&nbsp;drugim zdarzeniu w&nbsp;brzuchu został zacisk. Instrumentariuszkę lub instrumentariusza zastępował niedoświadczony student medycyny. Nie przekazano, że zacisk jest w&nbsp;ciele, a&nbsp;zestawu nie sprawdzono przed wysłaniem do sterylizacji. Kilka dni po operacji pacjentka miała uporczywy ból brzucha. Zacisk wykazała dopiero tomografia. HAS radzi, żeby sterylizatornia dawała znać, gdy w&nbsp;zestawie czegoś brakuje.</p></div>
-    <div class="pl" style="margin-top:16px"><h3 data-zwin>Trzecie zdarzenie: serweta</h3><p>Na zastępstwie pracowały osoby, które nie znały tego bloku ani sprzętu. Laparoskopię trzeba było zamienić na operację z&nbsp;otwarciem brzucha, więc kilka razy wychodziły po materiał. Serwet nie policzono poprawnie. Jedna została w&nbsp;brzuchu.</p></div>
-    <div class="pl" style="margin-top:16px"><h3>W&nbsp;Polsce</h3><p>HAS opisuje francuskie szpitale. U&nbsp;nas okołooperacyjna karta kontrolna wymaga, żeby przed wyjazdem pacjenta z&nbsp;bloku pielęgniarka lub położna operacyjna potwierdziła zgodność liczby narzędzi i&nbsp;materiałów (§&nbsp;19 rozporządzenia o&nbsp;dokumentacji medycznej, Dz.U. 2026 poz. 1391). Sprawdźcie w&nbsp;swojej procedurze, kiedy liczycie i&nbsp;co robicie, gdy liczba się nie zgadza.</p></div>
+  <div class="blok">
+    <h2 class="m">Kiedy łatwo coś zostawić</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Krwotok, pośpiech, zmiana planu</b><span>Przy opisanym cięciu gaziki były małe, zużyto ich bardzo dużo, a&nbsp;zespół źle się ze sobą porozumiewał.</span><strong>HAS radzi rozpoznawać takie sytuacje i&nbsp;mówić o&nbsp;nich w&nbsp;zespole.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><b>Chirurg jest pewny, że gazika tu nie ma</b><span>W&nbsp;zdarzeniu też był o&nbsp;tym przekonany.</span><strong>Zapytaj na głos, czy zdjęcie objęło całe pole, także boki.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6l1.500 1.500L8 5M4 12l1.500 1.500L8 11M4 18l1.500 1.500L8 17M12 6h8M12 12h8M12 18h8"/></svg><div><b>Wynik się zgadza, ale ktoś ma wątpliwość</b><span>Dołożony gazik mógł nie trafić do zapisów.</span><strong>Sprawdźcie to, zanim zamkniecie ranę.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h16v18H4zM12 3v18M9.500 11v2M14.500 11v2"/></svg><div><b>W&nbsp;zestawie brakuje narzędzia</b><span>W&nbsp;drugim zdarzeniu w&nbsp;brzuchu został zacisk. Nie przekazano, że jest w&nbsp;ciele, a&nbsp;zestawu nie sprawdzono przed wysłaniem do sterylizacji.</span><strong>Sterylizatornia powinna dać znać, gdy czegoś brakuje. To też zalecenie HAS.</strong></div></li>
+    </ul>
   </div>
-  <div class="air"><div class="in">
-    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
-    <ol class="four"><li><b>Licz na głos przez całą operację</b>przed, w&nbsp;trakcie i&nbsp;zanim zamkniecie ranę</li><li><b>Brakuje? Zatrzymaj zamykanie</b>jeśli stan pacjenta pozwala</li><li><b>Zdjęcie ma objąć cały brzuch</b>także boki</li><li><b>Liczba się zgadza, a&nbsp;pacjent choruje?</b>pomyśl o&nbsp;zostawionym materiale</li></ol>
-    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
-  </div></div>
+  <div class="blok">
+    <h2 class="m">Jak liczyć</h2>
+    <ul class="lista" style="margin-top:22px"><li><strong>Przed operacją, w&nbsp;trakcie i&nbsp;na końcu, zanim zamkniecie ranę.</strong> W&nbsp;trakcie, czyli po każdym dołożeniu, przed zamknięciem macicy lub otrzewnej i&nbsp;zawsze, gdy ktoś o&nbsp;to poprosi.</li><li><strong>Nie tylko gaziki,</strong> także serwety, tupfery, setony, narzędzia, igły i&nbsp;ostrza.</li><li><strong>Na głos.</strong> Kto coś wkłada do ciała albo wyjmuje, mówi o&nbsp;tym.</li><li><strong>Z&nbsp;zapisem.</strong> Każdy dołożony gazik od razu trafia na tablicę, którą wszyscy widzą.</li><li><strong>Po kilka obok siebie,</strong> a&nbsp;nie w&nbsp;stosie.</li><li><strong>Jednakowe gaziki ze znacznikiem,</strong> który widać na zdjęciu.</li><li><strong>Zmienia się osoba przy stole?</strong> Policzcie razem i&nbsp;przekażcie, co jest w&nbsp;ciele.</li></ul>
+    <p class="note">HAS zaleca liczyć gaziki, serwety i&nbsp;narzędzia przed, w&nbsp;trakcie i&nbsp;na końcu, potwierdzać na głos informacje o&nbsp;użytym materiale i&nbsp;używać jednakowych gazików ze znacznikiem. Reszta to nasze rady, także te przy drugiej i&nbsp;trzeciej sytuacji powyżej.</p>
+  </div>
+  <div class="blok wiecej">
+    <details class="zw"><summary><h3>Dwa inne zdarzenia: zacisk i&nbsp;serweta</h3></summary>
+      <p><strong>Zacisk.</strong> Instrumentariuszkę lub instrumentariusza zastępował niedoświadczony student medycyny. Kilka dni po operacji pacjentka miała uporczywy ból brzucha. Zacisk wykazała dopiero tomografia.</p>
+      <p><strong>Serweta.</strong> Na zastępstwie pracowały osoby, które nie znały tego bloku ani sprzętu. Laparoskopię trzeba było zamienić na operację z&nbsp;otwarciem brzucha, więc kilka razy wychodziły po materiał. Serwet nie policzono poprawnie i&nbsp;jedna została w&nbsp;brzuchu.</p>
+      <p>Wszystkie trzy pacjentki musiały mieć kolejną operację.</p></details>
+    <details class="zw"><summary><h3>Liczenie w&nbsp;Polsce</h3></summary>
+      <p>U&nbsp;nas okołooperacyjna karta kontrolna wymaga, żeby przed wyjazdem pacjenta z&nbsp;bloku pielęgniarka lub położna operacyjna potwierdziła zgodność liczby narzędzi i&nbsp;materiałów (§&nbsp;19 rozporządzenia o&nbsp;dokumentacji medycznej, Dz.U. 2026 poz. 1391). Sprawdźcie w&nbsp;swojej procedurze, kiedy liczycie i&nbsp;co robicie, gdy liczba się nie zgadza.</p></details>
+  </div>
+  <div class="dal"><button class="go" data-go="3">Przejdź do testu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
 </section>
 
 <section id="s3">
-  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
-  <div class="in" id="quiz" style="padding-bottom:0"></div>
-  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+  <div class="quiz">
+    <div id="ktore" role="group" aria-label="Pytania testu"></div>
+    <h2 class="cichy">Test</h2>
+    <div id="quiz"></div>
+    <p id="score" aria-live="polite"></p>
+    <div class="dal"><button class="go" id="nast"></button></div>
+  </div>
 </section>
 
 <section id="s4">
-  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
-  <div class="in" id="chk" style="padding-top:10px"></div>
-  <div class="soft"><div class="in two top">
-    <div>
-      <h2 class="m">Lista do wyjaśnienia</h2>
-      <div class="txt" id="out" tabindex="0"></div>
-      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
-    </div>
-    <div>
-      <h2 class="m">Minuta na odprawie lub raporcie</h2>
-      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
-      <div class="txt" id="odp" tabindex="0"></div>
-      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
-    </div>
-  </div></div>
-  <div class="in note" id="zrodla">
-    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div id="chk"></div>
+  <div class="blok" id="lis">
+    <h2 class="m">Lista do wyjaśnienia</h2>
+    <div class="txt" id="out" tabindex="0"></div>
+    <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+  </div>
+  <div class="blok">
+    <h2 class="m">Opowiedz o&nbsp;tym na odprawie</h2>
+    <p>Mamy gotowy tekst na minutę i&nbsp;kartę A4 na tablicę.</p>
+    <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę</button><span id="cp2" aria-live="polite"></span></div>
+    <details class="zw" id="dodp"><summary><h3>Zobacz tekst</h3></summary><div class="txt" id="odp" tabindex="0"></div></details>
+  </div>
+  <a class="nastepna" href="../39-potas-zamiast-glukozy/index.html"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="o39a" gradientTransform="rotate(65.2 .5 .5)"><stop stop-color="#ee6a7c"/><stop offset="1" stop-color="#8e2a63"/></linearGradient><linearGradient id="o39b" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#ffd3c4"/></linearGradient><radialGradient id="o39c" cx="0.49000000000000005" cy="0" r=".9"><stop stop-color="#ffd3c4" stop-opacity=".75"/><stop offset="1" stop-color="#ffd3c4" stop-opacity="0"/></radialGradient></defs><rect width="400" height="400" fill="url(#o39a)"/><rect width="400" height="400" fill="url(#o39c)"/><g transform="translate(200 191) rotate(-31.8) scale(1.04)"><g transform="translate(-61.2 -112)"><rect x="-150" y="-46" width="300" height="92" rx="46" fill="url(#o39b)" opacity="0.72"/><path d="M0-46H-104a46 46 0 0 0 0 92H0Z" fill="#ee6a7c" opacity="0.85"/><path d="M-104-22H84" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".35"/></g><g transform="translate(5 0)"><rect x="-150" y="-46" width="300" height="92" rx="46" fill="url(#o39b)" opacity="1"/><path d="M0-46H-104a46 46 0 0 0 0 92H0Z" fill="#ffd3c4" opacity="1"/><path d="M-104-22H84" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".35"/></g><g transform="translate(-42.8 112)"><rect x="-150" y="-46" width="300" height="92" rx="46" fill="url(#o39b)" opacity="0.72"/><path d="M0-46H-104a46 46 0 0 0 0 92H0Z" fill="#ee6a7c" opacity="0.85"/><path d="M-104-22H84" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".35"/></g></g></svg><span><small>Następna lekcja</small><b>Potas podany zamiast glukozy</b></span></a>
+  <div class="dal konc"><a class="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" href="../../powtorka.html">Pięć pytań na dziś</a><button class="link" data-okno="ono">Zacznij tę lekcję od nowa</button></div>
+</section>
+
+<footer><p id="nota">Zdarzenie z&nbsp;Francji opisał w&nbsp;2024 roku HAS, urząd do spraw jakości opieki zdrowotnej. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić chirurg i&nbsp;pielęgniarka operacyjna lub pielęgniarz operacyjny.</p><p id="notak" hidden>Wersja próbna. Przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista.</p><button class="link" data-okno="ozr">Źródła</button></footer>
+
+<dialog id="ozr" aria-labelledby="hzr"><div class="gora"><h2 id="hzr">Źródła i&nbsp;zastrzeżenia</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <div id="zrodla">
     <p>Zdarzenia, przyczyny, liczby i&nbsp;zalecenia: <a href="https://www.has-sante.fr/jcms/p_3552083">HAS, Flash sécurité patient: „Oubli de matériel chirurgical et infections associées aux soins. Les bons comptes font les bons soins”</a>, 17 października 2024.</p>
     <p>Polska: §&nbsp;19 <a href="https://api.sejm.gov.pl/eli/acts/DU/2026/1391/text.pdf">rozporządzenia o&nbsp;dokumentacji medycznej</a>, Dz.U. 2026 poz. 1391.</p>
-    <p>Nasze wnioski, a&nbsp;nie treść HAS: słowa w&nbsp;cudzysłowach przy pułapkach, liczba gazików i&nbsp;przebieg ćwiczenia, sytuacje w&nbsp;teście oraz listy „Gdy liczba się nie zgadza” i&nbsp;„Na oddziale, po operacji”.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść HAS: liczba gazików i&nbsp;przebieg ćwiczenia, sytuacje w&nbsp;teście, rady w&nbsp;czerwonej ramce („Gdy liczba się nie zgadza” i&nbsp;„Na oddziale, po operacji”) oraz rady zaznaczone w&nbsp;tekście.</p>
     <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
     <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić chirurg i pielęgniarka operacyjna lub pielęgniarz operacyjny. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
     <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
-    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
   </div>
-</section>
+</dialog>
+<dialog id="ono" aria-labelledby="hno"><div class="gora"><h2 id="hno">Zacząć od nowa?</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p>Znikną odpowiedzi, wynik testu i&nbsp;lista z&nbsp;tej lekcji. Postęp w&nbsp;innych lekcjach zostanie.</p>
+  <div class="dal"><button class="go" id="nowa">Wyczyść i&nbsp;zacznij</button></div>
+</dialog>
 
 <!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
 <div id="karta" data-kto="chirurg i pielęgniarka operacyjna lub pielęgniarz operacyjny" data-zat=""></div>
@@ -317,24 +360,24 @@ draw(s){
  const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
  const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
  const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
- $('tyt').textContent=f===0?(s.r?'Brakuje jednego':'Ile gazików wróciło?'):f===1?(s.kon==='jest'?'Znaleziony':s.kon==='zas'?'Zaszyte za wcześnie':'Gdzie jest gazik?'):'Ułatw bezpieczne liczenie';
+ $('tyt').textContent=f===0?(s.r?'Brakuje jednego':'Ile gazików wróciło?'):f===1?(s.kon==='jest'?'Znaleziony':s.kon==='zas'?'Zaszyte za wcześnie':'Gdzie jest gazik?'):'Zmień zasady na bloku';
  $('opis').textContent=f===0?'Koniec operacji. Policz zużyte gaziki.':f===1?(s.kon==='zas'?'Chirurg uznał, że gazika nie ma w brzuchu.':'Wybieraj, gdzie szukacie.'):'Włączaj zmiany i patrz, gdzie jeszcze łatwo coś zgubić.';
  if(f===0){w(1,'Wydano','10');w(2,s.r?'Wróciło':'Twój wynik',s.r?'9':s.o?''+s.o:'jeszcze nic',s.r?'b':'')}
  else if(f===1){w(1,'Sprawdzone sposoby',''+s.b.length);w(2,'Gazik',s.kon==='jest'?'znaleziony':s.kon==='zas'?'został w ciele':'nadal brakuje',s.kon==='jest'?'g':'b')}
  else{w(1,'Gotowe',4-ile+' z 4',ile?'':'g');w(2,'Luki',ile?''+ile:'brak znanych',ile?'b':'g')}
  $('kom').textContent=f===0?(s.r?'Rozłożone gaziki liczy się od razu. Jedno miejsce jest puste: brakuje jednego gazika.'
-   :s.o===9?'Dobrze, jest 9. Ale w stosie łatwo o pomyłkę. Rozłóż gaziki i sprawdź.'
-   :s.o?`W stosie gaziki się zasłaniają, więc łatwo o pomyłkę. ${s.o===10?'Wynik 10 uspokoiłby cały zespół.':''} Rozłóż je i sprawdź.`
+   :s.o===9?'Dobrze, jest 9, ale w stosie łatwo o pomyłkę. Rozłóż gaziki i sprawdź.'
+   :s.o?`W stosie gaziki się zasłaniają, więc łatwo o pomyłkę. ${s.o===10?'Wynik 10 uspokoiłby cały zespół. ':''}Rozłóż je i sprawdź.`
    :'Ile gazików widzisz w misce?')
   :f===1?(s.kon==='jest'?'Gazik leżał z boku. Pierwsze zdjęcie obcięło to miejsce. Teraz można go wyjąć i policzyć wszystko od nowa.'
-   :s.kon==='zas'?(s.b.includes('lew')?'Jednego boku nadal nie sprawdzono. Gazik został w ciele.':s.b.includes('sro')?'Tak było w opisanym zdarzeniu. Po kilku dniach pacjentka miała niedrożność jelit i zapalenie otrzewnej. Potrzebna była druga operacja.':'Nie sprawdzono nawet na zdjęciu. W ciele został gazik.')
+   :s.kon==='zas'?(s.b.includes('lew')?'Jednego boku nadal nie sprawdzono. Gazik został w ciele.':s.b.includes('sro')?'Tak było w opisanym zdarzeniu. Po kilku dniach pacjentka miała niedrożność jelit i zapalenie otrzewnej. Potrzebna była druga operacja.':'Nie zrobiono nawet zdjęcia. Gazik został w ciele.')
    :s.cof?(s.b.length?'Zamykanie znów wstrzymane. Czego jeszcze nie sprawdziliście?':'Zamykanie znów wstrzymane. Od czego zaczynacie?')
    :s.m==='sro'?'Gazika nie widać, ale przyjrzyj się ramce: boków brzucha nie ma na zdjęciu.'
    :s.m==='lew'?'Tu też go nie ma. Został jeszcze jeden bok.'
    :s.m==='rek'?'Mały gazik nasiąknięty krwią trudno wyczuć i odróżnić. To jeszcze niczego nie wyklucza.'
    :s.m==='poz'?'Poza ciałem go nie ma. Tym bardziej trzeba szukać dalej.'
    :'Chirurg zatrzymał zamykanie. Od czego zaczynacie?')
-  :ile===4?'Dziś brak łatwo przeoczyć, a decyzja zależy od tego, kto jest na sali.'
+  :ile===4?'Na razie brak łatwo przeoczyć, a decyzja zależy od tego, kto akurat jest na sali.'
   :ile===0?'Każdy wie, ile gazików wydano, i każdy może powiedzieć „stop”.'
   :!z.sto?'Nadal nie wiadomo, co robić, gdy liczba się nie zgadza.'
   :!z.kie?'Bez liczenia na początku nie wiadomo, ile ma wrócić.'
@@ -344,39 +387,123 @@ draw(s){
  if(f===2)zmiany(ZAB,z);else pokaz('ctl','');
  pokaz('dalej',f===0&&s.o?(s.r?'<button class="go" data-t="szu">Szukaj gazika</button>':'<button class="go" data-t="roz">Rozłóż gaziki po pięć</button>'):f===1&&s.kon==='zas'?'<button class="go" data-t="cof">Cofnij i szukaj dalej</button>':f===1&&s.kon==='jest'?'<button class="go" data-t="blo">Zmień zasady na bloku</button>':'');$('reset').hidden=!f&&!s.o}};
 
-// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+{const G=(a,b,k=0)=>`url(#~g${a.slice(1)}${b.slice(1)}${k})`;
+const BL=(a,o=90)=>`url(#~r${a.slice(1)}_${o})`;
+const scena=(P,w,h,opis,x,{tlo=['#fff4e8','#ffd9c4'],blask=[w*.3,h*.4,h*.55],podl}={})=>{const t=`<rect width="${w}" height="${h}" fill="${G(tlo[0],tlo[1],1)}"/>${blask?`<circle cx="${blask[0]}" cy="${blask[1]}" r="${blask[2]}" fill="${BL('#ffffff',90)}"/>`:''}${podl?`<path d="M0 ${podl[0]}Q${w/2} ${podl[0]-12} ${w} ${podl[0]}V${h}H0Z" fill="${G(podl[1],podl[2])}"/>`:''}`+x,d=[...new Set([...t.matchAll(/~(g[0-9a-f]{12}\d|r[0-9a-f]{6}_\d+)/g)].map(m=>m[1]))].map(i=>i[0]==='g'?`<linearGradient id="${P}${i}" x2="${[0,.35,1][i[13]]}" y2="${[1,1,0][i[13]]}"><stop stop-color="#${i.slice(1,7)}"/><stop offset="1" stop-color="#${i.slice(7,13)}"/></linearGradient>`:`<radialGradient id="${P}${i}"><stop stop-color="#${i.slice(1,7)}" stop-opacity="${i.split('_')[1]/100}"/><stop offset="1" stop-color="#${i.slice(1,7)}" stop-opacity="0"/></radialGradient>`).join('');return `<svg viewBox="0 0 ${w} ${h}" width="${w*3}" height="${h*3}" role="img" aria-label="${opis}"><defs>${d}</defs>${t.replaceAll('#~','#'+P).replaceAll('"~','"'+P)}</svg>`};
+const wst=(x,y,s,t,r=0)=>`<g transform="translate(${x} ${y})${r?` rotate(${r})`:''}${s!==1?` scale(${s})`:''}">${t}</g>`;
+const nap=(x,y,t,s=17,f='#0f2438',a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const cien=(x,y,rx,ry=rx*.15,o=.15)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#3b1730" opacity="${o}"/>`;
+const znak=(x,y,ok,r=13)=>`<circle cx="${x}" cy="${y}" r="${r+3}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${r}" fill="${ok?'#00807a':'#c22f3d'}"/><path d="${ok?`M${x-6} ${y+.5}l4 4.500 8-9`:`M${x-4.5} ${y-4.5}l9 9M${x+4.5} ${y-4.5}l-9 9`}" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+const pigula=(x,y,t,f='#00706c',w=t.length*9.2+34)=>`<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="${f}"/>${nap(x,y+6,t,17,'#fff')}`;
+const SK={j:'#f6c6a0',s:'#e0a97e',c:'#a9714d',b:'#efcfba',z:'#dcd0cf'};
+const twarz=(oc='o',us='n',k='#5a3340',pol=.4)=>`<g fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round">${oc==='z'?'<path d="M-15 3q4 4 8 0M7 3q4 4 8 0"/>':`<circle cx="-11" cy="2" r="2.900" fill="${k}" stroke="none"/><circle cx="11" cy="2" r="2.900" fill="${k}" stroke="none"/>`}${us==='o'?'<ellipse cy="15" rx="6" ry="5" fill="#a5525f" stroke="none"/>':`<path d="${{n:'M-5 15H5',u:'M-7 12Q0 19 7 12',s:'M-7 17Q0 11 7 17'}[us]}"/>`}</g><circle cx="-18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/><circle cx="18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/>`;
+const WL={kr:'M-31-1Q-35-37 0-37Q35-37 31-1Q25-18 9-20Q-11-15-21-15Q-28-11-31-1Z',pr:'M-31 0Q-36-38 2-37Q35-36 31 0Q27-14 20-18Q0-10-22-18Q-28-12-31 0Z',ly:'M-31 4Q-34-8-29-14Q-28-4-27 4ZM31 4Q34-8 29-14Q28-4 27 4Z'};
+const glowa=(sk,wl,fr,tw)=>`<circle cx="-30" cy="4" r="6" fill="${sk}"/><circle cx="30" cy="4" r="6" fill="${sk}"/>${fr==='kok'?`<circle cx="4" cy="-39" r="13" fill="${wl}"/>`:''}<circle r="31" fill="${sk}"/><ellipse cx="-8" cy="-10" rx="20" ry="16" fill="#fff" opacity=".13"/><path d="${WL[fr]||WL.kr}" fill="${wl}"/>${tw}`;
+const buzia=({sk=SK.j,wl='#6b3b34',fr='kr',oc,us,pol,ms,ma,wa,cz}={})=>glowa(sk,wl,fr,twarz(oc,ms||ma?'n':us,undefined,pol))+(cz?'<path d="M-33-6Q-36-42 0-42Q36-42 33-6Q0-22-33-6Z" fill="#8fd0d6"/><path d="M-33-6Q0-22 33-6" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>':'')+(ms?'<path d="M-24 7Q0 1 24 7L20 24Q0 34-20 24Z" fill="#d9eff5"/><path d="M-24 8L-30 3M24 8L30 3M-15 14H15M-14 20H14" stroke="#a9d3df" stroke-width="2.200" stroke-linecap="round"/>':'')+(ma?'<path d="M-30 6Q0-2 30 6" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M-15 6Q0-6 15 6L17 20Q0 32-17 20Z" fill="#dff4f7" opacity=".9"/><path d="M-10 9Q-2 1 7 5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>':'')+(wa?'<path d="M-30 5Q-14 12-4 9M30 5Q14 12 4 9" fill="none" stroke="#9fd9e2" stroke-width="3.500" stroke-linecap="round"/>':'');
+const osoba=(x,y,s,o={})=>{const {sk=SK.j,wl='#6b3b34',fr='kr',ub='#5aa9c9',le}=o;return wst(x,y,s,`${fr==='dl'?`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L37 38Q0 54-37 38Z" fill="${wl}"/>`:''}<path d="M-58 200L-56 108Q-58 52-18 43H18Q58 52 56 108L58 200Z" fill="${le?'#fff':ub}"/><path d="M-11 20H11V44Q0 56-11 44Z" fill="${sk}"/><path d="M-11 30Q0 40 11 30V36Q0 46-11 36Z" fill="#8a3b3b" opacity=".16"/>${le?`<path d="M-18 43L-4 76L-10 200H10L4 76L18 43L8 49Q0 56-8 49Z" fill="${ub}"/><path d="M-20 45Q-26 78-8 84M20 45Q27 70 16 82" fill="none" stroke="#33495c" stroke-width="4" stroke-linecap="round"/><circle cx="15" cy="87" r="6" fill="#33495c"/>`:''}${buzia(o)}`)};
+const kartka=(x,y,w,h,t='',{tyt='',kat=0,klips=0}={})=>`<g${kat?` transform="rotate(${kat} ${x+w/2} ${y+h/2})"`:''}><rect x="${x+3}" y="${y+6}" width="${w}" height="${h}" rx="12" fill="#3b1730" opacity=".13"/>${klips?`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+18}" rx="16" fill="${G('#c98f5c','#a56a3c')}"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${klips?6:12}" fill="#fff"/>${klips?`<rect x="${x+w/2-26}" y="${y-18}" width="52" height="18" rx="7" fill="#8fa1b3"/>`:''}${tyt?`${nap(x+16,y+28,tyt,16.5,'#0f2438','start')}<path d="M${x+16} ${y+39}H${x+w-16}" stroke="#dbe3ec" stroke-width="3" stroke-linecap="round"/>`:''}${t}</g>`;
+const lupa=(x,y,r,t,id='l')=>`<clipPath id="~${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath><path d="M${x+r*.72} ${y+r*.72}L${x+r*1.25} ${y+r*1.25}" stroke="#5b6b7c" stroke-width="${r*.2}" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="${r+8}" fill="#fff"/><g clip-path="url(#~${id})">${t}</g><path d="M${x-r*.66} ${y-r*.36}Q${x-r*.5} ${y-r*.7} ${x-r*.14} ${y-r*.78}" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/>`;
+const kosz=(x,y)=>`${cien(x,y+72,52,7,.22)}<path d="M${x-46} ${y}H${x+46}L${x+38} ${y+70}H${x-38}Z" fill="${G('#ffd86b','#f0a93a')}"/><rect x="${x-52}" y="${y-10}" width="104" height="18" rx="9" fill="#e2566a"/><path d="M${x-26} ${y+24}L${x-22} ${y+54}" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity=".5"/>`;
+// Lekcja 38: zdjęcie rentgenowskie z obciętymi bokami i gazik poza kadrem, liczenie gazików w misie i na tacy, szukanie w brzuchu, na końcu zasady na bloku.
+{const ZLY='#b8263c',DOB='#00706c',CIE='#0f2438',FAR='#2f7f93',REK='#cfe6fb';
+const TLO={tlo:['#f0fafb','#abd7e6'],blask:[140,100,200]};
+// użyty gazik: p różowe ślady, n niebieska nitka, czyli znacznik
+const GA='M-26-17Q-12-27 3-21T28-19Q32-4 26 6T25 22Q8 28-4 22T-27 22Q-32 6-26-4T-26-17Z';
+const gazik=(x,y,r=0,s=1,p=1,n=1)=>wst(x,y,s,`<path d="${GA}" transform="translate(2 5)" fill="#3b1730" opacity=".17"/><path d="${GA}" fill="${G('#ffffff','#dde9f0',1)}"/>${p?'<path d="M-14-10Q0-17 13-9T11 9Q-3 13-13 6T-14-10Z" fill="#eba3a3" opacity=".62"/>':''}<path d="M-20-10Q-12-15-4-11M14-13Q20-15 23-9M-21 5Q-16 10-10 8M10 2Q16 5 21 1" fill="none" stroke="#b4c8d4" stroke-width="2.200" stroke-linecap="round"/>${n?'<path d="M-22 15Q-7 8 5 16T23 10" fill="none" stroke="#2c6fc9" stroke-width="3.500" stroke-linecap="round"/>':''}`,r);
+const puste=(x,y,s=1,t='?')=>wst(x,y,s,`<path d="${GA}" fill="#ffffff" opacity=".45"/><path d="${GA}" fill="none" stroke="${ZLY}" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>${t?nap(0,10,t,27,ZLY):''}`);
+const blat=(y,h)=>`<path d="M0 ${y}Q200 ${y-9} 400 ${y}V${h}H0Z" fill="${G('#4fa9b8','#1f6483')}"/><path d="M0 ${y+2}Q200 ${y-7} 400 ${y+2}" fill="none" stroke="#ffffff" stroke-width="4" opacity=".4"/>`;
+// --- liczenie: stos w misie albo taca z przegródkami
+const STOSIK=[[112,150,-12],[172,122,28],[146,186,64],[218,150,-34],[204,196,8],[258,124,52],[276,184,-18],[308,146,20],[240,166,80]];
+const licz=(P,s)=>scena(P,400,330,s.r?'Gaziki rozłożone na tacy po pięć w rzędzie. Jest dziewięć, dziesiąte miejsce jest puste. Wydano 10.':'Zużyte gaziki leżą w misie jeden na drugim i się zasłaniają. Wydano 10.',
+`${blat(74,330)}${s.r?`<rect x="20" y="50" width="368" height="206" rx="28" fill="#0c2f45" opacity=".22"/><rect x="16" y="42" width="368" height="206" rx="28" fill="${G('#f8fbfd','#b9ccd8',1)}"/>${Array.from({length:10},(_,i)=>{const x=60+i%5*70,y=96+(i/5|0)*98;return `<rect x="${x-32}" y="${y-43}" width="64" height="88" rx="14" fill="${i===9?'#ffe7e3':'#e2ecf2'}"/>${i<9?gazik(x,y,i%2?7:-9,.96):puste(x,y,.96)}`}).join('')}`
+:`<ellipse cx="206" cy="182" rx="184" ry="96" fill="#0c2f45" opacity=".22"/><ellipse cx="204" cy="168" rx="182" ry="96" fill="${G('#ffffff','#a9c0ce',1)}"/><ellipse cx="204" cy="164" rx="160" ry="78" fill="${G('#c3d4de','#eaf1f5',1)}"/>${STOSIK.map(([x,y,r])=>gazik(x,y,r,1.24)).join('')}`}
+${pigula(200,292,'wydano: 10',DOB,150)}`,TLO);
+// --- brzuch widziany z góry. KA to lewa krawędź zdjęcia, gazik leży w (GAX,GAY)
+const KA={sro:115,lew:14,pra:216},GAX=336,GAY=172,CIALO='M66-10C56 50 24 106 20 178C16 242 40 292 58 350H342C360 292 384 242 380 178C376 106 344 50 334-10Z';
+const klisza=(P,m,duch)=>{const x=KA[m];return `<clipPath id="~kl"><rect x="${x}" y="64" width="170" height="222" rx="12"/></clipPath><g clip-path="url(#~kl)"><rect x="${x}" y="64" width="170" height="222" fill="${G('#1b3c5c','#0a1a2e',1)}"/><path d="${CIALO}" fill="#4d7690" opacity=".6"/><g fill="none" stroke="#cfe4ef" stroke-linecap="round" stroke-width="8" opacity=".5"><path d="M188 74Q120 74 84 116M212 74Q280 74 316 116M188 98Q136 100 106 138M212 98Q264 100 294 138"/></g><g fill="#dcebf3" opacity=".92">${[0,1,2,3,4,5].map(i=>`<rect x="186" y="${62+i*30}" width="28" height="24" rx="7"/><rect x="176" y="${69+i*30}" width="48" height="8" rx="4" opacity=".7"/>`).join('')}</g>${[1,-1].map(k=>`<path d="M188 244C168 234 142 214 122 212C104 214 102 244 118 262C132 276 158 276 178 290L192 300Z" transform="matrix(${k} 0 0 1 ${k>0?0:400} 0)" fill="#cfe2ec" opacity=".8"/><path d="M130 224C120 230 122 246 132 254" transform="matrix(${k} 0 0 1 ${k>0?0:400} 0)" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".6"/>`).join('')}<path d="M182 238H218L208 282Q200 290 192 282Z" fill="#e6f1f7"/><path d="M192 252H208M194 264H206" stroke="#7fa3b8" stroke-width="3" stroke-linecap="round"/>${m==='pra'?nitka(GAX,GAY):''}</g><rect x="${x}" y="64" width="170" height="222" rx="12" fill="none" stroke="#ffffff" stroke-width="6"/>`};
+const nitka=(x,y)=>`<path d="M${x-24} ${y+4}Q${x-10} ${y-16} ${x+1} ${y}T${x+20} ${y-7}Q${x+26} ${y+14} ${x+3} ${y+17}" fill="none" stroke="#ffffff" stroke-width="5.500" stroke-linecap="round"/>`;
+// szary minus: tu sprawdzono i gazika nie ma. Czerwony krzyżyk oznaczałby zły wybór
+const niema=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#ffffff"/><circle cx="${x}" cy="${y}" r="${r-3}" fill="#3d5a70"/><path d="M${x-r*.4} ${y}H${x+r*.4}" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>`;
+const pytajnik=(x,y)=>`<circle cx="${x+1}" cy="${y+4}" r="19" fill="#3b1730" opacity=".16"/><circle cx="${x}" cy="${y}" r="19" fill="#ffffff"/>${nap(x,y+8,'?',24,ZLY)}`;
+// rana: 0 otwarta, 1 zaszyta. Bez krwi, tylko kształt
+const rana=z=>z?`<path d="M146 236Q200 250 254 236" fill="none" stroke="#c98a78" stroke-width="5" stroke-linecap="round"/><path d="${[158,176,194,212,230,246].map(x=>`M${x-2} ${228+(1-((x-200)/54)**2)*6}l4 18`).join('')}" stroke="#33495c" stroke-width="3.500" stroke-linecap="round"/>`:`<path d="M140 232Q200 206 260 232Q200 266 140 232Z" fill="#fbe3d0"/><path d="M150 232Q200 213 250 232Q200 257 150 232Z" fill="${G('#c9827f','#94505c')}"/><path d="M178 217V198M222 217V198M178 250V268M222 250V268" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><path d="M178 217V198M222 217V198M178 250V268M222 250V268" stroke="#9fb6c4" stroke-width="4" stroke-linecap="round"/>`;
+const cialo=x=>`<path d="${CIALO}" transform="translate(3 6)" fill="#0c2f45" opacity=".12"/><path d="${CIALO}" fill="${G('#fbdcc4','#eeb999',1)}"/><path d="M96 96Q148 72 200 76M46 150Q38 200 56 256M354 150Q362 200 344 256" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity=".35"/><path d="M200 146V156" stroke="#c98a68" stroke-width="5" stroke-linecap="round"/>${x}`;
+const serwety=H=>`<path d="M-4-4H404V44Q200 74-4 44Z" fill="${G('#5cb6c2','#2f8ba0')}"/><path d="M-4 44Q200 74 404 44" fill="none" stroke="#ffffff" stroke-width="4" opacity=".4"/><path d="M-4 ${H+4}V306Q200 276 404 306V${H+4}Z" fill="${G('#4fa9b8','#1f6483')}"/><path d="M-4 306Q200 276 404 306" fill="none" stroke="#ffffff" stroke-width="4" opacity=".4"/>`;
+const wstep=P=>scena(P,400,322,'Brzuch pacjentki widziany z góry. Zdjęcie rentgenowskie obejmuje tylko środek, boki są obcięte. Gazik leży z boku, poza kadrem.',`<clipPath id="~ca"><rect width="400" height="322"/></clipPath><g clip-path="url(#~ca)">${cialo('')}${serwety(322)}</g>${klisza(P,'sro')}${nap(200,308,'zdjęcie',17,'#ffffff')}<circle cx="${GAX}" cy="${GAY}" r="58" fill="${BL('#ff6b6b',55)}"/>${gazik(GAX,GAY,10,1.02)}${nap(GAX,GAY+55,'gazik',17,ZLY)}`,TLO);
+const NAP={sro:'zdjęcie ma obcięte boki',lew:'na tym zdjęciu też go nie ma',pra:'widać nitkę gazika',rek:'ręką nic nie wyczuto'};
+const brzuch=(P,s)=>{const m=s.m,zas=s.kon==='zas',zdj=KA[m]!==undefined,H=360,
+ opis=zas?'Rana jest zaszyta. Gazik został w brzuchu, z boku.':zdj?`Zdjęcie rentgenowskie obejmuje ${m==='sro'?'środek, boki są obcięte. Gazika nie widać.':m==='lew'?'prawy bok pacjentki. Gazika nie widać.':'lewy bok pacjentki. Widać nitkę gazika.'}`:m==='rek'?'Dłoń w rękawiczce szuka w ranie i nic nie wyczuwa.':'Rana jest otwarta. Gazika jeszcze nie znaleziono.';
+ return scena(P,400,H,'Brzuch pacjentki widziany z góry. '+opis,`${cialo(zdj?'':rana(zas))}
+${m==='rek'&&!zas?`<path d="M430 330L322 262" stroke="${FAR}" stroke-width="60" stroke-linecap="round"/><path d="M346 277L322 262" stroke="#ffffff" stroke-width="56" stroke-linecap="round" opacity=".5"/><path d="M318 258L272 240" stroke="${REK}" stroke-width="46" stroke-linecap="round"/><path d="M268 226L222 224M262 238L212 236M266 250L220 247" stroke="${REK}" stroke-width="15" stroke-linecap="round"/><path d="M262 231L232 230M260 244L228 242" stroke="#8fb9dd" stroke-width="2.200" stroke-linecap="round"/><path d="M286 220Q268 206 250 208" fill="none" stroke="${REK}" stroke-width="15" stroke-linecap="round"/>`:''}
+${serwety(H)}${zdj?klisza(P,m):''}${m==='sro'?pytajnik(62,176)+pytajnik(GAX+4,176):m==='lew'?pytajnik(GAX,176)+niema(172,78,16):''}${m==='pra'?`<circle cx="${GAX}" cy="${GAY+3}" r="38" fill="none" stroke="#ffd75e" stroke-width="5"/>${znak(234,78,1,14)}`:''}
+${zas?`<circle cx="${GAX}" cy="${GAY}" r="56" fill="${BL('#ff6b6b',70)}"/><g opacity=".82">${gazik(GAX,GAY,10,.96)}</g>${znak(GAX+26,GAY-26,0,14)}`:!m?pytajnik(200,110):''}
+${zas?pigula(200,332,'zaszyte, a gazik został',ZLY,236):m?pigula(200,332,NAP[m],m==='pra'?DOB:'#3d5a70',NAP[m].length*8.6+36):pigula(200,332,'brakuje 1 gazika',ZLY,176)}`,TLO)};
+// szukanie poza ciałem
+const poza=P=>scena(P,400,376,'Osoba w masce przeszukuje kosz, podłogę i obłożenie stołu. W żadnym z tych miejsc nie ma gazika.',
+`${osoba(98,92,1.12,{ms:1,cz:1,sk:SK.s,ub:FAR,wl:'#3a2430',pol:.25})}<path d="M0 270Q200 258 400 270V376H0Z" fill="${G('#8cc7d6','#3f86a3')}"/>
+<path d="M322 214V300M294 306H362" stroke="#8fa9b8" stroke-width="15" stroke-linecap="round"/><path d="M212 116Q208 98 226 98H410V232Q376 216 346 232Q314 216 284 232Q250 216 212 232Z" fill="${G('#5cb6c2','#2a7c98')}"/><path d="M222 112Q310 104 402 112M250 126V214M314 126V218M370 126V214" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity=".3"/>
+${wst(96,194,1.36,`<path d="M-30-6Q-26-26-8-20Q4-34 16-20Q34-22 30-6Z" fill="#e6eef3"/><path d="M-14-16Q-6-12 2-18M10-14L18-10" stroke="#b4c8d4" stroke-width="2.200" fill="none" stroke-linecap="round"/>${kosz(0,0)}`)}
+${lupa(226,274,36,`<rect x="180" y="230" width="92" height="92" fill="#cfe8f1"/><path d="M180 262H272M180 296H272M212 230V320M250 230V320" stroke="#9cc8d8" stroke-width="3"/>`,'lp')}${niema(96,236,18)}${niema(314,160,18)}${niema(252,248,16)}
+${pigula(200,348,'poza ciałem go nie ma','#3d5a70',216)}`,TLO);
+// --- zasady na bloku: tablica, dwie osoby, gaziki na stole i zasada, gdy czegoś brakuje
+const blok=(P,z)=>{const g=n=>` data-t="${n}" style="cursor:pointer"`,ile=Object.values(z).filter(x=>x).length,w=[['przed',z.kie&&'10'],['w trakcie',z.kie&&'+10'],['na końcu','20']],o=z.sto;
+return scena(P,400,400,`Blok operacyjny. ${z.kie?'Na tablicy są trzy wpisy: przed 10, w trakcie plus 10, na końcu 20.':'Na tablicy jest tylko wynik z końca: 20.'} ${z.glo?'Osoba przy stole mówi na głos: dziesięć.':'Osoba przy stole liczy po cichu.'} ${z.zna?'Gaziki są jednakowe i mają niebieski znacznik.':'Gaziki są różnej wielkości i bez znacznika.'} ${o?'Zasada na ścianie: brak znaczy stop.':'Nie wiadomo, co robić, gdy czegoś brakuje.'} Zrobione zmiany: ${ile} z 4.`,
+`<g${g('kie')}>${kartka(20,18,222,150,w.map(([a,b],i)=>`${nap(38,82+i*33,a,16.5,CIE,'start')}${b?nap(224,82+i*33,b,18,z.kie?DOB:CIE,'end'):`<path d="M188 ${76+i*33}H224" stroke="${ZLY}" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 11"/>`}`).join(''),{tyt:'Gaziki'})}</g>
+<g${g('sto')}><circle cx="322" cy="92" r="60" fill="transparent"/>${o?`<path d="M303 32H341L366 57V95L341 120H303L278 95V57Z" fill="#3b1730" opacity=".14" transform="translate(2 5)"/><path d="M303 32H341L366 57V95L341 120H303L278 95V57Z" fill="#ffffff"/><path d="M306 39H338L359 60V92L338 113H306L285 92V60Z" fill="${ZLY}"/>${nap(322,83,'STOP',21,'#ffffff')}`:`<circle cx="322" cy="76" r="42" fill="#ffffff" opacity=".6"/><circle cx="322" cy="76" r="42" fill="none" stroke="${ZLY}" stroke-width="3.500" stroke-dasharray="7 8" stroke-linecap="round"/>${nap(322,90,'?',38,ZLY)}`}${nap(322,146,'gdy brakuje',16.5)}</g>
+${osoba(106,238,.98,{ms:1,cz:1,sk:SK.s,ub:FAR,pol:.25})}${osoba(312,238,.98,{ms:1,cz:1,sk:SK.j,ub:'#3f97a8',pol:.25})}
+<g${g('glo')}>${z.glo?`<path d="M144 246L166 226V250Z" fill="#ffffff"/><rect x="156" y="196" width="112" height="42" rx="21" fill="#ffffff"/>${nap(212,223,'„dziesięć!”',17,DOB)}`:`<path d="M146 244L164 230V248Z" fill="#ffffff" opacity=".7"/><rect x="158" y="206" width="66" height="34" rx="17" fill="#ffffff" opacity=".7"/><g fill="#3d5a70"><circle cx="176" cy="223" r="4"/><circle cx="191" cy="223" r="4"/><circle cx="206" cy="223" r="4"/></g>`}</g>
+${blat(312,400)}<g${g('zna')}>${z.zna?[56,128,200,272,344].map((x,i)=>gazik(x,354,i%2?5:-5,1.02,0)).join(''):`${gazik(56,350,-10,1.15,0,0)}${gazik(126,360,24,.6,0,0)}${gazik(192,350,40,.92,0,0)}${gazik(262,362,-20,.5,0,0)}${gazik(336,350,12,1.2,0,0)}`}</g>${ile===4?znak(382,318,1,14):''}`,{...TLO,blask:[200,220,220]})};
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=s.f===0?licz('b',s):s.f===1?(s.m==='poz'&&s.kon!=='zas'?poza('b'):brzuch('b',s)):blok('b',s.z)}}}
+
+// ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
-const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+const nowy=()=>({step:0,pyt:1,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
 let S=nowy();
 $('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
-$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+$('ktore').innerHTML=[1,2,3].map(i=>`<button data-p="${i}">${i}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt" id="pyt${i}"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
 document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
 $('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
 $('odp').textContent=INFO.odprawa;
 // Lista z kroku 5, pogrupowana według tego, kogo zapytać
 const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
  return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+// najbliższe pytanie bez odpowiedzi, najpierw dalsze, potem pominięte; 4 to krok „U nas”
+const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||4;
+// przewija tylko tyle, żeby było widać wyjaśnienie
+const pokaz=e=>{if(!e||!e.getClientRects().length)return;const r=e.getBoundingClientRect(),g=document.querySelector('nav').getBoundingClientRect().bottom;if(r.bottom>innerHeight-12||r.top<g)e.scrollIntoView({block:'nearest'})};
 const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
  KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
  sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
  document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
-  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h;e.className='fb '+(a===null?'':QS[i].o[a][1]?'dobrze':'zle')}});
  const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
- $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ $('score').textContent=an.length<3?'':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Wróć do pytań oznaczonych ×.`;
+ // Test pokazuje jedno pytanie naraz. Pozostałe są ukryte, ale zostają na stronie (czyta je katalog i powtórka).
+ [1,2,3].forEach(i=>{const a=S.q[i],w=a===null?0:QS[i].o[a][1]?1:2,b=$('ktore').children[i-1];$('pyt'+i).hidden=i!==S.pyt;b.textContent=[i,'✓','×'][w];b.className=['','yes','no'][w];b.setAttribute('aria-label',`Pytanie ${i}, ${['bez odpowiedzi','poprawnie','do poprawy'][w]}`);i===S.pyt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ const cel=dokad();$('nast').innerHTML=(cel>3?'Jak jest u was?':cel<=S.pyt?'Wróć do pominiętego':'Dalej')+' <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';$('nast').hidden=S.q[S.pyt]===null;
+ // Przycisk „dalej” pokazuje się dopiero po odpowiedzi. Kto chce pominąć pytanie, ma kroki u góry i numery pytań.
+ $('cta').hidden=S.q[0]===null;$('lis').hidden=!S.c.some(v=>v>0)&&S.c.includes(null);$('nota').hidden=S.step>0;$('notak').hidden=!S.step||!!$('karta').dataset.zat;
  document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
  $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
  try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
 const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
-const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{const o=$(id).closest('details');if(o)o.open=true;getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k],[data-p],[data-okno],[data-zamknij]');if(!b)return;const d=b.dataset;
+ if(d.okno)return $(d.okno).showModal();
+ if('zamknij'in d)return b.closest('dialog').close();
+ if(d.p)return pytanie(+d.p);
  if(d.go)return go(+d.go,1);
  if(d.k)return kopiuj(...d.k.split(' '));
  if(d.t)sim.act(S.s,d.t);
  if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
  if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
- draw()});
+ draw();if(d.a){const w=$('fb'+b.parentNode.dataset.q),n=$(b.parentNode.dataset.q==='0'?'cta':'nast');pokaz(n.getBoundingClientRect().bottom-w.getBoundingClientRect().top<innerHeight-170?n:w)}if(d.t)pokaz($('kom'))});
+const pytanie=i=>{S.pyt=i;draw();const h=$('q'+i);h.tabIndex=-1;h.focus({preventScroll:true});scrollTo(0,0)};
+$('nast').onclick=()=>{const i=dokad();i>3?go(4,1):pytanie(i)};
+document.querySelectorAll('dialog').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.close()}));
 $('reset').onclick=()=>{S.s=sim.start();draw()};
-$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+$('nowa').onclick=()=>{$('ono').close();S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
 addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
 const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
 const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
@@ -387,9 +514,6 @@ const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
 $('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
 addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
-// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
-if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
- for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
 draw();
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
 }
