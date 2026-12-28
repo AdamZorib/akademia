@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o myciu laktatora</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku dla położnych, pielęgniarek i pielęgniarzy neonatologicznych oraz doradczyń laktacyjnych o myciu laktatora. Uczestnik myje rozłożony zestaw krok po kroku, prowadzi rozmowę z mamą wcześniaka o jej własnym laktatorze i decyduje w trzech sytuacjach. Krótki test i pytania o własny oddział. Szkolenie, e-learning, laktator, odciąganie mleka, mleko matki, wcześniak, noworodek, Cronobacter, sepsa, wyparzanie, bezpieczeństwo pacjenta.">
+<style>
+/* Na ekranie jedna myśl, reszta schodzi z drogi. */
+:root{color-scheme:light dark;--bg:#fff;--card:#fff;--ink:#0f2438;--text:#3a5063;--dim:#566b7d;--line:#8195a6;--faint:#e3e9ee;--soft:#f3f6f8;--focus:#1a62d8;--accent:#006f70;--btn:#007773;--btnt:#fff;--ok:#08614c;--okb:#e6f6ee;--bad:#a3301e;--badb:#fff1ec;--gora:64px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-.022em;line-height:1.16;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.5vw,56px);line-height:1.05;letter-spacing:-.035em}h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.03em}h2.m{font-size:clamp(25px,2.8vw,34px)}h3{font-size:19px}
+h1:focus,h2:focus,h3:focus{outline:0}
+p{margin:.8em 0 0;max-width:62ch;color:var(--text)}strong{color:var(--ink)}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+button{font-family:inherit;font-size:17px;font-weight:600;line-height:1.35;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+section[hidden],[hidden]{display:none!important}
+.ik{display:inline-block;flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+/* Jeden wiersz u góry: znak akademii i pięć kroków. Pozostałe strony portalu są na stronie startowej. */
+html .aka{position:absolute;left:0;right:0;z-index:6;background:none;color:var(--ink);pointer-events:none;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+html .aka div{width:min(1100px,100% - max(6vw,40px));max-width:none;padding:0}html .aka a{display:none}
+html .aka .dom{display:inline-flex;pointer-events:auto;color:var(--ink);font-size:17px;font-weight:650;letter-spacing:-.02em;gap:10px;border:0;min-height:var(--gora)}html .aka .dom:focus-visible{outline-color:var(--focus)}
+html .aka .dom::before{content:"";width:28px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23008581' d='M13 5Q13 2 16 2h8q3 0 3 3v8h8q3 0 3 3v8q0 3-3 3h-8v8q0 3-3 3h-8q-3 0-3-3v-8H5q-3 0-3-3v-8q0-3 3-3h8Z'/%3E%3Cpath d='M2 21H13l4-7 5 13 4-8 2 2h10' stroke='%23fff' stroke-linejoin='round' fill='none' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Pięć kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg)}
+nav div{width:min(1100px,100% - max(6vw,40px));margin:auto;display:flex;justify-content:flex-end;gap:26px}
+nav button{background:none;border:0;padding:0;min-height:var(--gora);font-size:15.5px;font-weight:500;color:var(--dim);box-shadow:inset 0 -2px transparent}
+nav button.byl{color:var(--ink)}nav button[aria-current]{color:var(--accent);font-weight:700;box-shadow:inset 0 -3px var(--btn)}
+@media(max-width:759px){html .aka{position:static}html .aka .dom{min-height:52px}nav div{gap:6px;padding-bottom:8px;display:grid;grid-template-columns:1.35fr 1.05fr 1.2fr .8fr .85fr;justify-content:stretch}nav button{min-height:44px;font-size:13.5px;letter-spacing:-.02em;text-align:center;border-top:3px solid var(--faint);box-shadow:none}nav button.byl{border-color:var(--line)}nav button[aria-current]{border-color:var(--btn);box-shadow:none}}
+/* Miejsce na treść */
+main{width:min(1100px,100% - max(6vw,40px));margin:18px auto 0}
+main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{from{opacity:0;transform:translateY(8px)}}
+.in{padding:0}.two{display:grid;gap:26px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center}.two.top{align-items:start}}
+.note{font-size:14.5px;color:var(--dim)}
+/* Krok 1: historia i jedno pytanie */
+.hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
+@media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
+@media(max-width:759px){.hist{margin:0 -8px}}
+.meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
+.dec h2{font-size:clamp(26px,2.8vw,36px)}.art{margin-top:28px}.art .pic svg{max-height:320px}@media(max-width:759px){.art .pic svg{max-height:270px}}
+.os{list-style:none;margin:20px 0 0;padding:0}.os li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 16px;padding-bottom:14px}.os b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* Przyciski */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:99px;padding:13px 26px;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px}
+#cta,#nast{scroll-margin:0 0 24px}
+.link{background:none;border:0;padding:0;color:var(--accent);text-align:left}
+.dal{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:28px}
+@media(max-width:759px){.go{width:100%}}
+@media(hover:hover){.link:hover{text-decoration:underline;text-underline-offset:4px}.go:hover{filter:brightness(.93)}}
+/* Odpowiedzi. Znaki ✓ i × są w stylu, żeby nie trafiały do tekstu przycisku. */
+.pic svg{display:block;width:100%;max-width:440px;max-height:460px;margin:auto}.pic text{font-size:17px;font-weight:600}.pic svg>rect:first-child{stroke:none;fill:var(--pole)}.art .pic svg>rect:first-child{fill:none}
+.opt{display:grid;gap:10px;margin-top:26px}
+.opt button{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;background:var(--soft);border:2px solid transparent;border-radius:16px;padding:16px 18px;min-height:64px;font-weight:550}
+.opt button.yes{background:var(--okb);color:var(--ok);border-color:var(--ok)}.opt button.yes::after{content:"✓"}.opt button.no{background:var(--badb);color:var(--bad);border-color:var(--bad)}.opt button.no::after{content:"×"}.opt button::after{font-size:21px;font-weight:700}
+@media(hover:hover){.opt button:not(.yes):not(.no):hover{border-color:var(--line)}}
+.fb{margin-top:22px;color:var(--text);scroll-margin:90px 0 20px}.fb:empty{display:none}.fb b{display:block;font-size:20px;letter-spacing:-.02em;color:var(--ink)}.fb.dobrze b{color:var(--ok)}.fb.zle b{color:var(--bad)}
+/* Krok 2: rysunek pierwszy, obok sterowanie */
+#s1 .air .in>h2{margin-bottom:22px}#s1>.in>p{max-width:70ch;margin-top:26px!important;font-size:14.5px;color:var(--dim)}
+#pic1.pic{background:var(--pole);border-radius:28px;padding:14px}
+.ctl,#s1 #wyb{display:grid;gap:9px}#s1 #wyb:not(:empty){margin:0 0 9px}
+.ctl button,#s1 #wyb button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--soft);border:2px solid transparent;border-radius:14px;padding:12px 16px;min-height:54px;text-align:left;font-weight:600}
+.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%;color:var(--accent)}.ctl button[aria-pressed=true],#s1 #wyb button[aria-pressed=true]{background:var(--okb);color:var(--ok);border-color:var(--ok)}.ctl button[aria-pressed=true] span{color:inherit}
+.fazy{display:flex;flex-wrap:wrap;gap:2px 20px;margin:-10px 0 20px;padding:0;list-style:none;font-size:15px;color:var(--dim)}.fazy li[aria-current]{color:var(--accent);font-weight:700}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:0 0 16px}.read dt{font-size:14.5px;color:var(--dim)}.read dd{margin:0;font-size:22px;font-weight:700;letter-spacing:-.03em;line-height:1.2}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+#s1 .fb{color:var(--ink);font-weight:550;margin-top:0}
+@media(max-width:759px){#s1 #pic1.pic{padding:10px;margin:0 -8px}#s1 #pic1.pic svg{max-height:42vh}}
+/* Krok 3: duże zdanie, wykres, stan nagły, cztery sytuacje */
+.hero{padding:clamp(14px,4vw,48px) 0 0}.hero{position:relative}.hero::before{content:"";position:absolute;z-index:-1;inset:-140px 0 -40px;background:radial-gradient(38% 50% at 40% 36%,var(--s1),transparent),radial-gradient(36% 46% at 63% 30%,var(--s2),transparent);opacity:.2;pointer-events:none}
+.hero h2{font-size:clamp(33px,5vw,58px);line-height:1.05;letter-spacing:-.036em;max-width:17ch}.hero p:not(.note){font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin-top:22px;max-width:56ch}
+.wykres{margin-top:34px}.wykres>.miara{margin-top:0}
+@media(min-width:960px){.hero.obok{display:grid;grid-template-columns:7fr 5fr;gap:0 72px;grid-template-rows:auto 1fr}.hero.obok>*{grid-column:1}.hero.obok .wykres{grid-column:2;grid-row:1/4;align-self:center;margin-top:0}.hero.obok .miara{margin:0}.hero.obok h2{font-size:52px}}
+.miara{margin:34px 0 0;display:grid;gap:20px;max-width:760px}.miara dt{font-weight:650}.miara dd{margin:7px 0 0;color:var(--text)}.miara i{display:block;height:26px;border-radius:8px;background:var(--btn);margin-bottom:5px}.miara .pusta{background:none;border:2.5px dashed var(--btn)}.miara .zle i{background:var(--bad)}.miara .zle i.pusta{background:none;border-color:var(--bad)}.miara .zle span{color:var(--bad);font-weight:700}
+.nagle{margin-top:clamp(44px,6vw,76px);border-radius:28px;background:var(--badb);padding:clamp(24px,4vw,48px)}.nagle h2{font-size:clamp(25px,2.8vw,34px);color:var(--bad);max-width:24ch}.nagle h2 .ik{display:block;width:34px;height:34px;margin-bottom:12px}.nagle h3{margin-top:30px}.nagle>p{font-size:15.5px;color:var(--ink)}
+@media(max-width:759px){.nagle{margin-left:-8px;margin-right:-8px}}
+.obj{list-style:none;margin:20px 0 0;padding:0;columns:2;column-gap:24px;font-weight:600}.obj li{break-inside:avoid;padding:4px 0;line-height:1.3}@media(min-width:900px){.obj{columns:3}}
+.kogo{margin:22px 0 0}.kogo div{display:grid;gap:2px 34px;padding:14px 0;border-top:1px solid var(--bad)}.kogo dt{color:var(--ink)}.kogo dd{margin:0;font-weight:700;color:var(--bad)}@media(min-width:760px){.kogo div{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.kroczki{margin:18px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:14px;max-width:66ch}.kroczki li{counter-increment:n;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}.kroczki li::before{content:counter(n);font-weight:700;font-size:20px;line-height:1.3;color:var(--bad)}
+.blok{margin-top:clamp(44px,6vw,76px)}
+.ikony{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:30px 52px}@media(min-width:680px){.ikony{grid-template-columns:1fr 1fr}}
+.ikony li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 16px;align-items:start}.ikony .ik{width:36px;height:36px;color:var(--accent);stroke-width:1.5}.ikony b{display:block;font-size:19px;line-height:1.3;letter-spacing:-.015em}.ikony span{display:block;color:var(--text)}.ikony strong{display:block;color:var(--accent);font-weight:650}
+.wiecej{border-bottom:1px solid var(--faint)}.zw{border-top:1px solid var(--faint)}.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:62px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font-size:28px;font-weight:300;color:var(--accent)}.zw[open] summary::after{content:"−"}.zw[open]{padding-bottom:22px}.zw summary+p{margin-top:0}
+.lista{margin:0;padding:0 0 0 1.1em;color:var(--text);max-width:66ch}.lista li{margin-top:.45em}.lista li:first-child{margin-top:0}
+/* Krok 4: jedno pytanie naraz */
+.quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ktore{display:flex;gap:8px;margin-bottom:26px}#ktore button{width:44px;border:0;border-radius:50%;background:var(--soft);padding:0;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
+.pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* Krok 5 */
+#chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
+.nastepna{display:flex;align-items:center;gap:20px;margin-top:clamp(44px,6vw,76px);color:var(--ink);text-decoration:none}.nastepna svg{width:112px;height:112px;border-radius:22px;flex:none}.nastepna small{display:block;font-size:15px;color:var(--dim)}.nastepna b{font-size:clamp(20px,2.4vw,27px);line-height:1.2;letter-spacing:-.022em}
+.konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+/* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
+.pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
+#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+@media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
+/* Stopka i okna */
+footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items:start;gap:4px 40px;font-size:14px}footer p{margin:0;color:var(--dim);max-width:78ch;padding-top:11px}footer .link{font-size:14.5px;flex:none}@media(max-width:759px){footer{flex-direction:column}}
+.gora{display:flex;justify-content:space-between;align-items:center;gap:14px}.gora h2{font-size:26px}dialog{background:var(--card);color:var(--ink);border:0;border-radius:28px;padding:28px;width:min(94%,620px);max-height:88vh;overflow:auto}dialog::backdrop{background:#071d32a6}dialog .gora button{background:none;border:0;width:44px;padding:0;display:grid;place-items:center}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis,footer,.licz{display:none!important}main,main>section{width:auto;margin:0;padding:0;border:0;box-shadow:none}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:12.6pt/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:10pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1,#karta h2{letter-spacing:-.02em}#karta p,#karta a{color:#000}#karta h1{font-size:28pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg[width]{width:auto;height:auto;max-width:100%;margin:auto}#karta svg text{font-size:17px;font-weight:600}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:16.5pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font-size:19pt;line-height:1;font-weight:700}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+/* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
+.kd #karta.gk{font-size:11.6pt;line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Tylko ta lekcja */
+#wyb{display:grid;gap:10px}
+:root{--hist0:#ffe4dd;--hist1:#efbfd2;--hist2:#f4d5e2;--pole:#ffede9;--s1:#d65f8f;--s2:#ffd8cf}
+.mycie .kroczki li::before{color:var(--accent)}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#331d3b;--hist1:#4e224e;--hist2:#402044}}
+:root[data-theme=dark]{--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#331d3b;--hist1:#4e224e;--hist2:#402044}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+.oc{position:relative;z-index:7;background:#ffe9a8;color:#3b2a05;margin:0;max-width:none;padding:8px max(4vw,16px);font:500 14.5px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;text-align:center}.oc a{color:inherit;text-underline-offset:3px}@media print{.oc{display:none!important}}
+</style>
+<p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div></div>
+<script>
+{const N='86',K='akademia-postep';
+if(window.name==='podglad'){for(const e of document.querySelectorAll('.aka,.oc'))e.hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+ <div class="hist air">
+  <p class="meta">Lekcja 86 · 5 minut · wersja próbna</p>
+  <h1>Laktator moczył się w&nbsp;misce</h1>
+<p>USA, 2016 rok. Dziewczynka urodzona w&nbsp;29. tygodniu ciąży leży na intensywnej terapii noworodka. Mama odciąga dla niej mleko dwoma laktatorami: szpitalnym i&nbsp;własnym. Zestaw szpitalny jest myty od razu i&nbsp;dokładnie suszony. Własny zwykle moczy się w&nbsp;wodzie z&nbsp;płynem do pięciu godzin, bez szorowania i&nbsp;wyparzania. Potem mama go płucze i&nbsp;suszy.</p>
+<p>W&nbsp;21. dniu życia dziecko zaczyna chorować na sepsę. Tę samą bakterię laboratorium znajduje w&nbsp;zaworkach własnego laktatora i&nbsp;w&nbsp;zamrożonym mleku. Zakażenie trwale uszkadza mózg dziewczynki.</p>
+  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy. Bakterię znaleziono w&nbsp;zaworkach, a&nbsp;w&nbsp;zbadanych miskach jej nie było. Nie wiadomo, skąd się wzięła ani czy ktoś pokazał mamie, jak myć laktator.</p>
+ </div>
+ <div class="dec">
+  <h2>Mama wcześniaka odciąga mleko laktatorem z&nbsp;Twojego oddziału. Zestaw jest czysty i&nbsp;suchy. Co jeszcze robisz?</h2>
+  <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+  <div class="dal"><button class="go" data-go="1" id="cta">Umyj laktator krok po kroku <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+ </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Po odciąganiu</li><li>Rozmowa z&nbsp;mamą</li><li>Trzy sytuacje</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Dom, pora i&nbsp;rozmowy w&nbsp;ćwiczeniu są wymyślone. Liczba bakterii na rysunku jest umowna, bo źródła jej nie podają. Laktator mamy może mieć inne części, dlatego zajrzyjcie razem do jego instrukcji.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
+</section>
+
+<section id="s2">
+  <div class="hero obok">
+    <h2>W&nbsp;resztkach mleka bakterie szybko się mnożą</h2>
+    <p>Miska z&nbsp;wodą i&nbsp;płynem wygląda jak początek mycia. Dopóki nikt nie wyszoruje części, mleko może zostać w&nbsp;zaworku, a&nbsp;bakterie mają czas. To nasz wniosek. Raport mówi, że zestaw był zabrudzony bakterią i&nbsp;niedostatecznie umyty lub odkażony.</p>
+    <div class="wykres"><dl class="miara">
+      <div><dt>Zestaw szpitalny</dt><dd><i style="width:7%"></i><span>umyty od razu</span></dd></div>
+      <div><dt>Własny zestaw mamy</dt><dd><i style="width:100%"></i><span>do 5 godzin w&nbsp;misce</span></dd></div>
+    </dl>
+    <p class="note">Czas od odciągania do mycia. Schemat bez skali.</p></div>
+    <p><strong>Mama może dalej odciągać mleko.</strong> Według autorów mleko kobiece to idealny pokarm dla prawie wszystkich niemowląt, a&nbsp;personel powinien dać rodzicom szczegółowe wskazówki, jak czysto je odciągać.</p>
+  </div>
+  <div class="nagle">
+    <h2><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg>Kiedy wołać pomoc do noworodka</h2>
+    <p><strong>Na oddziale przy każdym z&nbsp;tych objawów, także przy wolnym tętnie, od razu wołaj lekarza.</strong> Zostań przy dziecku i&nbsp;nie czekaj na kolejny objaw.</p>
+    <dl class="kogo">
+      <div><dt>Nie oddycha prawidłowo</dt><dd>Zacznij resuscytację i&nbsp;wołaj zespół, w&nbsp;domu 112</dd></div>
+      <div><dt>Jest siny, szary, blady lub wiotki, źle oddycha, ma przerwy w&nbsp;oddychaniu lub drgawki albo trudno go obudzić</dt><dd>Zespół resuscytacyjny, w&nbsp;domu 112</dd></div>
+      <div><dt>Ma 38°C lub więcej albo mniej niż 36°C</dt><dd>Z&nbsp;domu od razu do szpitala, nawet gdy wygląda dobrze</dd></div>
+      <div><dt>Nie chce jeść, jest ospały albo ciągle płacze</dt><dd>Z&nbsp;domu od razu do lekarza, a&nbsp;gdy przychodnia jest zamknięta, na SOR</dd></div>
+      <div><dt>Ma taką temperaturę i&nbsp;choć jeden inny objaw albo szybko robi się gorzej</dt><dd>W&nbsp;domu 112</dd></div>
+    </dl>
+    <p>O&nbsp;laktator zapytasz później, a&nbsp;o&nbsp;zapasie mleka zdecyduje lekarz.</p>
+    <p>Objawy i&nbsp;progi temperatury podają CDC i&nbsp;brytyjska NHS. Kogo wezwać, to nasza rada, a&nbsp;nie treść raportu. Pierwszeństwo ma procedura oddziału.</p>
+  </div>
+  <div class="blok mycie">
+    <h2 class="m">Mycie po każdym użyciu</h2>
+    <p>Kroki według CDC. Możesz przejść je z&nbsp;mamą.</p>
+    <ol class="kroczki"><li><span><strong>Rozłóż</strong> wszystkie części, które dotykają piersi lub mleka.</span></li><li><span><strong>Opłucz pod bieżącą wodą.</strong> Trzymaj je w&nbsp;ręku, nie kładź w&nbsp;zlewie.</span></li><li><span><strong>Jak najszybciej umyj</strong> w&nbsp;gorącej wodzie z&nbsp;płynem, w&nbsp;czystej misce tylko do rzeczy do karmienia. Szoruj tak, jak pozwala producent, szczotką tylko do tego. Potem opłucz. Może też być zmywarka, jeśli części ją znoszą.</span></li><li><span><strong>Wyparz lub wygotuj.</strong> Dla wcześniaka, noworodka i&nbsp;dziecka chorego lub leżącego w&nbsp;szpitalu <strong>przed każdym użyciem</strong>. To polskie zalecenie. CDC pisze: co najmniej raz dziennie.</span></li><li><span><strong>Wysusz do końca</strong> na czystym ręczniku. Nie wycieraj ścierką.</span></li><li><span><strong>Schowaj suche.</strong> Miskę i&nbsp;szczotkę też opłucz i&nbsp;wysusz. Przed następnym odciąganiem umyj ręce.</span></li></ol>
+    <p>Polskie zalecenie wydało Centrum Nauki o&nbsp;Laktacji. W&nbsp;domu radzi wrzątek lub parę, bez środków chemicznych. Jak często wyparzać u&nbsp;Was, ustala oddział.</p>
+  </div>
+  <div class="blok">
+    <h2 class="m">Co łatwo przeoczyć</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><b>Widzisz tylko laktator szpitalny</b><span>O&nbsp;domowym dowiesz się od mamy.</span><strong>Zapytaj: „Czym jeszcze pani odciąga i&nbsp;jak wygląda potem mycie?”.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14l-2 18H7zM6 10h12"/></svg><div><b>Części leżą w&nbsp;zlewie</b><span>Bakterię znaleziono też w&nbsp;odpływie zlewu kuchennego w&nbsp;domu mamy. Raport nie wyjaśnia, skąd się tam wzięła.</span><strong>Pokaż płukanie w&nbsp;ręku i&nbsp;osobną miskę.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18v12H3zM9 8V4h6v4M12 11v6M9 14h6"/></svg><div><b>Do woreczka trafiają wilgotne części</b><span>W&nbsp;innym zdarzeniu zestaw myto i&nbsp;odkażano, ale czasem składano jeszcze wilgotny.</span><strong>Składajcie dopiero zupełnie suchy.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2.600A4.500 4.500 0 0 1 20 9c0 6-8 11-8 11z"/></svg><div><b>Mama boi się dalej odciągać</b><span>Jej mleko jest dla dziecka cenne, a&nbsp;mycie można przećwiczyć.</span><strong>Powiedz jej to i&nbsp;umyjcie zestaw razem.</strong></div></li>
+    </ul>
+  </div>
+  <div class="blok wiecej">
+    <details class="zw"><summary><h3>Co wiadomo o&nbsp;tej bakterii, a&nbsp;czego nie</h3></summary>
+      <p>To <i>Cronobacter sakazakii</i>. Szczepy z&nbsp;mleka i&nbsp;od dziecka były nie do odróżnienia, poza najwcześniejszą próbką mleka. W&nbsp;dwóch miskach z&nbsp;domowej kuchni jej nie było. Pierwotne źródło jest nieznane.</p>
+      <p>Raport z&nbsp;2023 roku podpowiada szpitalom, by przy wypisie dawały instrukcję i&nbsp;osobną miskę. Na część pytań o&nbsp;mycie laktatorów nie ma jeszcze badań.</p></details>
+    <details class="zw"><summary><h3>Jak często to się zdarza</h3></summary>
+      <p>Rzadko. CDC szacuje, że w&nbsp;USA jest około 18 ciężkich zakażeń rocznie u&nbsp;niemowląt, ze wszystkich źródeł. Prawdziwej liczby nikt nie zna. Danych z&nbsp;Polski nie znaleźliśmy.</p></details>
+    <details class="zw"><summary><h3>Co mówi polski standard</h3></summary>
+      <p>Gdy mama i&nbsp;dziecko są rozdzieleni, szpital zapewnia sprzęt do odciągania mleka i&nbsp;uczy, jak z&nbsp;niego korzystać. O&nbsp;myciu i&nbsp;odkażaniu laktatora nic w&nbsp;standardzie nie znaleźliśmy.</p></details>
+  </div>
+  <div class="dal"><button class="go" data-go="3">Przejdź do testu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+</section>
+
+<section id="s3">
+  <div class="quiz">
+    <div id="ktore" role="group" aria-label="Pytania testu"></div>
+    <h2 class="cichy">Test</h2>
+    <div id="quiz"></div>
+    <p id="score" aria-live="polite"></p>
+    <div class="dal"><button class="go" id="nast"></button></div>
+  </div>
+</section>
+
+<section id="s4">
+  <div class="hero"><h2>Jak jest u&nbsp;was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div id="chk"></div>
+  <div class="blok" id="lis">
+    <h2 class="m">Lista do wyjaśnienia</h2>
+    <div class="txt" id="out" tabindex="0"></div>
+    <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+  </div>
+  <div class="blok">
+    <h2 class="m">Opowiedz o&nbsp;tym na odprawie</h2>
+    <p>Mamy gotowy tekst na minutę i&nbsp;kartę A4 na tablicę.</p>
+    <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę</button><span id="cp2" aria-live="polite"></span></div>
+    <details class="zw" id="dodp"><summary><h3>Zobacz tekst</h3></summary><div class="txt" id="odp" tabindex="0"></div></details>
+  </div>
+  <a class="nastepna" href="../87-plaster-na-skorze/index.html"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="o87a" gradientTransform="rotate(25.7 .5 .5)"><stop stop-color="#e89a6c"/><stop offset="1" stop-color="#a8485a"/></linearGradient><linearGradient id="o87b" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff0c9"/></linearGradient><radialGradient id="o87c" cx="0.44000000000000006" cy="0" r=".9"><stop stop-color="#fff0c9" stop-opacity=".75"/><stop offset="1" stop-color="#fff0c9" stop-opacity="0"/></radialGradient></defs><rect width="400" height="400" fill="url(#o87a)"/><rect width="400" height="400" fill="url(#o87c)"/><path transform="translate(200 206) rotate(7.3) scale(1.5)" d="M0 128C-150 40-148-104-66-104-28-104-8-78 0-56 8-78 28-104 66-104 148-104 150 40 0 128Z" fill="#fff0c9" opacity="0.35"/><path transform="translate(200 210) rotate(7.3) scale(1.16)" d="M0 128C-150 40-148-104-66-104-28-104-8-78 0-56 8-78 28-104 66-104 148-104 150 40 0 128Z" fill="#e89a6c" opacity="0.6"/><path transform="translate(200 214) rotate(7.3) scale(0.8)" d="M0 128C-150 40-148-104-66-104-28-104-8-78 0-56 8-78 28-104 66-104 148-104 150 40 0 128Z" fill="url(#o87b)" opacity="1"/></svg><span><small>Następna lekcja</small><b>Nowy plaster z&nbsp;fentanylem co rano</b></span></a>
+  <div class="dal konc"><a class="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" href="../../powtorka.html">Pięć pytań na dziś</a><button class="link" data-okno="ono">Zacznij tę lekcję od nowa</button></div>
+</section>
+
+<footer><div><p id="nota">Zdarzenie opisało w&nbsp;lipcu 2017 roku CDC, amerykańska agencja zdrowia publicznego. To wersja próbna: przed użyciem w&nbsp;szkoleniu muszą ją sprawdzić neonatolog, położna lub doradczyni laktacyjna oraz specjalista do spraw zakażeń szpitalnych.</p><p id="notak" hidden>Wersja próbna. Przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista.</p><p>Pomysł i&nbsp;realizacja: Adam Birosz + AI</p></div><button class="link" data-okno="ozr">Źródła</button></footer>
+
+<dialog id="ozr" aria-labelledby="hzr"><div class="gora"><h2 id="hzr">Źródła i&nbsp;zastrzeżenia</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <div id="zrodla">
+    <p>Zdarzenie: CDC, MMWR, <a href="https://www.cdc.gov/mmwr/volumes/66/wr/mm6628a5.htm">„Notes from the Field: Cronobacter sakazakii Infection Associated with Feeding Extrinsically Contaminated Expressed Human Milk to a&nbsp;Premature Infant, Pennsylvania, 2016”</a>, 21 lipca 2017, 66(28):761–762. Odczyt 28 grudnia 2026.</p>
+    <p>Inne zdarzenia i&nbsp;liczba zakażeń w&nbsp;USA: <a href="https://www.cdc.gov/mmwr/volumes/72/wr/mm7209a2.htm">MMWR z&nbsp;3 marca 2023</a>, 72(9):223–226, oraz <a href="https://www.cdc.gov/mmwr/volumes/67/wr/mm6744a7.htm">MMWR z&nbsp;9 listopada 2018</a>, 67(44):1248–1249.</p>
+    <p>Mycie i&nbsp;odkażanie: CDC, <a href="https://www.cdc.gov/hygiene/pdf/breastpumpkit-clean-508.pdf">„How to Keep Your Breast Pump Kit Clean”</a> i&nbsp;<a href="https://www.cdc.gov/hygiene/about/about-breast-pump-hygiene.html">strona o&nbsp;czyszczeniu laktatorów</a> z&nbsp;12 września 2024.</p>
+    <p>Objawy: CDC, <a href="https://www.cdc.gov/cronobacter/about/index.html">„About Cronobacter Infection”</a>, 29 września 2025. Progi temperatury i&nbsp;groźne objawy: NHS, <a href="https://www.nhs.uk/conditions/baby/health/is-your-baby-or-toddler-seriously-ill/">„Is your baby or toddler seriously ill?”</a>, 6 sierpnia 2026, licencja <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
+    <p>Polska: <a href="https://eli.gov.pl/api/acts/DU/2026/1140/text/I/D20261140.pdf">standard organizacyjny opieki okołoporodowej</a>, Dz.U. 2026 poz. 1140, część XIV, ust. 5 pkt 8. Częstość odkażania podajemy za <a href="https://www.mp.pl/pacjent/pediatria/karmienie-piersia/239763,wzmozona-higiena-laktatora-szczegolne-warunki-w-okresie-pandemii-covid-19">artykułem zespołu Centrum Nauki o&nbsp;Laktacji</a> w&nbsp;serwisie Medycyny Praktycznej z&nbsp;22 czerwca 2020 (czas pandemii COVID-19).</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: wyjaśnienie, dlaczego szkodzi długie moczenie, pytanie z&nbsp;pierwszego kroku, rozmowa z&nbsp;mamą, całe ćwiczenie, rady przy czterech sytuacjach, sytuacje w&nbsp;teście, podział objawów na pilne i&nbsp;bardzo pilne, to, kogo wezwać, oraz prośby na karcie.</p>
+    <p>Źródło: CDC, amerykańska agencja zdrowia publicznego. Oryginał jest dostępny za darmo na stronie <a href="https://www.cdc.gov/">cdc.gov</a> i&nbsp;<a href="https://www.cdc.gov/other/agencymaterials.html">wolno z&nbsp;niego korzystać</a>. Nie oznacza to, że CDC, amerykański resort zdrowia (HHS) lub rząd USA popiera lub poleca tę lekcję. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. CDC go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić neonatolog oraz położna lub doradczyni laktacyjna i specjalista do spraw zakażeń szpitalnych. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+  </div>
+</dialog>
+<dialog id="ono" aria-labelledby="hno"><div class="gora"><h2 id="hno">Zacząć od nowa?</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p>Znikną odpowiedzi, wynik testu i&nbsp;lista z&nbsp;tej lekcji. Postęp w&nbsp;innych lekcjach zostanie.</p>
+  <div class="dal"><button class="go" id="nowa">Wyczyść i&nbsp;zacznij</button></div>
+</dialog>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="neonatolog oraz położna lub doradczyni laktacyjna i specjalista do spraw zakażeń szpitalnych" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'86',lista:'Mycie laktatorów: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: zapytajcie dziś jedną mamę, czym odciąga mleko w domu i co byłoby jej potrzebne, żeby łatwiej myć zestaw.',karta:'Karta dla neonatologii i położnictwa',ciasno:1,
+odprawa:`W USA wcześniak zachorował na sepsę w 21. dniu życia. Tę samą bakterię znaleziono w zaworkach laktatora mamy i w zamrożonym mleku. Zestaw szpitalny myto od razu. Własny zwykle moczył się w misce do pięciu godzin i nie był szorowany. Nie wiadomo, skąd wzięła się bakteria ani czy ktoś pokazał mamie, jak myć laktator.
+
+Prosimy o sześć rzeczy:
+1. Mama odciąga mleko? Pytamy też o jej własny laktator. Zachęcamy, żeby odciągała dalej: jej mleko jest dla dziecka cenne.
+2. Pokazujemy mycie na jej zestawie, zanim zacznie go używać. Dajemy instrukcję do domu.
+3. Po każdym użyciu: rozłożyć, opłukać pod bieżącą wodą, od razu wyszorować w osobnej misce, nie w zlewie, i znów opłukać.
+4. Umyty zestaw wyparzyć, dla wcześniaka i dziecka w szpitalu przed każdym użyciem, chyba że oddział ustalił inaczej. Wysuszyć do końca, nie wycierać ścierką.
+5. Noworodek jest siny, blady lub wiotki, źle oddycha, ma drgawki, trudno go obudzić? Zespół resuscytacyjny, w domu 112. Nie oddycha prawidłowo? Od razu resuscytacja.
+6. Noworodek ma 38°C lub więcej, mniej niż 36°C, nie chce jeść, jest ospały albo ciągle płacze? Od razu lekarz. Rodzicom mówimy: z taką temperaturą od razu do szpitala, z innym objawem od razu do lekarza lub na SOR, z jednym i drugim 112.
+
+Czy każda mama, która dziś odciąga mleko, dostała od nas instrukcję mycia?`};
+const QS=[
+ {o:[['Nic więcej, bo o ten laktator dobrze dbamy',0,'O ten tak.','Mama może mieć w domu drugi, a jego nie widzisz. W opisanym zdarzeniu bakteria była właśnie we własnym zestawie.'],
+     ['Pytam o jej własny laktator i pokazuję mycie',1,'Tak.','O domowym zestawie dowiesz się tylko od mamy. Pokaż, jak go myć, i daj instrukcję, do której zajrzy w nocy.'],
+     ['Proszę, żeby odciągała mleko tylko na oddziale',0,'To byłoby dla niej trudne.','Mama wraca do domu, a mleko jest potrzebne codziennie. Łatwiej zadbać o to, żeby drugi zestaw też był czysty.']]},
+ {q:'Wcześniak na Twoim oddziale ma trzy tygodnie i dotąd miał się dobrze. Dziś nie chce jeść, jest ospały i ma gorączkę. Co robisz?',
+  o:[['Karmię wolniej i sprawdzam go przy następnym karmieniu',0,'To za długo.','U noworodka tak może zaczynać się ciężkie zakażenie. Wystarczy jeden z tych objawów, żeby wezwać lekarza.'],['Najpierw pytam mamę, jak myła laktator',0,'To pytanie może poczekać.','Teraz liczy się dziecko. Przyczyny poszukacie później, razem z lekarzem i bez obwiniania mamy.'],['Od razu wołam lekarza i zostaję przy dziecku',1,'Tak.','Jest siny, blady lub wiotki, źle oddycha, ma drgawki albo trudno go obudzić? Wołaj zespół resuscytacyjny. Nie oddycha prawidłowo? Zacznij resuscytację.']]},
+ {q:'Mama mówi: „W nocy tylko płuczę części i chowam do lodówki. Myję rano”. Co odpowiadasz?',
+  o:[['„Zimno nie zatrzyma bakterii. Poszukajmy łatwiejszego sposobu”',1,'Tak.','CDC dopuszcza trzymanie opłukanych części w lodówce przez kilka godzin. Dodaje jednak, że żadne badania nie potwierdziły, że to bezpiecznie zastępuje mycie. Przy wcześniaku mycie po każdym użyciu jest szczególnie ważne. Może pomóc drugi zestaw albo zmywarka. To już nasza podpowiedź.'],['„Świetnie, w lodówce bakterie się nie mnożą, więc to wystarczy”',0,'Lodówka ich nie zatrzymuje.','Doceń, że mama dba o zestaw w środku nocy. Pomóż jej znaleźć sposób, żeby umyć go od razu.'],['„To proszę w nocy nie odciągać mleka”',0,'Mama potrzebuje pomocy, a nie zakazu.','Jej mleko jest dla dziecka cenne. Zapytaj, co w nocnym myciu jest najtrudniejsze.']]},
+ {q:'Mama wcześniaka z Twojego oddziału pyta, jak często wyparzać laktator. Czytała, że raz dziennie. Co mówisz?',
+  o:[['„Skoro dokładnie go pani myje, wyparzać nie trzeba”',0,'Mycie to pierwszy krok.','Wyparzanie usuwa więcej bakterii. CDC szczególnie zaleca je, gdy dziecko urodziło się za wcześnie.'],['„Dla dziecka w szpitalu przed każdym użyciem”',1,'Tak, jeśli Twój oddział nie ustalił inaczej.','Tak radzi polskie Centrum Nauki o Laktacji. CDC pisze: co najmniej raz dziennie, a szczegóły zostawia szpitalom. Nie wiesz, co obowiązuje u Was? Zapytaj neonatologa lub zespół kontroli zakażeń.'],['„Tak, raz dziennie wystarczy każdemu dziecku”',0,'CDC pisze: co najmniej raz dziennie.','Polskie zalecenie dla wcześniaka i dziecka w szpitalu jest ostrzejsze.']]}];
+const LE='lekarz kierujący oddziałem',KO='położna lub pielęgniarka oddziałowa, położny lub pielęgniarz oddziałowy',ZA='zespół kontroli zakażeń szpitalnych';
+const CH=[['Czy pytamy każdą mamę, która odciąga mleko, czy używa też własnego laktatora?',KO],['Czy ktoś pokazuje mamie mycie na jej własnym zestawie, zanim zacznie go używać?',KO],['Czy mama dostaje do ręki instrukcję mycia własnego laktatora?',KO],['Czy w miejscu do odciągania jest osobna miska, szczotka i czyste miejsce do suszenia?',KO],['Czy mamy zapisane, jak często wyparzać zestaw dla wcześniaka?',ZA],['Czy rodzice wiedzą przed wypisem, przy jakich objawach dzwonić pod 112, a z jakimi jechać do lekarza jeszcze tego samego dnia?',LE]];
+
+// Ćwiczenie. f: 0 zestaw po odciąganiu, 1 rozmowa, 2 sytuacje.
+// x = gdzie jest zestaw: st stół, mi miska, zl zlew, kr kran, sz mycie, wy wyparzanie, wo mokry woreczek, su suszenie; h = godziny w misce, mx = najdłużej w misce, br = był w misce, zlewie lub mokrym woreczku od ostatniego mycia, u = umyty, w = wyparzony
+// q = ostatnie pytanie do mamy, p = 1 po pytaniach; kie, pok, kar = pomoc dla mamy; n = numer sytuacji, o = odpowiedź
+const ile86=s=>({st:3,mi:s.h>3?24:s.h>1?14:7,zl:9,kr:s.br?6:2,sz:1,wy:0,wo:s.w?5:12,su:s.w?0:1})[s.x];
+const CO=['mis','zle','kra','szc','wyp','sus','wor'];
+const DOK={st:['mis','zle','kra'],mi:['mis','kra'],zl:['kra'],kr:['szc','wor'],sz:['wyp','sus','wor'],wy:['sus','wor'],wo:['kra'],su:['wyp']};
+const wolno=(s,t)=>s.f===0&&DOK[s.x].includes(t)&&!(t==='mis'&&s.h>4)&&!(s.x==='su'&&s.w);
+const gotowe=s=>s.f===0&&s.x==='su'&&!!s.w;
+const PY=[['„Czy myje pani laktator?”',['„Tak, myję.”'],'Mama odpowiada szczerze, a Ty dalej nie wiesz, czym odciąga w domu i jak to myje. Takie pytanie może też zabrzmieć jak zarzut.'],
+ ['„Czy nasz laktator dobrze działa?”',['„Tak, dziękuję.”'],'Wiesz tylko o laktatorze szpitalnym. O domowym mama nie wspomniała, bo nikt o niego nie zapytał.'],
+ ['„Czym jeszcze pani odciąga i jak wygląda potem mycie?”',['„W domu mam swój.','Moczy się w misce.”'],'Jest drugi laktator. Podziękuj, że o tym mówi. Teraz możesz pomóc.']];
+const ile2=s=>s.kie+s.pok+s.kar;
+const RP=[
+ ['Mama przynosi z domu swój zestaw w woreczku. W środku widać krople wody. Zaraz pora na odciąganie.',['Zestaw jest umyty, więc niech go użyje','Daję czysty zestaw z oddziału, a jej części myjemy od nowa'],1,['W wilgoci mogły namnożyć się bakterie. W zdarzeniu z 2022 roku domowy zestaw myto i odkażano, ale czasem składano go jeszcze wilgotny.','Dobrze. Mama odciąga o czasie, a jej części umyjecie, wyparzycie i wysuszycie do końca. To nasza rada.'],['suchy zestaw na teraz','wilgoć zostaje w zestawie']],
+ ['Pokój dla mam. Mama układa części laktatora na dnie zlewu i odkręca wodę.',['Podaję osobną miskę i pokazuję, jak płukać części w ręku','Zlew myto dziś rano, więc może tak zostać'],0,['Dobrze. Części nie dotykają zlewu, a miska służy tylko do rzeczy do karmienia.','Umyty zlew dalej ma odpływ, a w nim mogą być bakterie. CDC prosi, żeby nie kłaść części w zlewie.'],['osobna miska','części przy odpływie']],
+ ['Mama przeczytała o bakterii w laktatorze. Mówi: „To może lepiej przestanę odciągać”.',['Mówię, że mieszanka będzie bezpieczniejsza','Mówię, że jej mleko jest ważne, i pokazuję mycie'],1,['W opisanym zdarzeniu bakteria była w zaworkach laktatora i w mleku, dlatego trzeba zadbać o mycie. Mieszanka w proszku też bywała źródłem takich zakażeń.','Dobrze. Jej mleko jest dla wcześniaka cenne, a mycie można razem przećwiczyć.'],['mama odciąga dalej','mama rezygnuje']]];
+const sim={start:()=>({f:0,x:'st',h:0,mx:0,br:0,u:0,w:0,q:null,p:0,kie:0,pok:0,kar:0,n:0,o:null}),
+act(s,t){
+ if(s.f===0){
+  if(wolno(s,t)){
+   if(t==='mis'){s.h=s.h?s.h+2:1;s.mx=Math.max(s.mx,s.h);s.x='mi';s.br=1}
+   else if(t==='zle'){s.x='zl';s.br=1}
+   else if(t==='kra'){s.x='kr';s.h=0;s.w=0}
+   else if(t==='szc'){s.x='sz';s.br=0;s.w=0;s.u=1}
+   else if(t==='wyp'){s.x='wy';s.w=1}
+   else if(t==='sus')s.x='su';
+   else if(t==='wor'){s.x='wo';s.br=1}}
+  else if(gotowe(s)&&t==='od')Object.assign(s,{x:'st',h:0,mx:0,br:0,u:0,w:0});
+  else if(gotowe(s)&&t==='dal')s.f=1}
+ else if(s.f===1){
+  if(!s.p){if(/^p[012]$/.test(t))s.q=+t[1];else if(t==='pom'&&s.q===2)s.p=1}
+  else if(t==='kie'||t==='pok'||t==='kar')s[t]=s[t]?0:1;
+  else if(t==='dal'&&ile2(s)===3){s.f=2;s.n=0;s.o=null}}
+ else{const ok=s.o===RP[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ const f=s.f,x=s.x,R=RP[f===2?s.n:0],dob=s.o===R[2],n2=ile2(s),got=gotowe(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x)=>`<button data-t="${t}">${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const godz=s.h>3?'pięć godzin':s.h>1?'trzy godziny':'godzinę';
+ $('tyt').textContent=f===0?{st:'Mleko schowane. Co z zestawem?',mi:'Zestaw moczy się '+godz,zl:'Części leżą w zlewie',kr:s.u?'Płukanie od nowa':'Woda spłukuje mleko',sz:'Mycie w osobnej misce',wy:'Wyparzanie',wo:'Zestaw w woreczku, jeszcze mokry',su:s.w?'Zestaw jest suchy i gotowy':'Zestaw jest umyty i suchy'}[x]
+  :f===1?(s.p?'Jak pomóc mamie?':'O co zapytasz mamę?'):'Co robisz?';
+ $('opis').textContent=f===0?{st:'Wyobraź sobie, że odciągasz mleko w domu. Jest trzecia w nocy. Mleko jest już podpisane i w lodówce, a na stole leży rozłożony zestaw. Co dalej?',
+   mi:s.h>4?'Jest rano, a części dalej leżą w wodzie z płynem.':s.h>1?'Za oknem świta. Miska dalej stoi na blacie.':'Woda z płynem jest nalana, a Ty możesz wreszcie usiąść.',
+   zl:'Woda leci na części, które leżą przy samym odpływie.',
+   kr:'Trzymasz części w ręku, pod bieżącą wodą. Nie dotykają zlewu.',
+   sz:'Gorąca woda z płynem, czysta miska i szczotka tylko do rzeczy do karmienia. Potem jeszcze raz płukanie.',
+   wy:'Umyte części trafiają do wrzątku albo do urządzenia na parę.',
+   wo:'Części są schowane, ale w środku widać krople wody.',
+   su:'Części leżą na czystym ręczniku i schną same. Nikt nie wyciera ich ścierką.'}[x]
+  :f===1?(s.p?'Mama odciąga mleko w domu własnym laktatorem. Wybierz, kiedy i jak jej pomożesz.':'Na oddziale leży wcześniak. Jego mama odciąga mleko laktatorem szpitalnym. Zestaw przy łóżku jest czysty.'):R[0];
+ if(f===0){w(1,'Resztki mleka',{st:'są na częściach',mi:'są w wodzie',zl:'jest ich mniej',kr:s.u?'zmyte':'jest ich mniej',sz:'zmyte',wy:'zmyte',wo:s.u?'zmyte':'mogły zostać',su:'zmyte'}[x],{st:'b',mi:'b',sz:'g',wy:'g',su:'g'}[x]||'');
+  const b=ile86(s);w(2,'Bakterie (umownie)',x==='zl'?'mogą dojść z odpływu':x==='wo'||x==='mi'?(b>20?'bardzo dużo':'przybywa'):b>5?'nadal są':b>1?'kilka':'prawie nie ma',b>6?'b':b<2?'g':'')}
+ else if(f===1&&!s.p){w(1,'Laktator szpitalny','czysty','g');w(2,'Laktator domowy',s.q===2?'mama ma swój':'nie wiadomo',s.q===2?'':'b')}
+ else if(f===1){w(1,'Rozmowa',s.kie?'na początku':'przy wypisie',s.kie?'g':'b');w(2,'Gotowe',n2+' z 3',n2===3?'g':n2?'':'b')}
+ else{w(1,'Sytuacja',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':dob?'dobra':'do zmiany',s.o===null?'':dob?'g':'b')}
+ $('kom').textContent=f===0?{st:'Na częściach zostały resztki mleka. Bakterie szybko się w nich mnożą.',
+   mi:s.h>4?'Do pięciu godzin moczył się zestaw w opisanym zdarzeniu. Nie był szorowany ani wyparzany.':s.h>1?'Łatwo o tej misce zapomnieć. Resztki mleka dalej są w wodzie, a bakterie mają czas.':'To wygląda na początek mycia. Nikt jednak nie wyszorował części, więc resztki mleka zostają.',
+   zl:'CDC prosi, żeby nie kłaść części w zlewie. W opisanym zdarzeniu bakterię znaleziono też w odpływie zlewu kuchennego.',
+   kr:s.u?'W wilgotnym woreczku mogło przybyć bakterii, dlatego zestaw trzeba umyć jeszcze raz.':s.br?'Mleka jest mniej, ale bakterie mogły zostać w zaworku. Trzeba go wyszorować.':'Większość mleka spłynęła. Teraz umyj części, najlepiej od razu.',
+   sz:'W opisanym zdarzeniu bakteria była w zaworkach, więc umyj je szczególnie dokładnie. Szczotki używaj, jeśli pozwala na to producent.',
+   wy:'Wrzątek lub para usuwają więcej bakterii niż samo mycie. Sprawdź w instrukcji, czy części to znoszą.',
+   wo:s.w?'Zestaw był wyparzony, ale w wilgoci bakterie i pleśń znów mogą rosnąć.':'Bakterie i pleśń lubią wilgoć. Chować można dopiero zupełnie suche części.',
+   su:s.w?'Teraz można go złożyć czystymi rękami i schować w czystym miejscu. Miskę i szczotkę też umyj i wysusz.':'Dla wcześniaka polskie zalecenie mówi o wyparzaniu przed każdym użyciem. CDC pisze: co najmniej raz dziennie. Częstość ustala oddział.'}[x]
+  :f===1?(!s.p?(s.q===null?'Wybierz pytanie i zobacz, czego się dowiesz.':PY[s.q][2]):n2===3?'Mama umyła zestaw razem z Tobą, ma instrukcję i miskę. Zapytaj jeszcze, co w domu będzie najtrudniejsze.':!s.kie?'Do wypisu mogą minąć tygodnie, a mama odciąga mleko już teraz, także w domu.':!s.pok?'Z samego opowiadania trudno zapamiętać, jak rozłożyć zaworek. Umyjcie jej zestaw razem.':'W domu, w środku nocy, łatwo zapomnieć o którymś kroku. Daj jej coś, do czego zajrzy.')
+  :s.o===null?'Wybierz jedną z dwóch odpowiedzi.':R[3][s.o]+(dob&&s.n===2?' To koniec ćwiczenia.':'');
+ const NZ={mis:x==='mi'?'Zostawiam jeszcze na dwie godziny':'Wkładam do miski z wodą i płynem, umyję później',zle:'Kładę w zlewie i odkręcam wodę',kra:x==='st'?'Płuczę każdą część w ręku, pod bieżącą wodą':x==='wo'?'Wyjmuję i zaczynam od płukania':'Wyjmuję i płuczę w ręku, pod bieżącą wodą',szc:'Myję od razu w osobnej misce, szczotką',wyp:x==='su'?'Wyparzam przed następnym użyciem':'Wyparzam',sus:'Rozkładam na czystym ręczniku, aż wyschnie',wor:x==='kr'?'Wygląda czysto, więc chowam do woreczka':'Chowam od razu do woreczka'};
+ pokaz('wyb',f===0?CO.filter(t=>wolno(s,t)).map(t=>B(t,NZ[t])).join(''):f===1&&!s.p?PY.map((p,i)=>`<button data-t="p${i}" aria-pressed="${s.q===i}">${p[0]}</button>`).join(''):f===2&&s.o===null?R[1].map((x,j)=>B('o'+j,x)).join(''):'');
+ pokaz('ctl',f===1&&s.p?[['kie','Kiedy','przy wypisie','przed odciąganiem'],['pok','Mycie','opowiadam','pokazuję na jej zestawie'],['kar','Do domu','nic','instrukcja i miska']].map(([t,a,b,c])=>`<button data-t="${t}" aria-pressed="${!!s[t]}">${a}<span>${s[t]?c:b}</span></button>`).join(''):'');
+ pokaz('dalej',f===0?(got?`<button class="go" data-t="dal">Porozmawiaj z mamą na oddziale</button><button class="link" data-t="od">${s.mx?'Spróbuj jeszcze raz i umyj zestaw od razu':'Sprawdź, co by było, gdyby zestaw został w misce'}</button>`:''):f===1?(!s.p?(s.q===2?'<button class="go" data-t="pom">Przygotuj pomoc dla mamy</button>':''):n2===3?'<button class="go" data-t="dal">Przejdź do trzech sytuacji</button>':''):s.o===null?'':!dob?'<button class="go" data-t="cof">Wybierz inną odpowiedź</button>':s.n<2?'<button class="go" data-t="nast">Następna sytuacja</button>':'');
+ $('reset').hidden=!f&&x==='st'}};
+
+{const G=(a,b,k=0)=>`url(#~g${a.slice(1)}${b.slice(1)}${k})`;
+const BL=(a,o=90)=>`url(#~r${a.slice(1)}_${o})`;
+const scena=(P,w,h,opis,x,{tlo=['#fff4e8','#ffd9c4'],blask=[w*.3,h*.4,h*.55],podl}={})=>{const t=`<rect width="${w}" height="${h}" fill="${G(tlo[0],tlo[1],1)}"/>${blask?`<circle cx="${blask[0]}" cy="${blask[1]}" r="${blask[2]}" fill="${BL('#ffffff',90)}"/>`:''}${podl?`<path d="M0 ${podl[0]}Q${w/2} ${podl[0]-12} ${w} ${podl[0]}V${h}H0Z" fill="${G(podl[1],podl[2])}"/>`:''}`+x,d=[...new Set([...t.matchAll(/~(g[0-9a-f]{12}\d|r[0-9a-f]{6}_\d+)/g)].map(m=>m[1]))].map(i=>i[0]==='g'?`<linearGradient id="${P}${i}" x2="${[0,.35,1][i[13]]}" y2="${[1,1,0][i[13]]}"><stop stop-color="#${i.slice(1,7)}"/><stop offset="1" stop-color="#${i.slice(7,13)}"/></linearGradient>`:`<radialGradient id="${P}${i}"><stop stop-color="#${i.slice(1,7)}" stop-opacity="${i.split('_')[1]/100}"/><stop offset="1" stop-color="#${i.slice(1,7)}" stop-opacity="0"/></radialGradient>`).join('');return `<svg viewBox="0 0 ${w} ${h}" width="${w*3}" height="${h*3}" role="img" aria-label="${opis}"><defs>${d}</defs>${t.replaceAll('#~','#'+P).replaceAll('"~','"'+P)}</svg>`};
+const wst=(x,y,s,t,r=0)=>`<g transform="translate(${x} ${y})${r?` rotate(${r})`:''}${s!==1?` scale(${s})`:''}">${t}</g>`;
+const nap=(x,y,t,s=17,f='#0f2438',a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const cien=(x,y,rx,ry=rx*.15,o=.15)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#3b1730" opacity="${o}"/>`;
+const znak=(x,y,ok,r=13)=>`<circle cx="${x}" cy="${y}" r="${r+3}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${r}" fill="${ok?'#00807a':'#c22f3d'}"/><path d="${ok?`M${x-6} ${y+.5}l4 4.500 8-9`:`M${x-4.5} ${y-4.5}l9 9M${x+4.5} ${y-4.5}l-9 9`}" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+const pigula=(x,y,t,f='#00706c',w=t.length*9.2+34)=>`<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="${f}"/>${nap(x,y+6,t,17,'#fff')}`;
+const SK={j:'#f6c6a0',s:'#e0a97e',c:'#a9714d',b:'#efcfba',z:'#dcd0cf'};
+const twarz=(oc='o',us='n',k='#5a3340',pol=.4)=>`<g fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round">${oc==='z'?'<path d="M-15 3q4 4 8 0M7 3q4 4 8 0"/>':`<circle cx="-11" cy="2" r="2.900" fill="${k}" stroke="none"/><circle cx="11" cy="2" r="2.900" fill="${k}" stroke="none"/>`}${us==='o'?'<ellipse cy="15" rx="6" ry="5" fill="#a5525f" stroke="none"/>':`<path d="${{n:'M-5 15H5',u:'M-7 12Q0 19 7 12',s:'M-7 17Q0 11 7 17'}[us]}"/>`}</g><circle cx="-18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/><circle cx="18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/>`;
+const WL={kr:'M-31-1Q-35-37 0-37Q35-37 31-1Q25-18 9-20Q-11-15-21-15Q-28-11-31-1Z',pr:'M-31 0Q-36-38 2-37Q35-36 31 0Q27-14 20-18Q0-10-22-18Q-28-12-31 0Z',ly:'M-31 4Q-34-8-29-14Q-28-4-27 4ZM31 4Q34-8 29-14Q28-4 27 4Z'};
+const glowa=(sk,wl,fr,tw)=>`<circle cx="-30" cy="4" r="6" fill="${sk}"/><circle cx="30" cy="4" r="6" fill="${sk}"/>${fr==='kok'?`<circle cx="4" cy="-39" r="13" fill="${wl}"/>`:''}<circle r="31" fill="${sk}"/><ellipse cx="-8" cy="-10" rx="20" ry="16" fill="#fff" opacity=".13"/><path d="${WL[fr]||WL.kr}" fill="${wl}"/>${tw}`;
+const buzia=({sk=SK.j,wl='#6b3b34',fr='kr',oc,us,pol,ms,ma,wa,cz}={})=>glowa(sk,wl,fr,twarz(oc,ms||ma?'n':us,undefined,pol))+(cz?'<path d="M-33-6Q-36-42 0-42Q36-42 33-6Q0-22-33-6Z" fill="#8fd0d6"/><path d="M-33-6Q0-22 33-6" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>':'')+(ms?'<path d="M-24 7Q0 1 24 7L20 24Q0 34-20 24Z" fill="#d9eff5"/><path d="M-24 8L-30 3M24 8L30 3M-15 14H15M-14 20H14" stroke="#a9d3df" stroke-width="2.200" stroke-linecap="round"/>':'')+(ma?'<path d="M-30 6Q0-2 30 6" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M-15 6Q0-6 15 6L17 20Q0 32-17 20Z" fill="#dff4f7" opacity=".9"/><path d="M-10 9Q-2 1 7 5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>':'')+(wa?'<path d="M-30 5Q-14 12-4 9M30 5Q14 12 4 9" fill="none" stroke="#9fd9e2" stroke-width="3.500" stroke-linecap="round"/>':'');
+const osoba=(x,y,s,o={})=>{const {sk=SK.j,wl='#6b3b34',fr='kr',ub='#5aa9c9',le}=o;return wst(x,y,s,`${fr==='dl'?`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L37 38Q0 54-37 38Z" fill="${wl}"/>`:''}<path d="M-58 200L-56 108Q-58 52-18 43H18Q58 52 56 108L58 200Z" fill="${le?'#fff':ub}"/><path d="M-11 20H11V44Q0 56-11 44Z" fill="${sk}"/><path d="M-11 30Q0 40 11 30V36Q0 46-11 36Z" fill="#8a3b3b" opacity=".16"/>${le?`<path d="M-18 43L-4 76L-10 200H10L4 76L18 43L8 49Q0 56-8 49Z" fill="${ub}"/><path d="M-20 45Q-26 78-8 84M20 45Q27 70 16 82" fill="none" stroke="#33495c" stroke-width="4" stroke-linecap="round"/><circle cx="15" cy="87" r="6" fill="#33495c"/>`:''}${buzia(o)}`)};
+const niemowle=(x,y,s=1,{sk='#f8d2b4',oc='z',us='n',ko='#ffffff',pas='#e7b7cf',pol=.4}={})=>wst(x,y,s,`<path d="M-28 6Q-34 60 14 74Q66 82 74 48Q76 16 34 0Z" fill="${ko}"/><path d="M-6 28Q22 54 66 48" fill="none" stroke="${pas}" stroke-width="5" stroke-linecap="round"/><g transform="rotate(-14) scale(.86)"><circle r="31" fill="${sk}"/><path d="M-8-30Q2-42 9-30" fill="none" stroke="#9a6a5a" stroke-width="4" stroke-linecap="round"/>${twarz(oc,us,'#5a3340',pol)}</g>`);
+const butelka=(x,y,s=1,{ko=['#d98a4e','#a8552e'],ek='#ffffff',ety='',e2='',ka='#f4f7fa',pompka=0}={})=>wst(x,y,s,`${cien(0,72,42,6,.18)}${pompka?'<path d="M0-72V-92H-26V-84" fill="none" stroke="#c3d2de" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>':''}<rect x="-19" y="-78" width="38" height="24" rx="7" fill="${ka}"/><path d="M-16-56H16V-44Q38-36 38-14V56Q38 72 22 72H-22Q-38 72-38 56V-14Q-38-36-16-44Z" fill="${G(ko[0],ko[1],1)}"/><rect x="-38" y="-14" width="76" height="62" fill="${ek}"/>${ety?nap(0,e2?12:23,ety,16)+(e2?nap(0,33,e2,14.5,'#3a5063'):''):'<path d="M-24 2H24M-24 14H12M-24 26H18" stroke="#0f2438" stroke-width="3.500" stroke-linecap="round" opacity=".3"/>'}<path d="M-29-20V58" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".35"/>`);
+const miska=(x,y,s=1,{pl='#bfe1f2',ko=['#eef3f7','#b4c4d2']}={})=>wst(x,y,s,`${cien(0,60,46,7,.18)}<path d="M-58 0Q-52 56-24 60H24Q52 56 58 0Z" fill="${G(ko[0],ko[1])}"/><ellipse rx="58" ry="15" fill="#fff"/><ellipse cy="3" rx="47" ry="10" fill="${pl}"/><path d="M-26 1Q-14-4-2-3" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".9"/><path d="M-42 20Q-36 44-22 50" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".5"/>`);
+const kropla=(x,y,s=1,c='#5cb3d9')=>wst(x,y,s,`<path d="M0-16C9-4 13 1 13 7A13 13 0 0 1-13 7C-13 1-9-4 0-16Z" fill="${c}"/><path d="M-6 6Q-6 12 0 14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>`);
+const linijki=(x,y,ws,c='#cfd9e4',o=17)=>ws.map((w,i)=>`<path d="M${x} ${y+i*o}h${w}" stroke="${c}" stroke-width="6" stroke-linecap="round"/>`).join('');
+const okno=(x,y,w,h,pora=0)=>{const [a,b]=[['#a9ddf5','#e6f6fb'],['#2c2a63','#7d4b8c'],['#ffb98a','#ffe5b8'],['#1f2152','#553a7c']][pora],m=x+w/2;return `<rect x="${x-7}" y="${y-7}" width="${w+14}" height="${h+14}" rx="18" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${G(a,b)}"/>${pora%2?`<path d="M${x+w*.76} ${y+h*.24}a16 16 0 1 0 9 25a14 14 0 0 1-9-25Z" fill="#fff3cf"/><g fill="#fff"><circle cx="${x+w*.18}" cy="${y+h*.26}" r="1.800"/><circle cx="${x+w*.38}" cy="${y+h*.5}" r="1.500"/><circle cx="${x+w*.24}" cy="${y+h*.76}" r="1.800"/></g>`:pora===2?`<circle cx="${x+w*.7}" cy="${y+h*.62}" r="${h*.24}" fill="#fff6d8"/>`:`<circle cx="${x+w*.76}" cy="${y+h*.3}" r="${h*.18}" fill="#fff3b8"/><g fill="#fff"><circle cx="${x+w*.22}" cy="${y+h*.66}" r="${h*.14}"/><circle cx="${x+w*.36}" cy="${y+h*.58}" r="${h*.18}"/></g>`}<path d="M${m} ${y}V${y+h}" stroke="#fff" stroke-width="5"/>`};
+const zegar=(x,y,s=1,g=4,m=0)=>{const A=(t,r)=>`${(Math.sin(t)*r).toFixed(1)} ${(-Math.cos(t)*r).toFixed(1)}`;return wst(x,y,s,`<circle cy="4" r="34" fill="#3b1730" opacity=".12"/><circle r="34" fill="#fff"/><path d="M0-27V-23M27 0H23M0 27V23M-27 0H-23" stroke="#c3cfdd" stroke-width="3" stroke-linecap="round"/><path d="M0 0L${A((g%12+m/60)*Math.PI/6,13)}M0 0L${A(m*Math.PI/30,21)}" stroke="#5a3340" stroke-width="4.500" stroke-linecap="round"/>`)};
+const stol=(x,y,w,c=['#ffffff','#d5e0ea'],nogi=46)=>`${nogi?`<path d="M${x+22} ${y+14}V${y+nogi}M${x+w-22} ${y+14}V${y+nogi}" stroke="#b9c6d2" stroke-width="9" stroke-linecap="round"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="17" rx="8.500" fill="${G(c[0],c[1])}"/>`;
+const dom=(x,y,s=1)=>wst(x,y,s,`<rect x="-39" y="-76" width="78" height="76" rx="8" fill="${G('#ffe1cf','#f0a88f',1)}"/><path d="M-49-70L-6-110Q0-115 6-110L49-70Q52-64 45-64H-45Q-52-64-49-70Z" fill="#a8446f"/><rect x="-27" y="-52" width="22" height="22" rx="5" fill="#ffe08a"/><path d="M-16-52V-30M-27-41H-5" stroke="#e8a27f" stroke-width="2.500"/><path d="M7 0V-38a10 10 0 0 1 20 0V0Z" fill="#8a3a62"/>`);
+const chmura=(x,y,w,l,ox=60)=>{const h=l.length*23+24;return `<path d="M${x+ox-12} ${y+h-4}L${x+ox-6} ${y+h+20}L${x+ox+16} ${y+h-4}Z" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="22" fill="#fff"/>${l.map((t,i)=>nap(x+w/2,y+29+i*23,t,17)).join('')}`};
+const krople=(x,y,n,w,c,s=.8)=>Array.from({length:n},(_,i)=>kropla(x+(i+.5)*w/n,y,s,c)).join('');
+const stoper=(x,y,s,m)=>{const a=m*Math.PI/30,X=r=>(r*Math.sin(a)).toFixed(1),Y=r=>(-r*Math.cos(a)).toFixed(1);return wst(x,y,s,`<circle cy="4" r="36" fill="#3b1730" opacity=".12"/><circle r="36" fill="#fff"/>${m?`<path d="M0 0V-29A29 29 0 ${m>30?1:0} 1 ${X(29)} ${Y(29)}Z" fill="#f6a48c"/>`:''}<path d="M0-30V-26M30 0H26M0 30V26M-30 0H-26" stroke="#c3cfdd" stroke-width="3" stroke-linecap="round"/><path d="M0 0L${X(24)} ${Y(24)}" stroke="#33495c" stroke-width="5" stroke-linecap="round"/><circle r="4.500" fill="#33495c"/>`)};
+const zarazek=(x,y,s=1)=>wst(x,y,s,`<path d="M0-13V13M-13 0H13M-9-9L9 9M9-9L-9 9" stroke="#8a4fb8" stroke-width="3.500" stroke-linecap="round"/><circle r="9" fill="#a86bd6"/><circle cx="-3" cy="-2" r="1.700" fill="#ffffff"/><circle cx="3" cy="2" r="1.700" fill="#ffffff"/>`);
+// Lekcja 86: rozłożony laktator (lejek, łącznik, zaworek, butelka) w misce, zlewie, pod kranem i na ręczniku, rozmowa z mamą i trzy sytuacje. Stan i teksty (ile86, PY, RP) pochodzą z treści lekcji.
+{const DO='#00706c',ZL='#b8263c',CI='#0f2438',SZ='#5a6b7c',ML='#ffe3a0';
+const MAMA={wl:'#7a4632',fr:'dl',ub:'#e58a6e',sk:SK.j},POL={wl:'#3a2430',fr:'kok',ub:'#2f9aa0',sk:SK.s};
+const TL={tlo:['#fff5ec','#ffd3cb'],podl:[268,'#eeaa98','#cd7186'],blask:[120,110,180]};
+const R=x=>+x.toFixed(1);
+// części zestawu, środek w (0,0); m:1 = resztki mleka
+const lejek=(x,y,s=1,k=0,m=0)=>wst(x,y,s,`<path d="M-42-38Q-10-16 6-13H36Q42-13 42-7V7Q42 13 36 13H6Q-10 16-42 38Z" fill="${G('#ffffff','#a9cbe0')}"/><ellipse cx="-42" rx="12" ry="38" fill="#f3f9fc"/><ellipse cx="-41" rx="7.500" ry="29" fill="#b7d5e6"/><path d="M-26-20Q-8-9 8-7H30" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".9"/>${m?`<path d="M-30 19Q-12 8 6 6H28" fill="none" stroke="${ML}" stroke-width="7" stroke-linecap="round"/><circle cx="-40" cy="16" r="6" fill="${ML}"/>`:''}`,k);
+const laczn=(x,y,s=1,k=0,m=0)=>wst(x,y,s,`<path d="M-8-4L-46-16V-38L-8-28Z" fill="${G('#ffffff','#b7d3e4',1)}"/><ellipse cx="-46" cy="-27" rx="5" ry="11" fill="#9fc3d8"/><path d="M-17-38Q-17-54 0-54Q17-54 17-38V24H-17Z" fill="${G('#ffffff','#a9cbe0',2)}"/><path d="M-9-40V14" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>${m?`<path d="M7-12V12" stroke="${ML}" stroke-width="7" stroke-linecap="round"/>`:''}<rect x="-28" y="20" width="56" height="25" rx="8" fill="${G('#f08fae','#d65f8f')}"/><path d="M-18 25V40M-6 25V40M6 25V40M18 25V40" stroke="#ffffff" stroke-width="2.500" stroke-linecap="round" opacity=".55"/>`,k);
+const zawor=(x,y,s=1,k=0,m=0)=>wst(x,y,s,`<path d="M-15-14H15L7 21Q0 26-7 21Z" fill="${G('#ffd884','#f0a02f')}"/><rect x="-21" y="-23" width="42" height="13" rx="6.500" fill="#ffc557"/><path d="M-5 20H5" stroke="#a8641a" stroke-width="3" stroke-linecap="round"/><path d="M-13-17H8" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".7"/>${m?'<circle cx="3" cy="2" r="6" fill="#fff6dc"/>':''}`,k);
+const butl=(x,y,s=1,o={})=>{const {ml=0,k=0,zak=0,m=0}=o;return wst(x,y,s,`<rect x="-20" y="-60" width="40" height="22" rx="5" fill="#e3eff6"/><path d="M-30-26Q-30-41-16-42H16Q30-41 30-26V42Q30 54 18 54H-18Q-30 54-30 42Z" fill="${G('#ffffff','#b3d0e1',1)}"/>${ml?`<path d="M-26 ${R(50-ml*80)}H26V41Q26 50 17 50H-17Q-26 50-26 41Z" fill="#fff1cc"/><path d="M-26 ${R(50-ml*80)}H26" stroke="#ffe3a0" stroke-width="4"/>`:''}${m?`<path d="M-24 40Q-24 49-15 49H15Q24 49 24 40Z" fill="${ML}"/>`:''}<path d="M12-18H24M16-4H24M12 10H24M16 24H24" stroke="#7fa6bf" stroke-width="2.500" stroke-linecap="round"/><path d="M-21-24V34" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity=".8"/>${zak?`<rect x="-26" y="-68" width="52" height="24" rx="8" fill="${G('#f08fae','#d65f8f')}"/>`:''}`,k)};
+// złożony zestaw, dno butelki w (x,y)
+const zest=(x,y,s=1,o={})=>wst(x,y,s,`${cien(0,2,38,6,.18)}${butl(0,-54,1,o)}${lejek(-66,-158,.86,14)}${laczn(0,-134,1)}`);
+// silnik laktatora, środek podstawy w (x,y)
+const silnik=(x,y,s=1)=>wst(x,y,s,`${cien(0,2,50,6,.18)}<rect x="-46" y="-70" width="92" height="70" rx="22" fill="${G('#ffffff','#ead7e2')}"/><circle cx="-14" cy="-36" r="17" fill="${G('#f08fae','#c9507f')}"/><circle cx="-14" cy="-36" r="7" fill="#ffffff" opacity=".85"/><circle cx="22" cy="-46" r="6" fill="#c9b3c3"/><circle cx="22" cy="-26" r="6" fill="#c9b3c3"/>`);
+// n bakterii w prostokącie; rozkład stały, żeby rysunek nie skakał
+const zar=(n,x,y,w,h,s=.62)=>Array.from({length:n},(_,i)=>zarazek(R(x+((.37+i*.7549)%1)*w),R(y+((.29+i*.5698)%1)*h),R(s*(i%3?1:1.25)))).join('');
+const wodne=(n,x,y,w,h,s=.42)=>Array.from({length:n},(_,i)=>kropla(R(x+((.21+i*.7549)%1)*w),R(y+((.43+i*.5698)%1)*h),s,'#4aa6d6')).join('');
+// miska z boku, przezroczysta: górna krawędź w (x-w/2..x+w/2, y), głębokość h; c = co w środku, po = piana
+const misa=(x,y,w,h,c,{po=1,ko='#8fbfd6',wo=.2}={})=>{const a=w/2,g=y+h*wo;return `${cien(x,y+h+3,a*.86,9,.2)}<path d="M${x-a} ${y}L${x-a+26} ${y+h-20}Q${x-a+30} ${y+h} ${x-a+52} ${y+h}H${x+a-52}Q${x+a-30} ${y+h} ${x+a-26} ${y+h-20}L${x+a} ${y}Z" fill="${G('#ffffff','#d3e6f0')}"/><path d="M${R(x-a+14)} ${g}H${R(x+a-14)}L${x+a-34} ${y+h-24}Q${x+a-38} ${y+h-10} ${x+a-56} ${y+h-10}H${x-a+56}Q${x-a+38} ${y+h-10} ${x-a+34} ${y+h-24}Z" fill="${G('#c5e8f5','#7fc0de')}"/>${c}${po?Array.from({length:11},(_,i)=>`<circle cx="${R(x-a+30+i*(w-60)/10)}" cy="${R(g+(i%2?-3:3))}" r="${[13,10,15,11,14][i%5]}" fill="#ffffff" opacity=".93"/>`).join(''):''}<rect x="${x-a-8}" y="${y-7}" width="${w+16}" height="14" rx="7" fill="${ko}"/>`};
+// szczotka: koniec włosia w (0,0), trzonek do góry w prawo
+const szczotka=(x,y,s=1,k=0)=>wst(x,y,s,`<path d="M0-44V-120" stroke="#d65f8f" stroke-width="12" stroke-linecap="round"/><path d="M0-6V-46" stroke="#b9c6d2" stroke-width="7" stroke-linecap="round"/><path d="M-15-8L15-14M-16-18L16-24M-15-28L15-34M-12-38L12-42M-10 0L10-5" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/><path d="M-13-13L13-19M-14-23L14-29M-12-33L12-38" stroke="#bfe0ec" stroke-width="3" stroke-linecap="round"/>`,k);
+const dlo=(d,c,x,y,sk=SK.j)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="30" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="16" fill="${sk}"/>`;
+// kran z wylewką w (x,y): rura stoi za zlewem (do wysokości b), woda leci do d
+const woda=(x,y,d)=>`<path d="M${x-10} ${y+6}H${x+10}V${d}Q${x} ${d+8} ${x-10} ${d}Z" fill="${G('#bfe6f5','#7cc3e6')}" opacity=".92"/><path d="M${x-3} ${y+12}V${d-6}" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity=".8"/>`;
+const rura=(x,y,b)=>`<path d="M${x} ${y-4}V${y-22}Q${x} ${y-50} ${x+32} ${y-50}H${x+56}Q${x+80} ${y-50} ${x+80} ${y-26}V${b}" fill="none" stroke="#9fb0bd" stroke-width="22" stroke-linecap="round"/><path d="M${x-4} ${y-10}V${y-22}Q${x-4} ${y-54} ${x+32} ${y-54}H${x+56}" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".7"/><rect x="${x-15}" y="${y-6}" width="30" height="13" rx="5" fill="#8296a6"/>`;
+// zlew w przekroju: krawędź na wysokości y, dno y+h, odpływ pośrodku
+const zlew=(x,y,w,h,c='')=>{const a=w/2;return `<rect x="${x-a-4}" y="${y-16}" width="${w+8}" height="30" rx="9" fill="#e3ebf1"/><path d="M${x-a-60} ${y}H${x+a+60}V${y+h+70}H${x-a-60}Z" fill="${G('#f6d3c0','#d98f86')}"/><path d="M${x-a} ${y}V${y+h-34}Q${x-a} ${y+h} ${x-a+34} ${y+h}H${x-20}V${y+h+48}H${x+20}V${y+h}H${x+a-34}Q${x+a} ${y+h} ${x+a} ${y+h-34}V${y}Z" fill="${G('#ffffff','#c3d2dd')}"/><path d="M${x-13} ${y+h-2}H${x+13}V${y+h+48}H${x-13}Z" fill="#5b6b7c"/><rect x="${x-24}" y="${y+h-7}" width="48" height="9" rx="4.500" fill="#8296a6"/>${c}<rect x="${x-a-64}" y="${y-7}" width="58" height="14" rx="7" fill="#ffffff"/><rect x="${x+a+6}" y="${y-7}" width="58" height="14" rx="7" fill="#ffffff"/>`};
+// stół z przodem do dołu rysunku, zasłania nogi osób
+const blat=y=>`<rect x="-10" y="${y+8}" width="420" height="200" fill="${G('#eeaa98','#cd7186')}"/><rect x="-10" y="${y}" width="420" height="17" rx="8.500" fill="#fff6f3"/>`;
+const recznik=(x,y,w,h)=>`<path d="M${x+18} ${y}H${x+w-18}L${x+w} ${y+h}H${x}Z" fill="#3b1730" opacity=".13" transform="translate(3 7)"/><path d="M${x+18} ${y}H${x+w-18}L${x+w} ${y+h}H${x}Z" fill="${G('#ffffff','#ffeef2')}"/><path d="M${R(x+h*.02+6)} ${y+h-16}H${x+w-6}" stroke="#f2a9bf" stroke-width="5" stroke-linecap="round"/>`;
+const worecz=(x,y,w,h,c)=>`<rect x="${x-w/2+3}" y="${y+6}" width="${w}" height="${h}" rx="18" fill="#3b1730" opacity=".12"/><rect x="${x-w/2}" y="${y}" width="${w}" height="${h}" rx="18" fill="${G('#f4fbfe','#b9dcea',1)}" opacity=".9"/>${c}<rect x="${x-w/2}" y="${y+10}" width="${w}" height="13" rx="4" fill="#4f8fd0"/><path d="M${x-w/2+16} ${y+44}V${y+h-34}" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity=".75"/>`;
+const inst=(x,y,s=1,k=0)=>wst(x,y,s,`<rect x="-43" y="-57" width="92" height="120" rx="11" fill="#3b1730" opacity=".14"/><rect x="-46" y="-62" width="92" height="120" rx="11" fill="#ffffff"/>${[0,1,2].map(i=>`<circle cx="-27" cy="${-37+i*34}" r="14" fill="${DO}"/>${nap(-27,-30.5+i*34,i+1,19,'#ffffff')}<path d="M-8 ${-41+i*34}H32M-8 ${-31+i*34}H20" stroke="#c9d5e0" stroke-width="5" stroke-linecap="round"/>`).join('')}`,k);
+const para=(x,y,s=1)=>wst(x,y,s,'<path d="M0 0Q-14-16 0-32T0-64" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity=".9"/>');
+// --- krok 1: na przodzie miska z własnym zestawem, z tyłu suchy zestaw szpitalny
+const wstep=P=>scena(P,400,346,'Na pierwszym planie miska z wodą i płynem, a w niej części własnego laktatora mamy i bakterie. Zegar pokazuje do pięciu godzin. Obok na ręczniku stoi czysty, suchy zestaw szpitalny, a za nim śpi wcześniak.',
+`<rect x="18" y="22" width="150" height="104" rx="26" fill="#ffffff" opacity=".75"/><path d="M30 96H156V104Q156 114 146 114H40Q30 114 30 104Z" fill="#e9c6d2"/>${niemowle(72,72,.62,{pas:'#e58aa6'})}
+${recznik(6,262,132,42)}${zest(86,284,.66,{})}${znak(122,190,1,13)}
+${misa(272,176,232,122,`${lejek(218,240,.76,-24,1)}${laczn(292,240,.74,24)}${zawor(248,266,.95,-16)}${butl(342,240,.6,{k:30,m:1})}${zar(11,192,214,160,62,.6)}`)}
+${stoper(248,72,1.08,0)}<path d="M248 72V41A31 31 0 1 1 ${R(248+31*Math.sin(5*Math.PI/6))} ${R(72-31*Math.cos(5*Math.PI/6))}Z" fill="#f6a48c"/><path d="M248 72V44M248 72L${R(248+20*Math.sin(5*Math.PI/6))} ${R(72-20*Math.cos(5*Math.PI/6))}" stroke="#33495c" stroke-width="5" stroke-linecap="round"/>${nap(304,66,'do 5',20,CI,'start')}${nap(304,88,'godzin',18,CI,'start')}
+${pigula(72,322,'szpitalny',DO,108)}${pigula(272,322,'własny','#8a5a00',92)}`,{...TL,podl:[250,'#eeaa98','#cd7186'],blask:[270,120,170]});
+// --- ćwiczenie 1
+const noc=(P,opis,x,s,o={})=>scena(P,400,340,opis,x,{...TL,...(s.x==='mi'&&s.h>4||s.x==='su'?{}:{tlo:['#ffe9dc','#f3b9c4']}),...o});
+const SC={
+st:s=>`${okno(20,20,74,64,3)}${stol(-20,262,440,['#ffffff','#f1d9d3'],0)}${lejek(82,190,1.1,-10,1)}${laczn(190,202,1.1,0,1)}${zawor(268,226,1.25,0,1)}${butl(340,192,1.12,{m:1})}${zar(3,150,170,140,60,.62)}
+${nap(82,304,'lejek',17,'#ffffff')}${nap(190,304,'łącznik',17,'#ffffff')}${nap(268,304,'zaworek',17,'#ffffff')}${nap(344,304,'butelka',17,'#ffffff')}`,
+mi:s=>`${okno(20,20,74,64,s.h>4?0:s.h>1?2:3)}${zegar(340,56,1.05,s.h>4?8:s.h>1?6:4,0)}${misa(200,136,330,158,`${lejek(108,216,1,-20,s.h<4)}${laczn(206,222,.98,16)}${zawor(264,252,1.2,-14)}${butl(318,214,.78,{k:26,m:1})}${zar(ile86(s),70,186,262,86,.66)}`)}${pigula(200,58,s.h>4?'5 godzin':s.h>1?'3 godziny':'1 godzina',s.h>4?ZL:'#8a5a00',120)}`,
+zl:s=>`${rura(196,62,170)}${zlew(200,168,270,116,`<path d="M78 268H322Q318 284 300 284H100Q82 284 78 268Z" fill="#a9dcef" opacity=".8"/>${lejek(130,244,.86,-6,1)}${zawor(250,264,.95,90)}${butl(302,240,.6,{k:14})}${laczn(214,236,.8,58)}`)}${woda(196,62,196)}${zar(9,150,214,96,64,.68)}${zarazek(196,306,.8)}${zarazek(206,328,.7)}${pigula(306,314,'odpływ',ZL,90)}<path d="M258 314H226" stroke="${ZL}" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 10"/>`,
+kr:s=>`${rura(186,58,274)}${zlew(200,272,290,70)}${woda(186,58,286)}${lejek(188,170,1.18,-18,0)}${s.u?'':`<path d="M176 206Q182 236 176 262M202 200Q212 230 206 262" fill="none" stroke="${ML}" stroke-width="6" stroke-linecap="round" stroke-dasharray="12 11"/>`}${dlo('M-20 296Q40 232 96 190',MAMA.ub,118,180)}<path d="M122 172L162 166M126 184L160 182" stroke="${SK.j}" stroke-width="13" stroke-linecap="round"/>${zar(ile86(s),130,146,110,56,.62)}`,
+sz:s=>`${misa(206,158,316,140,`${lejek(108,236,.9,-16)}${laczn(312,226,.86,18)}${butl(256,238,.6,{k:-20})}`)}${zawor(196,150,1.7,0)}${szczotka(196,140,1.05,24)}${dlo('M420 30Q340 10 268 46',MAMA.ub,250,50)}${dlo('M-20 132Q60 118 132 144',MAMA.ub,150,150)}<path d="M154 142L172 132M156 156L178 160" stroke="${SK.j}" stroke-width="13" stroke-linecap="round"/><g fill="#ffffff"><circle cx="222" cy="112" r="8"/><circle cx="238" cy="126" r="5"/><circle cx="168" cy="108" r="6"/></g>${zar(1,226,188,20,20,.62)}`,
+wy:s=>`${para(120,92,1)}${para(200,80,1.15)}${para(280,92,1)}<rect x="40" y="272" width="320" height="26" rx="13" fill="#4b5a69"/><path d="M130 268H270" stroke="#ff8a5c" stroke-width="7" stroke-linecap="round"/><path d="M40 156H12M360 156H388" stroke="#8296a6" stroke-width="16" stroke-linecap="round"/><path d="M52 122H348V230Q348 264 314 264H86Q52 264 52 230Z" fill="${G('#f4f9fc','#a9bccb',2)}"/><path d="M66 142H334V226Q334 250 310 250H90Q66 250 66 226Z" fill="${G('#c9ebf7','#86c6e2')}"/>${lejek(124,200,.86,-14)}${laczn(204,200,.84,10)}${zawor(262,212,1.15,8)}${butl(306,196,.62,{k:12})}<g fill="#ffffff" opacity=".8"><circle cx="92" cy="168" r="6"/><circle cx="164" cy="162" r="8"/><circle cx="244" cy="166" r="6"/><circle cx="282" cy="156" r="5"/><circle cx="160" cy="232" r="5"/></g><rect x="42" y="114" width="316" height="14" rx="7" fill="#ffffff"/>`,
+wo:s=>`${stol(-20,284,440,['#ffffff','#f1d9d3'],0)}${worecz(200,44,264,236,`${lejek(148,140,.98,-22)}${laczn(244,146,.98,12)}${zawor(178,226,1.25,-10)}${butl(262,222,.7,{k:70})}${wodne(16,88,84,220,176,.44)}${zar(ile86(s),92,96,216,156,.68)}`)}`,
+su:s=>`<circle cx="96" cy="70" r="150" fill="${BL('#fff3b8',55)}"/>${okno(20,20,96,72,0)}${s.w?znak(352,56,1,20):`<circle cx="352" cy="56" r="22" fill="#ffffff"/>${nap(352,65,'?',26,'#8a5a00')}`}${recznik(20,150,360,150)}${lejek(106,214,1.06,-8)}${laczn(208,220,1.04,0)}${zawor(276,252,1.25,0)}${butl(338,212,.86,{})}${s.w?'<path d="M150 158l4 9 9 4-9 4-4 9-4-9-9-4 9-4ZM292 178l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z" fill="#f6b73c"/>':zar(1,268,200,10,10,.7)}`};
+const OP={st:'Noc, na stole leżą części laktatora: lejek, łącznik, zaworek i butelka. Są na nich resztki mleka i kilka bakterii.',zl:'Części leżą na dnie zlewu, pod kranem. Z odpływu wychodzą na nie bakterie.',wy:'Części gotują się w garnku z wodą, unosi się para. Bakterii nie widać.',sz:'Dłoń myje zaworek szczotką nad miską z wodą i pianą. Na częściach prawie nie ma bakterii.'};
+const cw1=(P,s)=>noc(P,OP[s.x]||{mi:`Części laktatora leżą w misce z wodą i pianą. Minęło godzin: ${s.h}. Bakterii na rysunku: ${ile86(s)}.`,kr:`Dłoń trzyma lejek pod bieżącą wodą, nad zlewem. ${s.u?'':'Resztki mleka spływają. '}Bakterii na rysunku: ${ile86(s)}.`,wo:`Zamknięty woreczek z mokrymi częściami. W środku są krople wody i bakterie, na rysunku ${ile86(s)}.`,su:`Dzień. Części schną na czystym ręczniku. ${s.w?'Są wyparzone, nie widać bakterii.':'Nie były wyparzone, została jedna bakteria.'}`}[s.x],SC[s.x](s),s,s.x==='kr'||s.x==='zl'?{podl:0}:{});
+// --- ćwiczenie 2a: co powiedziała mama i co już wiadomo o dwóch laktatorach
+const rozm=(P,s)=>{const wie=s.q===2,t=s.q===null?null:PY[s.q][1];return scena(P,400,392,`Pielęgniarka rozmawia z mamą wcześniaka. ${t?'Mama mówi: '+t.join(' ')+'.':''} Laktator szpitalny jest czysty. Laktator domowy: ${wie?'moczy się w misce':'nie wiadomo'}.`,
+`${osoba(92,150,1.05,{...POL,us:t?'n':'o'})}${osoba(296,150,1.05,{...MAMA,us:t?'u':'n'})}${t?chmura(t.length>1?186:216,14,t.length>1?204:166,t,t.length>1?96:78):''}
+<rect x="14" y="236" width="180" height="142" rx="26" fill="#ffffff"/><rect x="206" y="236" width="180" height="142" rx="26" fill="${wie?'#ffffff':'#fff3ee'}"/>${wie?'':'<rect x="206" y="236" width="180" height="142" rx="26" fill="none" stroke="#c98a94" stroke-width="3" stroke-dasharray="7 9" stroke-linecap="round"/>'}
+${zest(116,346,.5,{})}${silnik(56,346,.62)}${znak(172,258,1,13)}${nap(104,369,'szpitalny',16.5)}
+${wie?`${misa(296,276,136,64,`${lejek(262,308,.42,-20,1)}${laczn(304,310,.42,20)}${butl(334,306,.36,{k:28,m:1})}${zar(7,248,296,94,30,.5)}`)}`:nap(296,322,'?',58,'#b8566f')}${nap(296,369,'domowy',16.5)}`,{...TL,podl:null,blask:[200,120,190]})};
+// --- ćwiczenie 2b: pomoc dla mamy; na dole droga od porodu do wypisu
+const pomoc=(P,s)=>{const n=ile2(s),mx=s.kie?92:304;return scena(P,400,390,`Mama i pielęgniarka przy stole. ${s.pok?'Myją razem zestaw mamy w misce.':'Pielęgniarka tylko opowiada o myciu.'} ${s.kar?'Mama dostała instrukcję i osobną miskę ze szczotką.':'Mama nie dostała niczego do domu.'} Na osi od pierwszych dni do wypisu rozmowa jest ${s.kie?'na początku':'dopiero przy wypisie'}.`,
+`${osoba(s.pok?108:78,104,1.08,{...POL,us:s.pok?'u':'o'})}${osoba(s.pok?272:308,104,1.08,{...MAMA,us:n>1?'u':'n'})}${s.pok?'':`<path d="M118 78L142 92L124 100Z" fill="#ffffff"/><rect x="130" y="34" width="118" height="70" rx="24" fill="#ffffff"/>${linijki(150,54,[78,60,70],'#c9b3bd',15)}`}
+<rect x="-10" y="226" width="420" height="210" fill="${G('#eeaa98','#d98391')}"/><rect x="-10" y="220" width="420" height="16" rx="8" fill="#ffffff"/>
+${s.pok?`${misa(190,164,176,72,`${lejek(148,204,.52,-18)}${butl(234,200,.44,{k:22})}`)}<path d="M66 214Q96 158 150 158" fill="none" stroke="${POL.ub}" stroke-width="24" stroke-linecap="round"/><circle cx="160" cy="156" r="13" fill="${POL.sk}"/><path d="M322 214Q290 142 228 138" fill="none" stroke="${MAMA.ub}" stroke-width="24" stroke-linecap="round"/><circle cx="218" cy="138" r="13" fill="${MAMA.sk}"/>${zawor(186,152,1.1)}${szczotka(192,146,.56,38)}`:`${lejek(166,206,.46,-8,1)}${zawor(200,210,.7)}${butl(232,198,.4,{})}`}
+${s.kar?`${inst(s.pok?344:326,200,.72,6)}${s.pok?'':`${szczotka(74,212,.55,18)}${wst(66,190,1,`<path d="M-40 0L-30 30H30L40 0Z" fill="${G('#ffffff','#bcd8e6')}"/><rect x="-46" y="-6" width="92" height="11" rx="5.500" fill="#8fbfd6"/>`)}`}`:''}
+<g transform="translate(0 -32)"><rect x="14" y="316" width="372" height="92" rx="26" fill="#ffffff"/><path d="M74 374H326" stroke="#e6c9d0" stroke-width="7" stroke-linecap="round"/>${niemowle(42,360,.46,{pas:'#d65f8f',ko:'#f8d5df'})}${dom(354,392,.46)}
+${[132,173,214,255].map(x=>`${butl(x,366,.36,{ml:.7,zak:1})}${s.kie?'':`<circle cx="${x+12}" cy="350" r="10" fill="#ffffff"/>${nap(x+12,356,'?',16,ZL)}`}`).join('')}<path d="M${mx-9} 352L${mx} 370L${mx+9} 352Z" fill="${s.kie?DO:ZL}"/><rect x="${mx-26}" y="326" width="52" height="30" rx="15" fill="${s.kie?DO:ZL}"/><path d="M${mx-13} 337H${mx+13}M${mx-13} 346H${mx+6}" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/></g>`,{...TL,podl:null,blask:[200,110,190]})};
+// --- ćwiczenie 3: t 0 przed decyzją, 1 po dobrej, 2 po złej
+const SY=[(t)=>t===1?`${osoba(66,128,1.06,{...POL,us:'u'})}${osoba(334,128,1.06,{...MAMA,us:'u'})}${blat(266)}${recznik(130,262,150,34)}${zest(216,284,.84,{})}${znak(252,112,1,14)}`
+ :`${osoba(t?96:300,136,1.1,{...MAMA,us:t?'n':'o'})}${blat(266)}${t?`${zest(276,266,1.02,{ml:.5})}${wodne(5,196,84,70,40,.44)}${zar(9,216,92,84,150,.66)}`:`${worecz(130,72,182,186,`${lejek(94,146,.74,-20)}${laczn(164,150,.72,10)}${zawor(112,212,.95,-8)}${butl(170,214,.5,{k:68})}${wodne(13,54,104,150,134,.44)}`)}`}`,
+(t)=>t===1?`${rura(276,58,254)}<path d="M-10 252H147V384H-10Z" fill="${G('#f6d3c0','#d98f86')}"/><rect x="-10" y="245" width="156" height="14" rx="7" fill="#ffffff"/>${zlew(290,252,170,62)}${woda(276,58,268)}${lejek(276,166,.9,-18)}${dlo('M420 210Q376 206 338 182',MAMA.ub,320,174)}<path d="M316 168L290 160" stroke="${SK.j}" stroke-width="13" stroke-linecap="round"/>${misa(98,176,168,76,`${szczotka(120,226,.62,22)}${butl(68,218,.42,{k:-20})}${zawor(100,226,.85,10)}${laczn(134,216,.5,20)}`)}${znak(28,146,1,14)}`
+ :`${rura(196,62,172)}${zlew(200,170,270,112,`<path d="M78 266H322Q318 282 300 282H100Q82 282 78 266Z" fill="#a9dcef" opacity=".8"/>${lejek(130,242,.86,-6)}${zawor(250,262,.95,90)}${butl(302,238,.6,{k:14})}${laczn(214,234,.8,58)}`)}${woda(196,62,196)}${t?`${zar(9,140,214,130,60,.68)}${zarazek(200,304,.8)}`:dlo('M420 96Q372 130 330 180',MAMA.ub,318,192)}`,
+(t)=>t===1?`${osoba(134,128,1.2,{...MAMA,us:'u'})}<path d="M72 262Q92 226 152 232" fill="none" stroke="${MAMA.ub}" stroke-width="30" stroke-linecap="round"/>${niemowle(124,196,1.02,{pas:'#e58aa6'})}<path d="M196 262Q196 246 164 244" fill="none" stroke="${MAMA.ub}" stroke-width="28" stroke-linecap="round"/><circle cx="152" cy="246" r="13" fill="${SK.j}"/>${zest(322,266,.9,{ml:.55})}`
+ :`${osoba(t?116:128,140,1.16,{...MAMA,us:'s'})}${t?`<g opacity=".5">${zest(322,266,.86,{})}</g><path d="M250 254L366 112" stroke="${ZL}" stroke-width="9" stroke-linecap="round"/>`:`${zest(322,266,.86,{ml:.55})}<circle cx="198" cy="112" r="6" fill="#ffffff"/><circle cx="212" cy="96" r="9" fill="#ffffff"/><rect x="214" y="22" width="118" height="68" rx="30" fill="#ffffff"/>${zarazek(248,56,1)}${nap(292,68,'?',34,ZL)}`}`];
+const OPS=[['Mama trzyma woreczek z częściami laktatora. W środku widać krople wody.','Na stole stoi czysty, suchy zestaw z oddziału. Pielęgniarka i mama się uśmiechają.','Mama odciąga mleko wilgotnym zestawem. Na nim i w mleku są bakterie.'],['Części laktatora leżą na dnie zlewu, a z kranu leci woda.','Mama płucze lejek w ręku, a pozostałe części są w osobnej misce ze szczotką.','Części leżą w zlewie, a z odpływu wychodzą na nie bakterie.'],['Mama jest smutna i myśli o bakterii. Obok stoi laktator z mlekiem.','Mama trzyma dziecko i się uśmiecha. Obok stoi laktator z mlekiem.','Mama jest smutna, a pusty laktator jest przekreślony.']];
+const syt86=(P,s)=>{const t=s.o===null?0:s.o===RP[s.n][2]?1:2,H=t?352:s.n===1?340:312;return scena(P,400,H,OPS[s.n][t],SY[s.n](t)+(t?pigula(s.n===1&&t===1?98:200,s.n===1?H-(t===1?40:22):H-34,RP[s.n][3+1][t-1],t===1?DO:ZL):''),{...TL,podl:s.n===1?0:[266,'#eeaa98','#cd7186'],blask:[150,130,170]})};
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a');$('pic1').innerHTML=s.f===0?cw1('b',s):s.f===1?(s.p?pomoc:rozm)('b',s):syt86('b',s)}}}
+
+// ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,pyt:1,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('ktore').innerHTML=[1,2,3].map(i=>`<button data-p="${i}">${i}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt" id="pyt${i}"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+// najbliższe pytanie bez odpowiedzi, najpierw dalsze, potem pominięte; 4 to krok „U nas”
+const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||4;
+// przewija tylko tyle, żeby było widać wyjaśnienie
+const pokaz=e=>{if(!e||!e.getClientRects().length)return;const r=e.getBoundingClientRect(),g=document.querySelector('nav').getBoundingClientRect().bottom;if(r.bottom>innerHeight-12||r.top<g)e.scrollIntoView({block:'nearest'})};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h;e.className='fb '+(a===null?'':QS[i].o[a][1]?'dobrze':'zle')}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Wróć do pytań oznaczonych ×.`;
+ // Test pokazuje jedno pytanie naraz. Pozostałe są ukryte, ale zostają na stronie (czyta je katalog i powtórka).
+ [1,2,3].forEach(i=>{const a=S.q[i],w=a===null?0:QS[i].o[a][1]?1:2,b=$('ktore').children[i-1];$('pyt'+i).hidden=i!==S.pyt;b.textContent=[i,'✓','×'][w];b.className=['','yes','no'][w];b.setAttribute('aria-label',`Pytanie ${i}, ${['bez odpowiedzi','poprawnie','do poprawy'][w]}`);i===S.pyt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ const cel=dokad();$('nast').innerHTML=(cel>3?'Jak jest u was?':cel<=S.pyt?'Wróć do pominiętego':'Dalej')+' <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';$('nast').hidden=S.q[S.pyt]===null;
+ // Przycisk „dalej” pokazuje się dopiero po odpowiedzi. Kto chce pominąć pytanie, ma kroki u góry i numery pytań.
+ $('cta').hidden=S.q[0]===null;$('lis').hidden=!S.c.some(v=>v>0)&&S.c.includes(null);$('nota').hidden=S.step>0;$('notak').hidden=!S.step||!!$('karta').dataset.zat;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{const o=$(id).closest('details');if(o)o.open=true;getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k],[data-p],[data-okno],[data-zamknij]');if(!b)return;const d=b.dataset;
+ if(d.okno)return $(d.okno).showModal();
+ if('zamknij'in d)return b.closest('dialog').close();
+ if(d.p)return pytanie(+d.p);
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw();if(d.a){const w=$('fb'+b.parentNode.dataset.q),n=$(b.parentNode.dataset.q==='0'?'cta':'nast');pokaz(n.getBoundingClientRect().bottom-w.getBoundingClientRect().top<innerHeight-170?n:w)}if(d.t)pokaz($('kom'))});
+const pytanie=i=>{S.pyt=i;draw();const h=$('q'+i);h.tabIndex=-1;h.focus({preventScroll:true});scrollTo(0,0)};
+$('nast').onclick=()=>{const i=dokad();i>3?go(4,1):pytanie(i)};
+document.querySelectorAll('dialog').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.close()}));
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{$('ono').close();S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+<script data-goatcounter="https://ziemiaczarne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
