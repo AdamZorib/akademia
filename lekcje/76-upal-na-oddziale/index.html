@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o odwodnieniu w upał</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku dla oddziałów, geriatrii i zakładów opieki o pacjencie, który odwodnił się w czasie upału tuż przed wypisem. Uczestnik opróżnia zbiornik z wodą, robi obchód i rozwiązuje trzy sytuacje. Krótki test i pytania o własny oddział. Żółte tło, pięć kroków u góry. Szkolenie, e-learning, upał, odwodnienie, ostra niewydolność nerek, bilans płynów, udar cieplny, wypis, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+/* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
+.kd #karta.gk{font-size:12.4pt;line-height:1.3}#karta.gk h1{font-size:28pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#ffdf7a}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#584300;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#584300;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='76',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Upał na oddziale. Nerki stanęły tuż przed wypisem</h1>
+      <p>Francja, fala upałów. Pacjent po siedemdziesiątce ma za sobą operację jelita. Kroplówkę odłączono, bo wcześnie wraca do jedzenia i&nbsp;chodzenia. Dochodzi biegunka.</p>
+      <p>Lekarze planują wypis. Wtedy stan pacjenta się pogarsza. Kreatynina przekracza 800 µmol/l, czyli około 9 mg/dl.</p>
+      <p><strong>Pacjent trafia na intensywną terapię.</strong> Po uzupełnieniu wody i&nbsp;soli nerki szybko wracają do pracy. Zabrakło mu płynów.</p>
+    </div>
+    <div><div class="pic" id="pic0"></div><p class="note">Rysunek poglądowy. HAS nie podaje, ile pacjent pił ani ile dni to trwało. Przeliczenie na mg/dl jest nasze.</p></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Wyobraź sobie, że jest upał. Pacjent po operacji jelita jutro ma iść do domu. Kroplówki już nie ma. Od rana miał trzy luźne stolce i&nbsp;mówi, że jest tylko zmęczony. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Zobacz, jak ubywa wody</button></div>
+    <p class="note">Zdarzenie opisał w&nbsp;marcu 2024 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić chirurg lub internista, nefrolog oraz pielęgniarka lub pielęgniarz oddziału.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Zbiornik</li><li>Obchód</li><li>Trzy sytuacje</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Poziom wody w&nbsp;zbiorniku to uproszczenie, a&nbsp;nie obliczenie. Wyniki obchodu i&nbsp;trzy sytuacje na końcu są wymyślone. Ze zdarzenia pochodzą odłączona kroplówka, upał i&nbsp;biegunka.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Straty się sumują, a&nbsp;bilansu słabo pilnowano</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i>bez kroplówki</i><i>upał i&nbsp;pot</i><i>biegunka</i><i class="x">bilans pod słabą kontrolą</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>ile wypił</i><i>ile moczu</i><i>ile waży</i></div></div>
+    </div>
+    <p>W&nbsp;upale ciało traci więcej wody przez skórę i&nbsp;oddech. Tego nie widać w&nbsp;żadnym worku. HAS pisze, że po odłączeniu kroplówki za słabo pilnowano, ile pacjent pije i&nbsp;ile oddaje moczu.</p>
+  </div></div>
+  <div class="in two top">
+    <div class="pl"><h3>Kiedy lekarz ma przyjść od razu</h3><ul class="lista"><li>bardzo mało moczu albo wcale,</li><li>nowe splątanie, senność, zawroty lub omdlenie po wstaniu,</li><li>szybkie tętno lub niskie ciśnienie,</li><li>biegunka lub wymioty, a&nbsp;pacjent nie nadąża z&nbsp;piciem.</li></ul>
+    <p><strong>Wystarczy jedno z&nbsp;nich.</strong> Lekarz nie może przyjść? Dzwoń do następnego. Leku na biegunkę nie podawaj bez lekarza. Pacjent bierze na stałe steroidy? Powiedz o&nbsp;tym od razu.</p>
+    <p><strong>Pacjent po operacji brzucha gorączkuje, ma silny lub rosnący ból, wzdęty brzuch albo wymiotuje?</strong> To nie musi być tylko odwodnienie. Od razu chirurg. Nie ma go na miejscu? Lekarz dyżurny organizuje pilny transport, poza szpitalem 112. Do decyzji lekarza nic do ust, więc od razu zapytaj o&nbsp;kroplówkę, insulinę i&nbsp;o&nbsp;to, jak podać leki, których nie wolno pominąć.</p>
+    <p><strong>Po operacji brzucha dochodzi splątanie, szybkie tętno lub niskie ciśnienie?</strong> Zespół wczesnego reagowania lub anestezjolog, i&nbsp;chirurg. Nie ma ich? 112.</p>
+    <p><strong>Bardzo niskie ciśnienie, trudno go obudzić, źle oddycha?</strong> Zespół resuscytacyjny, a&nbsp;gdy go nie ma, 112. Nie reaguje i&nbsp;nie oddycha normalnie? Zacznij resuscytację.</p>
+    <p>To nasza rada. O&nbsp;płynach i&nbsp;leczeniu decyduje lekarz.</p></div>
+    <div class="pl"><h3>Udar cieplny: liczą się minuty</h3><p>W&nbsp;upał pacjent jest bardzo gorący, a&nbsp;do tego splątany, ma drgawki, bardzo szybkie tętno lub traci przytomność. Skóra bywa sucha, ale pot tego nie wyklucza.</p><ol class="lista"><li><strong>Wezwij pomoc:</strong> zespół resuscytacyjny, a&nbsp;gdy go nie ma, 112.</li><li><strong>Chłodź od razu,</strong> nie czekaj na zespół: chłodne miejsce, mniej ubrań, chłodna woda na skórę, wiatrak, gdy w&nbsp;pokoju jest mniej niż 35°C, zimne okłady przez materiał pod pachy i&nbsp;na szyję.</li><li><strong>Nie podawaj</strong> paracetamolu ani aspiryny na tę gorączkę.</li><li><strong>Pije tylko osoba przytomna,</strong> która dobrze połyka.</li><li><strong>Nie reaguje, ale oddycha normalnie?</strong> Połóż na boku. Nie oddycha normalnie? Zacznij resuscytację.</li></ol><p>Objawy, chłodzenie, pozycja na boku i&nbsp;zakaz leków pochodzą od brytyjskiej agencji UKHSA. Zdania o&nbsp;połykaniu, zespole i&nbsp;resuscytacji to nasza rada. Zakażenie może wyglądać podobnie, rozstrzyga lekarz.</p></div>
+  </div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Kroplówki już nie potrzebuje”</h3><p>Wczesny powrót do jedzenia i&nbsp;chodzenia pomaga po operacji. Ale od tej chwili ktoś musi pilnować, czy pacjent naprawdę pije.</p></div>
+      <div><h3>„Woda stoi przy łóżku”</h3><p>Pełna szklanka znaczy, że nikt z&nbsp;niej nie pił. Osoby starsze słabiej czują pragnienie.</p></div>
+      <div><h3>„Niech pije jak najwięcej”</h3><p>HAS opisuje też pacjentkę, która po operacji piła w&nbsp;upał bardzo dużo wody, nic nie jadła i&nbsp;brała lek moczopędny. Po kilku godzinach wróciła do szpitala splątana, z&nbsp;niskim sodem i&nbsp;potasem.</p></div>
+      <div><h3>„Upał to sprawa techniczna”</h3><p>Szpital nie miał planu na upał, a&nbsp;na oddziale brakowało klimatyzacji. HAS zaleca, żeby każdy miał ustalone zadanie.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>5 przyczyn</b>podaje HAS: brak planu na upał, za mało klimatyzacji, utrata wody przez upał, słabo pilnowane picie i&nbsp;mocz po odłączeniu kroplówki oraz biegunka.</div>
+    <div><b>26°C</b>Poniżej tej temperatury powinien być chłodny pokój dla najbardziej zagrożonych. Tak radzi UKHSA.</div>
+    <div><b>35°C</b>Powyżej tej temperatury w&nbsp;pokoju wiatrak może ogrzewać ciało, zamiast je chłodzić.</div>
+  </div></div>
+  <div class="in two top">
+    <div class="pl"><h3>Pierwszego dnia upału</h3><ol class="lista"><li><strong>Wybierz najbardziej zagrożonych:</strong> po 65. roku życia, po operacji, z&nbsp;biegunką lub wymiotami, z&nbsp;chorobą serca, nerek, płuc, cukrzycą, otępieniem, chorobą Parkinsona lub psychiczną. Także tych, którym trudno powiedzieć, czego potrzebują.</li><li><strong>Zapewnij im chłód.</strong> Przenieś ich do najchłodniejszych pokoi. Powieś termometr i&nbsp;zapisuj temperaturę. Przeniesienie mogłoby kogoś zdezorientować? Chłodź na miejscu i&nbsp;zaglądaj częściej.</li><li><strong>Pacjent z&nbsp;biegunką lub wymiotami leży osobno,</strong> dopóki lekarz nie wykluczy zakażenia.</li><li><strong>Zapisuj</strong> u&nbsp;nich, ile wypili i&nbsp;ile oddali moczu. Waż codziennie.</li><li><strong>Podawaj picie do ręki</strong> osobom, które mogą pić i&nbsp;dobrze połykają. Wracaj. Samo pytanie o&nbsp;picie nie wystarczy.</li><li><strong>Ile pić,</strong> ustala lekarz. Za dużo wody szkodzi, zwłaszcza przy chorobie serca, nerek lub niskim sodzie. Nowe splątanie? Nie dopajaj, wołaj lekarza.</li></ol><p>Chłodnych pokoi jest za mało? HAS radzi jedną chłodną salę, w&nbsp;której każdy spędzi co najmniej 3 godziny dziennie.</p><p>Grupy ryzyka, chłodne pokoje, termometry, zachęcanie do picia i&nbsp;regularne ważenie podają UKHSA lub HAS. Pacjentów po operacji, osobne łóżko przy biegunce, codzienne ważenie i&nbsp;podawanie picia do ręki dodaliśmy sami.</p></div>
+    <div class="pl"><h3>Leki, o&nbsp;które trzeba zapytać</h3><p>W&nbsp;upał ryzyko zwiększają między innymi:</p><ul class="lista"><li>leki moczopędne i&nbsp;na nadciśnienie,</li><li>przeciwbólowe, takie jak ibuprofen i&nbsp;ketoprofen, oraz niektóre antybiotyki,</li><li>lit, digoksyna i&nbsp;leki przeciwpadaczkowe: przy odwodnieniu ich stężenie się zmienia,</li><li>neuroleptyki i&nbsp;leki, które zmniejszają pocenie,</li><li>potas w&nbsp;tabletkach i&nbsp;leki, które podnoszą potas (nasz dopisek).</li></ul><p>Lista pochodzi od UKHSA i&nbsp;nie jest pełna.</p><p><strong>Nie odstawiaj ich bez lekarza.</strong> Pacjent ma biegunkę, wymioty, mało moczu, zawroty lub niskie ciśnienie? Zadzwoń przed następną dawką. Lekarz nie odbiera? Dzwoń do następnego. Bez tych objawów zapytaj jeszcze tego samego dnia.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Zsumuj</b>upał, biegunka i&nbsp;brak kroplówki razem</li><li><b>Policz</b>ile wypił, ile moczu, ile waży. Za dużo wody też szkodzi</li><li><b>Zapytaj</b>o&nbsp;leki i&nbsp;o&nbsp;to, ile ma pić</li><li><b>Gorący i&nbsp;splątany</b>zespół, chłodzenie od razu</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenie i&nbsp;przyczyny: HAS, Flash sécurité patient: „Canicule : personnes hospitalisées et hébergées en établissement médico-social”, 28 marca 2024 (<a href="https://www.has-sante.fr/jcms/p_3502487">strona dokumentu</a>, <a href="https://www.has-sante.fr/upload/docs/application/pdf/2024-04/spa_313_fsp_canicule_vd_2024-04-02_10-12-3_776.pdf">pełny tekst w&nbsp;PDF</a>).</p>
+    <p>Leki, chłodzenie, udar cieplny i&nbsp;temperatury: UKHSA, <a href="https://www.gov.uk/guidance/supporting-vulnerable-people-before-and-during-hot-weather-healthcare-professionals">rady dla personelu medycznego na czas upałów</a>, 19 grudnia 2024, oraz <a href="https://www.gov.uk/guidance/heat-health-alert-action-card-for-health-and-social-care-providers">karta działań dla placówek</a>, 21 maja 2026, Open Government Licence v3.0. Odczyt 28 grudnia 2026.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść źródeł: pytanie z&nbsp;pierwszego kroku, słowa w&nbsp;cudzysłowach przy pułapkach, zdania o&nbsp;szklance i&nbsp;pragnieniu, leki podnoszące potas, całe ćwiczenie, sytuacje w&nbsp;teście, zdania oznaczone jako nasza rada i&nbsp;prośby na karcie.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić chirurg lub internista, nefrolog oraz pielęgniarka lub pielęgniarz oddziału. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="chirurg lub internista, nefrolog oraz pielęgniarka lub pielęgniarz oddziału" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'76',lista:'Upał i odwodnienie: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to teraz: wybierzcie jednego pacjenta bez kroplówki i policzcie, ile dziś wypił.',karta:'Karta na czas upałów',ciasno:1,
+odprawa:`We Francji pacjent po operacji jelita miał iść do domu. Był upał, kroplówkę odłączono, doszła biegunka. Za słabo pilnowano, ile pije i ile oddaje moczu. Doszło do ostrej niewydolności nerek.
+
+Prosimy o pięć rzeczy:
+1. W upał codziennie wskazujemy najbardziej zagrożonych: po 65. roku życia, po operacji, z biegunką, z chorobą serca, nerek, psychiczną lub otępieniem. Dajemy im chłodne pokoje. Pacjent z biegunką leży osobno.
+2. Zapisujemy, ile wypili, ile oddali moczu i ile ważą. Ile mają pić i które leki wstrzymać, ustala lekarz. Za dużo wody też szkodzi.
+3. Bardzo mało moczu, nowe splątanie, zawroty, omdlenie, szybkie tętno lub niskie ciśnienie? Wystarczy jedno: lekarz od razu. Nie może przyjść? Następny. Ciśnienie bardzo spada, trudno go obudzić lub źle oddycha? Zespół resuscytacyjny, a gdy go nie ma, 112.
+4. Po operacji brzucha gorączka, silny ból, wzdęty brzuch lub wymioty? Od razu chirurg lub lekarz dyżurny. Dochodzi coś z punktu 3? Zespół lub 112. Nic do ust, dopóki nie zdecyduje lekarz. Od razu pytamy o kroplówkę, insulinę i leki, których nie wolno pominąć.
+5. W upał pacjent jest bardzo gorący, a do tego splątany, ma drgawki lub traci przytomność? To może być udar cieplny. Zespół resuscytacyjny lub 112 i od razu chłodzimy: chłodne miejsce, woda na skórę. Bez paracetamolu i aspiryny. Splątanemu nie dajemy pić. Nie reaguje i nie oddycha normalnie? Resuscytacja.
+
+Kto u nas w upał liczy, ile wypił pacjent?`};
+const QS=[
+ {o:[['Stawiam przy łóżku dużą butelkę wody i co godzinę przypominam pacjentowi o piciu',0,'To dobry początek, ale nie wystarczy.','Nie wiesz, ile już stracił ani czy da radę pić. Woda na stoliku nikogo nie nawodni.'],
+     ['Liczę, ile wypił i ile oddał moczu, mierzę ciśnienie i dzwonię do lekarza',1,'Tak.','Upał, biegunka i brak kroplówki razem mogą szybko zatrzymać nerki. Po operacji jelita lekarz musi też zbadać brzuch. Wypis poczeka.'],
+     ['Zapisuję, że jest zmęczony. Po operacji to normalne',0,'Tak łatwo pomyśleć.','Zmęczenie bywa pierwszym objawem braku wody. Trzeba sprawdzić resztę.']]},
+ {q:'Pytasz osiemdziesięcioletnią pacjentkę, czy pije. Odpowiada: „Tak, tak”. Skąd wiesz, że to wystarcza?',
+  o:[['Z zapisu, ile wypiła i ile oddała moczu, oraz z wagi',1,'Tak.','Liczby pokazują to, czego nie widać: że od wczoraj straciła więcej, niż wypiła.'],['Z tego, że nie czuje pragnienia',0,'Pragnienie to słaby sygnał.','Osoby starsze często go nie czują, choć brakuje im wody.'],['Z tego, że na stoliku stoi dzbanek świeżej wody i pełna szklanka',0,'Pełna szklanka znaczy, że nie piła.','Zapisuj, ile ubyło, a nie ile postawiono.']]},
+ {q:'Upał. Pacjent z biegunką bierze lek moczopędny i ibuprofen. Jest godzina rozdawania leków. Co robisz?',
+  o:[['Podaję. Zlecenie jest aktualne',0,'Zlecenie powstało przed biegunką.','Przy braku wody oba leki mogą zaszkodzić nerkom. Lekarz musi wiedzieć, że sytuacja się zmieniła.'],['Odstawiam oba do końca upałów',0,'Nie bez lekarza.','Nagłe odstawienie też może zaszkodzić, na przykład przy chorym sercu.'],['Pytam lekarza przed podaniem: co z tymi lekami dzisiaj?',1,'Tak.','Powiedz o biegunce, moczu, ciśnieniu i o tym, ile pacjent wypił.']]},
+ {q:'Najgorętsza sala, popołudnie. Pacjent jest bardzo gorący, bełkocze i nie wie, gdzie jest. Co najpierw?',
+  o:[['Podaję paracetamol i otwieram okno',0,'Paracetamol tu nie pomoże.','Gdy ciało przegrzało się od upału, trzeba je chłodzić z zewnątrz. Okno wpuszcza gorące powietrze.'],['Wzywam zespół resuscytacyjny i od razu zaczynam chłodzić',1,'Tak.','Chłodne miejsce, mniej ubrań, chłodna woda na skórę. Nie czekaj z chłodzeniem na zespół.'],['Podaję szklankę zimnej wody',0,'Osoba splątana może się zakrztusić.','Pije tylko ten, kto jest przytomny i dobrze połyka. Chłodź skórę i wołaj pomoc.']]}];
+const OR='ordynator lub lekarz kierujący oddziałem',KO='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',DY='dyrekcja',AP='farmaceuta szpitalny';
+const CH=[['Czy oddział ma plan na upał i wiadomo, kto go uruchamia?',DY],['Czy mamy pokój, w którym w upał jest mniej niż 26°C?',DY],['Czy po odłączeniu kroplówki ktoś zapisuje, ile pacjent wypił i ile oddał moczu?',KO],['Czy lekarz mówi na wizycie, ile pacjent ma dziś pić?',OR],['Czy w upał ktoś przegląda leki moczopędne, na nadciśnienie i przeciwbólowe?',AP],['Czy przed wypisem w upał ktoś sprawdza ostatnie wyniki krwi i pyta, jak gorąco jest w domu i kto zajrzy do pacjenta?',KO]];
+
+// Ćwiczenie. f: 0 zbiornik, 1 obchód, 2 sytuacje. kr, up, bi = przyczyny; sz, mo, wa, ci = sprawdzone, py = zapytany; n, o = sytuacje
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6',WO='#5cb8e6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y)=>`<rect x="35" y="${y-22}" width="340" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const krop=(x,y,q=1)=>`<path d="M${x} ${y-9*q}Q${x+8*q} ${y+3*q} ${x} ${y+8*q}Q${x-8*q} ${y+3*q} ${x} ${y-9*q}Z" fill="${WO}" stroke="${k}" stroke-width="3"/>`;
+const ile=s=>s.kr+s.up+s.bi;
+const zbi=s=>{const n=ile(s),L=[1,.74,.46,.14][n],y=204-L*128,zle=n===3;return rama(306,`Zbiornik z wodą, poziom ${['pełny','trochę niższy','niski','prawie pusty'][n]}. ${zle?'Nerki przestają pracować.':'Nerki pracują.'}`,
+ `<rect x="132" y="62" width="146" height="146" rx="14" fill="#fff" stroke="${k}" stroke-width="5"/><path d="M136 ${y}Q172 ${y-7} 205 ${y}T274 ${y}V194Q274 204 264 204H146Q136 204 136 194Z" fill="${WO}"/><path d="M128 164H282" stroke="${CZ}" stroke-width="4" stroke-dasharray="8 7"/>${T(205,n<2?154:n===2?138:154,'granica dla nerek',15,n===3?CZ:k)}`
+ // dopływ
+ +`<path d="M164 24V56" stroke="${WO}" stroke-width="10" stroke-linecap="round"/>${T(84,42,'picie',17,k)}<path d="M112 36H150" stroke="${k}" stroke-width="3"/>`
+ +(s.kr?`<path d="M246 24V38" stroke="#a9b7bd" stroke-width="10" stroke-linecap="round"/><path d="M234 46H258" stroke="${CZ}" stroke-width="7" stroke-linecap="round"/>`:`<path d="M246 24V56" stroke="${WO}" stroke-width="10" stroke-linecap="round"/>`)+T(330,42,'kroplówka',17,s.kr?CZ:k)
+ // odpływ
+ +T(74,s.up?92:110,'skóra',17,s.up?CZ:'#5d7078')+T(74,s.up?112:132,'i oddech',17,s.up?CZ:'#5d7078')+(s.up?krop(36,140,1.3)+krop(62,152,1.3)+krop(88,140,1.3)+krop(114,152,1.3):krop(74,154,.9))
+ +T(340,112,'biegunka',17,s.bi?CZ:'#5d7078')+(s.bi?krop(306,140,1.3)+krop(332,154,1.3)+krop(358,140,1.3)+krop(384,154,1.3):T(340,146,'nie ma',15,'#5d7078'))
+ +T(340,190,'mocz',17)+(zle?T(340,214,'prawie nic',15,CZ):n===2?krop(340,212):krop(322,212)+krop(340,212)+krop(358,212))
+ +pasek(zle?'nerki stają':n===2?'zapas się kończy':n?'trochę mniej':'zapas jest pełny',zle?CZ:n===2?'#8a5a00':TE,268))};
+const OBJ=[['sz','szklanka','pełna od rana'],['mo','mocz','mało, ciemny'],['wa','waga','mniej niż wczoraj'],['ci','ciśnienie','spada po wstaniu']];
+const zna=s=>s.sz+s.mo+s.wa+s.ci;
+const obch=s=>{const n=zna(s);return rama(300,`Pacjent leży i mówi: ${s.py?'tak, piję':'jestem tylko zmęczony'}. ${OBJ.map(([z,a,b])=>a+': '+(s[z]?b:'niesprawdzone')).join(', ')}.`,
+ `<path d="M26 66V128M26 112H150V128" fill="none" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M66 108V96Q66 78 90 78H128Q148 78 148 108Z" fill="#cfe3ea" stroke="${k}" stroke-width="4.5"/><circle cx="50" cy="90" r="16" fill="${SK}" stroke="${k}" stroke-width="4.5"/>`
+ +`<path d="M184 24H376Q390 24 390 38V88Q390 102 376 102H200L166 114 176 88V38Q176 24 190 24Z" fill="#fff" stroke="${k}" stroke-width="4.5"/>${T(284,s.py?56:70,s.py?'„Tak, tak, piję”':'„Tylko zmęczony”',19)}${s.py?T(284,82,'ile? nie wiadomo',16,CZ):''}`
+ +OBJ.map(([z,a,b],i)=>{const X=20+i%2*188,Y=138+(i/2|0)*56;return `<rect x="${X}" y="${Y}" width="182" height="50" rx="9" fill="${s[z]?'#ffe9e0':'#eef1f2'}" stroke="${s[z]?k:'#a9b7bd'}" stroke-width="4" ${s[z]?'':'stroke-dasharray="7 6"'}/>${s[z]?T(X+91,Y+20,a,14)+T(X+91,Y+41,b,17,CZ):T(X+91,Y+32,a+': ?',18,'#5d7078')}`}).join('')
+ +pasek(n?'jest powód, żeby zadzwonić':'co wiesz o wodzie?',n?TE:'#44606b',268))};
+const dym=(y,a,c)=>`<rect x="24" y="${y}" width="362" height="44" rx="10" fill="#fff" stroke="${c||k}" stroke-width="4.5"/>${T(205,y+29,a,18,c||k)}`;
+const os=(x,c='#fff')=>`<g transform="translate(${x} 128)"><path d="M-28 48V24Q-28 4 0 4T28 24V48Z" fill="${c}" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-12" r="17" fill="${SK}" stroke="${k}" stroke-width="5"/></g>`;
+const slon=(x,y)=>`<circle cx="${x}" cy="${y}" r="20" fill="#ffc21a" stroke="${k}" stroke-width="4.5"/>${[0,45,90,135,180,225,270,315].map(a=>`<path d="M${x} ${y-28}v-9" stroke="${k}" stroke-width="4.5" stroke-linecap="round" transform="rotate(${a} ${x} ${y})"/>`).join('')}`;
+const OB=[(ok,z)=>`<rect x="46" y="82" width="190" height="98" rx="8" fill="#fff" stroke="${k}" stroke-width="5"/>${T(141,108,'leki na dziś',16)}<path d="M62 118H220" stroke="${k}" stroke-width="3"/>${T(141,142,'moczopędny',18)}${T(141,168,'na ciśnienie',18)}`+(ok?`${T(312,124,'pytanie',19,TE)}${T(312,150,'do lekarza',19,TE)}`:z?`${T(312,124,'podane',19,CZ)}${T(312,150,'jak zwykle',19,CZ)}`:slon(312,130)),
+ (ok,z)=>os(130,'#ffb39c')+slon(240,130)+(ok?krop(84,104,1.4)+krop(176,104,1.4)+krop(80,142,1.4)+krop(180,142,1.4)+T(330,124,'chłodna',18,TE)+T(330,148,'woda',18,TE):T(330,124,'„Gdzie ja',18,CZ)+T(330,148,'jestem?”',18,CZ)),
+ (ok,z)=>`<path d="M70 178V104L124 72 178 104V178Z" fill="${ok?'#fff':'#ffd9a8'}" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><rect x="112" y="134" width="26" height="44" fill="#fffef4" stroke="${k}" stroke-width="4"/>${slon(231,112)}${ok?T(326,124,'plan na',18,TE)+T(326,148,'upał',18,TE):T(326,124,'ostatnie piętro,',16)+T(326,148,'mieszka sam',16)}`];
+const RP=[
+ ['Upał. Pacjent ma od wczoraj biegunkę. Na liście jest lek moczopędny i lek na nadciśnienie. Ciśnienie jest niższe niż zwykle.',['Dzwonię do lekarza, zanim podam te leki','Podaję. Leków na serce nie wolno pomijać'],0,['Dobrze. Powiedz o biegunce, moczu i ciśnieniu. Lekarz zdecyduje o każdym leku osobno.','Racja, sami ich nie odstawiamy. Ale lekarz musi wiedzieć, że pacjent traci wodę, zanim je podasz.'],'leki przy biegunce',['lekarz decyduje dziś','ciśnienie może spaść jeszcze bardziej']],
+ ['Sala od południa. Pacjent jest bardzo gorący, bełkocze i nie poznaje nikogo. Zaczęło się pół godziny temu.',['Mierzę temperaturę, zapisuję i wracam za godzinę','Wołam zespół resuscytacyjny. Od razu zwilżam skórę chłodną wodą'],1,['Tu liczą się minuty. Pomoc i chłodzenie zaczynasz od razu, a temperaturę mierzysz w trakcie.','Dobrze. Przenieście go w chłodne miejsce i zdejmijcie zbędne ubrania. Zespół poszuka też innych przyczyn.'],'gorący i splątany',['pomoc i chłodzenie od razu','godzina bez pomocy']],
+ ['Pacjent wychodzi dziś do domu. Ma 78 lat i mieszka sam na ostatnim piętrze. Jutro ma być 36 stopni.',['Ustalam z lekarzem i bliskimi plan na upał','Daję ulotkę. Wypis jest już gotowy'],0,['Dobrze. Lekarz sprawdza ostatnie wyniki krwi. Ustalcie też, kto zajrzy jutro, ile ma pić, które leki brać i pod jaki numer dzwonić. Nie ma nikogo? Lekarz musi to wiedzieć przed wypisem.','Ulotka nie zajrzy do pacjenta. UKHSA radzi, żeby przy wypisie pytać o temperaturę w domu i o wsparcie.'],'wypis w upał',['ktoś zajrzy do niego jutro','sam w gorącym mieszkaniu']]];
+const syt=s=>{const R=RP[s.n],ok=s.o===R[2];return rama(262,'Sytuacja: '+R[4]+'.',dym(20,R[4])+OB[s.n](s.o!==null&&ok,s.o!==null&&!ok)+(s.o===null?'':dym(200,R[5][ok?0:1],ok?TE:CZ)))};
+const sim={start:()=>({f:0,kr:0,up:0,bi:0,sz:0,mo:0,wa:0,ci:0,py:0,n:0,o:null}),
+act(s,t){
+ if(s.f===0){if(['kr','up','bi'].includes(t))s[t]=s[t]?0:1;else if(t==='dal'&&ile(s)===3)s.f=1}
+ else if(s.f===1){if(['sz','mo','wa','ci','py'].includes(t))s[t]=1;else if(t==='dal'&&zna(s)>0){s.f=2;s.n=0;s.o=null}}
+ else{const ok=s.o===RP[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=zbi({kr:1,up:1,bi:1});
+ const f=s.f,R=RP[f===2?s.n:0],dob=s.o===R[2],n=ile(s),q=zna(s);
+ $('pic1').innerHTML=f===0?zbi(s):f===1?obch(s):syt(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x)=>`<button data-t="${t}">${x}</button>`,G=(t,x)=>`<button class="go" data-t="${t}">${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?n===3?'Nerki stają':'Ile wody zostało?':f===1?q?'Teraz to widać':'Co powie obchód?':'Co robisz?';
+ $('opis').textContent=f===0?'Pacjent po operacji jelita ma zapas wody. Dokładaj po kolei to, co się wydarzyło, i patrz na poziom.':f===1?'Cofnij się o dzień. Pacjent mówi, że jest tylko zmęczony. Sprawdź cztery rzeczy. Zadzwonić możesz już po pierwszym znaku.':R[0];
+ if(f===0){w(1,'Przyczyny',n+' z 3',n===3?'b':'');w(2,'Nerki',n===3?'stają':n===2?'na granicy':'pracują',n===3?'b':n<2?'g':'')}
+ else if(f===1){w(1,'Znaki braku wody',q+' z 4',q?'g':'');w(2,'Pacjent mówi',s.py?'„piję”':'„zmęczony”')}
+ else{w(1,'Sytuacja',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':dob?'dobra':'do zmiany',s.o===null?'':dob?'g':'b')}
+ $('kom').textContent=f===0?['Pacjent pije trochę, resztę daje kroplówka. Wszystko działa.','Jedna przyczyna. Zapas maleje, ale jeszcze wystarcza.','Dwie naraz. Pacjent mówi, że jest tylko zmęczony. Reszty nie zobaczysz, dopóki nie sprawdzisz.','Trzy naraz. Tak było we Francji: kreatynina ponad 800 µmol/l i intensywna terapia.'][n]
+  :f===1?q>2?'W tym ćwiczeniu znaki są już dzień wcześniej. Ktoś musi mieć za zadanie ich szukać.':q?(s.py?'Znaki mówią co innego niż pacjent. ':'')+(q===1?'Już ten znak wystarczy, żeby zadzwonić. Reszta pomoże lekarzowi ocenić sytuację.':'Dwa znaki. Dzwoń teraz, resztę sprawdzisz po telefonie.'):s.py?'Pacjent nie kłamie. Wypił dwa łyki i uważa, że pije.':'Zmęczenie po operacji jest częste. Ale czy to wszystko?'
+  :s.o===null?'Co robisz?':R[3][s.o]+(dob&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===1?(s.py?'':B('py','Pytam, czy pije'))+[['sz','Patrzę na szklankę'],['mo','Sprawdzam mocz'],['wa','Ważę pacjenta'],['ci','Mierzę ciśnienie na leżąco i po wstaniu, stoję tuż obok']].filter(([z])=>!s[z]).map(([z,x])=>B(z,x)).join(''):f===2&&s.o===null?R[1].map((x,j)=>B('o'+j,x)).join(''):'');
+ if(f===0)zmiany({kr:['Kroplówka','podłączona','odłączona'],up:['Pogoda','zwykła','upał'],bi:['Jelita','spokojne','biegunka']},s);else pokaz('ctl','');
+ pokaz('dalej',f===0?(n===3?G('dal','Czy dało się to zauważyć?'):''):f===1?(q?G('dal','Dzwonię do lekarza'):''):s.o===null?'':!dob?G('cof','Zrób to inaczej'):s.n<2?G('nast','Dalej'):'');
+ $('reset').hidden=!f&&!n}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
