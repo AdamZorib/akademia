@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o rozcieńczaniu leku</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o leku, który trzeba było rozcieńczyć. Uczestnik napełnia strzykawkę według etykiety, potem sam ustawia rozcieńczenie i liczy miligramy. Krótki test i pytania o własny oddział. Szałwiowe tło, pięć kroków u góry. Szkolenie, e-learning, obliczanie dawki, pediatria, ampułka, podwójna kontrola, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#d7e8cf}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#304a2c;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#304a2c;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='45',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Lek trzeba było rozcieńczyć. Strzykawkę napełniono prosto z&nbsp;ampułek</h1>
+      <p>Francja. Dziewięcioletnie dziecko z&nbsp;ciężką niepełnosprawnością i&nbsp;padaczką ma mieć rezonans w&nbsp;znieczuleniu. Przed badaniem dostaje klonidynę do połknięcia. Używa się do tego roztworu do wstrzykiwań z&nbsp;ampułek. Według protokołu jedną ampułkę trzeba rozcieńczyć do 10&nbsp;ml, a&nbsp;potem pobrać 4&nbsp;ml.</p>
+      <p>Pobrano 4&nbsp;ml nierozcieńczonego leku. Tyle mieszczą cztery ampułki.</p>
+      <p><strong>Dziecko dostało 600 mikrogramów zamiast 60. Po pół godzinie oddychało za wolno i&nbsp;miało zaburzoną przytomność. Na intensywnej terapii zaintubowano je i&nbsp;podłączono do respiratora.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Masz pobrać 4&nbsp;ml leku dla dziecka. Jedna ampułka ma 1&nbsp;ml. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Napełnij strzykawkę</button></div>
+    <p class="note">Zdarzenie opisał w&nbsp;2021 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. Nie podał, co było dalej z&nbsp;dzieckiem. We Francji klonidyna nie jest zarejestrowana dla dzieci, choć czasem się jej używa przed znieczuleniem. Liczby opisują zlecenie dla tego jednego dziecka i&nbsp;nie są zaleceniem. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog dziecięcy i&nbsp;farmaceuta szpitalny.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Pobierz</li><li>Rozcieńcz</li><li>Sprawdź</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Lek R, jego moc i&nbsp;dawki są wymyślone. Służą tylko do ćwiczenia liczenia. Na rysunku mocniejszy kolor oznacza więcej leku w&nbsp;1&nbsp;ml. W&nbsp;prawdziwej strzykawce zwykle tego nie widać.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Mililitry się zgadzały. Ilość leku nie</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i>4&nbsp;ml prosto z&nbsp;ampułek</i><i>przygotowane według etykiety</i><i class="x">dziesięć razy za dużo</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>całe zlecenie przed oczami</i><i>najpierw ilość leku, potem mililitry</i><i>druga osoba liczy od nowa</i></div></div>
+    </div>
+    <p>4&nbsp;ml rozcieńczonego i&nbsp;4&nbsp;ml nierozcieńczonego leku zwykle wyglądają w&nbsp;strzykawce tak samo.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Napisano 4&nbsp;ml, więc biorę 4&nbsp;ml”</h3><p>Pełny protokół mówił o&nbsp;rozcieńczeniu. W&nbsp;zdaniu, które go streszczało, były już tylko mililitry. Słowa „rozcieńczony” zabrakło.</p></div>
+      <div><h3>„Znam ten protokół”</h3><p>Osoba przygotowująca lek też go znała. Ale miała za sobą dwie noce pracy i&nbsp;jeden dzień wolny. Wróciła rano, choć zwykle wraca się tam po południu. W&nbsp;trakcie pracy ktoś jej przerywał.</p></div>
+      <div><h3>„Wystarczy etykieta na strzykawkę”</h3><p>Lek przygotowano według etykiety, a&nbsp;nie według zlecenia w&nbsp;komputerze. Etykieta to skrót.</p></div>
+      <div><h3>„Ktoś to już przygotował”</h3><p>Jedna osoba przygotowała lek, inna go podała. Nikt nie porównał zawartości strzykawki ze zleceniem.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>4 zamiast 1</b>W&nbsp;strzykawce był lek z&nbsp;czterech ampułek. Według protokołu wystarczała jedna.</div>
+    <div><b>1&nbsp;ml zamiast 30</b>W&nbsp;innym zdarzeniu zmieniono syrop z&nbsp;potasem. Pobierano 1&nbsp;ml nowego. Pacjent dostawał 25&nbsp;mg zamiast 880&nbsp;mg, czyli 35 razy za mało.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Gdy przygotowujesz lek</h2>
+    <ul class="lista"><li><strong>Otwórz całe zlecenie.</strong> Nie pracuj z&nbsp;samej etykiety.</li><li><strong>Najpierw ilość leku, potem mililitry.</strong> Sprawdź jednostkę: miligramy czy mikrogramy? 1&nbsp;mg to 1000 mikrogramów. Ile leku jest w&nbsp;ampułce? Ile w&nbsp;1&nbsp;ml po rozcieńczeniu? Ile trzeba pobrać?</li><li><strong>Otwierasz kolejną ampułkę dla jednego dziecka?</strong> Zatrzymaj się i&nbsp;policz od nowa. Czasem to prawidłowe, ale zawsze warto sprawdzić.</li><li><strong>Opisz strzykawkę do końca:</strong> pacjent, lek, ile leku w&nbsp;ilu mililitrach, „rozcieńczony”, droga podania, godzina, kto przygotował. Lek doustny podawaj strzykawką do podawania doustnego.</li><li><strong>Bez przerywania.</strong> Nie zagaduj osoby, która liczy lek. Korzystajcie z&nbsp;gotowej tabeli, jeśli jest.</li><li><strong>Zostaw puste ampułki</strong> do sprawdzenia.</li><li><strong>Druga osoba liczy sama,</strong> bez podpowiadania wyniku.</li></ul>
+    <p>Z&nbsp;HAS pochodzą: praca z&nbsp;całego zlecenia, podwójna kontrola, brak przerywania, znajomość jednostek i&nbsp;gotowe tabele. Pozostałe punkty to nasza rada.</p>
+    <h2 class="m" data-zwin style="margin-top:28px">Kiedy sprawdzają dwie osoby</h2>
+    <ul class="lista"><li>Lek wysokiego ryzyka.</li><li>Lek do wstrzykiwań.</li><li>Każdy lek, który trzeba rozpuścić.</li><li>Zawsze, gdy ktoś ma wątpliwości co do obliczeń.</li><li>Na każdym etapie: przy pisaniu zlecenia, jego sprawdzaniu, przygotowaniu i&nbsp;podaniu leku.</li></ul>
+    <p>Tak zaleca HAS. Dopisujemy od siebie: także każdy lek, który trzeba rozcieńczyć.</p></div>
+    <div><h2 class="m">Gdy dziecko dostało za dużo</h2>
+    <ul class="lista"><li><strong>Zostań przy dziecku i&nbsp;wezwij pomoc.</strong> Także wtedy, gdy jeszcze wygląda dobrze.</li><li><strong>Nie podawaj reszty leku.</strong> Nie wywołuj wymiotów. Sennemu dziecku nie dawaj nic doustnie: ani picia, ani jedzenia.</li><li><strong>Sprawdź od razu:</strong> przytomność, oddech, tętno, ciśnienie, saturację. Podłącz monitor i&nbsp;sprawdzaj dalej.</li><li><strong>Senne i&nbsp;oddycha za wolno lub płytko?</strong> Wezwij zespół resuscytacyjny. Udrożnij drogi oddechowe. Osoba przeszkolona wspomaga oddech workiem z&nbsp;maską.</li><li><strong>Nie reaguje i&nbsp;nie oddycha prawidłowo?</strong> Od razu zacznij resuscytację według zasad dla dzieci.</li><li><strong>Powiedz lekarzowi konkretnie:</strong> jaki lek, ile naprawdę podano, jaką drogą i&nbsp;o&nbsp;której. Zawsze z&nbsp;jednostką: miligramy czy mikrogramy?</li><li><strong>Od razu powiedz anestezjologowi.</strong> Bez jego decyzji nie zaczynajcie badania ani znieczulenia.</li><li><strong>Lekarz może zapytać ośrodek informacji toksykologicznej</strong> i&nbsp;decyduje o&nbsp;leczeniu. Decyduje też, jak długo obserwować dziecko i&nbsp;kiedy może iść do domu.</li><li>Zachowaj ampułki, strzykawkę i&nbsp;etykietę. Zgłoście zdarzenie w&nbsp;szpitalu. Rodzice lub opiekunowie powinni szybko dowiedzieć się, co się stało.</li></ul>
+    <p>To nasza rada, a&nbsp;nie treść HAS. Pierwszeństwo ma procedura szpitala.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3 data-zwin>Zamiennik z&nbsp;apteki: policz od nowa</h3><p>Pacjent po 65.&nbsp;roku życia trafił do szpitala z&nbsp;niedoborem potasu. Miał dostawać syrop w&nbsp;saszetkach: 30&nbsp;ml, czyli 880&nbsp;mg, trzy razy dziennie. Zabrakło go, więc apteka wydała inny syrop, o&nbsp;innym stężeniu. Nikt nie uprzedził oddziałów. Nowego syropu pobierano tylko 1&nbsp;ml, czyli 25&nbsp;mg. Wykryto ciężki niedobór potasu i&nbsp;trzeba było podawać go dożylnie.</p><p>Inny syrop, inne opakowanie? Sprawdź, ile leku jest w&nbsp;1&nbsp;ml, policz i&nbsp;zapytaj farmaceutę.</p></div>
+    <div class="pl" style="margin-top:16px"><h3>W&nbsp;Polsce</h3><p>Nie udało nam się sprawdzić, czy ampułki klonidyny są u&nbsp;nas dostępne i&nbsp;jaką mają moc. Zasada dotyczy jednak każdego leku, który rozcieńcza się dla dziecka. Sprawdźcie, które leki rozcieńczacie u&nbsp;siebie i&nbsp;jak są opisane.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Mililitry to nie dawka</b>policz, ile w&nbsp;nich jest leku</li><li><b>Kolejna ampułka?</b>zatrzymaj się i&nbsp;policz od nowa</li><li><b>Etykieta to skrót</b>otwórz całe zlecenie</li><li><b>Druga osoba liczy sama</b>nie tylko patrzy na objętość</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenia, przyczyny i&nbsp;zalecenia: HAS, Flash sécurité patient: <a href="https://www.has-sante.fr/jcms/p_3309392">„Calcul de doses médicamenteuses. La règle de trois doit rester la règle”</a>, 16 grudnia 2021.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść HAS: słowa w&nbsp;cudzysłowach przy pułapkach, całe ćwiczenie, sytuacje w&nbsp;teście, „35 razy” (880 podzielone przez 25), zdanie o&nbsp;tym, że lek w&nbsp;strzykawce wygląda tak samo, rady oznaczone pod listami i&nbsp;lista „Gdy dziecko dostało za dużo”.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog dziecięcy i farmaceuta szpitalny. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="anestezjolog dziecięcy i farmaceuta szpitalny" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'45',lista:'Rozcieńczanie leków: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: niech dwie osoby osobno policzą rozcieńczenie z waszej tabeli. Wynik ma być ten sam.',
+odprawa:`We Francji dziecko dostało dziesięć razy za dużo leku. Trzeba było rozcieńczyć ampułkę i pobrać 4 ml. Pobrano 4 ml nierozcieńczonego leku, czyli tyle, ile jest w czterech ampułkach. Po pół godzinie dziecko oddychało za wolno. Trafiło na intensywną terapię, zostało zaintubowane i podłączone do respiratora.
+
+Prosimy o pięć rzeczy:
+1. Lek przygotowujemy z całego zlecenia, a nie z samej etykiety.
+2. Najpierw liczymy ilość leku, potem mililitry. Sprawdzamy jednostkę: miligramy czy mikrogramy.
+3. Kolejna ampułka dla jednego dziecka? Zatrzymujemy się i liczymy od nowa.
+4. Druga osoba liczy sama, bez podpowiadania wyniku. Puste ampułki czekają na sprawdzenie.
+5. Podano za dużo? Nie podajemy reszty. Zostajemy przy dziecku, wzywamy pomoc, sprawdzamy oddech i przytomność. Senne i oddycha za wolno? Wzywamy zespół resuscytacyjny i wspomagamy oddech. Nie reaguje i nie oddycha prawidłowo? Od razu resuscytacja.
+
+Które leki rozcieńczamy u nas dla dzieci i gdzie jest do nich tabela?`};
+const QS=[
+ {o:[['Otwieram cztery ampułki, razem to 4 ml',0,'Mililitry się zgodzą, ale dawka może być za duża.','Tak samo było w opisanym zdarzeniu. Lek trzeba było najpierw rozcieńczyć.'],
+     ['Otwieram całe zlecenie i liczę miligramy',1,'Tak.','Wtedy widać, czy lek trzeba rozcieńczyć i ile ampułek naprawdę potrzeba.'],
+     ['Pobieram 1 ml, bo tyle jest w ampułce',0,'To zgadywanie.','Nadal nie wiesz, ile miligramów dostanie dziecko.']]},
+ {q:'W ampułce 1 ml jest 70 mg leku. Dopełniasz płynem do łącznej objętości 10\u00a0ml. Ile leku jest teraz w 1\u00a0ml?',
+  o:[['70 mg, bo leku nie ubyło',0,'W całości nadal jest 70 mg, ale w dziesięciu mililitrach.','W 1 ml jest dziesięć razy mniej, czyli 7 mg.'],['0,7 mg, bo to lek rozcieńczony',0,'To dziesięć razy za mało.','70 podzielone przez 10 to 7 mg w 1 ml.'],['7 mg, bo 70 podzielone przez 10 to 7',1,'Tak.','Ta sama ilość leku rozkłada się na dziesięć mililitrów.']]},
+ {q:'Masz sprawdzić lek przygotowany przez inną osobę. Jak to robisz?',
+  o:[['Liczę od nowa ze zlecenia i oglądam puste ampułki',1,'Tak.','Samodzielne liczenie wyłapie błąd, którego nie widać w strzykawce.'],['Patrzę, czy w strzykawce jest tyle mililitrów, ile trzeba',0,'W opisanym zdarzeniu mililitry się zgadzały.','Pomyłka była w ilości leku.'],['Pytam, czy wszystko się zgadza, i podpisuję kontrolę',0,'To nie jest kontrola.','Osoba, która się pomyliła, zwykle o tym nie wie.']]},
+ {q:'Zabrakło syropu, który zawsze podajecie. Apteka przysłała inny, z tym samym lekiem. Co robisz?',
+  o:[['Podaję tyle samo mililitrów co zawsze',0,'Nowy syrop może mieć inną moc.','Te same mililitry dadzą wtedy inną dawkę. Policz, ile leku jest w 1 ml.'],['Sprawdzam, ile leku jest w 1 ml, i pytam farmaceutę',1,'Tak.','Zlecenie też trzeba dopasować do nowego syropu. Robi to lekarz.'],['Czekam z podaniem, aż wróci zwykły syrop',0,'Pacjent zostałby bez leku.','Zapytaj farmaceutę i lekarza, jak podać zamiennik.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',LE='lekarz kierujący oddziałem',AP='farmaceuta szpitalny';
+const CH=[['Czy przy mililitrach jest zawsze napisane, że lek ma być rozcieńczony i ile go jest w 1 ml?',AP],['Czy mamy gotowe tabele dla leków, które rozcieńczamy dzieciom?',AP],['Czy osobie, która przygotowuje lek, nikt nie przerywa?',OD],['Czy druga osoba liczy dawkę sama, od początku?',OD],['Czy apteka uprzedza nas, gdy zamiennik ma inną moc?',AP],['Czy grafik daje czas na odpoczynek po nocnych dyżurach?',LE]];
+
+// Ćwiczenie. f: 0 pobieranie, 1 rozcieńczanie, 2 kontrola. a = otwarte ampułki, zl = widać zlecenie; m = ampułki, v = objętość po dopełnieniu (0 = bez płynu), p = pobrane; n = krok, o = odpowiedź
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y=36)=>`<rect x="45" y="${y-22}" width="320" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(n,ile,o,y=312)=>Array.from({length:ile},(_,i)=>`<circle cx="${205-(ile-1)*16+i*32}" cy="${y}" r="9" fill="${i<n||(i===n&&o)?k:'#fff'}" stroke="${k}" stroke-width="3.5"/>`).join('');
+const karty=(l,z)=>l.map(([n,a,b,c],i)=>`<g transform="translate(208 ${22+i*76})"><rect width="182" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(91,26,a,15)}${T(91,51,z[n]?c:b,19,z[n]?TE:CZ)}</g>`).join('');
+const osoba=(x,y,n,{bl=0,w=0,wl='#5a3b24',s=1}={})=>`<g transform="translate(${x} ${y}) scale(${s})" ${bl?'opacity=".38"':''}><path d="M-56 76V52Q-56 22 -24 20H24Q56 22 56 52V76Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-8" r="28" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M-28 -12Q-24 -38 0 -38T28 -12Q14 -24 0 -24T-28 -12Z" fill="${wl}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -8h0.1M9 -8h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 6H7" stroke="${k}" stroke-width="3" stroke-linecap="round"/>${T(0,58,n,24)}${w?wir(-38,56,.9)+wir(36,46,.75)+wir(38,66,.6):''}</g>`;
+const wir=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -11V11M-11 0H11M-8 -8L8 8M8 -8L-8 8" stroke="${CZ}" stroke-width="3" stroke-linecap="round"/><circle r="6.5" fill="${CZ}"/></g>`;
+const LEK='#c2377a',ST=70,CEL=28;
+const mie=(c0)=>{const c=Math.min(1,.16+.84*Math.sqrt(c0/ST));return c};
+const amp=(x,y,pusta)=>`<g transform="translate(${x} ${y})"><path d="M4 22Q4 14 12 12V8H24V12Q32 14 32 22V56H4Z" fill="#fff"/>${pusta?'':`<path d="M4 24H32V56H4Z" fill="${LEK}"/>`}<path d="M4 22Q4 14 12 12V8H24V12Q32 14 32 22V56H4Z" fill="none" stroke="${k}" stroke-width="3.5" stroke-linejoin="round"/>${pusta?`<path d="M9 8L14 3L19 8L25 2" stroke="${k}" stroke-width="3" fill="none"/>`:`<path d="M13 8V-4Q18 -10 23 -4V8" fill="#fff" stroke="${k}" stroke-width="3.5"/>`}</g>`;
+// strzykawka pozioma: ml 0-5, c = stężenie
+const strz=(x,y,ml,c)=>{const L=ml*40;return `<g transform="translate(${x} ${y})"><path d="M-13 20H0" stroke="${k}" stroke-width="13"/><rect x="0" y="0" width="212" height="40" rx="5" fill="#fff"/><rect x="2" y="2" width="${L}" height="36" fill="${LEK}" opacity="${mie(c)}"/><rect x="${L+1}" y="2" width="9" height="36" fill="${k}"/><path d="M${L+10} 20H${L+66}M${L+66} 4V36" stroke="${k}" stroke-width="6" stroke-linecap="round"/><rect x="0" y="0" width="212" height="40" rx="5" fill="none" stroke="${k}" stroke-width="4"/>${[1,2,3,4,5].map(i=>`<path d="M${i*40} 40V28" stroke="${k}" stroke-width="2.5"/>${T(i*40,60,i,14)}`).join('')}${T(232,60,'ml',14)}</g>`};
+const pob=s=>{const n=s.a;return rama(322,`${s.zl?'Pełne zlecenie: lek R, 28 mg. Rozcieńcz jedną ampułkę do 10 ml, pobierz 4 ml.':'Etykieta: lek R, pobierz 4 ml.'} Otwarte ampułki: ${n}. W strzykawce ${n} ml.`,
+`${s.zl?`<rect x="22" y="20" width="366" height="104" rx="8" fill="#fffbe6" stroke="${TE}" stroke-width="5"/>${T(40,48,'Całe zlecenie: lek R, 28 mg',18,TE,'start')}${T(40,77,'1. Rozcieńcz jedną ampułkę do 10 ml',16.5,k,'start')}${T(40,104,'2. Pobierz 4 ml',16.5,k,'start')}`:`<rect x="92" y="28" width="226" height="84" rx="8" fill="#fff" stroke="${k}" stroke-width="4.5"/>${T(205,58,'Lek R',19)}${T(205,92,'pobierz 4 ml',24,TE)}`}
+${[0,1,2,3].map(i=>amp(116+i*48,150,i<n)).join('')}${strz(70,238,n,ST)}`)};
+const obj=s=>s.v||s.m,wez=s=>Math.min(s.p,obj(s)),ilo=s=>s.m*ST/obj(s)*wez(s),li=x=>String(Math.round(x*10)/10).replace('.',',');
+const roz=s=>{const v=obj(s),c=s.m*ST/v,p=wez(s),h=v*13,d=ilo(s),g=d===CEL;return rama(340,`Ampułki: ${s.m}. Razem ${v} ml, w 1 ml jest ${li(c)} mg. W strzykawce ${p} ml, czyli ${li(d)} mg. Zlecono 28 mg.`,
+`${[0,1,2,3].slice(0,s.m).map(i=>amp(24+(i%2)*44,40+(i>1?72:0),1)).join('')}${T(64,206,s.m*ST+' mg',19)}${T(64,226,'leku razem',13.5)}
+<path d="M120 100H142M134 92L143 100L134 108" stroke="${k}" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 36V176Q160 186 170 186H240Q250 186 250 176V36" fill="#fff"/><path d="M162 ${184-h}H248V176Q248 184 240 184H170Q162 184 162 176Z" fill="${LEK}" opacity="${mie(c)}"/><path d="M156 36H160V176Q160 186 170 186H240Q250 186 250 176V36H254" fill="none" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>${[5,10].map(i=>`<path d="M250 ${184-i*13}H236" stroke="${k}" stroke-width="3"/>${T(230,189-i*13,i+' ml',13,k,'end')}`).join('')}${T(205,206,'razem '+v+' ml',17)}${T(205,226,li(c)+' mg w 1 ml',13.5)}
+<path d="M264 100H286M278 92L287 100L278 108" stroke="${k}" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="318" y="56" width="42" height="112" rx="5" fill="#fff"/><rect x="320" y="${166-p*24}" width="38" height="${p*24}" fill="${LEK}" opacity="${mie(c)}"/><rect x="320" y="${158-p*24}" width="38" height="9" fill="${k}"/><path d="M339 ${158-p*24}V${Math.max(26,116-p*24)}M322 ${Math.max(26,116-p*24)}H356" stroke="${k}" stroke-width="6" stroke-linecap="round"/><rect x="318" y="56" width="42" height="112" rx="5" fill="none" stroke="${k}" stroke-width="4"/><path d="M339 168V188" stroke="${k}" stroke-width="5"/>${T(339,206,p+' ml',17)}
+<rect x="24" y="246" width="362" height="74" rx="10" fill="${g?'#e3f2f1':'#ffe9e2'}" stroke="${g?TE:CZ}" stroke-width="4"/>${T(205,275,`${li(c)} mg × ${p} ml = ${li(d)} mg`,21,g?TE:CZ)}${T(205,303,'zlecono 28 mg',16)}`)};
+// kontrola: opis, odpowiedzi, trafna, wyjaśnienia
+const RE=[
+ ['Dostajesz strzykawkę od osoby, która przygotowała lek. Masz go podać dziecku.',['Proszę o zlecenie i puste ampułki','Podaję, bo 4 ml się zgadza'],0,['Dobrze. Samej strzykawki nie da się sprawdzić.','Etykieta mówi, ile jest płynu. Nie mówi, czy lek rozcieńczono.']],
+ ['Na tacy leżą cztery puste ampułki. W zleceniu jest jedna.',['Pewnie były mniejsze. Podaję','Nie podaję. Liczymy od nowa'],1,['Różnica w liczbie ampułek to sygnał ostrzegawczy. Nie szukaj dla niej wytłumaczenia, tylko policz.','Dobrze. W strzykawce jest 280 mg zamiast 28. Błąd zatrzymał się przed dzieckiem.']],
+ ['Inny dyżur. Lek już podano. Po pół godzinie dziecko jest bardzo senne i oddycha wolno.',['Po tym leku ma spać. Zajrzę później','Zostaję, wołam pomoc i sprawdzam oddech'],1,['W opisanym zdarzeniu właśnie po pół godzinie pojawiły się kłopoty z oddechem.','Dobrze. Zespół pomaga dziecku oddychać, a ktoś sprawdza, ile leku naprawdę podano.']]];
+const dziecko=ok=>`<path d="M40 268H374V282H40ZM64 282V308M350 282V308" fill="#c6d3d9" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M296 268Q292 244 316 244H362Q374 248 370 268Z" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M122 268V244Q124 222 156 218H254Q292 220 298 240V268Z" fill="#a9d3a0" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cx="326" cy="226" r="29" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M330 198Q360 200 355 232Q350 250 332 254Q342 240 340 224Q338 206 330 198Z" fill="#8a5a2b" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M313 223q5 4 10 0" stroke="${k}" stroke-width="3" fill="none"/>${ok?`<path d="M50 60H296V108H100L62 134L78 108H50Z" fill="#fff" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>${T(173,90,'„Potrzebna pomoc! Tutaj!”',18)}`:`<g transform="translate(300 34)"><circle cx="36" cy="36" r="34" fill="#fff" stroke="${k}" stroke-width="4.5"/><path d="M36 36V12" stroke="${k}" stroke-width="5" stroke-linecap="round"/><path d="M36 36V60" stroke="${CZ}" stroke-width="5" stroke-linecap="round"/></g>${T(280,78,'30 minut później',17,k,'end')}`}`;
+const kont=s=>{const R=RE[s.n],ok=s.o===R[2];return rama(324,`Krok ${s.n+1} z 3. ${R[0]}`,s.n===2?dziecko(ok):s.n===0?`${strz(92,64,4,ST)}<rect x="150" y="134" width="124" height="0" fill="none"/>${T(198,46,'Lek R, 4 ml',18,TE)}${ok?`<rect x="30" y="164" width="172" height="136" rx="8" fill="#fffbe6" stroke="${TE}" stroke-width="5"/>${T(116,194,'zlecenie',16,TE)}${T(116,226,'28 mg',24)}${T(116,254,'jedna ampułka',15.5)}${T(116,276,'rozcieńczona do 10 ml',14.5)}${T(296,210,'ampułki:',17)}${T(296,256,'ile?',30,CZ)}`:`${T(205,212,'?',64,CZ)}${T(205,258,'Ile miligramów jest w środku?',18)}`}`
+ :`<path d="M26 206H384L366 236H44Z" fill="#c6d3d9" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>${[0,1,2,3].map(i=>amp(56+i*46,146,1)).join('')}${T(146,120,'na tacy: 4 ampułki',17,CZ)}<g transform="translate(276 84)"><rect x="0" y="0" width="104" height="84" rx="8" fill="#fffbe6" stroke="${TE}" stroke-width="4.5"/>${T(52,28,'zlecenie',14.5,TE)}${T(52,56,'1',26)}${T(52,75,'ampułka',13.5)}</g>${ok?`<rect x="96" y="256" width="218" height="46" rx="23" fill="${CZ}"/>${T(205,286,'280 mg zamiast 28 mg',18,'#fff')}`:''}`)};
+const sim={start:()=>({f:0,a:0,zl:0,m:1,v:0,p:4,n:0,o:null}),
+act(s,t){
+ if(s.f===0){if(t==='amp'&&s.a<4&&!s.zl)s.a++;else if(t==='spr')s.zl=1;else if(t==='roz'&&s.zl)s.f=1}
+ else if(s.f===1){if(/^m[124]$/.test(t))s.m=+t[1];else if(/^v(0|5|10)$/.test(t))s.v=+t.slice(1);else if(/^p[124]$/.test(t))s.p=+t[1];else if(t==='kon'&&s.m===1&&s.v===10&&s.p===4)s.f=2}
+ else{const ok=s.o===RE[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=rama(290,'Cztery puste ampułki po 1 mililitrze i strzykawka z czterema mililitrami nierozcieńczonego leku.',`${T(205,46,'4 ampułki po 1 ml',19)}${[0,1,2,3].map(i=>amp(116+i*48,72,1)).join('')}<path d="M205 142V168M195 159L205 169L215 159" stroke="${k}" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${strz(70,188,4,ST)}${T(205,276,'nierozcieńczony lek',17,CZ)}`);
+ const f=s.f,R=RE[s.n],ok=s.o===R[2],d=ilo(s),std=s.m===1&&s.v===10&&s.p===4;
+ $('pic1').innerHTML=f===0?pob(s):f===1?roz(s):kont(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?'Napełnij strzykawkę':f===1?'Rozcieńcz i policz':'Sprawdź, zanim podasz';
+ $('opis').textContent=f===0?(s.zl?'Teraz widzisz całe zlecenie, a nie tylko etykietę.':'Masz przed sobą etykietę: 4 ml leku R. W każdej ampułce jest 1 ml. Co robisz najpierw?'):f===1?'W ampułce 1 ml jest 70 mg. Dziecku zlecono 28 mg. Zmieniaj ustawienia i patrz na wynik.':R[0];
+ if(f===0){w(1,'W strzykawce',s.a+' ml');w(2,'Czyli leku',s.zl?(s.a?s.a*ST+' mg':'jeszcze nic'):'nie wiadomo',s.zl&&s.a?'b':'')}
+ else if(f===1){w(1,'W 1 ml',li(s.m*ST/obj(s))+' mg');w(2,'Dla dziecka',li(d)+' mg',d===CEL?'g':'b')}
+ else{w(1,'Krok',s.n+1+' z 3');w(2,'Lek',s.n===2?'podany':'niepodany',s.n===2?'b':'g')}
+ $('kom').textContent=f===0?(s.zl?(s.a===4?'W strzykawce jest 280 mg zamiast 28 mg. Dziesięć razy za dużo, bo leku nie rozcieńczono. Tak samo było w opisanym zdarzeniu.'
+    :!s.a?'Dobrze. Najpierw zlecenie, potem ampułka. Potrzebna jest jedna, rozcieńczona do 10 ml.'
+    :s.a===1?'Dobrze, że sprawdzasz już teraz. Tę jedną ampułkę trzeba najpierw rozcieńczyć do 10 ml. Dlatego w samej ampułce brakowało mililitrów.'
+    :'Dobrze, że się zatrzymujesz. Potrzebna jest jedna ampułka, a nie kilka. Najpierw trzeba ją rozcieńczyć.')
+   :!s.a?'Strzykawka jest pusta.':s.a===4?'Są 4 ml, tak jak na etykiecie. Czy to na pewno dobra dawka?':`Masz ${s.a} ml. Na etykiecie są 4 ml.`)
+  :f===1?((s.p>obj(s)?`Da się pobrać tylko ${obj(s)} ml, bo więcej nie ma. `:'')+(std?'Zgadza się, i to dokładnie tak jak w zleceniu. 70 mg w 10 ml to 7 mg w 1 ml, a 4\u00a0ml to 28 mg.'
+    :d===CEL?`Dawka się zgadza, ale zlecenie każe inaczej: jedna ampułka, do 10 ml, pobrać 4 ml. Jeden stały sposób łatwiej sprawdzić.`
+    :d===CEL*10?'Dziesięć razy za dużo. W strzykawce jest tyle samo płynu, co trzeba, ale to lek prosto z ampułek.'
+    :d>CEL?`Za dużo: ${li(d)} mg zamiast 28 mg.`:`Za mało: ${li(d)} mg zamiast 28 mg.`))
+  :s.o===null?'Co robisz?':R[3][s.o]+(ok&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===1?`<p class="gr">Ampułki</p><div class="trzy">${[1,2,4].map(i=>B('m'+i,i+'',s.m===i)).join('')}</div><p class="gr">Dopełnij płynem</p><div class="trzy">${[[0,'bez płynu'],[5,'do 5 ml'],[10,'do 10 ml']].map(([i,a])=>B('v'+i,a,s.v===i)).join('')}</div><p class="gr">Pobierz</p><div class="trzy">${[1,2,4].map(i=>B('p'+i,i+' ml',s.p===i)).join('')}</div>`
+  :f===2&&s.o===null?R[1].map((x,i)=>B('o'+i,x)).join(''):'');
+ pokaz('ctl','');
+ pokaz('dalej',f===0?(s.zl?'<button class="go" data-t="roz">Rozcieńcz lek prawidłowo</button>':(s.a<4?`<button class="go" data-t="amp">${s.a?'Otwórz następną ampułkę':'Otwórz ampułkę'}</button>`:'')+`<button class="${s.a===4?'go':'link'}" data-t="spr">Otwórz całe zlecenie</button>`)
+  :f===1?(std?'<button class="go" data-t="kon">Przejdź do kontroli</button>':'')
+  :s.o===null?'':!ok?'<button class="go" data-t="cof">Zrób to inaczej</button>':s.n<2?'<button class="go" data-t="nast">Dalej</button>':'');
+ $('reset').hidden=!f&&!s.a&&!s.zl}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

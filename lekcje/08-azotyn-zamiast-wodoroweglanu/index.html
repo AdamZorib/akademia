@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o podobnych ampułkach</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o azotynie sodu podanym wcześniakom zamiast wodorowęglanu sodu. Uczestnik bierze ampułkę z szuflady, czyta nazwę albo jej ufa, a potem ustawia zabezpieczenia na drodze leku z apteki do dziecka. Krótki test i pytania o własny oddział. Fioletowoniebieskie tło, rysunek szuflady z ampułkami i pięć kroków u góry. Szkolenie, e-learning, bezpieczeństwo leków.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#bcc0ff}
+#pic1 [data-t]{cursor:pointer}
+.nazwy{display:grid;gap:12px;margin:.2em 0 .6em;font:700 clamp(27px,8vw,46px)/1.12 "Barlow Semi Condensed","Arial Narrow",sans-serif}.nazwy mark{background:var(--btn);color:var(--btnt);border-radius:8px;padding:0 .14em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#2e326e;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#2e326e;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='08',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Dobra przegródka, zła ampułka</h1>
+      <p>Wcześniak na oddziale noworodków ma dostać wodorowęglan sodu. Tym lekiem wyrównuje się kwasicę.</p>
+      <p>W&nbsp;ampułce jest jednak azotyn sodu: silnie trująca odtrutka na cyjanki. Tak stało się dwa razy. Oba wcześniaki zmarły.</p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Gdzie najpewniej zaczęła się ta pomyłka?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Weź ampułkę z szuflady</button></div>
+    <p class="note">To prawdziwe zdarzenia z&nbsp;alertu NHS z&nbsp;2020 roku. Jedno dziecko, bardzo niedojrzałe, zmarło wkrótce po tym zdarzeniu. Drugie zmarło po okresie leczenia na intensywnej terapii noworodka. Alert nie rozstrzyga, jak duży udział miał w tym azotyn. Szuflada na rysunku i&nbsp;polskie napisy na ampułkach są wymyślone. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić farmaceuta lub neonatolog.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Weź ampułkę</li><li>Popraw drogę leku</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunek jest uproszczony. Alert nie opisuje, jak wyglądała szuflada na oddziale ani ile było w&nbsp;niej ampułek. Ampułki w&nbsp;Twoim szpitalu mogą wyglądać inaczej.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Połowa nazwy jest taka sama</h2>
+    <div class="nazwy" aria-hidden="true" style="margin-top:.5em"><span>sodu <mark>wodorowęglan</mark></span><span>sodu <mark>azotyn</mark></span></div>
+    <div class="cmp">
+      <div><b>Wodorowęglan sodu</b><div><i>wyrównuje kwasicę</i><i>używany na oddziale noworodków</i></div></div>
+      <div><b>Azotyn sodu</b><div><i class="x">odtrutka na cyjanki</i><i class="x">w&nbsp;Anglii potrzebna tylko na SOR</i></div></div>
+    </div>
+    <p>Azotyn sodu może wywołać methemoglobinemię, czyli stan, w&nbsp;którym krew gorzej przenosi tlen. Rozszerza też naczynia krwionośne. Brytyjska baza toksykologiczna zalicza go do środków silnie trujących.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>Podobne ampułki</h3><p>Oba preparaty miały podobne opakowania i&nbsp;etykiety. Wytwarzano je na zamówienie, poza zwykłą rejestracją leków.</p></div>
+      <div><h3>Pomyłka przychodzi z&nbsp;dostawą</h3><p>Na oddział najpewniej trafiał od razu zły lek. Tam nikt się go nie spodziewał, więc mógł go nie zauważyć.</p></div>
+      <div><h3>Miejsce zastępuje nazwę</h3><p>Lek leży tam, gdzie zawsze. Łatwo wtedy zaufać przegródce, a&nbsp;nie napisowi na ampułce.</p></div>
+      <div><h3>Lek, którego tu nie potrzeba</h3><p>Według alertu w&nbsp;Anglii azotynu sodu potrzebuje tylko SOR. Ampułka na innym oddziale grozi pomyłką.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>5</b>pomyłek między lekami z&nbsp;sodem w&nbsp;nazwie wymienia alert. W&nbsp;czterech chodziło o&nbsp;azotyn sodu. Szukano tylko wybranych odtrutek, więc mogło ich być więcej.</div>
+    <div><b>2</b>dzieci zmarły. Nie wydaje się, by pozostałe trzy zdarzenia wyrządziły znaczącą szkodę, ale według alertu mogły doprowadzić nawet do śmierci.</div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Nowe opakowanie nie wystarczyło</h2>
+    <p>Od 2016 roku w&nbsp;Wielkiej Brytanii był już zarejestrowany azotyn sodu: w&nbsp;fiolce, a&nbsp;nie w&nbsp;ampułce, z&nbsp;wyraźniejszą etykietą. Mimo to pomylono go dwa razy, tym razem z&nbsp;nitroprusydkiem sodu, lekiem na nadciśnienie.</p>
+    <p>Dlatego NHS nie poprzestał na wyglądzie. Szpitale miały jak najszybciej przejrzeć wszystkie miejsca, w&nbsp;których trzyma się leki, i&nbsp;usunąć azotyn sodu z&nbsp;zapasów wszystkich oddziałów poza SOR. Na SOR stare ampułki miały zastąpić zarejestrowane fiolki. Alert uprzedzał, że fiolek może brakować.</p>
+    <p>Odtrutki używane tylko na SOR mają też leżeć osobno i&nbsp;być wyraźnie oznaczone: w&nbsp;aptece, na SOR, w&nbsp;lodówce i&nbsp;w&nbsp;szafach z&nbsp;lekami na godziny, gdy apteka jest zamknięta. <strong>Na SOR azotyn sodu ma być dostępny natychmiast</strong>, więc nie może go tam zabraknąć.</p><p>Nie dotyczy to odtrutek, które muszą być pod ręką na innych oddziałach.</p>
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Nie ustaliliśmy, które polskie szpitale mają azotyn sodu i&nbsp;gdzie go trzymają. Niczego nie usuwaj bez uzgodnienia z&nbsp;apteką. Tę samą pułapkę tworzą jednak zwykłe leki. Na przykład Natrium bicarbonicum i&nbsp;Natrium chloratum zaczynają się tak samo i&nbsp;oba są w&nbsp;ampułkach.</p><p>Zrób próbę w&nbsp;minutę: otwórz szufladę z&nbsp;ampułkami i&nbsp;zasłoń podpisy przegródek. Poszukaj dwóch różnych leków, które z&nbsp;odległości wyciągniętej ręki wyglądają tak samo. Niczego nie przekładaj, a&nbsp;na koniec odsłoń podpisy. Jeśli znajdziesz taką parę, powiedz o&nbsp;niej aptece. Nie rób tej próby, gdy ktoś czeka na lek.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Nazwa i&nbsp;stężenie</b>czytaj ampułkę, a&nbsp;nie przegródkę</li><li><b>Zły lek podany?</b>przerwij, nie przepłukuj, zostaw wkłucie i&nbsp;natychmiast wołaj lekarza</li><li><b>Dostawa</b>jedna zła ampułka? Sprawdźcie pozostałe</li><li><b>Odtrutki tylko dla SOR</b>osobno, podpisane i&nbsp;łatwe do znalezienia</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Przypadki, liczby, przyczyny i&nbsp;zalecenia: <a href="https://www.england.nhs.uk/2020/08/risk-of-death-from-unintended-administration-of-sodium-nitrite/">alert NatPSA/2020/004/NHSPS z&nbsp;6 sierpnia 2020</a> (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=103648">PDF</a>). Szukano dwa razy: samego azotynu sodu w&nbsp;zdarzeniach od maja 2018 roku oraz kilku odtrutek, w&nbsp;tym azotynu sodu, w&nbsp;zdarzeniach od stycznia 2017 roku.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: podobieństwo nazw i&nbsp;zaufanie do przegródki jako przyczyny, czytanie całej nazwy i&nbsp;stężenia, przerwanie podawania i&nbsp;wezwanie lekarza, zabezpieczanie złej ampułki i&nbsp;sprawdzanie reszty dostawy oraz minutowa próba z&nbsp;szufladą. Krótkie wyjaśnienie słowa „methemoglobinemia” też dodaliśmy sami.</p>
+    <p>Nazwy polskich ampułek sprawdziliśmy w&nbsp;aptece internetowej: <a href="https://www.doz.pl/p/natrium-bicarbonicum-84-polpharma-20-ml-roztwor-do-wstrzykiwania10-ampulek-117665">Natrium bicarbonicum</a> i&nbsp;<a href="https://www.doz.pl/p/natrium-chloratum-09-iniekcje-10-ml-100-ampulek-149">Natrium chloratum</a>.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić farmaceuta lub neonatolog. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="farmaceuta lub neonatolog" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'08',lista:'Podobne ampułki i odtrutki: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: otwórzcie jedną szufladę i przeczytajcie każdą ampułkę.',
+odprawa:`W Wielkiej Brytanii dwa wcześniaki miały dostać wodorowęglan sodu, a dostały azotyn sodu, silnie trującą odtrutkę na cyjanki. Oba zmarły. Ampułki wyglądały podobnie, a zły lek najpewniej przyszedł na oddział już z apteki.
+
+Dlatego dziś trzy prośby:
+1. Czytamy całą nazwę i stężenie na ampułce, nie tylko opis przegródki.
+2. Zły lek już podany? Przerywamy podawanie, nie przepłukujemy, zostawiamy wkłucie i natychmiast wzywamy lekarza. Dopiero potem apteka i zgłoszenie.
+3. W przegródce leży nie ten lek? Nie podajemy go. Jeśli pacjent czeka, najpierw bierzemy właściwy lek, a gdy go nie ma, od razu mówimy lekarzowi. Złą ampułkę oznaczamy, zabezpieczamy i dzwonimy do apteki.
+
+Leków z zestawu ratunkowego i odtrutek nikt nie zabiera bez uzgodnienia z apteką.
+
+Kto zna dwie ampułki, które łatwo pomylić, niech powie o nich teraz.`};
+const QS=[
+ {o:[['Przy wydaniu leku na oddział',1,'Tak.','Według alertu na oddział najpewniej trafił od razu zły lek. Ampułki były podobne, więc personel mógł tego nie zauważyć.'],
+     ['Przy zlecaniu leku',0,'Nic na to nie wskazuje.','Alert nie wspomina o błędzie w zleceniu. Wskazuje raczej na wydanie złych ampułek na oddział.'],
+     ['Przy łóżeczku dziecka',0,'Tam pomyłka się skończyła.','Zaczęła się pewnie wcześniej, gdy na oddział wydano złe ampułki. Łatwo szukać winy u ostatniej osoby.']]},
+ {q:'W przegródce z wodorowęglanem sodu znajdujesz jedną ampułkę azotynu sodu. Co robisz?',
+  o:[['Odkładam ją do innej przegródki i biorę właściwą',0,'Nie.','Zły lek nadal zostaje na oddziale i czeka na następną pomyłkę.'],['Wyrzucam ją, żeby nikt jej nie użył',0,'To za mało.','Problem zniknie Ci z oczu, a w szufladzie i na innych oddziałach mogą leżeć następne.'],['Oznaczam ją, zabezpieczam i dzwonię do apteki',1,'Tak.','Sprawdźcie też pozostałe ampułki, bo ta sama dostawa mogła trafić na inne oddziały. Jeśli pacjent czeka na lek, najpierw zadbaj o właściwą ampułkę.']]},
+ {q:'Gdzie według alertu powinien leżeć azotyn sodu?',
+  o:[['Na każdym oddziale, bo to odtrutka',0,'Nie.','Według alertu potrzebuje go tylko SOR. Gdzie indziej ten lek jest pułapką.'],['Na SOR i w aptece, w osobnym miejscu',1,'Tak.','Na SOR ma być dostępny natychmiast, ale z dala od innych leków i wyraźnie oznaczony.'],['Nigdzie, bo jest zbyt niebezpieczny',0,'Nie.','Na SOR musi być od razu dostępny. Trzeba go trzymać osobno, a nie zlikwidować.']]},
+ {q:'Odtrutka ma teraz wyraźnie inne opakowanie niż reszta leków. Czy to załatwia sprawę?',
+  o:[['Nie, trzeba ją też trzymać osobno',1,'Tak.','Wyraźniej oznaczony azotyn sodu i tak pomylono dwa razy, z innym lekiem.'],['Tak, teraz już nikt się nie pomyli',0,'Niestety nie.','Azotyn sodu w nowej fiolce i tak pomylono dwa razy, z nitroprusydkiem sodu.'],['Tak, jeśli wszyscy wiedzą o zmianie',0,'To za mało.','Na dyżurze bywa ktoś z innego oddziału. Osobne miejsce zmniejsza ryzyko, nawet gdy ktoś nie wie o zmianie. Nazwę i tak trzeba przeczytać.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',AP='apteka szpitalna',SO='kierownictwo SOR';
+const CH=[['Czy razem z apteką sprawdziliśmy, że w szufladach nie ma leków spoza wykazu oddziału?',OD],['Czy ampułki, które wyglądają podobnie, leżą z dala od siebie?',OD],['Czy każdy wie, komu od razu zgłosić zły lek z dostawy?',OD],['Czy odtrutki używane tylko na SOR leżą w aptece w osobnym, podpisanym miejscu albo w automacie do wydawania leków?',AP],['Czy odtrutki na SOR leżą w osobnym, podpisanym miejscu, także te w lodówce?',SO],['Czy zespół SOR wie, skąd od razu wziąć odtrutkę na cyjanki, także w nocy?',SO]];
+
+// Ćwiczenie. f: 0 szuflada, 1 droga leku. zle = które ampułki to azotyn, p = wzięta ampułka, ob = nazwa przeczytana, w = wynik (podaj/stop), n = ile razy brano, z = zabezpieczenia
+const k='#08212b',W='sodu wodorowęglan',A='sodu azotyn';
+const amp=(x,y,s,zazn)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-4 -42q0-6 4-6t4 6v17q11 5 11 15v43q0 6-6 6h-18q-6 0-6-6v-43q0-10 11-15Z" fill="#dff1fa" stroke="${k}" stroke-width="3" stroke-linejoin="round"/><path d="M-5 -27h10" stroke="#2f63c7" stroke-width="4.5"/><rect x="-15" y="-2" width="30" height="28" fill="#fff" stroke="${k}" stroke-width="2"/><path d="M-10 5h20M-10 11h14M-10 17h20" stroke="#7d98a3" stroke-width="2.5"/>${zazn?`<rect x="-22" y="-54" width="44" height="100" rx="9" fill="none" stroke="#b3270a" stroke-width="4"/>`:''}</g>`;
+// Duża ampułka w poziomie. t = tekst etykiety albo '' gdy widać tylko początek nazwy
+const duza=(y,t,zly)=>`<g transform="translate(0 ${y})"><path d="M22 42h42q8 0 14-14 6-14 18-14h264q26 0 26 26v28q0 26-26 26H96q-12 0-18-14-6-14-14-14H22q-10 0-10-12t10-12Z" fill="#dff1fa" stroke="${k}" stroke-width="4"/><path d="M62 42v24" stroke="#2f63c7" stroke-width="8"/><rect x="112" y="16" width="232" height="76" fill="#fff" stroke="${k}" stroke-width="3"/>
+${t?`<text x="124" y="50" fill="${k}" style="font-size:22px;font-weight:700">${t}</text><rect x="124" y="60" width="${t===A?64:142}" height="5" fill="${zly?'#b3270a':'#3d5b67'}" transform="translate(${54} 0)"/><path d="M124 80h110" stroke="#7d98a3" stroke-width="4"/>`:`<text x="288" y="50" fill="${k}" style="font-size:22px;font-weight:700">sodu</text><path d="M344 18v72" stroke="#fff" stroke-width="8"/><path d="M344 16v76" stroke="${k}" stroke-width="3"/><path d="M288 70h50M288 80h40" stroke="#7d98a3" stroke-width="4"/><path d="M126 34v40M132 34v40M141 34v40M146 34v40M156 34v40M162 34v40M171 34v40M176 34v40M186 34v40" stroke="${k}" stroke-width="3"/>`}</g>`;
+const PX=[156,181,206,231,256];
+const szuf=(s,live)=>{const m=s.p!==null;return `<svg viewBox="0 0 410 392" role="img" aria-label="Szuflada z trzema przegródkami: sodu chlorek, sodu wodorowęglan i woda do wstrzykiwań. Wszystkie ampułki wyglądają podobnie. ${m?(s.ob?'W ręku masz ampułkę z napisem: '+(s.zle[s.p]?A:W)+'.':'W ręku masz ampułkę. Widać tylko początek nazwy: sodu.'):'Nie masz jeszcze żadnej ampułki.'}">
+<rect x="4" y="4" width="402" height="384" rx="14" fill="#f4f5ff" stroke="${k}" stroke-width="4"/>
+${m?duza(26,s.ob?(s.zle[s.p]?A:W):'',s.zle[s.p]):`<rect x="24" y="36" width="362" height="88" rx="14" fill="none" stroke="#8d93c9" stroke-width="3" stroke-dasharray="9 9"/><text x="205" y="87" text-anchor="middle" fill="#3b4170">tu pojawi się Twoja ampułka</text>`}
+<rect x="16" y="156" width="378" height="218" rx="12" fill="#c9d3da" stroke="${k}" stroke-width="4"/>
+${[[24,'sodu','chlorek'],[140,'sodu','wodorowęglan'],[278,'woda do','wstrzykiwań']].map(([x,a,b],i)=>{const w=i===1?132:108;return `<rect x="${x}" y="164" width="${w}" height="146" rx="6" fill="#fbfcff" stroke="${k}" stroke-width="3"/><rect x="${x}" y="318" width="${w}" height="48" rx="5" fill="#fff" stroke="${k}" stroke-width="3"/><text x="${x+w/2}" y="338" text-anchor="middle" fill="${k}" style="font-size:16px">${a}</text><text x="${x+w/2}" y="357" text-anchor="middle" fill="${k}" style="font-size:16px;font-weight:700">${b}</text>`}).join('')}
+${[41,66,91,115].map(x=>amp(x,240,.82)).join('')}${[295,320,344,369].map(x=>amp(x,240,.82)).join('')}
+${PX.map((x,i)=>i===s.p||s.br.includes(i)?'':`<g${live&&!m?` data-t="a${i}"`:''}><rect x="${x-13}" y="170" width="26" height="136" fill="transparent"/>${amp(x,240,.82)}</g>`).join('')}</svg>`};
+// Droga leku: cztery piętra, ampułka zatrzymuje się na pierwszym działającym zabezpieczeniu
+const gdzie=z=>z.apt?0:z.odz?1:z.czyt?2:3;
+const droga=s=>{const z=s.z,g=gdzie(z),Y=[62,176,290,404],stopY=Y[g];
+const pietro=(i,t,w,on)=>`<rect x="64" y="${Y[i]-50}" width="336" height="100" rx="12" fill="${on?'#e3f6f3':'#fff'}" stroke="${on?'#00606e':k}" stroke-width="${on?5:3}"/><text x="78" y="${Y[i]-26}" fill="${k}" style="font-size:16px;font-weight:700">${t}</text>${w}`;
+const fio=(x,y)=>z.opak?`<g transform="translate(${x} ${y})"><rect x="-9" y="-26" width="18" height="10" rx="2" fill="#b3270a" stroke="${k}" stroke-width="2.5"/><path d="M-9 -16h18l6 8v28q0 5-5 5h-20q-5 0-5-5v-28Z" fill="#ffe1d8" stroke="${k}" stroke-width="2.5"/><rect x="-15" y="0" width="30" height="14" fill="#fff" stroke="${k}" stroke-width="2"/></g>`:amp(x,y+4,.6,1);
+const pol=(x,y,n)=>Array.from({length:n},(_,i)=>amp(x+i*28,y+5,.62)).join('');
+return `<svg viewBox="0 0 410 460" role="img" aria-label="Droga ampułki azotynu sodu z apteki do dziecka. ${g===3?'Nic jej nie zatrzymuje i dociera do wcześniaka.':'Zatrzymuje się na poziomie: '+['apteka','szuflada na oddziale','tuż przed podaniem'][g]+'.'}">
+<rect x="4" y="4" width="402" height="452" rx="14" fill="#f4f5ff" stroke="${k}" stroke-width="4"/>
+${pietro(0,'apteka',z.apt?`${pol(106,74,4)}<path d="M230 100H388" stroke="none"/><rect x="246" y="32" width="142" height="72" rx="8" fill="#fff" stroke="#00606e" stroke-width="4"/><text x="256" y="74" fill="#00606e" style="font-size:16px;font-weight:700">odtrutki</text>${fio(358,z.opak?74:71)}`:`${pol(106,74,3)}${fio(196,76)}${pol(226,74,5)}`,z.apt)}
+${pietro(1,'szuflada na oddziale',z.odz?`${pol(106,188,7)}<circle cx="352" cy="174" r="19" fill="none" stroke="#00606e" stroke-width="6"/><path d="M366 188l16 16" stroke="#00606e" stroke-width="8" stroke-linecap="round"/><path d="M343 174l7 7 11-13" fill="none" stroke="#00606e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`:`${pol(106,188,3)}${g>1?fio(196,190):amp(196,193,.62)}${pol(226,188,3)}`,z.odz)}
+${pietro(2,'tuż przed podaniem',z.czyt?`<rect x="78" y="278" width="234" height="50" rx="6" fill="#fff" stroke="#00606e" stroke-width="4"/><text x="195" y="310" text-anchor="middle" fill="${k}" style="font-size:21px;font-weight:700">${g<2?W:A}</text>`:`<rect x="78" y="278" width="234" height="50" rx="6" fill="#fff" stroke="${k}" stroke-width="3"/><text x="96" y="310" fill="${k}" style="font-size:21px;font-weight:700">sodu</text><path d="M152 303h138" stroke="#a9b9c0" stroke-width="12" stroke-linecap="round"/>`,z.czyt)}
+${pietro(3,'wcześniak',`<path d="M196 440v-34q0-36 36-36h112q36 0 36 36v34Z" fill="#e6f5fb" stroke="${k}" stroke-width="3.5"/><path d="M190 440h196" stroke="${k}" stroke-width="7" stroke-linecap="round"/><circle cx="240" cy="416" r="14" fill="#f3c9a5" stroke="${k}" stroke-width="3"/><path d="M226 412q2-16 16-14 12 2 12 12Z" fill="#7f86d8" stroke="${k}" stroke-width="2.5"/><path d="M256 432q0-20 26-20h40q28 0 30 20Z" fill="#fff" stroke="${k}" stroke-width="3"/><path d="M262 424h84" stroke="#7f86d8" stroke-width="4"/>`)}
+<path d="M34 30V436" stroke="#b9bfe6" stroke-width="12" stroke-linecap="round"/><path d="M34 30V${g===3?420:stopY-6}" stroke="#b3270a" stroke-width="12" stroke-linecap="round"/>
+${g===3?`<path d="M20 412l14 22 14-22Z" fill="#b3270a" stroke="#b3270a" stroke-width="8" stroke-linejoin="round"/>`:`<circle cx="34" cy="${stopY}" r="22" fill="#00606e" stroke="#fff" stroke-width="4"/><path d="M23 ${stopY}l8 8 14-17" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>`}</svg>`};
+const ZAB={apt:['Odtrutki w aptece','między lekami','osobna szafa'],odz:['Azotyn na oddziale','nikt nie szukał','usunięty'],opak:['Opakowanie azotynu','podobne','inne'],czyt:['Przed podaniem','ufam przegródce','czytam nazwę']};
+const los=()=>{const t=[1,1,1,0,0];for(let i=4;i>0;i--){const j=Math.floor(Math.random()*(i+1));[t[i],t[j]]=[t[j],t[i]]}return t};
+const sim={start:()=>({f:0,zle:los(),p:null,ob:0,nc:0,w:'',n:0,br:[],z:{apt:0,odz:0,opak:0,czyt:0}}),
+act(s,t){
+ if(s.f===0&&s.p===null&&(t==='wez'||/^a\d$/.test(t))){const wolne=[0,1,2,3,4].filter(i=>!s.br.includes(i));const i=t==='wez'?wolne[Math.floor(Math.random()*wolne.length)]:+t[1];
+  if(!wolne.includes(i))return;if(!s.n&&!s.zle[i]){const j=s.zle.indexOf(1);s.zle[j]=0;s.zle[i]=1}s.p=i;s.ob=0;s.w='';s.n++}
+ else if(t==='czyt'&&s.f===0&&s.p!==null&&!s.w)s.ob=1;
+ else if((t==='podaj'||t==='stop')&&s.p!==null&&!s.w){s.w=t;s.nc=s.ob?0:1;s.ob=1}
+ else if(t==='nast'&&s.w){s.br.push(s.p);if(s.br.length===5)Object.assign(s,{zle:los(),br:[]});s.p=null;s.w='';s.ob=0}
+ else if(t==='droga')s.f=1;
+ else if(t==='znow')Object.assign(s,sim.start());
+ else if(s.f===1&&s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ $('pic0').innerHTML=szuf({zle:[1,1,1,1,1],p:2,ob:1,w:'',br:[]},0);
+ const f0=s.f===0,m=s.p!==null,zly=m&&s.zle[s.p],z=s.z,g=gdzie(z),ile=Object.values(z).filter(Boolean).length;
+ $('pic1').innerHTML=f0?szuf(s,1):droga(s);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=s.f);i===s.f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=f0?(m?'Zlecono wodorowęglan sodu. Czy to ten lek?':'Potrzebujesz wodorowęglanu sodu. Weź ampułkę'):'Gdzie zatrzymasz złą ampułkę?';
+ $('opis').textContent=f0?(m?'Porównaj opis przegródki z napisem na ampułce.':'Dotknij ampułki w środkowej przegródce albo użyj przycisku.'):'To droga azotynu sodu z apteki do dziecka. Włączaj zabezpieczenia i patrz, jak daleko zajdzie.';
+ const r=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f0){r(1,'Na przegródce',W,'');r(2,'Na ampułce',!m?'?':s.ob||s.w?(zly?A:W):'sodu…',m&&(s.ob||s.w)?(zly?'b':'g'):'')}
+ else{r(1,'Pomyłkę zatrzymuje',['apteka','kontrola szuflad','ostatnia osoba','nic'][g],g<2?'g':g===3?'b':'');r(2,'Zabezpieczenia',ile+' z 4',ile===4?'g':'')}
+ const br=(t,o,sp)=>`<button data-t="${t}">${o}<span>${sp}</span></button>`;
+ $('ctl').innerHTML=f0?(!m?br('wez','Ampułka ze środkowej przegródki','weź'):s.w?'':(s.ob?'':br('czyt','Cała nazwa na ampułce','obróć i przeczytaj'))+br('podaj','To właściwy lek','podaj')+(s.ob?br('stop','To nie ten lek','zatrzymaj'):''))
+  :Object.entries(ZAB).map(([n,[a,b,c]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?c:b}</span></button>`).join('');$('ctl').hidden=f0&&!!s.w;
+ $('kom').textContent=f0?(!m?(s.n?(s.br.length?'Weź następną. Czy tym razem będzie właściwa?':'Przyszła nowa dostawa i szuflada znów jest pełna. Weź następną.'):'Przegródka jest podpisana, a ampułki wyglądają podobnie. Dziecko czeka na lek.')
+   :s.w==='podaj'?(zly?'To był azotyn sodu. W prawdziwej sytuacji przerwij podawanie i natychmiast wezwij lekarza. '+(s.nc?'Przegródka i wygląd się zgadzały, a druga połowa nazwy nie.':'Porównuj nazwę ze zleceniem do ostatniej litery.'):s.nc?'Tym razem był to wodorowęglan. Zdecydował przypadek, bo w tej samej przegródce leżały też ampułki azotynu.':'Nazwa się zgadza: to wodorowęglan. Przed podaniem sprawdź jeszcze stężenie i resztę zlecenia.')
+   :s.w==='stop'?(zly?'Pomyłka zatrzymana, ale w ostatniej chwili. Teraz oznacz tę ampułkę, sprawdź pozostałe i zadzwoń do apteki.':'To był właściwy lek. Zatrzymanie się przy wątpliwości jest jednak zawsze w porządku.')
+   :s.ob?'Teraz widać całą nazwę. Czy to lek ze zlecenia?':'Widać tylko początek nazwy: „sodu”. Reszta jest z drugiej strony ampułki.')
+  :ile===4?'Cztery zabezpieczenia, jedno za drugim. Trzy pierwsze pochodzą z alertu NHS, a czytanie nazwy dodaliśmy sami.'
+  :g===0?(z.odz?'Azotyn leży osobno, a oddział jest sprawdzony. Dodaj resztę na wypadek, gdyby coś zawiodło.':'Pomyłka kończy się daleko od dziecka. Sprawdź jeszcze, czy na oddziale nie została ampułka z dawnej dostawy.')
+  :g===1?'Kontrola szuflad znalazła azotyn, zanim ktoś po niego sięgnął. Apteka może jednak jutro wydać następny.'
+  :g===2?'Pomyłkę zatrzymała ostatnia osoba. Za nią nie ma już nikogo, a dyżur bywa ciężki. Lepiej zatrzymać pomyłkę wcześniej.'
+  :z.opak?'Inne opakowanie pomaga, ale samo nie wystarcza. Wyraźniej oznaczony azotyn też pomylono dwa razy, z nitroprusydkiem sodu.'
+  :'Zła ampułka przechodzi całą drogę, bo nic jej nie zatrzymuje.';
+ $('dalej').innerHTML=f0?(s.w?'<button class="go" data-t="droga">Zobacz, skąd bierze się zła ampułka</button><button class="link" data-t="nast">Weź następną</button>':''):'<button class="link" data-t="znow">Wróć do szuflady</button>';$('dalej').hidden=f0&&!s.w;$('reset').hidden=!f0||!s.n}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

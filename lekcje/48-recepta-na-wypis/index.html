@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o recepcie na wypis dziecka</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o recepcie na lek dla dziecka wypisywanego do domu. Uczestnik porównuje receptę ze zleceniem z oddziału, sprawdza, czy rodzic dobrze zrozumiał, i odbiera telefony z domu. Krótki test i pytania o własny oddział. Różowe tło, pięć kroków u góry. Szkolenie, e-learning, pediatria, morfina, krople, wypis, bezpieczeństwo leków.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#ecd3dc}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#53303f;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#53303f;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='48',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Co 3 godziny zamiast co 6. Błąd pojechał do domu na recepcie</h1>
+      <p>Francja. Pięcioletnie dziecko leczono w&nbsp;szpitalu z&nbsp;powodu ciężkiego, bolesnego zakażenia. Dostawało morfinę. Do domu lekarz przepisał ją w&nbsp;kroplach, żeby nie odstawiać leku nagle.</p>
+      <p>Na recepcie było „co 3&nbsp;godziny”. Miało być co 6. Przez dobę dziecko dostawało dwa razy więcej leku.</p>
+      <p><strong>Dwie doby po wypisie rodzice wezwali pogotowie. Dziecko było w&nbsp;śpiączce i&nbsp;oddychało za wolno. Trafiło na intensywną terapię.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Dziecko wychodzi z&nbsp;morfiną. Na oddziale dostawało ją co 6 godzin, na recepcie jest „co 3 godziny”. Transport już czeka. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Sprawdź receptę</button></div>
+    <p class="note">Zdarzenie opisał w&nbsp;2023 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. Nie podaje, jak dziecko czuło się później. Pytanie wyżej jest wymyślone. Lekcja nie podaje dawek. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić pediatra i&nbsp;farmaceuta szpitalny.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Porównaj</li><li>Zapytaj rodzica</li><li>Telefon z domu</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Dziecko, recepta i&nbsp;rozmowy w&nbsp;ćwiczeniu są wymyślone.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Na oddziale dawki pilnuje zespół. W&nbsp;domu zostaje kartka</h2>
+    <div class="cmp">
+      <div><b>Na oddziale</b><div><i>zlecenie</i><i>kilka osób, które znają lek</i><i>obserwacja dziecka</i></div></div>
+      <div><b>W&nbsp;domu</b><div><i>recepta</i><i>zmęczony rodzic</i><i class="x">nikt nie porówna jej ze zleceniem</i></div></div>
+    </div>
+    <p>Ostatni moment na wyłapanie błędu jest przed wyjściem. To nasz wniosek.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Karetka już czeka”</h3><p>Lekarz miał bardzo dużo pracy i&nbsp;co chwilę mu przerywano. Ojciec prosił o&nbsp;pośpiech, bo transport już przyjechał. Receptę przepisywano dwa razy.</p></div>
+      <div><h3>„Miligramy? Rodzice sobie przeliczą”</h3><p>Na oddziale morfinę zlecano w&nbsp;miligramach. W&nbsp;domu miała być w&nbsp;kroplach. Na pierwszej recepcie lekarz zapomniał ją przeliczyć.</p></div>
+      <div><h3>„Rodzice wiedzą, jak podawać”</h3><p>Inne dziecko, trzy i&nbsp;pół roku, leki na padaczkę. Dawka na recepcie nie pasowała do wagi. Lek miał być raz, wieczorem. Rodzice podawali go rano i&nbsp;wieczorem, jak na oddziale. Nikt nie sprawdził, czy zrozumieli zmianę. Dziecko trafiło na intensywną terapię.</p></div>
+      <div><h3>„Apteka by to wyłapała”</h3><p>W&nbsp;obu tych zdarzeniach apteka wydała lek i&nbsp;nie ostrzegła przed błędem.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>8 zamiast 4</b>dawek na dobę. Tyle robi różnica między „co 3” a&nbsp;„co 6 godzin”. To nasze wyliczenie.</div>
+    <div><b>28 z&nbsp;56</b>zdarzeń z&nbsp;niewłaściwym użyciem leków u&nbsp;dzieci dotyczyło niemowląt przed pierwszymi urodzinami. To zgłoszenia we Francji od marca 2017 do maja 2022. Nie pokazują, jak często zdarza się błąd.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Zanim dziecko wyjdzie</h2>
+    <ul class="lista"><li><strong>Porównaj receptę ze zleceniem z&nbsp;oddziału:</strong> lek, postać i&nbsp;droga podania, moc, dawka, co ile godzin. Coś się różni? Zapytaj lekarza, czy to celowe. Przy innej drodze podania dawka może być inna.</li><li><strong>Na recepcie jest wiek i&nbsp;waga dziecka.</strong></li><li><strong>Dawka jest zapisana tak, jak odmierza ją rodzic:</strong> w&nbsp;miligramach i&nbsp;w&nbsp;kroplach albo mililitrach.</li><li><strong>Powiedz o&nbsp;każdej zmianie:</strong> inna dawka, inna postać, inne godziny.</li><li><strong>Poproś, żeby rodzic powtórzył to własnymi słowami</strong> i&nbsp;pokazał, jak odmierzy lek.</li><li><strong>Strzykawka, pipetka i&nbsp;zakraplacz</strong> pasują tylko do swojego leku.</li><li><strong>Daj na piśmie:</strong> do kiedy podawać lek, przy jakich objawach dzwonić pod 112 i&nbsp;numer na oddział.</li></ul>
+    <p>Waga i&nbsp;wiek, informowanie o&nbsp;zmianach, powtórzenie własnymi słowami i&nbsp;osobny przyrząd do każdego leku to zalecenia HAS. Dwa ostatnie HAS kieruje głównie do osób wydających lek. Naszym zdaniem przydadzą się też na oddziale. Reszta to nasza rada.</p></div>
+    <div><h2 class="m">Gdy recepta z&nbsp;błędem już pojechała</h2>
+    <ol class="lista"><li><strong>Dzwoń do rodziców od razu.</strong> Zapytaj: czy dziecko się budzi, jak oddycha, czy zachowuje się tak jak zwykle? <strong>Śpi? Niech rodzic obudzi je teraz, przy telefonie.</strong> Ma otworzyć oczy i&nbsp;reagować tak jak zwykle.</li><li><strong>Trudno je obudzić, oddycha wolno, nierówno lub chrapliwie, jest wiotkie, sinieje albo ma drgawki?</strong> Wystarczy jeden objaw: 112 od razu. Dzwoni rodzic, bo jest przy dziecku. Nie może? Dzwonisz Ty i&nbsp;podajesz adres. Trzeba powiedzieć, jaki lek, ile i&nbsp;o&nbsp;której. Nic do ust, także następnej dawki. Nie wywoływać wymiotów.</li><li><strong>Nie budzi się, ale oddycha prawidłowo?</strong> Rodzic układa je na boku i&nbsp;cały czas patrzy na oddech.</li><li><strong>Nie reaguje i&nbsp;nie oddycha prawidłowo?</strong> Resuscytacja. Dyspozytor prowadzi przez telefon.</li><li><strong>Budzi się i&nbsp;oddycha tak jak zwykle?</strong> Zapytaj, jaki lek i&nbsp;jaką moc podano, ile i&nbsp;o&nbsp;której ostatnio. Od razu powiedz lekarzowi. Lekarz decyduje, czy dziecko ma teraz wrócić do szpitala. Może zapytać ośrodek informacji toksykologicznej. Do tego czasu dorosły jest przy dziecku. Robi się senne albo oddycha wolno? 112.</li><li><strong>Następna dawka tego leku:</strong> rodzic czeka na decyzję lekarza. Powiedz, o&nbsp;której oddzwonisz, i&nbsp;zrób to przed porą dawki. To krótka przerwa do decyzji, a&nbsp;nie odstawienie. Morfiny i&nbsp;leków na padaczkę nie wolno nagle odstawić na własną rękę.</li><li><strong>Nikt nie odbiera?</strong> Dzwoń dalej, także pod inne numery z&nbsp;dokumentacji. Powiedz lekarzowi. Dalej nic? 112: podaj adres i&nbsp;powiedz, że dziecko mogło dostać za dużo leku.</li><li><strong>Tego samego dnia:</strong> nowa recepta, stara anulowana, poprawiona karta, telefon do apteki. Rodzic wyrzuca starą kartkę i&nbsp;poprawia napis na opakowaniu. Potem zgłoszenie zdarzenia.</li></ol>
+    <p>To nasza rada, a&nbsp;nie treść HAS. Musi ją sprawdzić lekarz.</p></div>
+  </div>
+  <div class="in two top" style="padding-top:0">
+    <div class="pl"><h3>W&nbsp;Polsce: ta sama nazwa, dwie moce</h3><p>Pod nazwą Oramorph są u&nbsp;nas dwa płyny z&nbsp;morfiną. Roztwór ma <strong>2&nbsp;mg w&nbsp;1&nbsp;ml</strong>, krople <strong>20&nbsp;mg w&nbsp;1&nbsp;ml</strong>. Te same mililitry to dziesięć razy inna dawka. Dlatego na recepcie i&nbsp;w&nbsp;karcie potrzebne są moc i&nbsp;postać. Lek zrobiony w&nbsp;aptece może mieć jeszcze inną moc.</p><p><strong>E-recepty nie da się poprawić.</strong> Lekarz ją anuluje i&nbsp;wystawia nową. Dopóki tego nie zrobi, błędną receptę można wykupić. Waga dziecka nie należy do obowiązkowych danych. Lekarz może ją wpisać jako informację dla osoby wydającej lek.</p><p>Karta informacyjna zawiera leki z&nbsp;dawkowaniem. Rodzic dostaje ją w&nbsp;dniu wypisu. Sprawdź, czy mówi to samo co recepta.</p></div>
+    <div class="pl"><h3>Gdy nie ma postaci dla dzieci</h3><p>W&nbsp;trzecim zdarzeniu noworodek miał dostać antybiotyk w&nbsp;postaci dla dzieci. Była niedziela, leku brakowało. Rozcieńczono postać dla dorosłych. Ma ona inną proporcję dwóch składników, więc dziecko dostało za dużo jednego z&nbsp;nich. W&nbsp;poniedziałek powiadomiono aptekę szpitalną. Farmaceuta poprosił, żeby od razu przerwać podawanie, i&nbsp;zaproponował obserwację noworodka i&nbsp;badania.</p><p>Brakuje leku? Zanim podacie zamiennik, niech farmaceuta porówna skład. Ustalcie, do kogo dzwonić w&nbsp;niedzielę. To nasza rada.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Recepta obok zlecenia</b>porównaj dawkę i&nbsp;godziny</li><li><b>Miligramy to za mało</b>wpisz też krople lub mililitry i&nbsp;moc</li><li><b>„Proszę mi pokazać”</b>rodzic mówi i&nbsp;odmierza</li><li><b>Nie budzi się albo wolno oddycha?</b>112 i&nbsp;żadnej kolejnej dawki</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenia, przyczyny, liczby i&nbsp;zalecenia: HAS, Flash sécurité patient: <a href="https://www.has-sante.fr/jcms/p_3423882">„Les médicaments en pédiatrie. Ce n’est pas un jeu d’enfant”</a>, marzec 2023.</p>
+    <p>Moce morfiny do picia w&nbsp;Polsce: Medycyna Praktyczna, <a href="https://www.mp.pl/pacjent/leki/lek/99384,Oramorph-roztwor-doustny">roztwór</a> i&nbsp;<a href="https://www.mp.pl/pacjent/leki/lek/99383,Oramorph-krople-doustne">krople</a>. Karta informacyjna: § 21 <a href="https://api.sejm.gov.pl/eli/acts/DU/2026/1391/text.pdf">rozporządzenia o&nbsp;dokumentacji medycznej</a>, Dz.U. 2026 poz. 1391. Zmiana recepty: art. 96a ust. 9b <a href="https://api.sejm.gov.pl/eli/acts/DU/2026/612/text.pdf">Prawa farmaceutycznego</a>, Dz.U. 2026 poz. 612. Odczyt 28 grudnia 2026.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść HAS: słowa w&nbsp;cudzysłowach przy pułapkach, porównanie oddziału i&nbsp;domu, całe ćwiczenie, sytuacje w&nbsp;teście, lista „Gdy recepta z&nbsp;błędem już pojechała” i&nbsp;punkty oznaczone pod listami.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić pediatra i farmaceuta szpitalny. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="pediatra i farmaceuta szpitalny" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'48',lista:'Recepty na wypis dziecka: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: weźcie pięć ostatnich recept z wypisów i porównajcie je ze zleceniami z oddziału.',
+odprawa:`We Francji pięcioletnie dziecko wróciło ze szpitala do domu z morfiną w kroplach. Na recepcie było „co 3 godziny”, a miało być „co 6 godzin”. Po dwóch dobach dziecko było w śpiączce i oddychało za wolno. Lekarzowi przerywano, a transport już czekał. Apteka nie ostrzegła przed błędem.
+
+Prosimy o pięć rzeczy:
+1. Przed wyjściem porównujemy receptę ze zleceniem z oddziału. Coś się różni? Pytamy lekarza.
+2. Na recepcie są: wiek i waga dziecka, moc leku, dawka w miligramach i w kroplach lub mililitrach.
+3. Rodzic mówi własnymi słowami, jak poda lek, i pokazuje, jak go odmierzy.
+4. Rodzic dostaje na piśmie: do kiedy podawać lek, numer na oddział i objawy, przy których dzwoni pod 112.
+5. Błędna recepta pojechała do domu? Od razu dzwonimy do rodziców i mówimy lekarzowi. Dziecko śpi? Rodzic je budzi. Trudno je obudzić albo oddycha wolno? 112. Następna dawka dopiero po decyzji lekarza.
+
+Kto u nas porównuje receptę ze zleceniem, zanim dziecko wyjdzie?`};
+const QS=[
+ {o:[['Mówię rodzicom, żeby podawali co 6 godzin',0,'Kartka zostanie z błędem.','Rodzic zmęczony w nocy przeczyta to, co jest napisane.'],
+     ['Zostawiam, lekarz pewnie zmienił zlecenie',0,'Może tak, a może to pomyłka.','Wystarczy jedno pytanie do lekarza.'],
+     ['Pytam lekarza, zanim dziecko wyjdzie',1,'Tak.','Transport może chwilę zaczekać. Lekarz potwierdza dawkowanie albo wystawia nową receptę i poprawia kartę.']]},
+ {q:'Tłumaczysz ojcu, jak podawać krople. Kiwa głową i mówi: „Jasne”. Skąd wiesz, że zrozumiał?',
+  o:[['Podpisał, że dostał zalecenia',0,'Podpis mówi tylko, że dostał kartkę.','Nie mówi, co z niej zrozumiał.'],['Mówi, kiedy poda lek, i pokazuje, jak odmierzy',1,'Tak.','Wtedy usłyszysz pomyłkę, zanim się zdarzy.'],['Już kiedyś podawał ten lek w domu',0,'Mogła się zmienić dawka, moc albo godziny.','Stare przyzwyczajenie łatwo wygrywa z nową kartką.']]},
+ {q:'Na recepcie dawka morfiny jest tylko w miligramach. Rodzice będą odmierzać krople. Co robisz?',
+  o:[['Proszę lekarza o receptę z liczbą kropli i mocą',1,'Tak.','E-recepty nie da się poprawić. Lekarz ją anuluje i wystawia nową. Przeliczenie niech sprawdzi farmaceuta.'],['Przeliczam w głowie i mówię rodzicom',0,'Nikt tego nie sprawdzi, a rodzice nie dostaną tego na piśmie.','Polskie postacie morfiny do picia mają dwie różne moce.'],['Zostawiam to aptece, tam przeliczą',0,'Apteka nie poprawi recepty za lekarza.','W opisanym zdarzeniu nie ostrzegła też przed błędem.']]},
+ {q:'Mama dzwoni: „Nie mogę go dobudzić. Zaraz pora na morfinę”. Co mówisz?',
+  o:[['„Proszę podać połowę dawki”',0,'Następna dawka może zatrzymać oddech.','Dziecku, którego nie można dobudzić, nic się nie podaje do ust.'],['„Proszę oddzwonić, gdy się obudzi”',0,'Może się nie obudzić.','To stan nagły.'],['„Proszę dzwonić pod 112. Bez kolejnej dawki”',1,'Tak.','Mama zostaje przy dziecku i patrzy, jak oddycha.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',LE='lekarz kierujący oddziałem',FA='farmaceuta szpitalny';
+const CH=[['Czy ktoś porównuje receptę ze zleceniem, zanim dziecko wyjdzie?',OD],['Czy na receptach dla dzieci wpisujemy wagę?',LE],['Czy dawka jest też w kroplach lub mililitrach, razem z mocą leku?',LE],['Czy rodzic pokazuje, jak odmierzy lek, zanim wyjdzie?',OD],['Czy rodzic dostaje numer, pod który może zadzwonić w nocy?',OD],['Czy wiemy, do kogo dzwonić w niedzielę, gdy brakuje leku dla dzieci?',FA]];
+
+// Ćwiczenie. f: 0 porównanie, 1 rodzic, 2 telefon. z = wyjaśnione wiersze, x = ostatni; n = rozmowa, o = odpowiedź
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y=36)=>`<rect x="45" y="${y-22}" width="320" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(n,ile,o,y=312)=>Array.from({length:ile},(_,i)=>`<circle cx="${205-(ile-1)*16+i*32}" cy="${y}" r="9" fill="${i<n||(i===n&&o)?k:'#fff'}" stroke="${k}" stroke-width="3.5"/>`).join('');
+const karty=(l,z)=>l.map(([n,a,b,c],i)=>`<g transform="translate(208 ${22+i*76})"><rect width="182" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(91,26,a,15)}${T(91,51,z[n]?c:b,19,z[n]?TE:CZ)}</g>`).join('');
+const osoba=(x,y,n,{bl=0,w=0,wl='#5a3b24',s=1}={})=>`<g transform="translate(${x} ${y}) scale(${s})" ${bl?'opacity=".38"':''}><path d="M-56 76V52Q-56 22 -24 20H24Q56 22 56 52V76Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-8" r="28" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M-28 -12Q-24 -38 0 -38T28 -12Q14 -24 0 -24T-28 -12Z" fill="${wl}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -8h0.1M9 -8h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 6H7" stroke="${k}" stroke-width="3" stroke-linecap="round"/>${T(0,58,n,24)}${w?wir(-38,56,.9)+wir(36,46,.75)+wir(38,66,.6):''}</g>`;
+const wir=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -11V11M-11 0H11M-8 -8L8 8M8 -8L-8 8" stroke="${CZ}" stroke-width="3" stroke-linecap="round"/><circle r="6.5" fill="${CZ}"/></g>`;
+// wiersz: nazwa, oddział, recepta, po poprawce, komentarz
+const WI={lek:['Lek','morfina','morfina','morfina','Lek się zgadza.'],moc:['Moc leku','wpisana','brak','wpisana','Dobrze. Ten sam lek może mieć dwie moce. Lekarz wskazuje, którą.'],ile:['Jedna dawka','w mg','tyle samo mg','mg i krople','Dobrze. Miligramy się zgadzają, ale rodzic odmierza krople. Lekarz podaje ich liczbę, a druga osoba sprawdza przeliczenie.'],
+ co:['Co ile','6 godzin','3 godziny','6 godzin','Dobrze. Lekarz potwierdza: to pomyłka. Z ośmiu dawek na dobę robią się cztery.'],wag:['Waga dziecka','wpisana','brak','wpisana','Dobrze. Bez wagi apteka nie sprawdzi, czy dawka pasuje do dziecka.']},WN=Object.keys(WI),ZL=WN.slice(1);
+const doba=(y,n)=>`<path d="M44 ${y}H366" stroke="${k}" stroke-width="4" stroke-linecap="round"/>${Array.from({length:n},(_,i)=>`<circle cx="${44+(i+.5)*322/n}" cy="${y}" r="13" fill="${n>4?CZ:TE}" stroke="${k}" stroke-width="4"/>`).join('')}`;
+const por=s=>rama(352,`Porównanie zlecenia z oddziału i recepty. ${WN.map(n=>`${WI[n][0]}: oddział ${WI[n][1]}, recepta ${s.z[n]?WI[n][3]:WI[n][2]}`).join('. ')}. Według recepty ${s.z.co?4:8} dawek na dobę.`,
+`${T(196,38,'Oddział',18)}${T(322,38,'Recepta',18)}<rect x="138" y="48" width="116" height="204" rx="6" fill="#fff" stroke="${k}" stroke-width="4"/><rect x="264" y="48" width="122" height="204" rx="6" fill="#fff" stroke="${k}" stroke-width="4"/>
+${WN.map((n,i)=>{const y=56+i*39,W=WI[n],d=s.z[n];return `${T(24,y+24,W[0],15.5,k,'start')}${T(196,y+24,W[1],16.5)}${d?`<rect x="270" y="${y+2}" width="110" height="33" rx="6" fill="#e3f2f1"/>`:''}${T(325,y+24,d?W[3]:W[2],16.5,d?TE:k)}${i?`<path d="M144 ${y-2}H248M270 ${y-2}H380" stroke="#c6d3d9" stroke-width="2"/>`:''}`}).join('')}
+${doba(290,s.z.co?4:8)}${T(205,332,`doba w domu: ${s.z.co?4:8} dawek`.replace('4 dawek','4 dawki'),17,s.z.co?TE:CZ)}`);
+const dym=(x,y,w,l,s=17)=>`<path d="M${x} ${y}H${x+w}V${y+20+l.length*23}H${x+42}L${x-4} ${y+42+l.length*23}L${x+12} ${y+20+l.length*23}H${x}Z" fill="#fff" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>${l.map((q,i)=>T(x+w/2,y+28+i*23,q,s)).join('')}`;
+// rodzic mówi: recepta, wypowiedź, dobrze zrozumiane?, komentarze (dobrze zrozumiane / wyjaśniam)
+const RO=[
+ [['Lek na padaczkę','raz dziennie','wieczorem'],['„Rano i wieczorem,','tak jak tutaj”'],0,['Na recepcie jest raz dziennie. Dziecko dostawałoby dwa razy więcej.','Dobrze. W jednym z opisanych zdarzeń rodzice podawali lek dwa razy dziennie, tak jak na oddziale.'],'#5a3b24'],
+ [['Morfina, krople','co 6 godzin','zakraplacz z butelki'],['„Odmierzę strzykawką','od syropu na gorączkę”'],0,['Strzykawka odmierza mililitry, a tu liczy się krople. Dziecko dostałoby zupełnie inną ilość.','Dobrze. Każda strzykawka, pipetka i zakraplacz pasują tylko do swojego leku.'],'#b9c0c4'],
+ [['Morfina, krople','co 6 godzin','liczba kropli: wpisana','zakraplacz z butelki'],['„O 6, 12, 18 i 24. Tyle kropli,','ile na kartce. Nie budzi się?','Nie daję leku, dzwonię: 112”'],1,['Dobrze. Zna godziny i liczbę kropli, i wie, kiedy dzwonić.','Tym razem wszystko się zgadza. Pochwal i daj to na piśmie.'],'#1f2a30']];
+const rozm=s=>{const R=RO[s.n];return rama(330,`Rozmowa ${s.n+1} z 3. Na recepcie: ${R[0].join(', ')}. Rodzic mówi: ${R[1].join(' ')}`,`${osoba(88,222,'',{s:1.12,wl:R[4]})}${dym(120,24,266,R[1])}<rect x="196" y="172" width="190" height="${134}" rx="6" fill="#fff" stroke="${k}" stroke-width="4"/>${T(291,198,'Recepta',16,TE)}<path d="M210 208H372" stroke="${k}" stroke-width="2.5"/>${R[0].map((q,i)=>T(291,(R[0].length>3?229:234)+i*(R[0].length>3?23:27),q,16.5)).join('')}`)};
+// telefon: wypowiedź, trafna, komentarze
+const TL=[
+ [['„Przez pomyłkę dałam lek','dwa razy, pół godziny temu.','Bawi się i rozmawia”'],[0,1],['To też bezpieczna decyzja. Działanie leku może jeszcze narastać. Od razu powiedz też lekarzowi.','Dobrze. Działanie leku może jeszcze narastać, więc lekarz ocenia dziecko od razu. Rodzic cały czas jest przy nim. Robi się senne albo wolno oddycha? 112. Następna dawka dopiero po decyzji lekarza.','Do rana dziecko może przestać oddychać. Dobry wygląd teraz niczego nie gwarantuje.']],
+ [['„Śpi od południa. Nie mogę','go dobudzić i oddycha','bardzo wolno”'],[0],['Dobrze. Rodzic zostaje przy dziecku i nie podaje kolejnej dawki. Od razu powiedz też lekarzowi.','To za wolna droga. Tak wyglądało opisane dziecko. Najpierw 112, potem lekarz.','To nie jest zwykły sen. Dziecko może przestać oddychać.']],
+ [['„Nic go już nie bolało, więc','odstawiliśmy krople. Poci się,','drży i nie może zasnąć”'],[1],['Dziecko nie śpi. Zapytaj, jak oddycha. Jeśli dobrze, najpierw lekarz. Gdy oddycha źle, ma drgawki albo trudno je obudzić: 112.','Dobrze. To może być skutek nagłego odstawienia, ale też nawrót choroby. Lekarz pyta o gorączkę i oddech i decyduje, co dalej. Rodzic sam nie wraca do kropli. Drgawki, kłopot z oddechem albo trudno je obudzić? 112.','Nagłe odstawienie morfiny może szkodzić. Lekarz musi wiedzieć teraz.']]];
+const OP=['„Proszę teraz dzwonić pod 112”','„Od razu łączę z lekarzem”','„Proszę poczekać do rana”'];
+const tel=s=>{const R=TL[s.n],ok=R[1].includes(s.o);return rama(330,`Telefon ${s.n+1} z 3. Rodzic mówi: ${R[0].join(' ')}`,`${osoba(88,232,'',{s:1.12,wl:['#5a3b24','#b9c0c4','#1f2a30'][s.n]})}<rect x="112" y="200" width="18" height="40" rx="5" fill="${k}" transform="rotate(12 121 220)"/>${dym(120,24,266,R[0])}
+<path d="M196 292V232M196 270H384M384 292V250" stroke="${k}" stroke-width="7" stroke-linecap="round"/>${s.n===1?`<circle cx="226" cy="246" r="20" fill="#dfcfc4" stroke="${k}" stroke-width="4.5"/><path d="M218 246q4 4 8 0M232 246q4 4 8 0" stroke="${k}" stroke-width="3" fill="none"/><path d="M250 268V250Q252 236 272 236H360Q376 236 376 252V268Z" fill="#9db7d6" stroke="${k}" stroke-width="4.5"/>${T(320,226,'z z z',18,CZ)}`
+ :`<circle cx="288" cy="194" r="20" fill="${SK}" stroke="${k}" stroke-width="4.5"/><path d="M280 192h.1M296 192h.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="${s.n?'M280 205q8 -6 16 0':'M280 201q8 8 16 0'}" stroke="${k}" stroke-width="3" fill="none"/><path d="M262 268V236Q262 216 288 216T314 236V268Z" fill="#8fc7b8" stroke="${k}" stroke-width="4.5"/>${s.n?`<path d="M314 180q5 8 0 11q-5 -3 0 -11M260 184q5 8 0 11q-5 -3 0 -11" fill="#7fb4dd" stroke="${k}" stroke-width="2.5"/>`:`<circle cx="346" cy="252" r="15" fill="#e8923a" stroke="${k}" stroke-width="4"/><path d="M332 248Q346 256 360 248" stroke="${k}" stroke-width="3" fill="none"/>`}`}${s.o===null?'':`<rect x="24" y="${290}" width="136" height="28" rx="14" fill="${ok?TE:CZ}"/>${T(92,309,ok?'dobrze':'inaczej',15,'#fff')}`}`)};
+const sim={start:()=>({f:0,z:{lek:0,moc:0,ile:0,co:0,wag:0},x:'',n:0,o:null}),
+act(s,t){
+ if(s.f===0){if(WI[t]){if(t!=='lek')s.z[t]=1;s.x=t}else if(t==='rod'&&ZL.every(n=>s.z[n])){s.f=1;s.x=''}}
+ else if(s.f===1){const ok=s.o===(RO[s.n][2]?0:1);if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok){if(s.n<2)s.n++;else{s.f=2;s.n=0}s.o=null}}
+ else{const ok=TL[s.n][1].includes(s.o);if(/^o[012]$/.test(t)&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=rama(300,'Recepta z napisem: morfina, krople, co 3 godziny. Obok strzałka do domu. Niżej osiem dawek na dobę.',`<rect x="28" y="26" width="196" height="168" rx="6" fill="#fff" stroke="${k}" stroke-width="5"/>${T(126,58,'Recepta',19,TE)}<path d="M44 70H208" stroke="${k}" stroke-width="3"/>${T(126,104,'morfina, krople',19)}<rect x="46" y="122" width="160" height="48" rx="8" fill="#ffe9e2" stroke="${CZ}" stroke-width="4"/>${T(126,154,'co 3 godziny',21,CZ)}<path d="M236 112H272M262 101L273 112L262 123" stroke="${k}" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M288 110L336 62L384 110" fill="#c98b6b" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><rect x="298" y="108" width="76" height="80" fill="#fbf3df" stroke="${k}" stroke-width="5"/><rect x="324" y="140" width="26" height="48" fill="#9db7d6" stroke="${k}" stroke-width="4"/>${doba(232,8)}${T(205,276,'8 dawek na dobę zamiast 4',18,CZ)}`);
+ const f=s.f,z=s.z,il=ZL.filter(n=>z[n]).length,R=RO[s.n],Q=TL[s.n],ok=f===1?s.o===(R[2]?0:1):Q[1].includes(s.o);
+ $('pic1').innerHTML=f===0?por(s):f===1?rozm(s):tel(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?'Co się nie zgadza?':f===1?'Czy rodzic dobrze zrozumiał?':'Rodzic dzwoni na oddział';
+ $('opis').textContent=f===0?'Dziecko wraca do domu. Rodzice będą odmierzać krople. Wybierz wiersze, o które pytasz lekarza.':f===1?'Prosisz: „Proszę powiedzieć, jak poda pani lub pan ten lek w domu”.':'Odbierasz telefon. Dziecko wypisano z morfiną w kroplach. Co mówisz?';
+ if(f===0){w(1,'Dawek na dobę',z.co?'4':'8',z.co?'g':'b');w(2,'Wyjaśnione',il+' z 4',il===4?'g':'')}
+ else{w(1,f===1?'Rozmowa':'Telefon',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':ok?'dobra':'do zmiany',s.o===null?'':ok?'g':'b')}
+ $('kom').textContent=f===0?(s.x?WI[s.x][4]+(il===4&&s.x!=='lek'?' Teraz lekarz wystawia nową receptę, pełną i zgodną ze zleceniem.':''):'Transport czeka. To sprawdzenie zajmie minutę.')
+  :s.o===null?(f===1?'Co robisz?':'Co odpowiadasz?'):(f===1?R[3]:Q[2])[s.o]+(f===2&&ok&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?`<div class="para">${WN.map(n=>B(n,WI[n][0],z[n])).join('')}</div>`:s.o!==null?'':f===1?B('o0','Dobrze zrozumiane')+B('o1','Wyjaśniam jeszcze raz'):OP.map((x,i)=>B('o'+i,x)).join(''));
+ pokaz('ctl','');
+ pokaz('dalej',f===0?(il===4?'<button class="go" data-t="rod">Porozmawiaj z rodzicem</button>':''):s.o===null?'':!ok?'<button class="go" data-t="cof">Zrób to inaczej</button>':f===1?`<button class="go" data-t="nast">${s.n<2?'Następny rodzic':'Odbierz telefon z domu'}</button>`:s.n<2?'<button class="go" data-t="nast">Następny telefon</button>':'');
+ $('reset').hidden=!f&&!s.x}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

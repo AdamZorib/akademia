@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o tętnie matki na zapisie KTG</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o porodzie, w którym aparat KTG pokazywał serce matki zamiast serca dziecka. Uczestnik porównuje oba tętna, odsłania ukrytą linię i ocenia trzy zapisy. Krótki test i pytania o własny oddział. Liliowe tło, pięć kroków u góry. Szkolenie, e-learning, KTG, poród, położna, tętno płodu, zmęczenie, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#dccfea}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#3f2f55;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#3f2f55;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='51',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Zapis wyglądał dobrze. To było serce matki</h1>
+      <p>Francja, noc na porodówce. Kobieta rodzi pierwsze dziecko, ułożone pośladkami w&nbsp;dół. Aparat KTG pokazuje tętno, które zespół uznaje za prawidłowe.</p>
+      <p><strong>Dziecko rodzi się bez oznak życia. Zespół podejmuje resuscytację. Noworodek trafia do szpitala uniwersyteckiego i&nbsp;tam umiera z&nbsp;powodu niedotlenienia mózgu.</strong></p>
+      <p>Po zdarzeniu okazało się, że aparat rejestrował serce matki. Biło szybko, jak serce dziecka.</p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Rodząca prze. KTG pokazuje 142 i&nbsp;linia wygląda dobrze. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Sprawdź, czyje to serce</button></div>
+    <p class="note">Zdarzenie opisał w&nbsp;styczniu 2026 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. Pytanie i&nbsp;rysunek zapisu są wymyślone. Lekcja nie uczy oceny całego zapisu KTG. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz położnik i&nbsp;położna.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Czyje to serce?</li><li>W czasie parcia</li><li>Trzy zapisy</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Zapisy, liczby i&nbsp;osoby w&nbsp;ćwiczeniu są wymyślone. Para liczb 80 i&nbsp;160 pochodzi z&nbsp;brytyjskiego alertu.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>KTG pokazuje serce. Nie pokazuje, czyje</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i>liczba w&nbsp;normie</i><i class="x">serce matki</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>tętno z&nbsp;aparatu</i><i>tętno matki</i><i>dwa różne serca</i></div></div>
+    </div>
+    <p>Głowica odbiera ruch, na który trafi jej wiązka. Dziecko może wysunąć się z&nbsp;wiązki. W&nbsp;skrajnym przypadku jego serce przestaje bić. Wtedy aparat może odebrać tętno z&nbsp;dużych naczyń matki. Czasem liczy je podwójnie. Tak wyjaśnia to brytyjski urząd MHRA.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Liczba jest w&nbsp;normie”</h3><p>Tętno matki było bardzo szybkie: od 110 do 160, bez zwolnień. Wyglądało jak zdrowe serce dziecka. W&nbsp;czasie parcia tętno rodzącej może wzrosnąć aż do wartości typowych dla dziecka.</p></div>
+      <div><h3>„Teraz liczy się ułożenie dziecka”</h3><p>Poród pośladkowy był trudny i&nbsp;pochłonął całą uwagę. Zespół był zmęczony: osiem porodów w&nbsp;ciągu doby, a&nbsp;lekarze mieli dyżur 24-godzinny.</p></div>
+      <div><h3>„Ktoś patrzy na ekran w&nbsp;dyżurce”</h3><p>W&nbsp;dyżurce były dostępne oba zapisy, matki i&nbsp;dziecka. Nie zostały obejrzane.</p></div>
+      <div><h3>„Liczby są różne, więc to dwa serca”</h3><p>W&nbsp;brytyjskim przypadku aparat i&nbsp;pulsoksymetr matki pokazywały różne liczby. To uspokoiło zespół. Prawdopodobnie obie pochodziły od matki, tylko pulsoksymetr liczył z&nbsp;opóźnieniem do 12 sekund.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>2 × 80 = 160</b>W&nbsp;dwóch brytyjskich zdarzeniach KTG pokazywało około 160. Zmierzone wcześniej tętno matki wynosiło około 80. Później podejrzewano, że aparat liczył je podwójnie. Jedno dziecko urodziło się martwe, drugie wymagało intensywnej resuscytacji.</div>
+    <div><b>ponad 10%</b>zdarzeń zgłoszonych przez francuskich lekarzy i&nbsp;ich zespoły miało wśród głębszych przyczyn obciążenie pracą lub zmęczenie. Zgłoszenia z&nbsp;lat 2016–2025.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Kiedy upewnić się, że to dziecko</h2>
+    <ul class="lista"><li><strong>Przed założeniem</strong> KTG.</li><li><strong>Dobry zapis nagle się zmienił,</strong> zanikł albo wrócił inny.</li><li><strong>Zły zapis nagle się poprawił.</strong> Poprawa też może być sercem matki.</li><li><strong>W&nbsp;drugim okresie porodu,</strong> zwłaszcza przy parciu. Przyspieszenia mogą wtedy pochodzić od matki. U&nbsp;dziecka parcie częściej powoduje zwolnienia.</li><li><strong>Liczba na KTG jest podobna</strong> do tętna matki albo około dwa razy większa.</li></ul>
+    <p>Trzy pierwsze punkty zaleca MHRA. Czwarty opisuje Polskie Towarzystwo Ginekologów i&nbsp;Położników (PTGiP). Piąty to nasz wniosek z&nbsp;obu źródeł.</p></div>
+    <div><h2 class="m">Jak to sprawdzić</h2>
+    <ol class="lista"><li><strong>Zbadaj tętno matki</strong> na nadgarstku. Aparat umie zapisywać je razem z&nbsp;KTG? Włącz to, ale nie licz tylko na alarm. MHRA ostrzega, że może milczeć, gdy aparat stale liczy tętno matki podwójnie.</li><li><strong>Posłuchaj serca dziecka inną metodą:</strong> słuchawką Pinarda albo ręcznym detektorem tętna, przez minutę. Drugą rękę trzymaj na tętnie matki, bo detektor też może złapać matkę.</li><li><strong>Porównaj.</strong> Podobne, choćby różniły się o&nbsp;kilka uderzeń? Jedno około dwa razy większe? To może być jedno serce.</li><li><strong>Zapisz</strong> oba tętna, godzinę i&nbsp;metodę.</li></ol>
+    <h2 class="m" style="margin-top:28px">Kiedy wołać lekarza od razu</h2>
+    <p><strong>Nie masz pewności, że słyszysz serce dziecka? Albo słyszysz, że bije wolno lub zwalnia?</strong> To stan nagły. Najpierw wezwij lekarza położnika do sali, także w&nbsp;nocy. Czyje to serce, sprawdzaj w&nbsp;tym samym czasie. Dalej działajcie według procedury oddziału.</p>
+    <ul class="lista"><li><strong>Nie wychodź od rodzącej.</strong> Użyj przycisku alarmowego albo telefonu. Powiedz jej spokojnie, co robisz.</li><li><strong>Lekarz sprawdzi serce w&nbsp;USG.</strong> Szukanie aparatu nie może opóźniać decyzji.</li><li><strong>Poród w&nbsp;domu:</strong> od razu dzwoń pod 112 lub 999. Rozporządzenie każe wtedy przekazać rodzącą zespołowi ratownictwa medycznego.</li></ul>
+    <p><strong>Dziecko ma dobre tętno, a&nbsp;KTG pokazuje matkę?</strong> Nie oceniaj tego zapisu. Popraw głowicę i&nbsp;sprawdź jeszcze raz. Do tego czasu słuchaj dziecka inną metodą.</p>
+    <p>Inną metodę zaleca MHRA. Minutę osłuchiwania i&nbsp;równoczesne sprawdzanie tętna matki zaleca PTGiP. Reszta, także wezwanie lekarza i&nbsp;USG, to nasza rada. Musi ją sprawdzić położnik.</p>
+    <h2 class="m" style="margin-top:28px" data-zwin>Co HAS radzi zmęczonym zespołom</h2>
+    <ul class="lista"><li>Mówcie głośno: „jestem zmęczony”, „jestem zmęczona”. Bez wstydu.</li><li>Zauważajcie zmęczenie u&nbsp;innych i&nbsp;proście o&nbsp;pomoc.</li><li>Jedzcie, pijcie i&nbsp;róbcie przerwy. W&nbsp;nocy pomaga drzemka krótsza niż 30 minut.</li><li>Korzystajcie z&nbsp;list kontrolnych. Zmęczona głowa pomija kroki.</li><li>Planujcie czas na spokojne przekazanie dyżuru.</li></ul></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>W&nbsp;Polsce: dwa tętna naraz</h3><p>Rozporządzenie o&nbsp;opiece okołoporodowej każe <strong>odróżnić serce płodu od innych dźwięków</strong>. W&nbsp;pierwszym okresie porodu osłuchuje się co najmniej minutę, co 15–30 minut. W&nbsp;drugim po każdym skurczu, jeżeli to możliwe.</p><p>PTGiP w&nbsp;2026 roku zaleca, żeby przy osłuchiwaniu <strong>równocześnie kontrolować tętno matki</strong>. Przy ciągłym KTG radzi zapisywać oba tętna jednocześnie, szczególnie w&nbsp;czasie parcia. W&nbsp;pierwszym okresie zaleca osłuchiwać częściej: co 15 minut. W&nbsp;drugim: co 5 minut lub po każdym skurczu. Rozporządzenie odsyła do zaleceń PTGiP.</p><p>W&nbsp;razie wątpliwości oba dokumenty każą zrobić co najmniej 30-minutowy zapis KTG. <strong>Nasza rada: najpierw ustal, czyje to serce.</strong> Sam dłuższy zapis tego nie pokaże.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>„Czyje to serce?”</b>najpierw to, potem ocena</li><li><b>Dwa tętna</b>dziecka i&nbsp;matki, obok siebie</li><li><b>Nagła zmiana</b>na gorsze albo na lepsze: sprawdź</li><li><b>Brak pewności</b>albo wolne serce: lekarz do sali, teraz</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenie, przyczyny i&nbsp;rady o&nbsp;zmęczeniu: HAS, Flash sécurité patient: <a href="https://www.has-sante.fr/upload/docs/application/pdf/2026-01/flash_securite_patient__fatigue_des_professionnels_de_sante._preserver_les_soignants_pour_mieux_soigner_les_patients_.pdf">„Fatigue des professionnels de santé”</a>, zdarzenie 3, styczeń 2026.</p>
+    <p>Podwójne tętno: MHRA, <a href="https://www.gov.uk/drug-device-alerts/medical-device-alert-fetal-monitor-cardiotocograph-ctg-adverse-outcomes-still-reported">MDA/2010/054</a>, 28 czerwca 2010, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Różne liczby: <a href="https://www.mnsi.org.uk/publications/safety-spotlight-investigations-into-equipment-and-technology-used-for-continuous-fetal-heart-rate-monitoring/">MNSI</a>, marzec 2025.</p>
+    <p>Polska: <a href="https://api.sejm.gov.pl/eli/acts/DU/2026/1140/text.pdf">standard opieki okołoporodowej</a>, Dz.U. 2026 poz. 1140, część IX i&nbsp;X. <a href="https://journals.viamedica.pl/ginekologia_perinatologia_prakt/article/view/111259">Rekomendacje PTGiP o&nbsp;monitorowaniu płodu w&nbsp;czasie porodu</a>, 2026. Odczyt 28 grudnia 2026.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść źródeł: słowa w&nbsp;cudzysłowach przy pułapkach, rysunki, ćwiczenie, sytuacje w&nbsp;teście i&nbsp;pięć próśb na karcie. Prawa do tekstów MNSI i&nbsp;PTGiP są zastrzeżone, dlatego opisujemy je własnymi słowami.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz położnik i położna. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="lekarz położnik i położna" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'51',karta:'Karta do pokoju personelu. Nie wieszaj tam, gdzie zobaczą ją rodzące i rodziny',lista:'KTG i tętno matki: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze na zapisach: weźcie pięć ostatnich i zobaczcie, w ilu jest wpisane tętno matki z drugiego okresu porodu.',
+odprawa:`We Francji w nocy kobieta rodziła dziecko ułożone pośladkami w dół. Zapis KTG uznano za prawidłowy. Aparat rejestrował jednak szybkie serce matki. Dziecko urodziło się bez oznak życia i zmarło. Zespół był zmęczony i skupiony na trudnym porodzie.
+
+Prosimy o pięć rzeczy:
+1. Zanim założymy KTG, słuchamy serca dziecka inną metodą i badamy tętno matki.
+2. W czasie parcia porównujemy oba tętna. Podobne albo jedno około dwa razy większe? To może być jedno serce. Różne liczby też nie dają pewności.
+3. Zapis nagle się zmienił, zanikł albo się poprawił? Sprawdzamy od nowa, czyje to serce.
+4. Nie mamy pewności, że słyszymy serce dziecka, albo bije ono wolno lub zwalnia? Od razu wzywamy lekarza do sali. Zostajemy przy rodzącej.
+5. Zapisujemy oba tętna, godzinę i metodę.
+
+Jak u nas zapisuje się tętno matki w czasie parcia?`};
+const QS=[
+ {o:[['Zapis jest dobry, więc skupiam się na porodzie',0,'Tak właśnie było w tym zdarzeniu.','Liczba w normie nie mówi, czyje to serce.'],
+     ['Badam tętno matki i porównuję je z zapisem',1,'Tak.','Liczby są podobne albo jedna jest około dwa razy większa? Od razu posłuchaj serca dziecka inną metodą. Zrób to też przy każdej wątpliwości.'],
+     ['Poprawiam głowicę, żeby linia była ładniejsza',0,'Ładna linia może być sercem matki.','Najpierw upewnij się, co aparat rejestruje.']]},
+ {q:'KTG pokazuje 160. Tętno matki na nadgarstku to 80. O czym myślisz?',
+  o:[['Aparat może liczyć tętno matki podwójnie',1,'Tak.','Dwa razy 80 to 160. Od razu posłuchaj serca dziecka słuchawką Pinarda lub detektorem tętna.'],['Liczby są różne, więc to dwa serca',0,'Niekoniecznie.','W dwóch brytyjskich zdarzeniach podejrzewano podwojone tętno matki.'],['160 to jeszcze norma, więc jest dobrze',0,'Norma nic nie znaczy, jeśli to serce matki.','Najpierw sprawdź, czyje to serce.']]},
+ {q:'Serce dziecka zwalniało przy skurczach. Nagle zwolnienia zniknęły i zapis wygląda prawidłowo. Co robisz?',
+  o:[['Cieszę się i obserwuję dalej',0,'Poprawa mogła być tylko na papierze.','Aparat mógł przeskoczyć na serce matki.'],['Zdejmuję głowicę, bo zapis już jest dobry',0,'Wtedy nikt nie zobaczy, co dzieje się z dzieckiem.','Nagła poprawa to powód do sprawdzenia.'],['Sprawdzam inną metodą, czy to dziecko',1,'Tak.','MHRA zaleca to właśnie wtedy. Lekarz ma wiedzieć o wcześniejszych zwolnieniach, nawet jeśli zapis się poprawił.']]},
+ {q:'Aparat pokazuje 140, ale słuchawką nie słyszysz serca dziecka. Co robisz?',
+  o:[['Od razu wzywam lekarza położnika do sali',1,'Tak.','To stan nagły, dopóki nie wiadomo, że serce dziecka bije dobrze. Lekarz sprawdzi je w USG.'],['Ufam aparatowi, jest dokładniejszy',0,'Aparat może pokazywać matkę.','Gdy dwie metody mówią co innego, nie wybieraj wygodniejszej.'],['Próbuję jeszcze przez dziesięć minut',0,'Dziecko może nie mieć tyle czasu.','Szukaj dalej, ale lekarz ma już być w drodze.']]}];
+const OD='położna oddziałowa lub położny oddziałowy',LE='lekarz kierujący oddziałem',SP='osoba odpowiedzialna za sprzęt';
+const CH=[['Czy w czasie parcia zawsze zapisujemy tętno matki obok tętna dziecka?',OD],['Czy nasze KTG umie pokazać oba tętna i czy wiemy, kiedy nie ostrzeże?',SP],['Czy wiemy, z jakim opóźnieniem aparat liczy tętno matki?',SP],['Czy w każdej sali jest słuchawka Pinarda lub detektor tętna?',OD],['Czy w nocy położnik z USG może być w sali od razu?',LE],['Czy przy trudnym porodzie jedna osoba pilnuje tylko zapisu?',LE]];
+
+// Ćwiczenie. f: 0 głowica, 1 parcie, 2 trzy zapisy. g = ustawienie, m = tętno matki zbadane, z = sprawdzone inną metodą, x = ostatnie; e = etap parcia; n = zapis, o = odpowiedź
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y=36)=>`<rect x="45" y="${y-22}" width="320" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(n,ile,o,y=312)=>Array.from({length:ile},(_,i)=>`<circle cx="${205-(ile-1)*16+i*32}" cy="${y}" r="9" fill="${i<n||(i===n&&o)?k:'#fff'}" stroke="${k}" stroke-width="3.5"/>`).join('');
+const karty=(l,z)=>l.map(([n,a,b,c],i)=>`<g transform="translate(208 ${22+i*76})"><rect width="182" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(91,26,a,15)}${T(91,51,z[n]?c:b,19,z[n]?TE:CZ)}</g>`).join('');
+const osoba=(x,y,n,{bl=0,w=0,wl='#5a3b24',s=1}={})=>`<g transform="translate(${x} ${y}) scale(${s})" ${bl?'opacity=".38"':''}><path d="M-56 76V52Q-56 22 -24 20H24Q56 22 56 52V76Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-8" r="28" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M-28 -12Q-24 -38 0 -38T28 -12Q14 -24 0 -24T-28 -12Z" fill="${wl}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -8h0.1M9 -8h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 6H7" stroke="${k}" stroke-width="3" stroke-linecap="round"/>${T(0,58,n,24)}${w?wir(-38,56,.9)+wir(36,46,.75)+wir(38,66,.6):''}</g>`;
+const wir=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -11V11M-11 0H11M-8 -8L8 8M8 -8L-8 8" stroke="${CZ}" stroke-width="3" stroke-linecap="round"/><circle r="6.5" fill="${CZ}"/></g>`;
+const GL=[{n:'Zapis A',ktg:138,sl:138,cel:[136,206],kom:'Dwa różne serca. Słuchawka potwierdza: to dziecko.'},{n:'Zapis B',ktg:160,sl:96,cel:[70,262],kom:'Dziecko ma 96. Aparat pokazywał tętno matki policzone podwójnie: 2 × 80. Od razu wzywasz lekarza.'},{n:'Zapis C',ktg:80,sl:138,cel:[212,262],kom:'Dziecko ma 138, więc aparat złapał matkę. Ale 80 mogło być bardzo wolnym sercem dziecka. Przy takiej liczbie wołasz pomoc i sprawdzasz w tym samym czasie.'}];
+const brz=s=>{const G=GL[s.g],u=s.z.includes(s.g),b=!u?k:s.g?CZ:TE;
+ const po=(y,a,l,c)=>`<rect x="284" y="${y}" width="112" height="86" rx="9" fill="#fff" stroke="${k}" stroke-width="4.5"/>${T(340,y+25,a,16)}${T(340,y+68,l,38,c)}`;
+ return rama(330,`Brzuch rodzącej, dziecko i głowica KTG. ${G.n}. KTG pokazuje ${G.ktg}. Tętno matki: ${s.m?80:'nieznane'}. Słuchawka: ${u?G.sl:'jeszcze nie użyta'}.${u?(s.g?' Wiązka trafia w naczynie matki, a nie w serce dziecka.':' Wiązka trafia w serce dziecka.'):''}`,
+`<ellipse cx="142" cy="196" rx="124" ry="108" fill="${SK}" stroke="${k}" stroke-width="5"/><ellipse cx="142" cy="196" rx="100" ry="84" fill="#fbe3dc" stroke="${k}" stroke-width="3"/>
+<path d="M58 262H226" stroke="${k}" stroke-width="21" stroke-linecap="round"/><path d="M58 262H226" stroke="#c4584c" stroke-width="13" stroke-linecap="round"/>
+<ellipse cx="136" cy="200" rx="46" ry="33" fill="#f3b596" stroke="${k}" stroke-width="4"/><circle cx="194" cy="182" r="26" fill="#f3b596" stroke="${k}" stroke-width="4"/><path d="M186 184q4 4 8 0M200 180q4 4 8 0" stroke="${k}" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M102 222q18 16 40 8" stroke="${k}" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M102 222q18 16 40 8" stroke="#f3b596" stroke-width="6" stroke-linecap="round" fill="none"/>
+${u?`<path d="M118 96L${G.cel[0]-13} ${G.cel[1]}H${G.cel[0]+13}L166 96Z" fill="${b}" opacity=".34"/>`:`<path d="M118 96L126 150H158L166 96Z" fill="${k}" opacity=".16"/>`}
+<path d="M136 214C116 200 122 188 129 188C133 188 136 192 136 195C136 192 139 188 143 188C150 188 156 200 136 214Z" fill="${CZ}" stroke="${k}" stroke-width="2.5"/>
+<rect x="108" y="74" width="68" height="24" rx="8" fill="${k}"/>${T(142,62,'głowica',16)}${T(142,322,'niżej: naczynie matki',15.5)}
+${po(18,'KTG',G.ktg,u?(s.g?CZ:TE):k)}${po(118,'matka',s.m?80:'?',k)}${po(218,'słuchawka',u?G.sl:'?',u?TE:k)}`)};
+// zapisy: x 44–388, bpm → y
+const Y=b=>238-(b-60)*1.42,ga=(x,c,s)=>Math.exp(-(((x-c)/s)**2)),SKU=[104,216,328];
+const lin=(f,a,b,c,w,d)=>{let p='';for(let x=a;x<=b;x+=4)p+=(p?'L':'M')+x+' '+Y(f(x)).toFixed(1);return `<path d="${p}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${d?`stroke-dasharray="${d}"`:''}/>`};
+const drg=(x,a)=>a*(Math.sin(x*.31)+Math.sin(x*.17+1)*.8);
+const mat=x=>134+drg(x,3)+SKU.reduce((a,c)=>a+19*ga(x,c,24),0),dzi=x=>132-(x-44)*.08+drg(x+50,1.6)-SKU.reduce((a,c,i)=>a+(16+i*9)*ga(x,c+14,24),0);
+const pas=(op,w,g)=>rama(330,op,`<rect x="44" y="${Y(160)}" width="346" height="${Y(110)-Y(160)}" fill="#dff0ec"/>${[60,110,160].map(b=>`<path d="M44 ${Y(b)}H390" stroke="#9fb0b7" stroke-width="2"/>${T(38,Y(b)+5,b,14.5,k,'end')}`).join('')}${w}${SKU.map(c=>`<path d="M${c-34} 296Q${c-12} 296 ${c-8} 276Q${c} 262 ${c+8} 276Q${c+12} 296 ${c+34} 296" fill="#c9b9dc" stroke="${k}" stroke-width="3"/>`).join('')}<path d="M44 296H390" stroke="${k}" stroke-width="3"/>${T(217,319,g||'parcie',15.5)}`);
+const leg=L=>L.map(([c,a,x,d])=>`<path d="M${x} 32H${x+26}" stroke="${c}" stroke-width="6" stroke-linecap="round" ${d?'stroke-dasharray="1 10"':''}/>${T(x+36,38,a,16.5,c===k?k:c,'start')}`).join('');
+const par=s=>{const m=s.e>=2,d=s.e===1||s.e===4;return pas(`Zapis w czasie parcia. Linia KTG w normie, około 142, z przyspieszeniami.${m?' Tętno matki, około 139, biegnie prawie tak samo.':''}${d?' Prawdziwe serce dziecka zwalnia coraz bardziej, przy ostatnim parciu do około 75.':''}`,
+ leg([[k,'KTG',50],...(m?[[CZ,'matka',142,1]]:[]),...(d?[[TE,'dziecko',256]]:[])])+(d?lin(dzi,44,388,TE,5):'')+lin(mat,44,388,k,5)+(m?lin(x=>mat(x-9)-3,56,388,CZ,5,'1 10'):''))};
+// trzy zapisy: opis, rysunek, przyjęte odpowiedzi, komentarze
+const RP=[
+ ['Zapis był prawidłowy. Zanikł na chwilę i wrócił wyżej.',()=>pas('Zapis około 128, potem przerwa, potem około 154 z przyspieszeniami przy parciu.',lin(x=>128+drg(x,2.4),44,176,k,5)+lin(x=>150+drg(x,3)+SKU.reduce((a,c)=>a+9*ga(x,c,22),0),216,388,k,5)+T(196,Y(140),'?',34,CZ)),[0],['Dobrze. Po przerwie głowica mogła złapać inne serce. Zbadaj tętno matki i posłuchaj dziecka.','Nowa linia może być sercem matki. Zmiana po przerwie to powód, żeby sprawdzić.']],
+ ['Przed chwilą sprawdzono oba tętna: dziecko 135, matka 78. Słuchawka potwierdza. Zapis jest taki sam jak wcześniej.',()=>pas('Zapis KTG około 135. Tętno matki, około 78, biegnie dużo niżej.',leg([[k,'KTG',50],[CZ,'matka',142,1]])+lin(x=>135+drg(x,3.4),44,388,k,5)+lin(x=>78+drg(x,1.2),44,388,CZ,5,'1 10'),'przed parciem'),[0,1],['Możesz, to nie zaszkodzi. Tu dwa serca wyraźnie się różnią, więc wystarczy dalsza obserwacja.','Dobrze. Dwa serca wyraźnie się różnią. Obserwuj oba i sprawdź znowu przy każdej zmianie oraz przy parciu.']],
+ ['Serce dziecka zwalniało przy każdym skurczu. Nagle zwolnienia zniknęły.',()=>pas('Najpierw dwa duże spadki do około 90, potem linia około 140 z przyspieszeniem przy parciu.',lin(x=>134+drg(x,2)-44*ga(x,118,20)-46*ga(x,226,20),44,256,k,5)+lin(x=>138+drg(x,3)+18*ga(x,328,24),256,388,k,5)),[0],['Dobrze. Nagła poprawa może oznaczać, że aparat przeszedł na matkę. Lekarz ma wiedzieć o wcześniejszych zwolnieniach.','Zwolnienia mogły zniknąć tylko z papieru. Sprawdź, zanim odetchniesz.']]];
+const sim={start:()=>({f:0,g:0,m:0,z:[],x:'',e:0,n:0,o:null}),
+act(s,t){
+ if(s.f===0){if(/^g[012]$/.test(t)){s.g=+t[1];s.x=''}else if(t==='mat'){s.m=1;s.x='mat'}else if(t==='slu'){if(!s.z.includes(s.g))s.z=[...s.z,s.g];s.m=1;s.x='slu'}else if(t==='wie')s.x='wie';else if(t==='dal'&&s.z.length===3){s.f=1;s.x=''}}
+ else if(s.f===1){if(t==='rod'&&!s.e)s.e=1;else if(t==='pul'&&!s.e)s.e=2;else if(t==='dwa'&&s.e===2)s.e=3;else if(t==='inn'&&s.e===2)s.e=4;else if(t==='cof'&&s.e%2)s.e=s.e===1?0:2;else if(t==='dal'&&s.e===4)s.f=2}
+ else{const ok=RP[s.n][2].includes(s.o);if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=pas('Zapis KTG w czasie parcia. Linia wygląda dobrze, ale pochodzi od serca matki.',lin(mat,44,388,k,5)+`<rect x="96" y="22" width="242" height="40" rx="20" fill="${CZ}"/>${T(217,49,'to było serce matki',19,'#fff')}`,'przykład, nie zapis z tego porodu');
+ const f=s.f,G=GL[s.g],u=s.z.includes(s.g),R=RP[s.n],ok=R[2].includes(s.o);
+ $('pic1').innerHTML=f===0?brz(s):f===1?par(s):R[1]();
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?'Trzy liczby. Które serce?':f===1?'Linia wygląda dobrze':'Sprawdzić czy obserwować?';
+ $('opis').textContent=f===0?'Obejrzyj trzy zapisy. Przy każdym ustal, czyje serce rejestruje aparat.':f===1?(s.e===4?'Trzy linie naraz: aparat, matka i dziecko.':'Rodząca prze. Poród jest trudny, wszyscy patrzą na dziecko. KTG pokazuje 142.'):R[0];
+ if(f===0){w(1,'KTG pokazuje',G.ktg,u?(s.g?'b':'g'):'');w(2,'Sprawdzone zapisy',s.z.length+' z 3',s.z.length===3?'g':'')}
+ else if(f===1){w(1,'KTG','142');w(2,s.e===4||s.e===1?'Dziecko naprawdę':'Tętno matki',s.e===4||s.e===1?'spada do 75':s.e>1?'139':'?',s.e===4||s.e===1?'b':'')}
+ else{w(1,'Zapis',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':ok?'dobra':'do zmiany',s.o===null?'':ok?'g':'b')}
+ $('kom').textContent=f===0?(s.x==='slu'||u&&!s.x?G.kom+(s.z.length===3?' Masz już wszystkie trzy.':''):s.x==='wie'?(s.m?(s.g===1?'160 to dwa razy 80. To może być jedno serce.':s.g===2?'80 to za mało jak na dziecko. Wołaj pomoc i sprawdzaj, czyje to serce.':'Liczby wyraźnie się różnią. To dobry znak, ale potwierdź go słuchawką.'):(s.g===2?'80 to za mało jak na dziecko. Wołaj pomoc i sprawdzaj.':'Skąd to wiesz? Po samej liczbie nie da się poznać, czyje to serce.')):s.m?(s.g===1?'Matka ma 80. KTG pokazuje dokładnie dwa razy więcej.':s.g===2?'Matka ma 80 i KTG pokazuje 80. Pomoc już wezwana, sprawdzaj dalej.':'Matka ma 80, KTG pokazuje 138.'):s.g===2?'80 to za mało jak na dziecko. Wołasz pomoc i sprawdzasz, czyje to serce.':'Na razie widać tylko liczbę z aparatu.')
+  :f===1?['Co robisz?','Aparat pokazywał matkę. Serce dziecka zwalniało, a nikt tego nie widział.','Tętno matki rośnie i spada razem z linią KTG. Co teraz?','Pulsoksymetr liczy z opóźnieniem. Liczby mogą się różnić, choć to jedno serce. Tu obie linie biegną razem.','Dobrze. Serce dziecka bije znacznie wolniej, niż pokazuje aparat. Lekarz do sali, natychmiast.'][s.e]
+  :s.o===null?'Co robisz?':R[3][s.o]+(ok&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?`<div class="trzy">${GL.map((x,i)=>B('g'+i,x.n,s.g===i)).join('')}</div>`+(u?'':(s.m?'':B('mat','Zbadaj tętno matki'))+B('slu','Posłuchaj dziecka słuchawką')+B('wie','Liczba jest dobra, wierzę aparatowi')):f===1?(s.e===0?B('rod','Zapis jest dobry, skupiam się na porodzie')+B('pul','Włączam zapis tętna matki'):s.e===2?B('dwa','142 i 139 to różne liczby, czyli dwa serca')+B('inn','Słucham dziecka inną metodą'):''):s.o===null?B('o0','Sprawdzam, czyje to serce')+B('o1','Obserwuję dalej'):'');
+ pokaz('ctl','');
+ pokaz('dalej',f===0?(s.z.length===3?'<button class="go" data-t="dal">Zobacz zapis w czasie parcia</button>':''):f===1?(s.e%2?'<button class="go" data-t="cof">Zrób to inaczej</button>':s.e===4?'<button class="go" data-t="dal">Oceń trzy zapisy</button>':''):s.o===null?'':!ok?'<button class="go" data-t="cof">Zrób to inaczej</button>':s.n<2?'<button class="go" data-t="nast">Następny zapis</button>':'');
+ $('reset').hidden=!f&&!s.x&&!s.z.length&&!s.m}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

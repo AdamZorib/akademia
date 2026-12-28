@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o pompie i dawce na dobę</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o zamianie dawki na godzinę i na dobę w pompie z lekiem przeciwbólowym. Uczestnik ustawia pompę, przesuwa czas i widzi, jak znika zapas na pięć dni, potem sprawdza pięć ustawień i zmienia zasady na oddziale. Krótki test i pytania o własny oddział. Jasnożółte tło, pięć kroków u góry. Szkolenie, e-learning, pompa infuzyjna, PCA, podwójna kontrola, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#ffe59a}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#544400;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#544400;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='32',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Lek na pięć dni. Pompa podała go w&nbsp;pięć godzin</h1>
+      <p>Pacjent po pięćdziesiątce trafia na pulmonologię. Dostaje oksykodon, silny opioid przeciwbólowy, z&nbsp;pompy PCA. Taka pompa pozwala pacjentowi samemu dobierać lek przyciskiem.</p>
+      <p>Mija kilka godzin. Pacjent zaczyna źle oddychać. Wieczorem umiera z&nbsp;powodu przedawkowania.</p>
+      <p><strong>Przy ustawianiu pompy zamieniły się dwie liczby: dawka na godzinę i&nbsp;dawka na dobę.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Nie znasz tego modelu pompy. Osoba, która go zna, wpisała ustawienia i&nbsp;mówi: „gotowe”. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Ustaw pompę i&nbsp;przesuń czas</button></div>
+    <p class="note">Zdarzenie z&nbsp;Francji opisał w&nbsp;2021 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog lub farmaceuta szpitalny.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Ustaw pompę</li><li>Sprawdź przed startem</li><li>Zmień zasady</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Porcja to umowna jednostka, a&nbsp;nie miligram ani dawka z&nbsp;przycisku. Dawki z&nbsp;przycisku tu pomijamy. Ekran twojej pompy może wyglądać inaczej.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Dwa podobne pola, różnica 24&nbsp;razy</h2>
+    <div class="cmp">
+      <div><b>Jak powstał błąd</b><div><i>dawka na dobę</i><i>wpisana jako dawka na godzinę</i><i class="x">24&nbsp;razy za szybko</i></div></div>
+      <div><b>Jak go złapać</b><div><i>druga osoba liczy sama</i><i>pytanie: na jak długo wystarczy?</i><i>dopiero potem start</i></div></div>
+    </div>
+    <p>Pięć dni to 120&nbsp;godzin. Podziel przez 24 i&nbsp;zostaje 5&nbsp;godzin. Sama zamiana pól wystarczy, żeby zapas na pięć dni poszedł w&nbsp;jedno popołudnie.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Ustawiła to osoba, która zna pompę”</h3><p>Osoba przy pacjencie nie była przeszkolona z&nbsp;tej pompy, więc poprosiła o&nbsp;pomoc kogoś z&nbsp;innego zespołu, kto znał ten model. Liczby zamieniły się przy wypełnianiu arkusza. Program do zleceń nie obsługiwał PCA, a&nbsp;obliczeń nie robił automat.</p></div>
+      <div><h3>„U&nbsp;nas ustawia się mililitry”</h3><p>W&nbsp;innym zdarzeniu na oddziale znano pompy ustawiane w&nbsp;mililitrach na godzinę. Nowa używała innych jednostek, na przykład miligramów na godzinę albo na metr kwadratowy na dobę. Zabrakło szkolenia z&nbsp;tego modelu. Chemioterapia na 46&nbsp;godzin poszła w&nbsp;3&nbsp;godziny.</p></div>
+      <div><h3>„Instrukcja gdzieś jest”</h3><p>W&nbsp;obu zdarzeniach osoby przy pompie nie miały do niej instrukcji.</p></div>
+      <div><h3>„Pompa pracuje, więc jest dobrze”</h3><p>Personel nie dostał procedury: jak obserwować pacjenta z&nbsp;taką pompą i&nbsp;co robić przy przedawkowaniu.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>5&nbsp;godzin</b>zamiast 5&nbsp;dni trwało podanie leku w&nbsp;opisanym zdarzeniu.</div>
+    <div><b>1 na 4</b>z&nbsp;prawie 250 przeanalizowanych błędów z&nbsp;lekami wiązał się ze złym użyciem sprzętu, na przykład pompy.</div>
+  </div></div>
+  <div class="in" style="padding-bottom:0"><p style="margin:0">Te prawie 250 błędów pochodzi z&nbsp;francuskiej bazy zgłoszonych poważnych zdarzeń. To nie znaczy, że tak jest przy co czwartym błędzie z&nbsp;lekiem. HAS nie podaje, jak często pompy są źle ustawiane.</p></div>
+  <div class="in two top">
+    <div><h2 class="m">Zanim uruchomisz pompę</h2>
+    <ul class="lista"><li><strong>Dwie osoby liczą osobno.</strong> Każda od zlecenia, bez patrzenia na wynik drugiej. Potem porównują. Wyniki są różne? Nie uruchamiajcie pompy i&nbsp;wróćcie do zlecenia.</li><li><strong>Przeczytaj jednostkę na głos:</strong> na godzinę czy na dobę, miligramy czy mililitry.</li><li><strong>Zapytaj: na jak długo wystarczy?</strong> Porównaj to z&nbsp;planem leczenia.</li><li><strong>Nie znasz tej pompy?</strong> Nie uruchamiaj jej bez instrukcji i&nbsp;przeszkolonej osoby.</li><li><strong>Ustal, co i&nbsp;jak często sprawdzać</strong> u&nbsp;pacjenta i&nbsp;kogo wezwać.</li></ul>
+    <p>HAS zaleca niezależną podwójną kontrolę obliczeń i&nbsp;ustawień, dostępną instrukcję, także uproszczoną, i&nbsp;szkolenie. Reszta to nasza rada.</p></div>
+    <div><h2 class="m">Gdy opioid mógł popłynąć za szybko</h2>
+    <ul class="lista"><li><strong>Zatrzymaj pompę i&nbsp;odłącz jej przewód od wkłucia.</strong> Nie przepłukuj: w&nbsp;przewodzie i&nbsp;we wkłuciu jest lek. Tą samą drogą płynie kroplówka? Zatrzymaj i&nbsp;ją. Wkłucia nie usuwaj.</li><li><strong>Zostań i&nbsp;wołaj pomoc.</strong> Sprawdź, czy pacjent reaguje i&nbsp;jak oddycha.</li><li><strong>Reaguje, ale oddycha wolno lub płytko?</strong> Budź go, każ mu oddychać, udrożnij drogi oddechowe, podaj tlen według procedury. Natychmiast wezwij zespół.</li><li><strong>Nie reaguje, ale oddycha? Albo oddycha bardzo wolno?</strong> Wezwij zespół resuscytacyjny. Udrożnij drogi oddechowe. Osoba przeszkolona wspomaga oddech workiem z&nbsp;maską i&nbsp;tlenem.</li><li><strong>Nie reaguje i&nbsp;nie oddycha prawidłowo?</strong> Wezwij zespół resuscytacyjny i&nbsp;zacznij resuscytację.</li><li><strong>Wezwij lekarza, nawet jeśli pacjent czuje się dobrze.</strong> Powiedz: jaki lek, ile go ubyło i&nbsp;od kiedy. Niech ktoś przyniesie nalokson. O&nbsp;podaniu tej odtrutki decyduje lekarz. Może ona działać krócej niż opioid, więc obserwujcie pacjenta dalej.</li><li>Zachowaj pompę, lek i&nbsp;zapis ustawień. Niczego nie kasuj. Potem zgłoście zdarzenie w&nbsp;szpitalu.</li></ul>
+    <p><strong>Ta lista dotyczy opioidów.</strong> Niektórych leków, na przykład podtrzymujących ciśnienie, nie wolno nagle odstawić. Wtedy natychmiast wołaj lekarza.</p>
+    <p>To w&nbsp;całości nasza rada. HAS nie opisuje, co robić po pomyłce. Pierwszeństwo ma procedura szpitala.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Pompy różnią się między szpitalami, a&nbsp;czasem między piętrami. HAS radzi, żeby na piętrze lub w&nbsp;budynku był w&nbsp;miarę możliwości jeden model. Sprawdźcie, czy wasze pompy pokazują czas do końca podawania i&nbsp;w&nbsp;jakich jednostkach lekarze piszą zlecenia.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Godzina czy doba?</b>pomyłka to 24&nbsp;razy za dużo</li><li><b>Dwie osoby, dwa rachunki</b>każda liczy od zlecenia</li><li><b>Na jak długo wystarczy?</b>porównaj z&nbsp;planem, zanim uruchomisz</li><li><b>Opioid i&nbsp;wolny oddech?</b>zatrzymaj pompę, wołaj pomoc</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenia, przyczyny i&nbsp;zalecenia: <a href="https://www.has-sante.fr/jcms/p_3300149">HAS, Flash sécurité patient: „Dispositifs médicaux. Bien s’en servir... pour éviter le pire”</a>, 18 listopada 2021.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść HAS: słowa w&nbsp;cudzysłowach przy pułapkach, rachunek „24&nbsp;razy”, liczby w&nbsp;ćwiczeniu i&nbsp;teście, pytanie „na jak długo wystarczy?” i&nbsp;lista „Gdy opioid mógł popłynąć za szybko”.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog lub farmaceuta szpitalny. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="anestezjolog lub farmaceuta szpitalny" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'32',lista:'Pompy z lekami: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: poproście kogoś, kto rzadko używa pompy, żeby pokazał, jak sprawdza ustawienia.',
+odprawa:`We Francji pacjent dostawał opioid z pompy PCA. Przy ustawianiu zamieniły się dawka na godzinę i dawka na dobę. Lek na pięć dni poszedł w pięć godzin i pacjent zmarł.
+
+Prosimy o pięć rzeczy:
+1. Ustawienia pompy liczą dwie osoby osobno, każda od zlecenia. Dopiero potem porównujemy wyniki.
+2. Czytamy jednostkę na głos: na godzinę czy na dobę, miligramy czy mililitry.
+3. Przed startem pytamy: na jak długo wystarczy ten zapas? Jeśli wynik nie zgadza się z planem, nie uruchamiamy pompy.
+4. Pacjent dostaje z pompy opioid i trudno go dobudzić albo oddycha wolno lub płytko? Zatrzymujemy tę pompę, nie przepłukujemy przewodu i wołamy pomoc. Ktoś przynosi worek z maską i nalokson.
+5. Nie reaguje i nie oddycha prawidłowo? Zaczynamy resuscytację.
+
+Które pompy na naszym oddziale mają pole „na godzinę”, a które „na dobę”?`};
+const QS=[
+ {o:[['Uruchamiam, bo ta osoba zna pompę',0,'Znajomość pompy nie chroni przed zamianą liczb.','W opisanym zdarzeniu obliczenia zrobiła osoba przeszkolona z tego modelu.'],
+     ['Sprawdzam, czy liczby na pompie są takie jak na jej kartce',0,'To za mało.','Kartka też może być błędna. Tu liczby zamieniły się właśnie w arkuszu do obliczeń.'],
+     ['Liczę od nowa ze zlecenia i dopiero porównuję wyniki',1,'Tak.','To jest niezależna kontrola. HAS zaleca ją przy obliczeniach i przy ustawianiu pompy.']]},
+ {q:'Zlecenie: 48 porcji na dobę. Pompa pyta, ile podać na godzinę. Co wpisujesz?',
+  o:[['48, tak jak w zleceniu',0,'To byłaby cała doba w jedną godzinę.','Pompa podałaby lek 24 razy za szybko.'],['2, bo dzielę przez 24 godziny',1,'Tak.','Sprawdź to jeszcze w drugą stronę: 2 razy 24 to 48.'],['24, bo tyle godzin ma doba',0,'Nie.','24 to liczba godzin, przez którą dzielisz. Wynik to 2.']]},
+ {q:'Pompa podaje opioid. Zapas na pięć dni po dwóch godzinach zmalał prawie o połowę. Pacjenta trudno dobudzić. Co robisz?',
+  o:[['Zatrzymuję pompę, sprawdzam oddech i wołam pomoc',1,'Tak.','Liczy się każda minuta. Nie przepłukuj przewodu, bo jest w nim lek.'],['Zmniejszam szybkość i sprawdzam znowu za godzinę',0,'Pacjent nadal dostaje lek.','Dostał go już o wiele za dużo. Pompę trzeba zatrzymać.'],['Szukam osoby, która ustawiała tę pompę',0,'Najpierw pacjent.','Przyczynę wyjaśnicie później. Teraz może przestać oddychać.']]},
+ {q:'Masz zrobić podwójną kontrolę. Ktoś podaje Ci kartkę z gotowym wynikiem. Co robisz?',
+  o:[['Podpisuję, jeśli wynik wygląda rozsądnie',0,'Zamienione liczby też wyglądają rozsądnie.','Obie są prawdziwe, tylko stoją w złych polach.'],['Odkładam kartkę, liczę ze zlecenia i porównuję',1,'Tak.','Cudzy wynik podpowiada. Dlatego patrzysz na niego dopiero na końcu.'],['Proszę, żeby ta osoba policzyła jeszcze raz',0,'Ta sama osoba łatwo powtórzy ten sam błąd.','Drugi rachunek musi zrobić ktoś inny.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',LE='lekarz kierujący oddziałem',SZ='osoba odpowiedzialna za szkolenia',ZA='osoba, która zamawia sprzęt';
+const CH=[['Czy ustawienia pompy z silnym lekiem zawsze liczą dwie osoby osobno?',OD],['Czy przy każdej pompie jest krótka instrukcja?',OD],['Czy zlecenie i pompa używają tej samej jednostki?',LE],['Czy osoby z zastępstwa są szkolone z naszych pomp, zanim ich użyją?',SZ],['Czy na piętrze mamy jeden model pompy?',ZA],['Czy jest zapisane, jak często sprawdzać pacjenta z taką pompą i co robić przy przedawkowaniu?',LE]];
+
+// Ćwiczenie. f: 0 pompa, 1 pięć ustawień, 2 oddział. u = ustawienie (ok, zam), h = ile godzin minęło, c = sprawdzony czas do końca
+// zle = widziano skutek zamiany, spr = użyto sprawdzenia czasu, n = numer ustawienia, o = odpowiedź, ok = trafne, z = zmiany
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y=36)=>`<rect x="45" y="${y-22}" width="320" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(n,ile,o,y=312)=>Array.from({length:ile},(_,i)=>`<circle cx="${205-(ile-1)*16+i*32}" cy="${y}" r="9" fill="${i<n||(i===n&&o)?k:'#fff'}" stroke="${k}" stroke-width="3.5"/>`).join('');
+const karty=(l,z)=>l.map(([n,a,b,c],i)=>`<g transform="translate(208 ${22+i*76})"><rect width="182" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(91,26,a,15)}${T(91,51,z[n]?c:b,19,z[n]?TE:CZ)}</g>`).join('');
+const osoba=(x,y,n,{bl=0,w=0,wl='#5a3b24',s=1}={})=>`<g transform="translate(${x} ${y}) scale(${s})" ${bl?'opacity=".38"':''}><path d="M-56 76V52Q-56 22 -24 20H24Q56 22 56 52V76Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-8" r="28" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M-28 -12Q-24 -38 0 -38T28 -12Q14 -24 0 -24T-28 -12Z" fill="${wl}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -8h0.1M9 -8h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 6H7" stroke="${k}" stroke-width="3" stroke-linecap="round"/>${T(0,58,n,24)}${w?wir(-38,56,.9)+wir(36,46,.75)+wir(38,66,.6):''}</g>`;
+const wir=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -11V11M-11 0H11M-8 -8L8 8M8 -8L-8 8" stroke="${CZ}" stroke-width="3" stroke-linecap="round"/><circle r="6.5" fill="${CZ}"/></g>`;
+const pole=(y,n,v,zl)=>`${T(48,y+6,n,16,'#dff3ec','start')}<rect x="156" y="${y-17}" width="54" height="34" rx="7" fill="${zl?CZ:'#fff'}" stroke="${k}" stroke-width="3.5"/>${T(183,y+7,v,20,zl?'#fff':k)}`;
+const pompa=(g,d,zl)=>`<rect x="24" y="58" width="208" height="180" rx="18" fill="#e6edf1" stroke="${k}" stroke-width="5"/><rect x="38" y="72" width="180" height="108" rx="10" fill="#17414d" stroke="${k}" stroke-width="3.5"/>${pole(102,'na godzinę',g,zl)}${pole(149,'na dobę',d,zl)}${[70,112].map(x=>`<circle cx="${x}" cy="210" r="12" fill="#fff" stroke="${k}" stroke-width="4"/>`).join('')}<rect x="146" y="198" width="66" height="24" rx="12" fill="#7fd0c0" stroke="${k}" stroke-width="4"/>`;
+const zapas=(z,zl)=>{const w=Math.round(z/120*156);return `<path d="M232 214H258" stroke="${k}" stroke-width="6"/><rect x="258" y="66" width="74" height="168" rx="12" fill="#fff" stroke="${k}" stroke-width="5"/>${w?`<rect x="264" y="${228-w}" width="62" height="${w}" rx="7" fill="${zl?'#e0523a':'#4fa3d9'}"/>`:''}${[1,2,3,4].map(i=>`<path d="M318 ${228-i*31.2}H332" stroke="${k}" stroke-width="3"/>${T(340,233-i*31.2,i,14,k,'start')}`).join('')}${T(340,76,'5 dni',14,k,'start')}`};
+const os=(h,on)=>`<path d="M44 278H366" stroke="${k}" stroke-width="4" stroke-linecap="round"/>${[0,1,2,3,4,5].map(i=>`<circle cx="${44+i*64.4}" cy="278" r="${i===h&&on?11:6}" fill="${i<=h&&on?k:'#fff'}" stroke="${k}" stroke-width="4"/>${T(44+i*64.4,312,i?i+' h':'start',15)}`).join('')}`;
+const zost=s=>120-s.h*(s.u==='zam'?24:1);
+const doby=n=>n===1?'1 dobę':n<5?n+' doby':'5 dób';
+const praca=s=>{const zl=s.u==='zam',z=s.u?zost(s):120;return rama(336,`Pompa. ${s.u?`Na godzinę: ${zl?24:1} porcji, na dobę: ${zl?1:24}.`:'Pola są puste.'} Minęło godzin: ${s.h}. W pojemniku zostało ${z} ze 120 porcji.${s.c?` Zapas skończy się za ${zl?'5 godzin':'5 dni'}.`:''}`,`${pompa(s.u?(zl?24:1):'?',s.u?(zl?1:24):'?',zl&&(s.h||s.c))}${zapas(z,zl&&s.h)}${T(205,42,!s.u?'zapas ma starczyć na 5 dni':s.c?`koniec za ${zl?'5 godzin':'5 dni'}`:s.h?(z?'leku ubywa':'pusto'):'gotowa do startu',19,s.c||s.h?(zl?CZ:TE):k)}${os(s.h,s.u)}`)};
+const kart=(x,t,l,c,cf)=>`<rect x="${x}" y="66" width="176" height="176" rx="12" fill="${c}" stroke="${k}" stroke-width="5"/>${T(x+88,96,t,16,cf)}<path d="M${x+18} 110H${x+158}" stroke="${cf}" stroke-width="3"/>${l.map((y,i)=>T(x+88,150+i*34,y,i?18:23,cf)).join('')}`;
+const PR=[
+ ['Zlecenie: 12 porcji na dobę. Na pompie: 12 porcji na godzinę',0,'Liczba się zgadza, ale jednostka nie. Pompa podałaby 24 razy za dużo.',['12 porcji','na dobę'],['12 porcji','na godzinę']],
+ ['Zlecenie: 48 porcji na dobę. Na pompie: 2 porcje na godzinę',1,'2 razy 24 to 48. Liczby są inne, ale znaczą to samo.',['48 porcji','na dobę'],['2 porcje','na godzinę']],
+ ['Lek ma płynąć 46 godzin. Pompa pokazuje koniec za 3 godziny',0,'W innym zdarzeniu z tego źródła lek na 46 godzin popłynął właśnie w 3 godziny. Jeśli pompa pokazuje czas do końca, porównaj go z planem.',['46 godzin','podawania'],['3 godziny','do końca']],
+ ['Zlecenie jest w miligramach. Pompa pyta o mililitry. Wpisano tę samą liczbę i nikt nie sprawdził stężenia',0,'Ta sama liczba pasuje tylko wtedy, gdy w 1 ml jest 1 mg leku. Sprawdź stężenie na etykiecie. Nie masz pewności? Zapytaj farmaceutę lub lekarza.',['miligramy','na godzinę'],['mililitry','na godzinę'],'najpierw stężenie'],
+ ['Zapas ma wystarczyć na 5 dni. Pompa pokazuje koniec za 120 godzin',1,'5 razy 24 to 120. To nie wyklucza innej pomyłki, na przykład złego stężenia. Druga osoba i tak liczy sama.',['5 dni','podawania'],['120 godzin','do końca']]];
+const kontr=s=>{const p=PR[s.n],o=s.o!==null;return rama(336,`Ustawienie ${s.n+1} z 5. ${p[0]}.${o?p[1]?' Zgadza się.':' Nie zgadza się lub nie wiadomo.':''}`,`${kart(22,'plan',p[3],'#fff',k)}${kart(212,'pompa',p[4],'#17414d','#dff3ec')}${kropki(s.n,5,o,286)}${o?pasek(p[5]||(p[1]?'zgadza się':'nie zgadza się'),p[1]?TE:CZ,34):''}`)};
+const ZAB={kon:['Kontrola','druga osoba patrzy na wynik','druga osoba liczy sama'],ins:['Instrukcja','w innym pokoju','przy pompie'],mod:['Modele pomp','każda inna','jeden na piętrze'],obs:['Obserwacja','bez planu','co, kiedy i kogo wezwać']};
+const mp=(x,y,c)=>`<rect x="${x-24}" y="${y-22}" width="48" height="44" rx="8" fill="${c}" stroke="${k}" stroke-width="4"/><rect x="${x-16}" y="${y-14}" width="32" height="16" rx="3" fill="#17414d"/><circle cx="${x-8}" cy="${y+12}" r="4" fill="${k}"/><circle cx="${x+8}" cy="${y+12}" r="4" fill="${k}"/>`;
+const oddz=z=>rama(340,`Oddział z pompami i cztery zasady. Zrobione zmiany: ${Object.values(z).filter(x=>x).length} z 4.`,`
+${osoba(62,80,'=',{s:.72})}${osoba(152,80,z.kon?'=':'?',{s:.72,wl:'#c9ccd0'})}
+${[48,106,164].map((x,i)=>mp(x,182,z.mod?'#7fd0c0':['#7fd0c0','#f0a35a','#c9b6ef'][i])).join('')}
+${z.ins?`<rect x="30" y="216" width="152" height="30" rx="6" fill="#fff" stroke="${k}" stroke-width="3.5"/>${T(106,237,'krótka instrukcja',15,TE)}`:`<rect x="30" y="216" width="152" height="30" rx="6" fill="#fff" stroke="${CZ}" stroke-width="3.5" stroke-dasharray="8 6"/>${T(106,237,'instrukcja? gdzie?',15,CZ)}`}
+<rect x="24" y="262" width="164" height="44" rx="8" fill="${z.obs?TE:'#fff'}" stroke="${z.obs?k:CZ}" stroke-width="3.5" ${z.obs?'':'stroke-dasharray="8 6"'}/>${T(106,290,z.obs?'plan obserwacji':'obserwacja: jaka?',16,z.obs?'#fff':CZ)}
+${karty([['kon','Kontrola','patrzy','liczy sama'],['ins','Instrukcja','daleko','przy pompie'],['mod','Modele','każdy inny','jeden'],['obs','Obserwacja','bez planu','zapisana']],z)}`);
+const sim={start:()=>({f:0,u:'',h:0,c:0,zle:0,spr:0,n:0,o:null,ok:0,z:{kon:0,ins:0,mod:0,obs:0}}),
+act(s,t){
+ if(s.f===0){
+  if(t==='ok'||t==='zam'){s.u=t;s.h=0;s.c=0}else if(t==='czas'&&s.u&&!s.h){s.c=1;s.spr=1}else if(t==='godz'&&s.u&&s.h<5){s.h++;s.c=0;if(s.u==='zam'&&s.h>1)s.zle=1}else if(t==='stop'){s.h=0;s.c=0}else if(t==='kon1'&&s.zle&&s.spr)s.f=1}
+ else if(s.f===1){if((t==='tak'||t==='nie')&&s.o===null){s.o=t==='tak'?1:0;if(s.o===PR[s.n][1])s.ok++}else if(t==='nast'&&s.o!==null&&s.n<4){s.n++;s.o=null}else if(t==='odd'&&s.o!==null&&s.n===4)s.f=2}
+ else if(s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ $('pic0').innerHTML=rama(290,'Pompa z zamienionymi polami: na godzinę 24, na dobę 1. Pojemnik z lekiem jest prawie pusty.',`${pompa(24,1,1)}${zapas(24,1)}${T(205,42,'po czterech godzinach',18,CZ)}`);
+ const f=s.f,z=s.z,ile=Object.values(z).filter(x=>!x).length,P=PR[s.n],zl=s.u==='zam';
+ $('pic1').innerHTML=f===0?praca(s):f===1?kontr(s):oddz(z);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?(!s.u?'Ustaw pompę':s.h?(zl?(s.h===5?'Zapas na 5 dni zniknął':'Lek płynie za szybko'):'Lek płynie zgodnie z planem'):s.c?(zl?'Coś się nie zgadza':'Czas się zgadza'):'Pompa jest gotowa'):f===1?'Czy plan i pompa się zgadzają?':'Złap pomyłkę przed startem';
+ $('opis').textContent=f===0?'Plan: 24 porcje na dobę, czyli 1 na godzinę. W pojemniku jest 120 porcji, na 5 dni.':f===1?P[0]+'.':'Włączaj zmiany i patrz, gdzie jeszcze łatwo o pomyłkę.';
+ if(f===0){w(1,'Zostało porcji',s.u?zost(s)+' ze 120':'120 ze 120',zl&&s.h?'b':'');w(2,'Pacjent dostał',s.h?'lek na '+(zl?doby(s.h):s.h+' godz.'):'jeszcze nic',s.h?(zl?'b':'g'):'')}
+ else if(f===1){w(1,'Ustawienie',s.n+1+' z 5');w(2,'Trafnie',s.ok+' z '+(s.n+(s.o===null?0:1)))}
+ else{w(1,'Gotowe',4-ile+' z 4',ile?'':'g');w(2,'Luki',ile?''+ile:'brak znanych',ile?'b':'g')}
+ $('kom').textContent=f===0?(!s.u?'Wpisz liczby do obu pól. Zobacz też, co się stanie, gdy się zamienią.'
+   :s.h?(zl?(s.h===1?'Minęła godzina, a pacjent dostał lek na całą dobę. Pompa pracuje cicho i nic nie zgłasza.':'Każda godzina to lek na kolejną dobę.'+(s.spr?'':' Zatrzymaj, cofnij czas i sprawdź, na jak długo wystarczy.')):'Co godzinę ubywa jednej porcji. Zapas wystarczy na pięć dni.'+(!s.zle?' Zobacz też, co robią zamienione liczby.':s.spr?'':' Cofnij czas i sprawdź, na jak długo wystarczy.'))
+   :s.c?(zl?'Zapas miał wystarczyć na 5 dni, a skończy się za 5 godzin. Jedno pytanie i pomyłka wychodzi na jaw przed startem.'+(s.zle?'':' Możesz teraz zobaczyć, co by się stało bez tego pytania.'):'120 porcji po jednej na godzinę to 120 godzin, czyli 5 dni.'+(s.zle?'':' Zobacz teraz zamienione liczby.'))
+   :'Obie liczby są prawdziwe. Czy stoją we właściwych polach?')
+  :f===1?(s.o===null?'Porównaj plan z pompą.':(s.o===P[1]?'Dobrze. ':P[1]?'Tu liczby się zgadzają. ':'Tak nie wolno uruchomić pompy. ')+P[2])
+  :ile===4?'Dziś przed pomyłką chroni tylko pamięć jednej osoby.'
+  :ile===0?'Pomyłkę może złapać druga osoba, instrukcja albo plan obserwacji.'
+  :!z.kon?'Druga osoba nadal może zgodzić się z błędnym wynikiem.'
+  :!z.obs?'Gdy błąd się prześliźnie, nikt nie wie, kiedy zajrzeć do pacjenta.'
+  :!z.ins?'Osoba z zastępstwa nadal musi zgadywać, jak ustawić pompę.'
+  :'Różne modele na jednym piętrze nadal sprzyjają pomyleniu jednostek.';
+ pokaz('wyb',f===0?`<div class="para">${B('ok','Na godzinę 1, na dobę 24',s.u==='ok')}${B('zam','Na godzinę 24, na dobę 1',zl)}</div>${s.u&&!s.h&&!s.c?B('czas','Sprawdź, na jak długo wystarczy'):''}${s.u&&s.h<5?B('godz',s.h?'Mija kolejna godzina':'Uruchom na godzinę'):''}${s.h?B('stop','Zatrzymaj i cofnij czas'):''}`:f===1&&s.o===null?`<div class="para">${B('tak','Zgadza się')}${B('nie','Nie zgadza się')}</div>`:'');
+ if(f===2)zmiany(ZAB,z);else pokaz('ctl','');
+ pokaz('dalej',f===0&&s.zle&&s.spr?'<button class="go" data-t="kon1">Sprawdź pięć ustawień</button>':f===1&&s.o!==null?(s.n<4?'<button class="go" data-t="nast">Następne ustawienie</button>':'<button class="go" data-t="odd">Zmień zasady na oddziale</button>'):'');$('reset').hidden=!f&&!s.u}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

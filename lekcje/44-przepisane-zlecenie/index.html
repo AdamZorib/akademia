@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o przepisywaniu zleceń</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o błędach przy przepisywaniu zleceń. Uczestnik porównuje kopię z oryginałem, ustawia zapory i reaguje na objawy po nowym leku. Krótki test i pytania o własny oddział. Piaskowe tło, pięć kroków u góry. Szkolenie, e-learning, karta zleceń, dawka, wypis, przyjęcie, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#e9e0c6}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#474026;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#474026;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='44',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Z&nbsp;0,5&nbsp;mg zrobiło się 5&nbsp;mg. Zlecenie wpisano od nowa</h1>
+      <p>Francja. Nastolatek z&nbsp;zapaleniem osierdzia trafia na oddział ratunkowy. Lekarz zleca kolchicynę: 0,5&nbsp;mg na dobę.</p>
+      <p>Potem chłopak jedzie na pediatrię. Tam działa inny program. Zlecenie nie przechodzi samo, więc lekarz w&nbsp;trakcie szkolenia wpisuje je jeszcze raz. W&nbsp;komputerze pojawia się 5&nbsp;mg. Lek podano od razu.</p>
+      <p><strong>Po dobie pojawiły się objawy przedawkowania. Ośrodek informacji toksykologicznej zalecił przerwać na jakiś czas podawanie leku.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Dyżur lekarski. Pacjent przychodzi z&nbsp;innego oddziału, leki trzeba zlecić od nowa. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Znajdź różnice</button></div>
+    <p class="note">Zdarzenie opisał w&nbsp;2026 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. Lekcja nie podaje zalecanych dawek. Jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz i&nbsp;farmaceuta szpitalny.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Znajdź różnice</li><li>Ustaw zapory</li><li>Zareaguj</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Leki A, B, C i&nbsp;D, ich dawki i&nbsp;daty są wymyślone. Służą tylko do ćwiczenia.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Kopia wygląda tak samo pewnie jak oryginał. Także wtedy, gdy jest błędna</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i>dwa różne programy</i><i>zlecenie wpisane od nowa</i><i class="x">dziesięć razy za dużo</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>zlecenie przechodzi samo</i><i>ktoś porównuje z&nbsp;oryginałem</i><i>dziwna dawka? pytanie przed podaniem</i></div></div>
+    </div>
+    <p>HAS ostrzega: kopiowanie zlecenia innego lekarza bez sprawdzenia grozi pomyłką i&nbsp;trzeba tego unikać. Gdy kopia jest konieczna, trzeba ją dokładnie sprawdzić.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Program by ostrzegł”</h3><p>Na tym oddziale program nie miał ustawionych ostrzeżeń. Nic nie zapaliło się na czerwono.</p></div>
+      <div><h3>„Lek jest pod ręką, podajmy”</h3><p>Tego leku nie było w&nbsp;stałym zapasie oddziału. Zdobyto go bez apteki, więc farmaceuta nie sprawdził zlecenia przed podaniem. Zespół nie znał zwykłej dawki, bo na pediatrii podaje się ten lek rzadko. Później apteka też wydała lek i&nbsp;nie zauważyła pomyłki.</p></div>
+      <div><h3>„To przez zakażenie”</h3><p>W&nbsp;domu opieki błędnie przepisano lek przeciwpadaczkowy. Mieszkanka zaczęła się inaczej zachowywać, potem miała zaburzenia świadomości. Miała też zakażenie moczu i&nbsp;to ono odwróciło uwagę od leku.</p></div>
+      <div><h3>„Mam to na kartce”</h3><p>W&nbsp;zdarzeniu z&nbsp;metotreksatem lek podano z&nbsp;przepisanej kartki, a&nbsp;nie ze zlecenia. Dzień był zły. Program nie pozwalał potwierdzić podania, ale nikogo to nie zatrzymało.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>10 razy</b>więcej leku. Wystarczyło, że z&nbsp;0,5 zrobiło się 5.</div>
+    <div><b>1 tydzień</b>za wcześnie dostał metotreksat pacjent w&nbsp;innym zdarzeniu. Dzień źle przepisano na kartkę.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Gdy jako lekarz wpisujesz zlecenie od nowa</h2>
+    <ul class="lista"><li><strong>Nie kopiuj bez sprawdzenia.</strong> Przejrzyj dawkę, jak często, jak długo, drogę podania i&nbsp;inne leki pacjenta.</li><li><strong>Nie znasz leku?</strong> Sprawdź każdą część zlecenia. Zapytaj farmaceutę.</li><li><strong>Na koniec porównaj z&nbsp;oryginałem.</strong> Najlepiej we dwie osoby: jedna czyta oryginał, druga patrzy na kopię.</li></ul>
+    <h2 class="m" style="margin-top:28px">Gdy podajesz lek</h2>
+    <ul class="lista"><li><strong>Podawaj ze zlecenia, nie z&nbsp;kartki.</strong></li><li><strong>Program nie pozwala potwierdzić podania?</strong> Zatrzymaj się i&nbsp;sprawdź datę, dawkę i&nbsp;pacjenta.</li><li><strong>Rzadki lek albo dziwna dawka?</strong> Zapytaj, zanim podasz.</li></ul>
+    <p>Dokładne sprawdzanie kopii zaleca HAS. Czytanie we dwie osoby i&nbsp;rady dla podających leki to nasze wnioski z&nbsp;opisanych zdarzeń.</p>
+    <h2 class="m" data-zwin style="margin-top:28px">Co ustalić w&nbsp;szpitalu</h2>
+    <ul class="lista"><li>Zlecenia wpisuje tylko osoba, która ma prawo je wydawać. We Francji innym nie wolno ich przepisywać.</li><li>Jeden program do zleceń i&nbsp;podawania leków. A&nbsp;jeśli są dwa, to takie, które się łączą.</li><li>Zawsze dostępny lekarz, który może wydać lub poprawić zlecenie.</li><li>Nadzór nad zleceniami lekarzy w&nbsp;trakcie szkolenia.</li><li>Uzgodnienie leków przy przyjęciu: co pacjent brał do tej pory, a&nbsp;co ma teraz zlecone.</li><li>Regularne szukanie miejsc, w&nbsp;których nadal coś się przepisuje.</li></ul>
+    <p>Tak zaleca HAS.</p></div>
+    <div><h2 class="m">Gdy widzisz, że przepisano źle</h2>
+    <ul class="lista"><li><strong>Najpierw pacjent:</strong> przytomność, oddech, tętno, ciśnienie, saturacja, a&nbsp;przy senności także cukier we krwi. Źle wygląda? Zostań i&nbsp;wezwij pomoc.</li><li><strong>Nie reaguje i&nbsp;nie oddycha prawidłowo?</strong> Wezwij zespół resuscytacyjny i&nbsp;zacznij resuscytację.</li><li><strong>Czuje się dobrze? I&nbsp;tak od razu dzwoń do lekarza.</strong> Nie czekaj do pory następnej dawki. Objawy mogą przyjść później.</li><li><strong>Nie podawaj leku według błędnego zlecenia.</strong> Lekarz decyduje, czy lek odstawić, czy podać w&nbsp;dobrej dawce. Nagłe odstawienie niektórych leków też szkodzi.</li><li><strong>Lek właśnie płynie?</strong> Podtrzymuje ciśnienie lub pracę serca: nie zatrzymuj wlewu, tylko natychmiast wołaj lekarza. Każdy inny błędny wlew zatrzymaj i&nbsp;od razu wołaj lekarza.</li><li><strong>Pacjent jest senny lub splątany?</strong> Nie podawaj nic doustnie: ani leków, ani picia, ani jedzenia, dopóki nie oceni go lekarz. W&nbsp;domu opieki pacjentka się zachłysnęła.</li><li><strong>Powiedz konkretnie:</strong> jaki lek, ile naprawdę podano, ile razy, od kiedy i&nbsp;o&nbsp;której była ostatnia dawka.</li><li><strong>Ustalcie z&nbsp;lekarzem, kto dzwoni do ośrodka informacji toksykologicznej.</strong></li><li><strong>Zgłoś od razu.</strong> W&nbsp;zdarzeniu z&nbsp;metotreksatem zrobiono to po dwóch dniach i&nbsp;na wczesne podanie odtrutki było za późno.</li><li><strong>Szukaj dalszych kopii.</strong> Błąd mógł przejść do kasety z&nbsp;lekami, na wypis albo do apteki.</li></ul>
+    <p>To nasza rada, a&nbsp;nie treść HAS. Pierwszeństwo ma procedura szpitala.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>W&nbsp;Polsce: co mówi ustawa</h3><p>Pielęgniarka i&nbsp;położna wykonują zlecenia <strong>zapisane w&nbsp;dokumentacji medycznej</strong>. Wyjątkiem jest stan nagłego zagrożenia zdrowotnego. Gdy mają uzasadnione wątpliwości, mogą żądać, żeby lekarz uzasadnił zlecenie.</p><p>Sprawdźcie, kto według procedury waszego szpitala może wpisywać i&nbsp;przepisywać zlecenia.</p></div>
+    <div class="pl" style="margin-top:16px"><h3 data-zwin>Drugie zdarzenie: lek przeciwpadaczkowy</h3><p>Pacjentka po osiemdziesiątce wróciła ze szpitala do domu opieki. Miała papierowe zlecenie: małą dawkę zwiększać powoli, przez kilka tygodni. Lekarze współpracujący z&nbsp;domem opieki nie chcieli wpisywać zleceń do programu, więc zrobił to personel pielęgniarski. Z&nbsp;25&nbsp;mg zrobiło się od razu 125&nbsp;mg. Nikt nie porównał wpisu z&nbsp;oryginałem. Apteka przygotowała leki z&nbsp;kopii, chociaż dostała też oryginał. Pacjentka zachłysnęła się i&nbsp;z&nbsp;zapaleniem płuc trafiła pilnie do szpitala.</p></div>
+    <div class="pl" style="margin-top:16px"><h3 data-zwin>Trzecie zdarzenie: metotreksat</h3><p>Pacjent około trzydziestki leżał na psychiatrii. Metotreksat brał na stałe z&nbsp;powodu choroby Crohna. Dzień zastrzyku źle przepisano na kartkę i&nbsp;lek podano tydzień za wcześnie. Użyto własnego leku pacjenta, więc apteka nie mogła wyłapać pomyłki. Pacjenta trzeba było potem obserwować.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Przepisane? Porównaj</b>zawsze z&nbsp;oryginałem</li><li><b>Dziwna dawka?</b>zapytaj, zanim podasz</li><li><b>Program blokuje?</b>to może być ostrzeżenie</li><li><b>Nowe objawy po nowym leku?</b>sprawdź też lek</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenia, przyczyny i&nbsp;zalecenia: <a href="https://www.has-sante.fr/upload/docs/application/pdf/2026-02/dir1/flash_securite_patient__retranscription_des_prescriptions_medicamenteuses._copier_une_prescription_cest_risquer_de_coller_de.pdf">HAS, Flash sécurité patient: „(Re)transcription des prescriptions médicamenteuses. Copier une prescription, c’est risquer de coller des erreurs”</a>, luty 2026.</p>
+    <p>Polska: art. 15 <a href="https://api.sejm.gov.pl/eli/acts/DU/2026/15/text/U/D20260015Lj.pdf">ustawy o&nbsp;zawodach pielęgniarki i&nbsp;położnej</a>, Dz.U. 2026 poz. 15 ze zm., odczyt 28 grudnia 2026.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść HAS: słowa w&nbsp;cudzysłowach przy pułapkach, całe ćwiczenie, sytuacje w&nbsp;teście i&nbsp;lista „Gdy widzisz, że przepisano źle”.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz i farmaceuta szpitalny. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="lekarz i farmaceuta szpitalny" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'44',lista:'Przepisywanie zleceń: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: weźcie trzy ostatnie przyjęcia z innego oddziału i porównajcie leki z oryginałem.',
+odprawa:`We Francji nastolatek dostał dziesięć razy za dużo leku. Na oddziale ratunkowym zlecono 0,5 mg. Drugi oddział miał inny program, zlecenie wpisano od nowa i zrobiło się z tego 5 mg. Po dobie pojawiły się objawy przedawkowania.
+
+Prosimy o pięć rzeczy:
+1. Każde przepisane zlecenie porównujemy z oryginałem: lek, dawka, jak często, droga, daty.
+2. Dziwna dawka albo rzadki lek? Pytamy lekarza lub farmaceutę, zanim podamy.
+3. Leki podajemy ze zlecenia, a nie z własnych kartek.
+4. Nowe objawy po nowym leku? Sprawdzamy też lek, nawet jeśli jest inne wyjaśnienie.
+5. Przepisano źle? Sprawdzamy pacjenta i od razu dzwonimy do lekarza. Nie podajemy leku według błędnego zlecenia. Wlew zatrzymujemy. Wyjątek: lek podtrzymujący ciśnienie. Wtedy natychmiast lekarz. Nie reaguje i nie oddycha prawidłowo? Wzywamy zespół i od razu zaczynamy resuscytację.
+
+Gdzie u nas zlecenia nadal się przepisuje?`};
+const QS=[
+ {o:[['Wpisuję szybko, bo ktoś już to sprawdził',0,'Nie wiesz, czy ktoś to sprawdził.','Oryginał też może zawierać błąd, a nowy może powstać przy wpisywaniu.'],
+     ['Wpisuję z pamięci to, co było na odprawie',0,'Pamięć łatwo gubi szczegóły.','Potrzebny jest oryginał zlecenia.'],
+     ['Sprawdzam każdy lek i porównuję z oryginałem',1,'Tak.','Najlepiej we dwie osoby: jedna czyta, druga patrzy na nowy wpis.']]},
+ {q:'Zlecona dawka jest dziesięć razy większa niż zwykle. Lekarz jest zajęty. Pacjent czuje się dobrze. Co robisz?',
+  o:[['Podaję, bo zlecenie jest podpisane',0,'Podpis nie chroni przed pomyłką w cyfrze.','Przy uzasadnionych wątpliwościach możesz żądać wyjaśnienia.'],['Nie podaję, dopóki tego nie wyjaśnię',1,'Tak.','Wyjaśnij to od razu: zadzwoń jeszcze raz albo do innego lekarza na dyżurze. Farmaceuta pomoże ocenić dawkę, ale zlecenie poprawia lekarz. Pominięcie ważnego leku też może zaszkodzić.'],['Podaję na razie zwykłą, mniejszą dawkę',0,'Tego nikt nie zlecił.','Dawkę zmienia lekarz, a nie osoba, która podaje lek.']]},
+ {q:'Na twojej kartce lek jest na dziś. Program nie pozwala potwierdzić podania. Co robisz?',
+  o:[['Otwieram zlecenie i sprawdzam datę',1,'Tak.','Program może mieć rację. W opisanym zdarzeniu lek był zlecony na inny dzień.'],['Podaję lek, a wpis zrobię później',0,'Tak doszło do jednego z opisanych zdarzeń.','Lek podano tydzień za wcześnie.'],['Zgłaszam awarię programu i podaję lek',0,'To może nie być awaria.','Najpierw sprawdź, na kiedy lek jest zlecony.']]},
+ {q:'Starsza pacjentka od kilku dni bierze nowy lek. Dziś jest splątana i senna. Ma zakażenie moczu. Co sprawdzasz?',
+  o:[['Tylko zakażenie, bo to ono tłumaczy objawy',0,'Tak samo było w opisanym zdarzeniu.','Zakażenie odwróciło uwagę od zbyt dużej dawki.'],['Na razie nic, w jej wieku to się zdarza',0,'Nagła senność i splątanie zawsze wymagają sprawdzenia.','Wezwij lekarza i sprawdź, co pacjentka dostaje.'],['Jej stan, a potem lek: kopię i oryginał',1,'Tak.','Wołaj też lekarza i nie podawaj nic doustnie, dopóki jej nie oceni. Dwie przyczyny mogą występować naraz.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',LE='lekarz kierujący oddziałem',AP='farmaceuta szpitalny',IT='osoba odpowiedzialna za program do zleceń';
+const CH=[['Czy zlecenia z oddziału ratunkowego przechodzą do nas bez przepisywania?',IT],['Czy wiadomo, kto może wpisywać i przepisywać zlecenia?',LE],['Czy każde przepisane zlecenie ktoś porównuje z oryginałem?',LE],['Czy program ostrzega przed zbyt dużą dawką?',IT],['Czy farmaceuta sprawdza zlecenie, gdy lek jest spoza zapasu oddziału albo należy do pacjenta?',AP],['Czy podajemy leki ze zlecenia, a nie z własnych kartek?',OD],['Czy mamy pod ręką numer do ośrodka informacji toksykologicznej?',OD]];
+
+// Ćwiczenie. f: 0 różnice, 1 zapory, 2 reakcja. r = oryginał obok, zn = znalezione, x = ostatni wybór; z = zapory; n = krok, o = odpowiedź
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y=36)=>`<rect x="45" y="${y-22}" width="320" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(n,ile,o,y=312)=>Array.from({length:ile},(_,i)=>`<circle cx="${205-(ile-1)*16+i*32}" cy="${y}" r="9" fill="${i<n||(i===n&&o)?k:'#fff'}" stroke="${k}" stroke-width="3.5"/>`).join('');
+const karty=(l,z)=>l.map(([n,a,b,c],i)=>`<g transform="translate(208 ${22+i*76})"><rect width="182" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(91,26,a,15)}${T(91,51,z[n]?c:b,19,z[n]?TE:CZ)}</g>`).join('');
+const osoba=(x,y,n,{bl=0,w=0,wl='#5a3b24',s=1}={})=>`<g transform="translate(${x} ${y}) scale(${s})" ${bl?'opacity=".38"':''}><path d="M-56 76V52Q-56 22 -24 20H24Q56 22 56 52V76Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-8" r="28" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M-28 -12Q-24 -38 0 -38T28 -12Q14 -24 0 -24T-28 -12Z" fill="${wl}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -8h0.1M9 -8h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 6H7" stroke="${k}" stroke-width="3" stroke-linecap="round"/>${T(0,58,n,24)}${w?wir(-38,56,.9)+wir(36,46,.75)+wir(38,66,.6):''}</g>`;
+const wir=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -11V11M-11 0H11M-8 -8L8 8M8 -8L-8 8" stroke="${CZ}" stroke-width="3" stroke-linecap="round"/><circle r="6.5" fill="${CZ}"/></g>`;
+const LK=[['A','0,5 mg raz na dobę','5 mg raz na dobę',1,'W oryginale 0,5 mg, w kopii 5 mg. Zniknęło zero z przecinkiem. Tak było w opisanym zdarzeniu.'],['B','10 mg, potem 20, 30','50 mg raz na dobę',1,'Dawka miała rosnąć powoli. W kopii od razu jest duża. Podobna pomyłka zdarzyła się we francuskim domu opieki.'],['C','4 mg rano','4 mg rano',0,'Ten lek przepisano dobrze.'],['D','we wtorek, 14 maja','we wtorek, 7 maja',1,'W kopii jest zły dzień. W innym francuskim zdarzeniu lek podano przez to tydzień za wcześnie.']];
+const kartk=(x,w,t,c,kol,s,ek)=>`<rect x="${x}" y="24" width="${w}" height="${ek?256:270}" rx="${ek?12:3}" fill="${ek?'#dfe6ea':'#fffbe6'}" stroke="${k}" stroke-width="5"/>${ek?`<rect x="${x+9}" y="33" width="${w-18}" height="238" rx="5" fill="#fff"/><path d="M${x+w/2-34} 294H${x+w/2+34}M${x+w/2} 280V294" stroke="${k}" stroke-width="6" stroke-linecap="round"/>`:''}<rect x="${x+9}" y="33" width="${w-18}" height="30" rx="4" fill="${c}"/>${T(x+w/2,54,t,15.5,'#fff')}${LK.map((l,i)=>{const y=68+i*50,q=s.r&&s.zn.includes(l[0]);return `<rect x="${x+13}" y="${y}" width="${w-26}" height="45" rx="6" fill="${q?(kol===2?'#ffe0d6':'#e3f2f1'):'none'}" stroke="${q?(kol===2?CZ:TE):'#c9d3d8'}" stroke-width="${q?3:1.5}"/>${T(x+22,y+18,'Lek '+l[0],13.5,k,'start')}${T(x+22,y+37,l[kol],w>200?17:14.5,q?(kol===2?CZ:TE):k,'start')}`}).join('')}`;
+const roz=s=>rama(316,s.r?`Oryginał i kopia obok siebie. ${LK.map(l=>`Lek ${l[0]}: w oryginale ${l[1]}, w kopii ${l[2]}.`).join(' ')}`:`Zlecenie w komputerze oddziału. ${LK.map(l=>`Lek ${l[0]}: ${l[2]}.`).join(' ')}`,s.r?kartk(16,184,'oryginał',TE,1,s,0)+kartk(210,184,'kopia',k,2,s,1):kartk(75,260,'komputer na oddziale',k,2,s,1));
+const ZAB={sys:['Program','wpisywanie od nowa','zlecenie przechodzi samo'],por:['Porównanie z oryginałem','brak','robi je druga osoba'],ale:['Ostrzeżenia w programie','wyłączone','włączone'],far:['Farmaceuta','lek zdobyty bez apteki','sprawdza przed podaniem']},ZN=Object.keys(ZAB);
+const zap=z=>{const p=z.sys?-1:ZN.findIndex(n=>z[n]),ok=z.sys;return rama(392,`Droga zlecenia do pacjenta. ${ok?'Zlecenie przeszło samo: 0,5 mg. Błąd nie powstał.':p<0?'Żadna zapora nie zatrzymuje błędnej dawki 5 mg. Dociera do pacjenta.':`Błędną dawkę 5 mg zatrzymuje: ${ZAB[ZN[p]][0]}.`}`,`
+<path d="M106 26V334" stroke="${k}" stroke-width="4" stroke-dasharray="4 9" stroke-linecap="round"/>${ZN.map((n,i)=>{const y=68+i*76;return z[n]?`<rect x="24" y="${y}" width="164" height="13" rx="6" fill="${TE}" stroke="${k}" stroke-width="3"/>`:`<path d="M24 ${y+6}H72M140 ${y+6}H188" stroke="${CZ}" stroke-width="7" stroke-linecap="round"/>`}).join('')}
+<circle cx="50" cy="344" r="15" fill="${SK}" stroke="${k}" stroke-width="3.5"/><path d="M24 376Q24 361 50 361T76 376Z" fill="#8fc7b8" stroke="${k}" stroke-width="3.5"/>
+<rect x="${p<0?92:59}" y="${p<0?336:24+p*76}" width="94" height="38" rx="19" fill="${ok?TE:CZ}" stroke="${k}" stroke-width="4"/>${T(p<0?139:106,p<0?361:49+p*76,ok?'0,5 mg':'5 mg',18,'#fff')}
+${karty([['sys','Program','wpis od nowa','przechodzi samo'],['por','Porównanie','brak','z oryginałem'],['ale','Ostrzeżenia','wyłączone','włączone'],['far','Farmaceuta','pominięty','sprawdza']],z)}`)};
+// reakcja: opis, odpowiedzi, trafna, wyjaśnienia
+const RE=[
+ ['Zlecenie przepisano z kartki do komputera. Masz podać lek B. Rzadko go widujesz.',['Podaję, w komputerze wszystko jest jasne','Proszę o oryginał i pytam o dawkę'],1,['W komputerze błędne zlecenie wygląda tak samo pewnie jak dobre.','Dobrze. Rzadko używany lek to dobry powód, żeby zapytać lekarza lub farmaceutę.']],
+ ['Lek jednak podawano. Po kilku dniach pacjentka jest pobudzona, potem senna. Ma też zakażenie moczu.',['Wołam lekarza i sprawdzam także nowy lek','To przez zakażenie, czekamy na poprawę'],0,['Dobrze. Nowe objawy po nowym leku? Lek zawsze trzeba sprawdzić.','W opisanym zdarzeniu zakażenie też odwróciło uwagę od leku.']],
+ ['W oryginale jest 10 mg, w kopii 50 mg. Zbliża się pora następnej dawki.',['Poprawiam kopię i podaję 10 mg','Nie podaję i od razu dzwonię do lekarza'],1,['Pacjentka ma już objawy. Zlecenie poprawia lekarz i to on decyduje, co dalej z lekiem.','Dobrze. Zostajesz przy pacjentce i nie podajesz jej nic doustnie. Lekarz decyduje o leku i o telefonie do ośrodka informacji toksykologicznej.']]];
+const reak=s=>{const n=s.n,R=RE[n],ok=s.o===R[2];return rama(300,`Krok ${n+1} z 3. ${R[0]}`,(n===0?`<g transform="rotate(-5 112 150)"><rect x="42" y="66" width="140" height="172" fill="#fffbe6" stroke="${k}" stroke-width="5"/>${T(112,98,'oryginał',16,TE)}${ok?T(112,146,'lek B',17)+T(112,172,'10 mg',22,TE)+T(112,198,'potem więcej',14):`<path d="M62 128H162M62 154H162M62 180H138" stroke="#c9d3d8" stroke-width="7" stroke-linecap="round"/>`}</g><rect x="222" y="62" width="156" height="150" rx="10" fill="#dfe6ea" stroke="${k}" stroke-width="5"/><rect x="234" y="74" width="132" height="126" rx="4" fill="#fff"/>${T(300,100,'kopia',16)}${T(300,146,'lek B',17)}${T(300,174,'50 mg',24,ok?CZ:k)}<path d="M300 212V236M262 238H338" stroke="${k}" stroke-width="6" stroke-linecap="round"/>`
+ :n===1?`${osoba(205,206,'',{s:1.15,wl:'#b9c0c4'})}<rect x="26" y="34" width="150" height="58" rx="12" fill="#fff" stroke="${k}" stroke-width="4"/>${T(101,59,'zakażenie',17)}${T(101,79,'moczu',15)}<rect x="234" y="34" width="150" height="58" rx="12" fill="${ok?'#ffe0d6':'#fff'}" stroke="${ok?CZ:k}" stroke-width="4" ${ok?'':'stroke-dasharray="8 7"'}/>${T(309,59,ok?'nowy lek B':'?',ok?17:22,ok?CZ:k)}${ok?T(309,79,'50 mg',15,CZ):''}<path d="M122 100L160 142M288 100L250 142" stroke="${k}" stroke-width="4" stroke-linecap="round"/>`
+ :`<rect x="34" y="54" width="150" height="76" rx="8" fill="#fffbe6" stroke="${k}" stroke-width="4"/>${T(109,82,'oryginał',15)}${T(109,114,'10 mg',25,TE)}<rect x="34" y="162" width="150" height="76" rx="8" fill="#fff" stroke="${CZ}" stroke-width="4"/>${T(109,190,'kopia',15)}${T(109,222,'50 mg',25,CZ)}${osoba(304,184,'',{s:1.05})}${ok?`<path d="M262 156q-14 -2 -14 14v26q0 14 14 14" stroke="${k}" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M214 40H388V84H268L252 104L250 84H214Z" fill="#fff" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>${T(301,68,'Kopia jest błędna!',16)}`:''}`))};
+const sim={start:()=>({f:0,r:0,zn:[],x:'',z:{sys:0,por:0,ale:0,far:0},n:0,o:null}),
+act(s,t){
+ if(s.f===0){if(t==='obok')s.r=1;else if(t==='zap'&&s.zn.length===3)s.f=1;else if(s.r){const l=LK.find(l=>l[0]===t);if(l){s.x=t;if(l[3]&&!s.zn.includes(t))s.zn=[...s.zn,t]}}}
+ else if(s.f===1){if(s.z[t]!==undefined)s.z[t]=s.z[t]?0:1;else if(t==='rea'&&ZN.filter(n=>s.z[n]).length>1)s.f=2}
+ else{const ok=s.o===RE[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=rama(300,'Zlecenie z oddziału ratunkowego: 0,5 mg. To samo zlecenie wpisane na nowo na pediatrii: 5 mg.',`<rect x="34" y="44" width="150" height="150" rx="10" fill="#dfe6ea" stroke="${k}" stroke-width="5"/><rect x="46" y="56" width="126" height="126" rx="4" fill="#fff"/>${T(109,84,'SOR',17)}${T(109,140,'0,5 mg',34,TE)}<path d="M109 194V216M70 218H148" stroke="${k}" stroke-width="6" stroke-linecap="round"/><rect x="226" y="44" width="150" height="150" rx="10" fill="#dfe6ea" stroke="${k}" stroke-width="5"/><rect x="238" y="56" width="126" height="126" rx="4" fill="#fff"/>${T(301,84,'pediatria',17)}${T(301,140,'5 mg',34,CZ)}<path d="M301 194V216M262 218H340" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M160 248H246M234 236L248 248L234 260" stroke="${k}" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${T(205,280,'wpisane od nowa',17)}`);
+ const f=s.f,z=s.z,on=ZN.filter(n=>z[n]),R=RE[s.n],ok=s.o===R[2],l=LK.find(l=>l[0]===s.x);
+ $('pic1').innerHTML=f===0?roz(s):f===1?zap(z):reak(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?'Gdzie jest pomyłka?':f===1?'Zatrzymaj błędną dawkę':'Co teraz robisz?';
+ $('opis').textContent=f===0?(s.r?'Porównaj oba zlecenia. Wskaż leki, które przepisano źle.':'Masz podać te leki. Przyjrzyj się. Czy widzisz pomyłkę?'):f===1?'Ktoś wpisał 5 mg zamiast 0,5 mg. Włączaj zapory i patrz, co się zmieni. Ustaw co najmniej dwie.':R[0];
+ if(f===0){w(1,'Znalezione',s.r?s.zn.length+' z 3':'?',s.zn.length===3?'g':'');w(2,'Oryginał',s.r?'obok kopii':'nie widać',s.r?'g':'b')}
+ else if(f===1){w(1,'Zapory',on.length+' z 4',on.length>1?'g':'');w(2,'Błąd',z.sys?'nie powstał':on.length?'zatrzymany':'u pacjenta',on.length?'g':'b')}
+ else{w(1,'Krok',s.n+1+' z 3');w(2,'Lek',s.n===2||(s.n===1&&ok)?'podejrzany':'nowy',s.n===2||(s.n===1&&ok)?'b':'')}
+ $('kom').textContent=f===0?(!s.r?'Cztery leki, wszystko czytelne i na swoim miejscu.':s.zn.length===3&&l&&l[3]?l[4]+' To już wszystkie trzy. Bez oryginału nie było ich widać.':l?l[4]:'Szukaj różnic w dawkach i w datach.')
+  :f===1?(!on.length?'Nic nie zatrzymuje błędu. W opisanym zdarzeniu 5 mg dotarło do pacjenta.'
+   :on.length===1?(z.far?'Farmaceuta może wyłapać błąd, ale nie zawsze. W zdarzeniu apteka później też go nie zauważyła. Dodaj drugą zaporę.':z.sys?'Zlecenie przechodzi samo, więc tej pomyłki nie ma. A gdy program nie działa i trzeba przepisywać? Dodaj drugą zaporę.':'Jedna zapora. Gdy zawiedzie, błąd dojdzie do pacjenta. Dodaj drugą.')
+   :on.length===4?'Cztery zapory. Każda może kiedyś zawieść, ale rzadko wszystkie naraz.':'Dobrze. Gdy jedna zapora zawiedzie, jest następna.')
+  :s.o===null?'Co robisz?':R[3][s.o]+(ok&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?(s.r&&s.zn.length<3?`<p class="gr">Który lek przepisano źle?</p><div class="para">${LK.map(l=>B(l[0],'Lek '+l[0],s.zn.includes(l[0]))).join('')}</div>`:''):f===2&&s.o===null?R[1].map((x,i)=>B('o'+i,x)).join(''):'');
+ if(f===1)zmiany(ZAB,z);else pokaz('ctl','');
+ pokaz('dalej',f===0?(!s.r?'<button class="go" data-t="obok">Połóż obok oryginał</button>':s.zn.length===3?'<button class="go" data-t="zap">Ustaw zapory</button>':'')
+  :f===1?(on.length>1?'<button class="go" data-t="rea">A gdy błąd się przedostanie?</button>':'')
+  :s.o===null?'':!ok?'<button class="go" data-t="cof">Zrób to inaczej</button>':s.n<2?'<button class="go" data-t="nast">Dalej</button>':'');
+ $('reset').hidden=!f&&!s.r}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o nadmanganianie potasu</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o połknięciu nadmanganianu potasu, którego nie wolno połykać ani pić. Uczestnik ustawia szafkę przy łóżku i ogląda ją oczami swoimi, pacjentki i następnej zmiany, potem rozwiązuje krótki test i sprawdza własny oddział. Fioletowe tło, rysunek szafki i pięć kroków u góry. Szkolenie, e-learning, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#dcb8f3}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#48205e;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#48205e;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='04',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Tabletka, której nie wolno połknąć</h1>
+      <p>Starsza pacjentka ma przy łóżku tabletki nadmanganianu potasu. To lek do rozpuszczenia w&nbsp;wodzie, na przykład do okładów na skórę. Nie wolno go połykać.</p>
+      <p>Tabletki ktoś jej zostawił. Pacjentka je połknęła. Trzy dni później zmarła.</p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Chcesz przygotować okład, ale pacjentka śpi. Co robisz z&nbsp;tabletkami?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Spójrz oczami pacjentki</button></div>
+    <p class="note">To prawdziwe zdarzenie z&nbsp;alertu NHS z&nbsp;2022 roku. Alert nie podaje, na co leczono pacjentkę. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz lub farmaceuta.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2>Ta sama szafka, trzy pary oczu</h2>
+    <p>Zmieniaj ustawienia i&nbsp;patrz, co widzi każda z&nbsp;osób. Cel: żadnej drogi do pomyłki.</p>
+    <div class="two top" style="margin-top:16px">
+      <div>
+        <div class="oczy" role="group" aria-label="Czyimi oczami patrzysz"><button data-t="o0">Ty</button><button data-t="o1">Pacjentka</button><button data-t="o2">Następna zmiana</button></div>
+        <div class="pic" id="pic1"></div>
+      </div>
+      <div>
+        <dl class="read"><div><dt>Drogi do pomyłki</dt><dd id="ile"></dd></div><div><dt id="kto"></dt><dd id="mysl"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div class="ctl" id="ctl"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunek jest uproszczony, a&nbsp;myśli osób są wymyślone. Wszystkie cztery drogi do pomyłki opierają się na alertach NHS z&nbsp;2014 i&nbsp;2022 roku. Roztworu nie przygotowuje się na zapas: polska ulotka każe zużyć go od razu.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Wszystko mówi „połknij”, choć lek jest na skórę</h2>
+    <div class="cmp">
+      <div><b>Co widzi pacjent</b><div><i class="x">tabletka</i><i class="x">kubek</i><i class="x">szafka przy łóżku</i></div></div>
+      <div><b>Do czego to służy</b><div><i>rozpuścić</i><i>rozcieńczyć</i><i>na skórę</i></div></div>
+    </div>
+    <p>Lek na skórę bardzo rzadko ma postać tabletki. Dlatego personel, pacjenci i&nbsp;opiekunowie traktują go czasem jak zwykłą tabletkę do połknięcia.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>Słowo „tabletki”</h3><p>Ze zgłoszeń wynika, że ryzyko prawdopodobnie rośnie, gdy mówimy „tabletki nadmanganianu” zamiast nazwać okład lub roztwór na skórę.</p></div>
+      <div><h3>Kubek lub dzbanek</h3><p>Fioletowy płyn w&nbsp;plastikowym kubku wygląda jak sok. Naczynie do picia podpowiada, co z&nbsp;nim zrobić.</p></div>
+      <div><h3>Szafka przy łóżku</h3><p>Pacjenci sięgali po to, co ktoś im zostawił pod ręką.</p></div>
+      <div><h3>Niepełne przekazanie</h3><p>W&nbsp;jednym ze zdarzeń ktoś rozpuścił tabletkę do moczenia nóg, ale nie powiedział koleżance lub koledze, że to nie jest do picia. Pacjent wypił około 120-150&nbsp;ml.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>35</b>zdarzeń znaleziono w&nbsp;systemie zgłoszeń NHS za okres od stycznia 2019 do grudnia 2021. Jedenaście z&nbsp;nich wychwycono, zanim doszło do połknięcia. Jedna osoba zmarła.</div>
+    <div><b>15</b>razy lek podał doustnie personel. W&nbsp;dziewięciu innych zdarzeniach pacjent wziął go sam.</div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Połknięcie to stan nagły</h2>
+    <p>Po połknięciu tabletki lub stężonego roztworu szybko pojawia się obrzęk i&nbsp;krwawienie warg i&nbsp;języka oraz obrzęk gardła. Lek może też uszkodzić przełyk i&nbsp;żołądek i&nbsp;wywołać krwotok. Może doprowadzić do śmierci.</p><p>Szkodliwy bywa nawet rozcieńczony roztwór. Już w&nbsp;2014 roku NHS zauważył, że personel nie zawsze traktował połknięcie jak stan nagły.</p><p>Od razu wezwij lekarza. Nie wywołuj wymiotów i&nbsp;nie podawaj nic do picia bez jego decyzji. Pacjent ma trudności z&nbsp;oddychaniem albo krwawi z&nbsp;ust? Wezwij zespół reanimacyjny, poza szpitalem 112, i&nbsp;zostań przy nim. Nie reaguje i&nbsp;nie oddycha prawidłowo? Zacznij resuscytację, a&nbsp;ktoś inny wzywa pomoc. Nie ma nikogo obok? Najpierw zadzwoń, włącz głośnik i&nbsp;od razu zacznij. To nasza rada, a&nbsp;nie treść alertu.</p>
+    <h2 class="m" style="margin-top:28px">Co zalecił NHS</h2>
+    <p>Najpierw szpital ma ocenić, czy korzyść z&nbsp;tego środka w&nbsp;ogóle przewyższa ryzyko. Jeśli tak, usuwa zapasy z&nbsp;oddziałów (wyjątkiem są poradnie) i&nbsp;wydaje go tylko dla konkretnego pacjenta.</p><p>Nie trzyma się go z&nbsp;lekami doustnymi ani w&nbsp;wózku z&nbsp;lekami. Rozcieńcza się go z&nbsp;dala od pacjenta. Przy łóżku nie może zostać ani tabletka, ani roztwór.</p>
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>W&nbsp;aptekach są u&nbsp;nas tabletki Kalium hypermanganicum: okrągłe, fioletowoczarne, w&nbsp;szklanej fiolce. Ulotka zabrania stosowania doustnego. Mimo to lek ma postać „tabletek”, a&nbsp;ulotka odmierza wodę szklankami. Łatwo więc sięgnąć po szklankę, czyli naczynie do picia.</p><p>Jest też ważna różnica: polska ulotka dopuszcza płukanie jamy ustnej i&nbsp;gardła. Wtedy roztwór trafia do ust, ale nie wolno go połknąć. Tym bardziej trzeba każdemu powiedzieć, do czego służy, i&nbsp;nie zostawiać go przy pacjencie.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Miejsce</b>nie zostawiaj przy łóżku, nawet na chwilę</li><li><b>Naczynie</b>nie kubek, nie szklanka, nie dzbanek</li><li><b>Słowa</b>„roztwór na skórę, nie do picia”</li><li><b>Połknięcie</b>od razu wzywasz lekarza</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Przypadek, liczby z&nbsp;lat 2019-2021 i&nbsp;zalecenia: <a href="https://www.england.nhs.uk/2022/04/inadvertent-oral-administration-of-potassium-permanganate/">alert NatPSA/2022/003/NHSPS z&nbsp;5 kwietnia 2022</a> (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=103992">PDF</a>). Zdarzenie z&nbsp;moczeniem nóg, słowo „tabletki” i&nbsp;naczynia do picia: <a href="https://www.england.nhs.uk/wp-content/uploads/2014/12/psa-potass-prmangant.pdf">wcześniejszy alert NHS/PSA/W/2014/18 z&nbsp;22 grudnia 2014</a>. Polskie tabletki: <a href="https://demo.leki.pl//wp-content/uploads/pdf/k/ulotka-kalium-hypermanganicum-tabletki-100-mg-galena.pdf">ulotka leku Kalium hypermanganicum Galena</a>, wersja z&nbsp;10 stycznia 2023.</p>
+    <p>Zasada „od razu wzywasz lekarza” łączy alert, który uznaje połknięcie za stan nagły, z&nbsp;polską ulotką, która każe natychmiast skontaktować się z&nbsp;lekarzem. Porównanie polskiej ulotki z&nbsp;alertami NHS to nasza obserwacja.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz lub farmaceuta. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="lekarz lub farmaceuta" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'04',lista:'Nadmanganian potasu: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: zajrzyjcie do wózka z lekami i na szafki przy łóżkach.',
+odprawa:`W Wielkiej Brytanii zmarła pacjentka, która połknęła tabletki nadmanganianu potasu zostawione przy łóżku. Te tabletki rozpuszcza się w wodzie. Nie wolno ich połykać ani pić roztworu.
+
+Dlatego dziś trzy prośby:
+1. Nie zostawiamy przy łóżku ani tabletek, ani roztworu.
+2. Nie używamy do niego kubków, szklanek ani dzbanków.
+3. Przekazując zmianę, mówimy, do czego służy: „roztwór na skórę, nie do picia”.
+
+Jeśli ktoś to połknie lub wypije, nawet rozcieńczone, od razu wzywamy lekarza. Nie wywołujemy wymiotów i nie podajemy nic do picia bez jego decyzji. Trudno oddycha albo krwawi z ust? Zespół reanimacyjny, poza szpitalem 112.`};
+const QS=[
+ {o:[['Zostawiam je na szafce i wracam, gdy się obudzi',0,'Tak zaczęła się ta historia.','Pacjentka może wziąć je za swoje zwykłe leki, zanim wrócisz.'],
+     ['Zostawiam je z kartką „nie połykać”',0,'Kartka to za mało.','Pacjentka może jej nie zauważyć albo nie przeczytać. Lek nie powinien leżeć przy łóżku nawet z ostrzeżeniem.'],
+     ['Zabieram je i odkładam osobno',1,'Tak.','Ani tabletki, ani roztwór nie powinny zostawać przy pacjencie. Nie powinny też leżeć razem z lekami do połknięcia.']]},
+ {q:'Kończysz dyżur. Które zdanie najlepiej przekaże następnej zmianie, co ma dostać pacjent?',
+  o:[['„Tabletki nadmanganianu, leżą już przygotowane”',0,'Nie.','Słowo „tabletki” podpowiada połknięcie. Według NHS zwiększa to ryzyko pomyłki.'],['„Roztwór nadmanganianu na nogi, nie do picia”',1,'Tak.','Jest postać, miejsce i ostrzeżenie. Nikt nie musi się domyślać.'],['„Nadmanganian, wszystko jest w zleceniu”',0,'To ryzykowne.','W części zgłoszeń błąd był już w zleceniu: wpisano podanie doustne.']]},
+ {q:'Gdzie powinien leżeć nadmanganian potasu wydany dla pacjenta?',
+  o:[['Osobno, z dala od leków doustnych',1,'Tak.','Dotyczy to także wózka z lekami. NHS zalecił też, żeby oddziały nie trzymały własnych zapasów.'],['W wózku z lekami, w przegródce pacjenta',0,'Nie.','Z tego wózka bierze się leki do połknięcia. Łatwo podać go razem z nimi.'],['W szafce z tabletkami, ale na górnej półce',0,'To za mało.','To nadal szafka z lekami doustnymi. W pośpiechu półka nie ochroni.']]},
+ {q:'Pacjent wypił kilka łyków rozcieńczonego roztworu. Mówi, że czuje się dobrze. Co robisz?',
+  o:[['Obserwuję go i czekam na objawy',0,'Nie.','Obrzęk gardła może narastać bardzo szybko. Czekanie zabiera czas potrzebny na pomoc.'],['Proszę, żeby napił się wody, i zapisuję zdarzenie',0,'To opóźnia pomoc.','O dalszym postępowaniu decyduje lekarz. Najpierw go wezwij.'],['Od razu wzywam lekarza',1,'Tak.','Szkodliwy może być nawet rozcieńczony roztwór, dlatego połknięcie traktuje się jak stan nagły.']]}];
+const KO='kierownictwo oddziału',AP='apteka szpitalna',LE='lekarze oddziału';
+const CH=[['Czy wiadomo, na których oddziałach używa się u nas nadmanganianu potasu?',AP],['Czy opakowanie z apteki ma wyraźne ostrzeżenie „szkodliwe po połknięciu”?',AP],['Czy w zleceniach piszemy „roztwór na skórę”, a nie „tabletki”?',LE],['Czy leży osobno, a nie w wózku lub szafce z lekami doustnymi?',KO],['Czy rozcieńczamy go z dala od pacjenta, w naczyniu, z którego nikt nie pije?',KO],['Czy każdy na oddziale wie, że połknięcie to stan nagły?',KO]];
+
+// Ćwiczenie. o = czyje oczy (0 ty, 1 pacjentka, 2 następna zmiana); pozostałe pola: 0 ryzykownie, 1 bezpiecznie
+const WY={nacz:['Naczynie','plastikowy kubek','podpisana miska'],mie:['Gdzie rozcieńczasz','przy łóżku','z dala od pacjentki'],tab:['Reszta tabletek','na szafce','w osobnej szafce'],sl:['Co mówisz koleżance','„daj jej tabletki”','„roztwór na skórę”']};
+const NAP={kubek:['roztwór na nogi','sok?','do wypicia?'],miska:['roztwór na nogi','miska do nóg','roztwór na skórę'],tab:['do rozpuszczenia','moja tabletka?','podać tabletkę?']};
+const szafka=(s,live)=>{const k='#08212b',g=n=>live?` data-t="${n}" style="cursor:pointer"`:'';
+const dym=(x,y,t,dol)=>{const w=t.length*8.6+20;return live||s.d?`<path d="M${x} ${y+30}V${dol}" stroke="${k}" stroke-width="2.5"/><rect x="${x-w/2}" y="${y}" width="${w}" height="32" rx="16" fill="${s.o===0?'#fff':'#ffe27a'}" stroke="${k}" stroke-width="2.5"/><text x="${x}" y="${y+22}" text-anchor="middle" fill="${k}">${t}</text>`:''};
+// Rysowane od podstawy (x,y): szklanka wody, kubek, miska, fiolka z tabletkami
+const woda=(x,y)=>`<path d="M${x-20} ${y-62}h40l-5 62h-30Z" fill="#eaf8ff" stroke="${k}" stroke-width="3"/><path d="M${x-17} ${y-42}h34l-3.5 40h-27Z" fill="#a9dcf2"/>`;
+const kubek=(x,y)=>`<g${g('nacz')}><path d="M${x-28} ${y-70}h56l-8 70h-40Z" fill="#fff" stroke="${k}" stroke-width="3.5"/><path d="M${x-24.5} ${y-52}h49l-6 50h-37Z" fill="#8a2fb5"/><path d="M${x-24.5} ${y-52}h49l-1 9h-47Z" fill="#b25fd8"/><rect x="${x-32}" y="${y-75}" width="64" height="9" rx="4" fill="#fff" stroke="${k}" stroke-width="3"/></g>`;
+const miska=(x,y)=>`<g${g('nacz')}><path d="M${x-62} ${y-44}h124q-6 44-34 44h-56q-28 0-34-44Z" fill="#fff" stroke="${k}" stroke-width="3.5"/><ellipse cx="${x}" cy="${y-44}" rx="62" ry="10" fill="#8a2fb5" stroke="${k}" stroke-width="3.5"/><text x="${x}" y="${y-13}" text-anchor="middle" fill="#b3270a" style="font-weight:700;font-size:16px">NA SKÓRĘ</text></g>`;
+const fiol=(x,y,luz)=>`<g${g('tab')}><rect x="${x-20}" y="${y-62}" width="40" height="62" rx="6" fill="#b8691c" stroke="${k}" stroke-width="3"/><rect x="${x-15}" y="${y-72}" width="30" height="13" rx="3" fill="#fff" stroke="${k}" stroke-width="3"/><rect x="${x-20}" y="${y-44}" width="40" height="26" fill="#fff" stroke="${k}" stroke-width="2"/><path d="M${x-12} ${y-35}h24M${x-12} ${y-28}h16" stroke="${k}" stroke-width="2.5"/>${luz?[0,1].map(i=>`<ellipse cx="${x-36-i*20}" cy="${y-6}" rx="10" ry="5.5" fill="#3a1248" stroke="${k}" stroke-width="2"/>`).join(''):''}</g>`;
+const lad=s.nacz?miska:kubek,nl=s.nacz?'miska':'kubek',roz=live||s.roz;
+return `<svg viewBox="0 0 410 ${live?462:300}" role="img" aria-label="Szafka przy łóżku pacjentki. Stoi na niej szklanka wody${roz&&!s.mie?(s.nacz?', podpisana miska z fioletowym roztworem':', plastikowy kubek z fioletowym płynem'):''}${!s.tab?' oraz fiolka i dwie ciemne tabletki':''}.${live?` W gabinecie zabiegowym: ${s.mie?(s.nacz?'podpisana miska z roztworem':'kubek z roztworem'):'pusty blat'}${s.tab?', tabletki w osobnej szafce':''}.`:''}">
+<rect x="4" y="4" width="402" height="${live?298:290}" rx="14" fill="#f7effc" stroke="${k}" stroke-width="4"/><text x="22" y="32" fill="${k}">Szafka przy łóżku</text>
+<path d="M${live?6:6} 292V250h398v42a12 12 0 0 1-12 ${live?8:0}H18a12 12 0 0 1-12-${live?8:0}Z" fill="#dcae7c"/><rect x="6" y="232" width="398" height="20" fill="#c28d57" stroke="${k}" stroke-width="3"/><path d="M165 276h80" stroke="${k}" stroke-width="6" stroke-linecap="round"/>
+${woda(50,232)}${roz&&!s.mie?lad(s.nacz?160:150,232)+dym(s.nacz?160:150,100,NAP[nl][s.o],s.nacz?178:158):''}${!s.tab?fiol(340,232,1)+dym(300,s.mie?100:54,NAP.tab[s.o],s.mie?218:218):''}
+${live?`<rect x="4" y="314" width="402" height="144" rx="14" fill="#fff" stroke="${k}" stroke-width="4"/><text x="22" y="340" fill="${k}">Gabinet zabiegowy</text><rect x="6" y="430" width="398" height="14" fill="#9fb4bd" stroke="${k}" stroke-width="3"/>
+<g${g('tab')}><rect x="268" y="326" width="122" height="104" rx="8" fill="${s.tab?'#e8f3f7':'#f4f7f8'}" stroke="${k}" stroke-width="3.5"/><text x="329" y="348" text-anchor="middle" fill="${k}" style="font-size:15px">osobna szafka</text></g>${s.tab?fiol(329,428,0):''}
+${s.mie?lad(130,430):`<text x="130" y="396" text-anchor="middle" fill="#4d6670">pusty blat</text>`}`:''}</svg>`};
+const sim={start:()=>({o:0,nacz:0,mie:0,tab:0,sl:0,ruch:0}),
+act(s,t){if(t[0]==='o'&&t.length===2)s.o=+t[1];else s[t]=s[t]?0:1;s.ruch=1},
+draw(s){
+ $('pic0').innerHTML=szafka({o:1,nacz:0,mie:0,tab:0,roz:0,d:1},0);$('pic1').innerHTML=szafka(s,1);
+ document.querySelectorAll('.oczy button').forEach((b,i)=>b.setAttribute('aria-pressed',s.o===i));
+ $('ctl').innerHTML=Object.entries(WY).map(([k,[n,a,b]])=>`<button data-t="${k}" aria-pressed="${!!s[k]}">${n}<span>${s[k]?b:a}</span></button>`).join('');
+ const zle=4-s.nacz-s.mie-s.tab-s.sl;$('ile').textContent=zle||'brak';$('ile').className=zle?'b':'g';
+ $('kto').textContent=['Ty myślisz','Pacjentka myśli','Następna zmiana myśli'][s.o];
+ const pac=!s.tab?'„moje leki”':!s.mie&&!s.nacz?'„sok”':!s.mie?'„miska do nóg”':'„woda”',nast=!s.sl?'„podać tabletki”':!s.nacz?'„do wypicia?”':'„na skórę”';
+ $('mysl').textContent=['„wszystko jasne”',pac,nast][s.o];$('mysl').className=s.o===1?(s.tab&&s.mie?'g':'b'):s.o===2?(s.sl&&s.nacz?'g':'b'):'';
+ $('kom').textContent=!s.ruch?'Ty wiesz, że to lek na skórę. Sprawdź teraz, co widzi pacjentka.':
+  !zle?'Pacjentka widzi tylko wodę, a następna zmiana wie, że to roztwór na skórę. NHS zaleca trzymać lek osobno i nie zostawiać go przy pacjencie. Podpisana miska i jasne słowa to nasza propozycja.':
+  s.o===0?'Dla Ciebie wszystko jest oczywiste. Dlatego tak trudno zauważyć tę pułapkę. Zmień perspektywę.':
+  s.o===1?(!s.tab?'Pacjentka zawsze dostaje tabletki do połknięcia. Dlaczego ta miałaby być inna? Zabierz je z szafki.':!s.mie?(s.nacz?'Podpis pomaga, ale roztwór nadal stoi w zasięgu ręki. Rozcieńczaj go z dala od łóżka.':'Kubek stoi obok wody. Kolor wygląda jak sok. Rozcieńczaj go z dala od łóżka.'):'Przy łóżku jest już tylko woda. Sprawdź jeszcze, co widzi następna zmiana.'):
+  !s.sl?'Koleżanka usłyszała słowo „tabletki”, więc może je podać do połknięcia. Zmień to, co mówisz.':!s.nacz?'Płyn w kubku wygląda jak lek do wypicia. Przygotuj go w naczyniu, z którego nikt nie pije.':'Następna zmiana wie, co robić. Zostało to, co leży w zasięgu pacjentki.'}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

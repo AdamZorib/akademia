@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o insulinie ze wstrzykiwacza</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o pobieraniu insuliny strzykawką ze wstrzykiwacza. Uczestnik pobiera do tej samej kreski insulinę o trzech mocach, widzi, ile jej naprawdę jest, potem podaje dawkę wstrzykiwaczem i uzupełnia sprzęt na oddziale. Krótki test i pytania o własny oddział. Zielone tło, rysunki wstrzykiwacza i strzykawki, pięć kroków u góry. Szkolenie, e-learning, cukrzyca.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#9ee092}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#1f4a20;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#1f4a20;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='17',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Ta sama kreska, a&nbsp;insuliny trzy razy więcej</h1>
+      <p>Pacjent zwykle sam podaje sobie insulinę wstrzykiwaczem, czyli penem. Dziś nie da rady i&nbsp;prosi o&nbsp;pomoc.</p>
+      <p>Na oddziale nie ma igieł z&nbsp;zabezpieczeniem do wstrzykiwacza. Ktoś nie chce się zakłuć, więc bierze strzykawkę i&nbsp;pobiera insulinę prosto z&nbsp;wkładu.</p>
+      <p><strong>Jeśli to mocniejsza insulina, pacjent może dostać śmiertelną dawkę.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Pacjent nie może sam użyć wstrzykiwacza, a&nbsp;Ty nie masz właściwej igły. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Sprawdź, co jest w&nbsp;strzykawce</button></div>
+    <p class="note">Tę scenę ułożyliśmy z&nbsp;przyczyn, które podaje alert NHS z&nbsp;2016 roku. Alert nie opisuje jednego pacjenta. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić diabetolog lub farmaceuta.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Strzykawka</li><li>Wstrzykiwacz</li><li>Oddział</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunki są uproszczone. Kropki pokazują, ile jest insuliny. Prawdziwy wstrzykiwacz obsługuj według jego instrukcji.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Podziałka na strzykawce zna tylko jedną moc</h2>
+    <div class="cmp">
+      <div><b>Dla jakiej mocy jest strzykawka insulinowa</b><div><i>100 jednostek w&nbsp;mililitrze</i></div></div>
+      <div><b>Co może być we wstrzykiwaczu</b><div><i>100</i><i class="x">200</i><i class="x">300</i></div></div>
+    </div>
+    <p>Wstrzykiwacz sam dobiera objętość do mocy insuliny. Strzykawka tego nie zrobi. Gdy trafi do niej mocniejsza insulina, ta sama kreska oznacza dwa albo trzy razy więcej jednostek.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>Strach przed zakłuciem</h3><p>Wstrzykiwacza używa zwykle sam pacjent, więc na oddziale może nie być igieł z&nbsp;zabezpieczeniem ani bezpiecznego sposobu ich wyrzucenia. Strzykawka wydaje się wtedy bezpieczniejsza.</p></div>
+      <div><h3>Sprzęt, którego się nie zna</h3><p>Według brytyjskiego alertu wstrzykiwaczy używają zwykle sami pacjenci. Personel może nie mieć w&nbsp;tym wprawy ani pewności siebie.</p></div>
+      <div><h3>„Insulina to zawsze setka”</h3><p>Przez wiele lat w&nbsp;Unii była jedna moc: 100 jednostek w&nbsp;mililitrze. Dziś trzeba ją sprawdzać na etykiecie. Ta sama nazwa może mieć różne moce, na przykład Liprolog: 100 i&nbsp;200.</p></div>
+      <div><h3>„Mocniejsza, więc ustawię mniej”</h3><p>To błąd w&nbsp;drugą stronę. Licznik wstrzykiwacza pokazuje jednostki przy każdej mocy. Niczego nie trzeba przeliczać.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>56</b>zgłoszeń od stycznia 2013 do czerwca 2016 alert łączy z&nbsp;tym problemem. W&nbsp;12 opisano wprost pobieranie insuliny ze wstrzykiwacza lub wkładu, inne dotyczyły na przykład igieł z&nbsp;zabezpieczeniem. Szkody były małe albo żadne, ale alert ostrzega, że takie przedawkowanie może być śmiertelne.</div>
+    <div><b>12 z&nbsp;22</b>zapytanych osób, które odpowiadają za bezpieczeństwo leków, potwierdziło, że w&nbsp;ich okolicy to się zdarzyło. To mała i&nbsp;nielosowa grupa, ale zgłoszenia zapewne nie pokazują całości.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Jak podać insulinę wstrzykiwaczem</h2>
+    <ul class="lista"><li>Sprawdź, dlaczego pacjent dziś nie daje rady, i&nbsp;zmierz glukozę według zasad oddziału. Wynik jest niski albo pacjent jest splątany? Nie podawaj insuliny. Od razu wołaj lekarza. Niski cukier zacznij leczyć od razu, według zasad oddziału, zanim przyjdzie lekarz. Senny lub splątany pacjent nie dostaje nic do ust. To nasza rada.</li><li>Przeczytaj etykietę: rodzaj insuliny, moc i&nbsp;to, czy wstrzykiwacz należy do tego pacjenta. Coś się nie zgadza albo zlecenie nie podaje mocy? Zapytaj lekarza lub farmaceutę, zanim podasz.</li><li>Załóż nową igłę z&nbsp;zabezpieczeniem.</li><li>Sprawdź wstrzykiwacz tak, jak każe jego instrukcja. Bez tego dawka może być za duża albo za mała.</li><li>Dopiero teraz ustaw tyle jednostek, ile jest w&nbsp;zleceniu, i&nbsp;sprawdź okienko.</li><li>Zdejmij i&nbsp;wyrzuć igłę bezpiecznym sposobem.</li></ul>
+    <p>Wstrzykiwacz jest tylko dla jednej osoby, nawet po zmianie igły.</p>
+    <p>Także przy mocy 100 nie pobieraj insuliny ze wstrzykiwacza strzykawką. Możesz uszkodzić jego mechanizm.</p></div>
+    <div><h2 class="m">Gdy podano już złą dawkę</h2>
+    <p>Alert mówi wprost: po przedawkowaniu trzeba działać szybko, żeby zapobiec śmiertelnemu spadkowi glukozy. Odsyła do procedur szpitala. Te kroki to nasza propozycja:</p>
+    <ul class="lista"><li><strong>Od razu wołaj lekarza</strong>, nawet gdy pacjent czuje się dobrze.</li><li>Zmierz glukozę i&nbsp;postępuj według procedury szpitala. Niski wynik? Zacznij leczyć od razu, nie czekaj na lekarza. Senny lub splątany pacjent nie dostaje nic do ust. Jeden dobry wynik nie kończy sprawy. Lekarz ustala, jak długo i&nbsp;jak często mierzyć.</li><li>Powiedz, jaka to insulina, jaka moc i&nbsp;do której kreski ją pobrano. Zachowaj wstrzykiwacz.</li><li>Nie podawaj ani nie dokładaj kolejnej dawki na własną rękę.</li><li>Pacjent jest splątany, traci przytomność albo ma drgawki? Natychmiast wezwij pomoc, jak przy stanie zagrożenia życia.</li></ul></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>Nie ma właściwej igły. Co teraz?</h3><p>Nie pomijaj insuliny na własną rękę. Od razu zadzwoń po igły do apteki lub na sąsiedni oddział. Powiedz lekarzowi, zanim minie pora dawki. Lekarz z&nbsp;farmaceutą mogą ustalić inny bezpieczny sposób, na przykład insulinę z&nbsp;fiolki.</p><p>Jest tylko zwykła igła pacjenta albo nikt nie umie użyć wstrzykiwacza? Zapytaj przełożonego i&nbsp;poproś przeszkoloną osobę. Strzykawka nadal nie wchodzi w&nbsp;grę. To nasza rada, a&nbsp;nie treść alertu.</p></div>
+    <div class="pl"><h3>W&nbsp;Polsce i&nbsp;w&nbsp;Unii</h3><p>Europejska Agencja Leków wydała w&nbsp;2015 roku wytyczne także po polsku. Mówią to samo: personelowi nie wolno pobierać insuliny strzykawką z&nbsp;fabrycznie napełnionego wstrzykiwacza. Przykłady mocniejszych insulin z&nbsp;tych wytycznych: Tresiba i&nbsp;Humalog (200) oraz Toujeo (300). O&nbsp;zmianie jednej insuliny na drugą decyduje lekarz, bo nie wszystkie są zamienne.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Bez strzykawki</b>nie pobieraj nią insuliny ze wstrzykiwacza ani z&nbsp;wkładu</li><li><b>Czytaj moc</b>na przykład 100, 200 albo 300 jednostek w&nbsp;mililitrze</li><li><b>Nie przeliczaj</b>licznik wstrzykiwacza pokazuje jednostki</li><li><b>Zła dawka? Od razu</b>wołaj lekarza i&nbsp;zmierz glukozę</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Przyczyny, liczby i&nbsp;ostrzeżenie: alert NHS Improvement NHS/PSA/W/2016/011 z&nbsp;16 listopada 2016 (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=102660">PDF</a>).</p>
+    <p>Zakaz pobierania, licznik i&nbsp;przykłady insulin: Europejska Agencja Leków, <a href="https://www.ema.europa.eu/pl/documents/medication-error/insulins-high-strength-guidance-prevention-medication-errors_pl.pdf">Wytyczne dotyczące zapobiegania błędom w&nbsp;leczeniu insulinami wysokiej mocy</a>, EMA/134145/2015, 27 listopada 2015.</p>
+    <p>Brak przeliczania, sprawdzenie wstrzykiwacza przed każdym wstrzyknięciem i&nbsp;jeden wstrzykiwacz dla jednej osoby: <a href="https://www.ema.europa.eu/pl/documents/product-information/liprolog-epar-product-information_pl.pdf">informacja o&nbsp;leku Liprolog</a>. Dla innych wstrzykiwaczy sprawdź ich własną ulotkę.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: scena z&nbsp;początku, wyliczenie „dwa albo trzy razy więcej”, ocena pacjenta przed podaniem, postępowanie, gdy brakuje igły, działania po podaniu złej dawki i&nbsp;przebieg ćwiczenia.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić diabetolog lub farmaceuta. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="diabetolog lub farmaceuta" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'17',lista:'Insulina ze wstrzykiwacza: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: niech ktoś znajdzie teraz igłę z zabezpieczeniem i pokaże, jak ją zakłada.',
+odprawa:`Czasem pacjent nie może sam użyć wstrzykiwacza z insuliną, a na oddziale nie ma właściwej igły. Ktoś pobiera wtedy insulinę strzykawką prosto z wkładu. Strzykawka ma podziałkę dla mocy 100, a we wstrzykiwaczu może być 200 albo 300 jednostek w mililitrze. Ta sama kreska to wtedy dwa albo trzy razy więcej insuliny. Według brytyjskiego alertu może to być śmiertelne.
+
+Dlatego dziś trzy prośby:
+1. Nie pobieramy insuliny strzykawką ze wstrzykiwacza ani z wkładu, przy żadnej mocy.
+2. Czytamy etykietę, zakładamy nową igłę i sprawdzamy wstrzykiwacz według jego instrukcji. Ustawiamy na liczniku tyle jednostek, ile jest w zleceniu, bez przeliczania. Gdy coś się nie zgadza, pytamy przed podaniem.
+3. Nie ma igły z zabezpieczeniem? Od razu szukamy jej w aptece lub na sąsiednim oddziale i mówimy lekarzowi, zanim minie pora dawki.
+
+Jeśli ktoś dostał złą dawkę, od razu wołamy lekarza i mierzymy glukozę, nawet gdy pacjent czuje się dobrze. Niski cukier leczymy od razu według zasad oddziału, ale sennemu lub splątanemu pacjentowi nie dajemy nic do ust. Splątanie, drgawki, utrata przytomności: natychmiast wzywamy pomoc.`};
+const QS=[
+ {o:[['Pobieram insulinę z wkładu strzykawką insulinową',0,'To właśnie ta pułapka.','Kreska na strzykawce pasuje tylko do mocy 100. Przy mocniejszej insulinie pacjent dostanie dwa albo trzy razy więcej.'],
+     ['Od razu szukam właściwej igły do wstrzykiwacza',1,'Tak.','Zadzwoń do apteki lub na sąsiedni oddział. Powiedz lekarzowi, zanim minie pora dawki. Sprawdź też, dlaczego pacjent dziś nie daje rady.'],
+     ['Odkładam insulinę, aż przyjdzie dostawa igieł',0,'To też groźne.','Pominięta insulina może zaszkodzić. Nie decyduj o tym w pojedynkę. Od razu szukaj igły i powiedz lekarzowi.']]},
+ {q:'Wstrzykiwacz zawiera 200 jednostek w mililitrze. Ktoś pobrał z niego insulinę strzykawką insulinową do zleconej kreski. Ile jej jest w strzykawce?',
+  o:[['Tyle, ile zlecono, bo kreska się zgadza',0,'Kreska myli.','Podziałka na strzykawce pasuje tylko do mocy 100 jednostek w mililitrze.'],['Dwa razy więcej, niż zlecono',1,'Tak.','Objętość jest ta sama, ale w każdej kropli jest dwa razy więcej insuliny.'],['Dwa razy mniej, niż zlecono',0,'Odwrotnie.','Mocniejsza insulina ma więcej jednostek w tej samej objętości.']]},
+ {q:'We wstrzykiwaczu jest insulina mocniejsza niż 100. Zlecenie podaje liczbę jednostek i tę samą moc. Co ustawiasz na liczniku?',
+  o:[['Liczbę jednostek ze zlecenia, bez przeliczania',1,'Tak.','Licznik pokazuje jednostki, a wstrzykiwacz sam dobiera objętość. Gdy moc na etykiecie nie zgadza się ze zleceniem, zapytaj przed podaniem.'],['Mniej jednostek, bo ta insulina jest mocniejsza',0,'Nie przeliczaj.','Pacjent dostałby za mało insuliny. Licznik już uwzględnia moc.'],['Tyle, ile pacjent zwykle bierze w domu',0,'Nie zgaduj.','Dawkę ustala lekarz w zleceniu. Jeśli pacjent mówi co innego, wyjaśnij to przed podaniem.']]},
+ {q:'Insulinę o mocy 300 pobrano strzykawką i podano. Pacjent czuje się dobrze. Co robisz?',
+  o:[['Obserwuję go i reaguję, gdy pojawią się objawy',0,'Nie czekaj.','Alert mówi, że trzeba działać szybko. Objawy mogą przyjść, gdy glukoza będzie już groźnie niska.'],['Opisuję to w dokumentacji i mówię kolejnej zmianie',0,'To za późno.','Zapis jest potrzebny, ale najpierw lekarz i pomiar glukozy.'],['Od razu wołam lekarza i mierzę glukozę',1,'Tak.','Powiedz, jaka to insulina, jaka moc i do której kreski ją pobrano. Zachowaj wstrzykiwacz.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',FA='farmaceuta szpitalny',LE='lekarz kierujący oddziałem',BH='osoba odpowiedzialna za bezpieczeństwo pracy lub zakażenia szpitalne';
+const CH=[['Czy na oddziale są igły z zabezpieczeniem do wstrzykiwaczy, także w nocy i w weekend?',OD],['Czy mamy bezpieczny sposób zdjęcia i wyrzucenia igły ze wstrzykiwacza?',BH],['Czy każdy, kto podaje insulinę, ćwiczył podanie wstrzykiwaczem z taką igłą?',OD],['Czy wiemy, które insuliny w naszym szpitalu są mocniejsze niż 100 jednostek w mililitrze?',FA],['Czy zlecenia podają moc insuliny, a słowo „jednostki” jest napisane w całości?',LE],['Czy mamy procedurę na wypadek podania złej dawki insuliny i czy każdy wie, gdzie jest?',LE]];
+
+// Ćwiczenie. f: 0 strzykawka, 1 wstrzykiwacz, 2 oddział. m = moc (1, 2, 3 × 100), by = wypróbowane, et = etykieta, ig = igła z|n, da = dawka dz|dm, pod = podano, z = zmiany
+const k='#08212b',KOL={1:'#b9d3dc',2:'#ffb347',3:'#c9a4ee'},IN='#0b6fae';
+const kropki=(x,y,w,h,n)=>{const kol=4,rz=Math.ceil(n/kol);let o='';for(let i=0;i<n;i++){const r=Math.floor(i/kol),c=i%kol;o+=`<circle cx="${(x+w*(c+.5+(r%2?.18:-.18))/kol).toFixed(1)}" cy="${(y+h*(r+.5)/rz).toFixed(1)}" r="4" fill="${IN}"/>`}return o};
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#f7fff5" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const pen=(x,y,m,okno='',ig='',et=1,pr=0)=>`<g transform="translate(${x} ${y})"><rect x="-17" y="-24" width="34" height="28" rx="6" fill="${m?KOL[m]:'#dfe6e9'}" stroke="${k}" stroke-width="4"/><rect x="-30" y="0" width="60" height="124" rx="10" fill="#fff" stroke="${k}" stroke-width="4"/><rect x="-21" y="14" width="42" height="28" rx="4" fill="#eaf6fa" stroke="${k}" stroke-width="3"/><text x="0" y="35" text-anchor="middle" fill="${k}">${okno||'0'}</text>
+<path d="M-28 58H28V110H-28Z" fill="${m&&et?KOL[m]:'#dfe6e9'}"/><text x="0" y="${m&&et?82:92}" text-anchor="middle" fill="${k}" style="font-size:${m&&et?20:26}px">${m&&et?m+'00':'?'}</text>${m&&et?`<text x="0" y="101" text-anchor="middle" fill="${k}" style="font-size:13px">jedn./ml</text>`:''}
+<rect x="-23" y="124" width="46" height="84" rx="6" fill="#eaf6fa" stroke="${k}" stroke-width="4"/>${m?kropki(-19,129,38,74,m*8):''}${pr?`<path d="M-4 262q4 7 0 11q-4-4 0-11ZM8 256q4 7 0 11q-4-4 0-11Z" fill="${IN}"/>`:''}<rect x="-10" y="208" width="20" height="12" fill="#8a979c" stroke="${k}" stroke-width="3"/>${ig?`<path d="M0 220v30" stroke="${k}" stroke-width="3.5"/>${ig==='z'?`<rect x="-9" y="220" width="18" height="24" rx="4" fill="#7fd06f" stroke="${k}" stroke-width="3"/>`:''}`:''}</g>`;
+const strz=(x,y,m,opis=1)=>`<g transform="translate(${x} ${y})"><path d="M0 -26V${m?78:176}M-15 -26H15" stroke="${k}" stroke-width="6" stroke-linecap="round"/><rect x="-26" y="0" width="52" height="200" rx="8" fill="#fff" fill-opacity=".75" stroke="${k}" stroke-width="4"/>${m?`<rect x="-23" y="84" width="46" height="113" rx="5" fill="#d8eefb"/>${kropki(-23,90,34,102,m*8)}`:''}<rect x="-23" y="${m?74:176}" width="46" height="10" fill="${k}"/>${[20,40,60,80,100,120,140,160,180].map(v=>`<path d="M26 ${v+4}h-${v%40?9:15}" stroke="${k}" stroke-width="2.5"/>`).join('')}<path d="M-8 200h16v10h-16Z" fill="#ff8f3f" stroke="${k}" stroke-width="3"/><path d="M0 210v34" stroke="${k}" stroke-width="3.5"/>${opis?`<path d="M-40 84H40" stroke="#b3270a" stroke-width="4" stroke-dasharray="8 5"/><text x="46" y="80" fill="#b3270a">zlecona</text><text x="46" y="98" fill="#b3270a">kreska</text>`:''}</g>`;
+const pasek=(y,n)=>`<text x="24" y="${y-10}" fill="${k}">Pacjent dostaje:</text>${n<0?`<rect x="24" y="${y}" width="114" height="32" rx="7" fill="#fff" stroke="#b3270a" stroke-width="3"/><text x="81" y="${y+24}" text-anchor="middle" fill="#b3270a" style="font-size:22px">?</text>`:n>=1?[...Array(n)].map((_,i)=>`<rect x="${24+i*122}" y="${y}" width="114" height="32" rx="7" fill="${i?'#b3270a':'#00606e'}" stroke="${k}" stroke-width="3"/><text x="${81+i*122}" y="${y+22}" text-anchor="middle" fill="#fff">${i?'za dużo':'zlecona dawka'}</text>`).join(''):n?`<rect x="24" y="${y}" width="114" height="32" rx="7" fill="#fff" stroke="${k}" stroke-width="3"/><rect x="28" y="${y+4}" width="34" height="24" rx="4" fill="#b3270a"/><text x="150" y="${y+22}" fill="#b3270a">za mało</text>`:`<rect x="24" y="${y}" width="114" height="32" rx="7" fill="none" stroke="#7d9a86" stroke-width="3" stroke-dasharray="7 6"/>`}`;
+const pobr=m=>rama(400,m?`Wstrzykiwacz ${m}00 jednostek w mililitrze i strzykawka napełniona do zleconej kreski. Pacjent dostaje ${m===1?'zleconą dawkę':m===2?'dwa razy więcej insuliny':'trzy razy więcej insuliny'}.`:'Wstrzykiwacz i pusta strzykawka ze zleconą kreską.',`${pen(98,52,m)}${m?'<path d="M142 214h64" stroke="#08212b" stroke-width="5" stroke-linecap="round"/><path d="M200 202l18 12-18 12Z" fill="#08212b"/>':''}${strz(262,46,m)}${pasek(344,m)}`);
+const poda=s=>rama(400,`Wstrzykiwacz. Etykieta ${s.et?'przeczytana: moc 300 jednostek w mililitrze':'nieprzeczytana'}. Igła ${s.ig==='z'?'z zabezpieczeniem':s.ig?'zwykła':'niezałożona'}. Wstrzykiwacz ${s.pr?'sprawdzony':'niesprawdzony'}. Licznik: ${s.da==='dz'?'tyle, ile w zleceniu':s.da?'trzy razy mniej':'zero'}.`,`${pen(98,52,3,s.da==='dz'?'✓':s.da?'⅓':'',s.ig,s.et,s.pr)}
+${[['etykieta',s.et,s.et?'moc 300, ten pacjent':'nieprzeczytana',s.et],['igła',s.ig==='z',s.ig==='z'?'z zabezpieczeniem':s.ig?'zwykła':'brak',s.ig],['sprawdzenie',s.pr,s.pr?'według instrukcji':'pominięte',s.pr||s.da],['licznik',s.da==='dz',s.da==='dz'?'tyle, ile w zleceniu':s.da?'trzy razy mniej':'nieustawiony',s.da]].map(([a,ok,t,by],i)=>`<g transform="translate(176 ${44+i*68})"><circle cx="16" cy="16" r="15" fill="${ok?'#00606e':by?'#b3270a':'#fff'}" stroke="${k}" stroke-width="3.5"/>${ok?'<path d="M9 16l5 6 10-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>':by?'<path d="M16 8v9M16 23v1" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>':''}<text x="42" y="12" fill="${k}" style="font-size:20px">${a}</text><text x="42" y="34" fill="${k}">${t}</text></g>`).join('')}${pasek(344,s.pod?(!s.et||s.da==='dz'&&!s.pr?-1:s.da==='dz'?1:.33):0)}`);
+const wklad=()=>rama(380,'Strzykawka wbita we wkład wstrzykiwacza. Ktoś pobiera nią insulinę.',`${pen(100,48,3,'0')}<g transform="translate(112 214) rotate(66) translate(0 -244)">${strz(0,0,3,0)}</g><circle cx="118" cy="212" r="46" fill="none" stroke="#b3270a" stroke-width="7"/><text x="190" y="274" fill="${k}" style="font-size:20px">Strzykawka: skala</text><text x="190" y="298" fill="${k}" style="font-size:20px">dla mocy 100</text><text x="190" y="332" fill="#b3270a" style="font-size:20px">Wstrzykiwacz: 300</text>`);
+const szafka=z=>{const d=z.igly&&z.poj&&z.szk;return rama(400,`Po co sięga ręka: ${d?'po wstrzykiwacz':'po strzykawkę'}. Na oddziale są: ${Object.keys(ZAB).filter(i=>z[i]).map(i=>ZAB[i][0].toLowerCase()).join(', ')||'żadne z czterech zabezpieczeń'}.`,`
+<text x="205" y="40" text-anchor="middle" fill="${k}" style="font-size:20px">Po co sięgnie ręka?</text>
+<g transform="translate(${d?22:226} 58)"><rect width="162" height="182" rx="14" fill="#fff" stroke="${d?'#00606e':'#b3270a'}" stroke-width="7"/></g>
+<g transform="translate(103 86) scale(.58)">${pen(0,0,3,'0',z.igly?'z':'')}</g><g transform="translate(307 82) scale(.6)">${strz(0,0,0,0)}</g>
+<path d="M205 236V200" stroke="${k}" stroke-width="0"/><g transform="translate(${d?103:307} 262)"><path d="M0 -16L-15 6H15Z" fill="${d?'#00606e':'#b3270a'}"/></g>
+${['igly','poj','szk','ost'].map((i,n)=>`<g transform="translate(${18+n*96} 284)"><rect width="86" height="92" rx="10" fill="${z[i]?'#fff':'none'}" stroke="${z[i]?k:'#7d9a86'}" stroke-width="${z[i]?4:3}"${z[i]?'':' stroke-dasharray="7 6"'}/>${z[i]?{igly:`<rect x="20" y="16" width="46" height="32" rx="5" fill="#7fd06f" stroke="${k}" stroke-width="3"/><path d="M32 24v16M43 24v16M54 24v16" stroke="${k}" stroke-width="3"/>`,poj:`<path d="M24 20H62L58 52H28Z" fill="#ffd34d" stroke="${k}" stroke-width="3"/><path d="M20 20H66" stroke="${k}" stroke-width="6" stroke-linecap="round"/>`,szk:`<circle cx="43" cy="22" r="9" fill="#eebf99" stroke="${k}" stroke-width="3"/><path d="M24 52q0-18 19-18t19 18Z" fill="#7cc4e4" stroke="${k}" stroke-width="3"/>`,ost:`<path d="M43 12L68 52H18Z" fill="#ffb347" stroke="${k}" stroke-width="3" stroke-linejoin="round"/><path d="M43 26v11M43 44v1" stroke="${k}" stroke-width="4.5" stroke-linecap="round"/>`}[i]:''}<text x="43" y="78" text-anchor="middle" fill="${z[i]?k:'#4f6b58'}" style="font-size:15px">${{igly:'igły',poj:'pojemnik',szk:'ćwiczenia',ost:'kartka'}[i]}</text></g>`).join('')}`)};
+const ZAB={igly:['Igły z zabezpieczeniem','brak','są na oddziale'],poj:['Bezpieczne zdjęcie igły','nie ma jak','pojemnik jest'],szk:['Wprawa zespołu','nikt nie ćwiczył','każdy ćwiczył'],ost:['Ostrzeżenie przy insulinach','brak','„nie strzykawką”']};
+const MO={1:'Tym razem dawka się zgadza, ale nie rób tego nawet przy tej mocy. Możesz uszkodzić mechanizm wstrzykiwacza. A przy mocniejszej insulinie ten nawyk jest groźny.',2:'Kreska jest ta sama, a insuliny dwa razy więcej. Na strzykawce nic na to nie wskazuje.',3:'Kreska jest ta sama, a insuliny trzy razy więcej. Glukoza może spaść do poziomu groźnego dla życia.'};
+const sim={start:()=>({f:0,m:0,by:[],et:0,ig:'',pr:0,da:'',pod:0,o:'',z:{igly:0,poj:0,szk:0,ost:0}}),
+act(s,t){
+ if(s.f===0&&/^m[123]$/.test(t)){s.m=+t[1];if(!s.by.includes(s.m))s.by.push(s.m)}
+ else if(s.f===0&&t==='pen'&&s.by.length===3)s.f=1;
+ else if(s.f===1&&!s.pod){if(t==='et'){s.et=1;s.o=t}else if((t==='iz'||t==='in')&&!s.ig){s.ig=t[1];s.o=t}else if(t==='pr'&&s.ig&&!s.da){s.pr=1;s.o=t}else if((t==='dz'||t==='dm')&&s.ig&&!s.da){s.da=t;s.o=t}else if(t==='podaj'&&s.ig&&s.da)s.pod=1}
+ else if(s.f===1&&t==='raz')Object.assign(s,{et:0,ig:'',pr:0,da:'',pod:0,o:''});
+ else if(s.f===1&&t==='popraw')s.f=2;
+ else if(s.f===2&&s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ $('pic0').innerHTML=wklad();
+ const f=s.f,z=s.z,d=z.igly&&z.poj&&z.szk,ile=Object.values(z).filter(x=>!x).length,ok=s.et&&s.ig==='z'&&s.pr&&s.da==='dz',nw=!s.et||s.da==='dz'&&!s.pr;
+ $('pic1').innerHTML=f===0?pobr(s.m):f===1?poda(s):szafka(z);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=f===0?'Pobierz insulinę do zleconej kreski':f===1?'Teraz podaj ją wstrzykiwaczem':'Zmień zasady na oddziale, a nie ludzi';
+ $('opis').textContent=f===0?'Zrób to samo z trzema wstrzykiwaczami. Kreska na strzykawce się nie zmienia.':f===1?(s.pod?'':'Przygotuj wstrzykiwacz do podania. Możesz coś pominąć i zobaczyć skutek.'):'Włączaj zmiany i patrz, po co sięgnie ktoś, kto się spieszy.';$('opis').hidden=!$('opis').textContent;
+ const r=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f===0){r(1,'Kreska',s.m?'ta sama':'zlecona','');r(2,'Insulina w strzykawce',['jeszcze brak','tyle, ile zlecono','2 razy więcej','3 razy więcej'][s.m],s.m>1?'b':'')}
+ else if(f===1){r(1,'Przygotowane',[s.et,s.ig,s.pr,s.da].filter(Boolean).length+' z 4','');r(2,'Pacjent dostaje',s.pod?(nw?'nie wiadomo':s.da==='dz'?'tyle, ile zlecono':'jedną trzecią'):'jeszcze nic',s.pod?(!nw&&s.da==='dz'?'g':'b'):'')}
+ else{r(1,'Łatwiej sięgnąć po',d?'wstrzykiwacz':'strzykawkę',d?'g':'b');r(2,'Do zmiany',ile?String(ile):'nic',ile?'':'g')}
+ $('kom').textContent=f===0?(s.m?MO[s.m]+(s.by.length===3?' Sprawdź teraz, jak radzi sobie z tym wstrzykiwacz.':''):'Podziałka na tej strzykawce jest dla insuliny 100 jednostek w mililitrze.')
+  :f===1?(s.pod?(s.et?'':'Nikt nie przeczytał etykiety. Nie wiadomo, czy to ta insulina i czy to wstrzykiwacz tego pacjenta. Sprawdź to natychmiast. Coś się nie zgadza? Wołaj lekarza. ')+(s.da==='dm'?'Na liczniku była tylko jedna trzecia zleconych jednostek. Licznik już uwzględnia moc, więc niczego nie przeliczaj. ':s.et&&s.pr?'Pacjent dostał tyle, ile zlecono. Wstrzykiwacz sam dobrał objętość do mocy.':'')+(s.pr?'':'Wstrzykiwacza nikt nie sprawdził przed podaniem, więc dawka mogła być za duża albo za mała. ')+(s.da==='dm'||!s.pr||!s.et?'Nie podawaj drugiej dawki na własną rękę. Od razu powiedz lekarzowi.':'')+(s.ig==='z'?'':' Zwykłą igłą łatwo się zakłuć przy zdejmowaniu.')
+   :{'':'Wstrzykiwacz leży przy łóżku pacjenta.',et:'Rodzaj insuliny zgadza się ze zleceniem. Moc: 300 jednostek w mililitrze, tak jak w zleceniu. To wstrzykiwacz tego pacjenta.',iz:'Ta igła ma osłonę, która chroni przed zakłuciem. Jak działa, mówi jej instrukcja.',pr:'Wstrzykiwacz sprawdzony według instrukcji: insulina wypływa z igły.',in:'To igła bez zabezpieczenia, taka, jakiej używają pacjenci w domu.',dz:'Licznik pokazuje tyle jednostek, ile jest w zleceniu.',dm:'Licznik pokazuje trzy razy mniej jednostek, niż jest w zleceniu.'}[s.o])
+  :d?(z.ost?'Właściwy sprzęt jest pod ręką, ludzie umieją go użyć i wiedzą, czego nie robić.':'Wstrzykiwacz jest teraz łatwiejszym wyborem. Zostało powiedzieć wszystkim, dlaczego strzykawka jest groźna.')
+  :ile===4?'Igieł nie ma, nikt nie ćwiczył, a strzykawka leży pod ręką.'
+  :!z.igly?(z.ost&&ile===3?'Zakaz wisi, ale nadal nie ma czym zrobić tego dobrze.':'Nadal nie ma igieł z zabezpieczeniem. Kto boi się zakłucia, znowu sięgnie po strzykawkę.')
+  :!z.poj?'Igłę da się założyć, ale nie ma jej jak bezpiecznie zdjąć i wyrzucić.'
+  :'Sprzęt już jest. Zespół jeszcze nie ćwiczył, więc w pośpiechu wybierze to, co zna.';
+ const b=(t,x)=>`<button data-t="${t}">${x}</button>`;
+ const w=f===0?[1,2,3].filter(m=>m!==s.m).map(m=>b('m'+m,`Pobierz ze wstrzykiwacza o mocy ${m}00`)).join(''):f===1&&!s.pod?[!s.ig&&['in','Załóż zwykłą igłę'],!s.ig&&['iz','Załóż igłę z zabezpieczeniem'],s.ig&&!s.da&&['dm','Ustaw trzy razy mniej, bo jest mocniejsza'],s.ig&&!s.da&&['dz','Ustaw tyle jednostek, ile w zleceniu'],s.ig&&!s.da&&!s.pr&&['pr','Sprawdź wstrzykiwacz według instrukcji'],!s.et&&['et','Przeczytaj etykietę']].filter(Boolean).map(x=>b(...x)).join(''):'';
+ $('wyb').innerHTML=w;$('wyb').hidden=!w;
+ $('ctl').innerHTML=f<2?'':Object.entries(ZAB).map(([n,[a,b,c]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?c:b}</span></button>`).join('');$('ctl').hidden=f<2;
+ $('dalej').innerHTML=f===0?(s.by.length===3?'<button class="go" data-t="pen">Weź wstrzykiwacz</button>':''):f===1?(s.pod?(ok?'<button class="go" data-t="popraw">Popraw oddział</button>':'<button class="go" data-t="raz">Powtórz ćwiczenie</button><button class="link" data-t="popraw">Przejdź do oddziału</button>'):s.ig&&s.da?'<button class="go" data-t="podaj">Podaj insulinę</button>':''):'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!s.m}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

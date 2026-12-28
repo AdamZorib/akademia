@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o butli z tlenem</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o bezpiecznej obsłudze butli z tlenem w szpitalu. Uczestnik poznaje przypadek, obsługuje rysunkową butlę, czyta o przyczynach pomyłki, rozwiązuje krótki test i sprawdza własny oddział. Błękitne tło, rysunek butli i pięć kroków u góry. Szkolenie, e-learning, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--air:#66c9e2;--soft:#e2f4f9;--line:#08212b;--bad:#b92c0c;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit}
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px;margin-top:22px}
+.note{font-size:15px}.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}}
+section[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#071f28;--ink:#eaf6fa;--air:#0c4a5d;--soft:#0e3340;--line:#7fb9ca;--bad:#ff8d6f;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#071f28;--card:#0a2a35}}
+:root[data-theme=dark]{--bg:#071f28;--ink:#eaf6fa;--air:#0c4a5d;--soft:#0e3340;--line:#7fb9ca;--bad:#ff8d6f;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#071f28;--card:#0a2a35}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='01',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+
+<style>
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+</style>
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+
+<main>
+<style>
+.mon{background:#04151b;color:#7fe3f7;border-radius:12px;display:flex;align-items:center;gap:14px;padding:8px 16px;margin-top:18px}
+.mon b{font:700 46px/1 "Barlow Semi Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}.mon span{font-size:15px}.mon svg{flex:1;height:44px}
+.pic svg{display:block;width:100%;max-width:400px;max-height:430px;margin:auto}
+.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+</style>
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Butla pełna, a&nbsp;pacjent bez tlenu</h1>
+      <p>Pacjent trafia na oddział intensywnej opieki kardiologicznej. Jest bliski zatrzymania krążenia, zespół reanimacyjny jest już wezwany.</p>
+      <p>Tlen jest podłączony, pokrętło przepływu ustawione prawidłowo, a&nbsp;wskaźnik na butli zielony.</p>
+      <div class="mon"><span>Saturacja</span><b>72%</b><svg viewBox="0 0 160 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34q8 0 12-14t10-2 10 16 10-2 9-13 10-1 10 16 10-3 9-11 10 0 10 15 10-3 9-12 10 1 12 13" fill="none" stroke="#7fe3f7" stroke-width="2.5"/></svg></div>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 style="font-size:28px">Co sprawdzasz przy butli najpierw?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <button class="go" data-go="1">Wypróbuj butlę</button>
+    <p class="note">To prawdziwe zdarzenie z&nbsp;alertu NHS. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz, farmaceuta lub specjalista do spraw gazów medycznych.</p>
+  </div>
+</section>
+
+<style>
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.tube{animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-26}}
+.link{background:none;border:0;text-decoration:underline;padding:0;margin-top:8px}
+</style>
+<section id="s1">
+  <div class="air"><div class="in">
+    <h2>Podaj tlen z&nbsp;tej butli</h2>
+    <p>Dotykaj elementów na rysunku albo przycisków. Obserwuj, co pokazuje wskaźnik, a&nbsp;co naprawdę dociera do maski.</p>
+    <div class="two" style="margin-top:14px">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <dl class="read"><div><dt>Wskaźnik butli</dt><dd>zielony</dd></div><div><dt>Tlen w&nbsp;masce</dt><dd id="flow">brak</dd></div></dl>
+        <div class="ctl" id="ctl"></div>
+        <div class="fb" id="sim" aria-live="polite"></div>
+        <button class="link" id="reset">Zacznij od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunek jest uproszczony i&nbsp;pokazuje butlę ze zintegrowanym zaworem. Twój model może wyglądać inaczej, więc obowiązuje instrukcja dostawcy.</p>
+  <button class="go" data-go="2">Zobacz, skąd ta pomyłka</button></div>
+</section>
+
+<style>
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld0)}
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,1fr)}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed",sans-serif}
+:root{--ld0:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ld0:#071f28}}
+:root[data-theme=dark]{--ld0:#071f28}
+</style>
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Butla wymaga trzech ruchów, ściana tylko jednego</h2>
+    <div class="cmp">
+      <div style="display:block;margin:0"><b>Tlen ze ściany</b><div><i>przepływ</i></div></div>
+      <div style="display:block;margin:0"><b>Butla ze zintegrowanym zaworem</b><div><i>zatyczka</i><i class="x">zawór</i><i>przepływ</i></div></div>
+    </div>
+    <p>W&nbsp;opisanym zdarzeniu zabrakło ruchu środkowego. Pielęgniarka sprawdziła, czy butla się nie kończy, ale nie zauważyła, że zawór jest zamknięty. Stan pacjenta później się poprawił.</p>
+  </div></div>
+  <div class="in">
+    <h2 style="font-size:30px">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>Przyzwyczajenie</h3><p>Przy ścianie wystarcza pokrętło. W&nbsp;pośpiechu ręka robi to samo przy butli i&nbsp;na tym kończy.</p></div>
+      <div><h3>Zielone pole</h3><p>Oznacza pełną butlę. Łatwo odczytać je jako „tlen płynie”.</p></div>
+      <div><h3>Syknięcie</h3><p>Butla używana wcześniej i&nbsp;nieodpowietrzona może syczeć przez kilka sekund, choć zawór jest zamknięty.</p></div>
+      <div><h3>Niewidoczny stan zaworu</h3><p>Zawór nie miał wyraźnego oznaczenia „otwarty” i&nbsp;„zamknięty”, a&nbsp;zatyczka zasłaniała elementy sterujące.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>ponad 400</b>zdarzeń z&nbsp;błędną obsługą butli w&nbsp;systemie zgłoszeń NHS, od stycznia 2015 do października 2017. Alert częściowo opiera tę liczbę na szacunku.</div>
+    <div><b>6</b>pacjentów zmarło. Większość była już w&nbsp;stanie krytycznym i&nbsp;mogła nie przeżyć nawet przy ciągłym dopływie tlenu.</div>
+  </div></div>
+  <div class="air"><div class="in">
+    <h2 style="font-size:30px">Zapamiętaj cztery sprawdzenia</h2>
+    <ol class="four"><li><b>Zatyczka</b>zdjęta</li><li><b>Zawór</b>otwarty</li><li><b>Przepływ</b>ustawiony według zlecenia</li><li><b>Pacjent</b>tlen dociera do maski, saturacja pod kontrolą</li></ol>
+    <button class="go" data-go="3">Przejdź do testu</button>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite">Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.</p></div></div>
+  <div class="in" id="quiz"></div>
+  <div class="in" style="padding-top:0"><button class="go" style="margin:0" data-go="4">Sprawdź swój oddział</button></div>
+</section>
+
+<style>
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#out{white-space:pre-wrap;font:16px/1.5 Barlow,sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;user-select:all;overflow-wrap:anywhere}
+</style>
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę dla osoby odpowiedzialnej za jakość.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in">
+    <h2 style="font-size:30px">Lista do wyjaśnienia</h2>
+    <div id="out" tabindex="0"></div>
+    <button class="go" id="copy">Kopiuj listę</button> <span id="cp" aria-live="polite"></span>
+  </div></div>
+  <div class="in note">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Przypadek, liczby i&nbsp;przyczyny: <a href="https://www.england.nhs.uk/wp-content/uploads/2019/12/Patient_Safety_Alert_-_Failure_to_open_oxygen_cylinders.pdf">alert NHS/PSA/W/2018/001 z&nbsp;9 stycznia 2018</a>. Pytania o&nbsp;oddział opracowano także na podstawie <a href="https://www.england.nhs.uk/wp-content/uploads/2023/01/Official-sensitive-Oxygen-Cylinder-Comms-24-Jan-2023-UPDATE.pdf">zaleceń NHS England z&nbsp;24 stycznia 2023</a>.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Materiał nie zastępuje instrukcji dostawcy, procedur szpitala ani decyzji lekarza.</p>
+  </div>
+</section>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i),N=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],H=['przypadek','sprobuj','dlaczego','test','u-nas'];
+const QS=[
+ {o:[['Zwiększam przepływ na pokrętle',0,'To nie pomoże.','Pokrętło było już ustawione. Przy zamkniętym zaworze tlen nie popłynie, niezależnie od ustawienia.'],
+     ['Sprawdzam, czy zawór jest otwarty i czy tlen dociera do maski',1,'Tak.','Zawór był zamknięty. Pacjent miał maskę i ustawiony przepływ, ale nie dostawał tlenu z butli.'],
+     ['Patrzę na wskaźnik: jest zielony, więc butla działa',0,'Na tym polegała pomyłka.','Zielone pole mówi, że butla jest pełna. Nie mówi, że tlen płynie.']]},
+ {q:'Wskaźnik na butli stoi na zielonym polu. Co wiesz na pewno?',
+  o:[['Zawór jest otwarty',0,'Nie.','Na tej butli wskaźnik jest zielony także przy zamkniętym zaworze.'],['Pacjent dostaje tlen',0,'Nie.','Wskaźnik pokazuje zawartość butli, a nie przepływ do pacjenta.'],['W butli jest gaz',1,'Tak, i tylko tyle.','Przepływ trzeba sprawdzić osobno, przy masce.']]},
+ {q:'Kręcisz pokrętłem przepływu i słyszysz krótkie syknięcie. Co robisz?',
+  o:[['Sprawdzam zawór i maskę',1,'Tak.','Syknąć może resztka gazu z poprzedniego użycia, nawet przy zamkniętym zaworze.'],['Uznaję, że tlen już płynie',0,'To ryzykowne.','Resztka gazu może syczeć przez kilka sekund, a potem przepływ ustaje.'],['Odkładam butlę jako uszkodzoną',0,'Za wcześnie.','Najpierw sprawdź zawór. Jeśli nadal nie ma przepływu, weź inną butlę. Tę odstaw osobno z kartką „NIE UŻYWAĆ” i zgłoś problem. Kartka to nasza rada, a nie treść alertu.']]},
+ {q:'Pacjent jest już podłączony do tlenu ze ściany. Co robisz z butlą?',
+  o:[['Zostawiam otwartą, żeby była gotowa na następny raz',0,'Nie.','Otwarty zawór nieużywanej butli zwiększa ryzyko pożaru.'],['Kładę ją na łóżku pacjenta',0,'Nie.','Butla powinna jechać w przeznaczonym do tego uchwycie, nigdy na łóżku.'],['Zamykam zawór i odstawiam ją na wyznaczone miejsce',1,'Tak.','Zamknięty zawór zmniejsza ryzyko pożaru, a stałe miejsce ułatwia sprawdzenie zapasu.']]}];
+const CH=['Czy wiemy, gdzie na oddziale są butle z tlenem, także te tylko na nagłe sytuacje?','Czy każda osoba, która przewozi pacjentów, ćwiczyła uruchomienie butli na naszym modelu?','Czy przy butlach jest krótka instrukcja uruchomienia?','Czy sprawdzamy przepływ na początku i w trakcie transportu?','Czy potrafimy oszacować, na jak długo wystarczy butla przy zleconym przepływie?','Czy butle jeżdżą w uchwytach, a po użyciu mają zamknięty zawór?'];
+const A=['tak','nie','nie wiem'];
+let S={step:0,cap:1,valve:0,dial:0,warn:0,done:0,q:[null,null,null,null],c:CH.map(()=>null)};
+
+// Rysunek butli: cap = zatyczka założona, valve = otwarty, dial = ustawiony
+const cyl=(s,live)=>{const on=!s.cap&&s.valve&&s.dial,k='#08212b',g=n=>live?` data-t="${n}" style="cursor:pointer"`:'';
+const tube=s.cap?'M352 300C392 220 380 130 330 62':'M352 300C404 200 392 6 268 10Q180 12 180 50';
+return `<svg viewBox="0 0 410 430" role="img" aria-label="Butla z tlenem: ${s.cap?'zatyczka założona, ':''}pokrętło przepływu ${s.dial?'ustawione':'na zerze'}, wskaźnik zielony${live?', zawór '+(s.valve?'otwarty':'zamknięty'):''}">
+<defs><clipPath id="b${live}"><path d="M86 430V262Q86 200 150 200H210Q274 200 274 262V430Z"/></clipPath></defs>
+<path d="${tube}" fill="none" stroke="${k}" stroke-width="13" stroke-linecap="round"/><path d="${tube}" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+${on?`<path class="tube" d="M180 50Q180 12 268 10C392 6 404 200 352 300" fill="none" stroke="#0087a8" stroke-width="6" stroke-dasharray="13 13"/>`:''}
+<g clip-path="url(#b${live})"><path d="M86 200H274V430H86Z" fill="#fff"/><path d="M222 200H274V430H222Z" fill="#c9dde4"/><path d="M98 262Q98 214 140 208" fill="none" stroke="#e8f5f9" stroke-width="8"/></g>
+<path d="M86 430V262Q86 200 150 200H210Q274 200 274 262V430" fill="none" stroke="${k}" stroke-width="4"/>
+<text x="168" y="318" text-anchor="middle" fill="${k}" style="font:700 58px 'Barlow Semi Condensed',sans-serif">O₂</text><text x="168" y="346" text-anchor="middle" fill="${k}">tlen medyczny</text>
+<path d="M166 50H194V84H166Z" fill="#8ea6ae" stroke="${k}" stroke-width="3"/>
+<rect x="118" y="80" width="124" height="126" rx="24" fill="#1c3d49"/><path d="M208 80h10a24 24 0 0 1 24 24v78a24 24 0 0 1-24 24h-10Z" fill="#122c36"/>
+<circle cx="180" cy="134" r="41" fill="#fff" stroke="${k}" stroke-width="3"/>
+<g fill="none" stroke-width="11"><path d="M151 140A29 29 0 0 1 162 111" stroke="#d1401d"/><path d="M165 109A29 29 0 0 1 193 108" stroke="#c9dde4"/><path d="M197 111A29 29 0 0 1 209 140" stroke="#1f9d4d"/></g>
+<path d="M180 140L203 124" stroke="${k}" stroke-width="5" stroke-linecap="round"/><circle cx="180" cy="140" r="6" fill="${k}"/><text x="180" y="196" text-anchor="middle" fill="#fff" style="font-size:16px">wskaźnik</text>
+<g${g('valve')}><rect x="92" y="126" width="28" height="18" fill="#8ea6ae" stroke="${k}" stroke-width="3"/><circle cx="66" cy="135" r="35" fill="#fff" stroke="${k}" stroke-width="4"/><circle cx="66" cy="135" r="27" fill="none" stroke="#8ea6ae" stroke-width="6" stroke-dasharray="5 5.6"/><rect x="42" y="130" width="48" height="10" rx="5" fill="${k}" transform="rotate(${s.valve?90:0} 66 135)"/></g><text x="58" y="194" text-anchor="middle" fill="var(--ink)">zawór</text>
+<g${g('dial')}><rect x="240" y="126" width="28" height="18" fill="#8ea6ae" stroke="${k}" stroke-width="3"/><circle cx="292" cy="135" r="33" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M292 135L292 111" stroke="${k}" stroke-width="7" stroke-linecap="round" transform="rotate(${s.dial?60:-130} 292 135)"/><circle cx="292" cy="135" r="7" fill="${k}"/></g><text x="304" y="194" text-anchor="middle" fill="var(--ink)">przepływ</text>
+<path d="M318 290Q352 262 390 292Q402 340 376 362Q354 380 332 362Q306 340 318 290Z" fill="#ffffffd9" stroke="${k}" stroke-width="4"/><path d="M333 318h42M335 332h38" stroke="${k}" stroke-width="3"/>
+<text x="354" y="402" text-anchor="middle" fill="var(--ink)">${on?'tlen płynie':'maska'}</text>
+${s.cap?`<g${g('cap')}><path d="M152 34q0-12 12-12h32q12 0 12 12v38h-56Z" fill="#d1401d" stroke="${k}" stroke-width="4"/><path d="M190 24h6q10 0 10 12v34h-16Z" fill="#a52f12"/></g><text x="142" y="52" text-anchor="end" fill="var(--ink)">zatyczka</text>`:''}</svg>`};
+
+$('nav').innerHTML=N.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div style="margin-bottom:34px"><h3>${QS[i].q}</h3><div class="opt" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('ctl').innerHTML=['cap','valve','dial'].map(k=>`<button data-t="${k}"></button>`).join('');
+$('chk').innerHTML=CH.map((t,i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${A.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+
+const say=s=>s.warn?'Najpierw zdejmij zatyczkę. Zasłania elementy sterujące.':s.cap?'Wskaźnik jest zielony, choć nic jeszcze nie płynie. Od czego zaczniesz?':s.valve&&s.dial?'Tlen płynie. Teraz zamknij zawór i spójrz na wskaźnik: pozostanie zielony.':s.dial?'Pokrętło ustawione, wskaźnik zielony, a tlenu nie ma. Dokładnie tak było w opisanym zdarzeniu.':s.valve?'Zawór otwarty, ale przepływ stoi na zerze. Pacjent nadal nic nie dostaje.':'Zatyczka zdjęta. Zostały jeszcze dwa ruchy.';
+const list=()=>{const f=S.c.map((v,i)=>v===1||v===2?`• ${CH[i]} (${A[v]})`:'').filter(Boolean),left=S.c.filter(v=>v===null).length;
+ return f.length?'Butle z tlenem: do wyjaśnienia na oddziale\n\n'+f.join('\n'):left?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze przy jednej butli na oddziale.'};
+const draw=()=>{
+ N.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ $('pic0').innerHTML=cyl({cap:0,valve:0,dial:1},0);$('pic1').innerHTML=cyl(S,1);
+ const on=!S.cap&&S.valve&&S.dial;$('flow').textContent=on?'płynie':'brak';$('flow').className=on?'g':'b';
+ const L={cap:['Zatyczka',S.cap?'założona':'zdjęta',!S.cap],valve:['Zawór',S.valve?'otwarty':'zamknięty',S.valve],dial:['Pokrętło przepływu',S.dial?'ustawione':'na zerze',S.dial]};
+ for(const b of $('ctl').children){const [n,t,p]=L[b.dataset.t];b.innerHTML=`${n}<span>${t}</span>`;b.setAttribute('aria-pressed',!!p)}
+ $('sim').textContent=say(S);
+ document.querySelectorAll('.opt').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  $('fb'+i).innerHTML=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=list();$('copy').hidden=!S.c.some(v=>v>0)};
+const go=(i,push)=>{S.step=i;draw();scrollTo(0,0);if(push&&location.hash.slice(1)!==H[i])location.hash=H[i]};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.t){S.warn=0;if(d.t==='cap')S.cap=0;else if(S.cap)S.warn=1;else S[d.t]=S[d.t]?0:1}
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{Object.assign(S,{cap:1,valve:0,dial:0,warn:0});draw()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(list());$('cp').textContent='Skopiowano.'}catch{getSelection().selectAllChildren($('out'));$('cp').textContent='Zaznaczono tekst. Skopiuj go ręcznie.'}};
+addEventListener('hashchange',()=>{const i=H.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const start=d=>{if(d&&d.q&&d.c&&d.c.length===CH.length)S={...S,...d};else{const i=H.indexOf(location.hash.slice(1));if(i>=0)S.step=i}draw()};
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:'01'}));{const st=d=>start(d?.nr==='01'?d:null);hot?.ready?hot.ready(st):st(hot?.data)}
+}
+</script>
+</body>
+</html>

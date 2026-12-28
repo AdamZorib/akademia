@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o dwóch miseczkach z przezroczystym płynem</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o środku do odkażania skóry wstrzykniętym zamiast leku. Uczestnik wybiera między dwiema niepodpisanymi miseczkami, przygotowuje i podpisuje strzykawkę, a potem porządkuje stół zabiegowy. Krótki test i pytania o własny oddział. Fioletowe tło, rysunki miseczek, ampułek i strzykawek, pięć kroków u góry. Szkolenie, e-learning, chlorheksydyna, blok operacyjny, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#cbaaf8}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#41226c;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#41226c;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='23',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Dwie miseczki. Dwa przezroczyste płyny</h1>
+      <p>Trwa badanie tętnic nogi. Na stoliku stoją dwie miseczki bez podpisów. W&nbsp;jednej jest kontrast, w&nbsp;drugiej chlorheksydyna do odkażania skóry.</p>
+      <p>Pacjentowi wstrzyknięto tę drugą. Stracił nogę.</p>
+      <p><strong>Po wylaniu z&nbsp;opakowania nic już nie mówiło, co jest czym.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Trwa zabieg. Potrzebujesz leku do wstrzyknięcia. Widzisz dwie miseczki z&nbsp;przezroczystym płynem, bez podpisów. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Stań przy tym stoliku</button></div>
+    <p class="note">Zdarzenie opisują brytyjskie alerty z&nbsp;2015 i&nbsp;2016 roku. To, że oba płyny były przezroczyste, jest naszym założeniem. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog, radiolog zabiegowy lub farmaceuta szpitalny.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Wybierz miseczkę</li><li>Przygotuj lek</li><li>Uporządkuj stół</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunki są uproszczone. Na prawdziwym stole jest więcej rzeczy i&nbsp;mniej czasu, więc o&nbsp;pomyłkę jeszcze łatwiej.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Miseczka zabiera lekowi nazwę</h2>
+    <div class="cmp">
+      <div><b>Droga, na której widać nazwę</b><div><i>ampułka</i><i>strzykawka</i><i>etykieta</i><i>sprawdzenie</i></div></div>
+      <div><b>Droga, na której nazwa znika</b><div><i>ampułka</i><i class="x">miseczka</i><i class="x">strzykawka bez podpisu</i></div></div>
+    </div>
+    <p>Alert mówi wprost: lek do wstrzyknięcia nabiera się prosto z&nbsp;oryginalnego opakowania do strzykawki. Podaje się go od razu albo podpisuje strzykawkę i&nbsp;sprawdza ją przed użyciem.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Będzie kilka wstrzyknięć”</h3><p>Wtedy najwygodniej nalać lek do miseczki i&nbsp;nabierać po trochu. Zgłoszenia sugerują, że zwykle tak się działo, na przykład przy lekach znieczulających lub przeciwkrzepliwych.</p></div>
+      <div><h3>„Antyseptyk stoi osobno”</h3><p>W&nbsp;jednym zgłoszeniu stał na osobnym wózku. Mimo to prawie doszło do pomyłki z&nbsp;kontrastem.</p></div>
+      <div><h3>„To tylko sól do płukania”</h3><p>Podczas dializy linię przepłukano chlorheksydyną z&nbsp;miseczki zamiast solą. Pacjent źle się poczuł, ale prawdopodobnie wrócił do zdrowia.</p></div>
+      <div><h3>„Podpiszę miseczkę”</h3><p>Podpis pomaga, ale otwarty płyn może się zanieczyścić bakteriami. Alert nie poprawia miseczki. Każe z&nbsp;niej zrezygnować.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>3</b>zdarzenia i&nbsp;jedno niedoszłe opisał NHS England od 2012&nbsp;r. do maja 2015&nbsp;r. Skutki: amputacja nogi, zatrzymanie krążenia z&nbsp;resuscytacją przy wszczepianiu rozrusznika i&nbsp;złe samopoczucie przy dializie.</div>
+    <div><b>2026</b>W&nbsp;lipcu tego roku francuska agencja leków ostrzegła przed podobną pomyłką: antyseptyk zamiast leku znieczulającego. Wśród możliwych skutków wymienia porażenie czterech kończyn i&nbsp;śmierć.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Gdy mogło dojść do pomyłki</h2>
+    <ul class="lista"><li><strong>Przerwij wstrzykiwanie i&nbsp;powiedz to głośno.</strong> Od razu wołaj lekarza prowadzącego zabieg i&nbsp;anestezjologa. Pacjent nie reaguje i&nbsp;nie oddycha prawidłowo? Zacznij resuscytację, a&nbsp;ktoś inny wzywa zespół reanimacyjny. Nie ma nikogo obok? Najpierw zadzwoń, włącz głośnik i&nbsp;od razu zacznij.</li><li>Nie płucz linii i&nbsp;nie usuwaj wkłucia, dopóki lekarz nie zdecyduje.</li><li>Powiedz, co i&nbsp;ile mogło trafić do pacjenta. Nie czekaj na pewność.</li><li>Zachowaj miseczkę, strzykawkę i&nbsp;opakowania. Gdy pacjent jest już bezpieczny, zgłoś zdarzenie.</li></ul>
+    <p>To nasza rada, a&nbsp;nie treść alertu.</p></div>
+    <div><h2 class="m">Gdy trudno zmienić zwyczaj</h2>
+    <ul class="lista"><li>Trzeba wielu wstrzyknięć? Nabierz lek do kilku podpisanych strzykawek.</li><li>Nie ma jałowych etykiet? Przygotuj jedną strzykawkę i&nbsp;podaj ją od razu, bez odkładania. Następną nabierz dopiero potem. Zgłoś brak etykiet.</li><li>Znajdujesz strzykawkę lub miseczkę bez podpisu? Nie zgaduj. Usuń ją i&nbsp;przygotuj lek od nowa. Mogła już być użyta? Zachowaj ją i&nbsp;od razu powiedz lekarzowi.</li><li>Skóra jest już odkażona? Zabierz antyseptyk, zanim ktoś otworzy pierwszy lek. Według alertu to tylko częściowa ochrona, więc nadal nie używaj miseczek.</li><li>Trzeba odkazić skórę jeszcze raz? Weź nowy aplikator lub gazik i&nbsp;zabierz go zaraz po użyciu. Nie stawiaj antyseptyku obok leków.</li></ul>
+    <p>Usunięcie antyseptyku przed zabiegiem zaleca alert. Reszta to nasza rada.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <p style="margin:0"><strong>Jeden wyjątek:</strong> embolizacja, czyli celowe zamykanie naczynia krwionośnego, gdy materiał trzeba przygotować w&nbsp;otwartym pojemniku. Alert wymaga wtedy osobnej, spisanej procedury.</p>
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Nie znaleźliśmy polskiego ostrzeżenia o&nbsp;tej pomyłce. Sprawdźcie, jakie antyseptyki macie na salach: przezroczyste czy barwione. Francuska agencja radzi wybierać barwione albo nasączone aplikatory.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Prosto z&nbsp;opakowania</b>nigdy przez miseczkę</li><li><b>Podpisz, zanim odłożysz</b>i&nbsp;sprawdź przed podaniem</li><li><b>Bez podpisu?</b>nie podawaj, przygotuj od nowa</li><li><b>Mogła być pomyłka?</b>przerwij i&nbsp;od razu wołaj lekarza</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zasada nabierania leku, zakaz otwartych naczyń, wyjątek i&nbsp;zanieczyszczenie bakteriami: <a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAlert.aspx?AlertID=102526">alert NHS/PSA/D/2016/008 z&nbsp;7 września 2016</a> (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=102582">PDF</a>).</p>
+    <p>Opis zdarzeń i&nbsp;usunięcie antyseptyku przed zabiegiem: alert NHS/PSA/W/2015/005 z&nbsp;maja 2015. Korzystaliśmy z&nbsp;jego omówienia w&nbsp;<a href="https://www.health-ni.gov.uk/sites/default/files/publications/dhssps/HSC%20%28SQSD%29%2020-15.pdf">okólniku HSC (SQSD) 20/15 z&nbsp;8 czerwca 2015</a> (Irlandia Północna).</p>
+    <p>Ostrzeżenie z&nbsp;Francji, antyseptyki barwione i&nbsp;aplikatory: <a href="https://ansm.sante.fr/actualites/impression/5862">ANSM, 21 lipca 2026</a>.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: wygląd płynów w&nbsp;opisie przypadku, lista „Gdy mogło dojść do pomyłki”, rady o&nbsp;etykietach i&nbsp;strzykawkach bez podpisu oraz przebieg ćwiczenia.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog, radiolog zabiegowy lub farmaceuta szpitalny. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="anestezjolog, radiolog zabiegowy lub farmaceuta szpitalny" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'23',lista:'Leki i antyseptyki na stole zabiegowym: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: przy najbliższym zabiegu policzcie otwarte miseczki i strzykawki bez podpisu.',
+odprawa:`W Anglii podczas badania tętnic nogi na stoliku stały dwie miseczki bez podpisów: kontrast i chlorheksydyna do odkażania skóry. Wstrzyknięto chlorheksydynę. Pacjent stracił nogę. W lipcu 2026 roku przed podobną pomyłką ostrzegła francuska agencja leków.
+
+Zasady na dziś:
+1. Lek do wstrzyknięcia nabieramy prosto z ampułki lub fiolki. Nie przelewamy go do miseczki. Dotyczy to też soli do płukania.
+2. Podajemy od razu albo podpisujemy strzykawkę, zanim ją odłożymy. Przed podaniem czytamy etykietę.
+3. Strzykawka lub miseczka bez podpisu? Nie podajemy z niej nic i przygotowujemy lek od nowa. Mogła już być użyta? Zachowujemy ją i od razu mówimy lekarzowi.
+4. Po odkażeniu skóry zabieramy antyseptyk, zanim otworzymy pierwszy lek.
+5. Mogło dojść do pomyłki? Przerywamy, mówimy o tym głośno i od razu wołamy lekarza.
+
+Wyjątek w brytyjskim alercie: materiał do embolizacji, który trzeba przygotować w otwartym pojemniku, według osobnej spisanej procedury.`};
+const QS=[
+ {o:[['Biorę tę bliżej strzykawek, bo tam zwykle jest lek',0,'To zgadywanie.','Miejsce na stole nic nie mówi o zawartości. Ktoś mógł przestawić miseczki.'],
+     ['Porównuję zapach i kolor, a potem wybieram',0,'Nie.','Oba płyny mogą być przezroczyste. Zapach też nie jest etykietą.'],
+     ['Usuwam obie i nabieram lek prosto z ampułki',1,'Tak.','To zajmuje chwilę i daje pewność, co jest w strzykawce. Coś z miseczki mogło już trafić do pacjenta? Zachowaj ją i od razu powiedz lekarzowi.']]},
+ {q:'Lek i antyseptyk są w miseczkach bez podpisu, ale stoją na dwóch osobnych wózkach. Czy to wystarczy?',
+  o:[['Tak, bo dzieli je bezpieczna odległość',0,'To za mało.','W jednym zgłoszeniu antyseptyk stał na osobnym wózku, a i tak prawie doszło do pomyłki.'],['Nie, bo obie miseczki nadal wyglądają tak samo',1,'Tak.','Odległość nie daje płynowi nazwy. Pomaga dopiero nabranie leku prosto z ampułki.'],['Tak, jeśli zespół zna się od lat',0,'Nie.','Nawet zgrany zespół nie rozpozna przezroczystego płynu. Ktoś może też przyjść w trakcie zabiegu.']]},
+ {q:'Nabierasz lek z ampułki, ale podasz go dopiero za kilka minut. Co robisz ze strzykawką?',
+  o:[['Podpisuję ją, zanim wypuszczę ją z ręki',1,'Tak.','Potem trzeba jeszcze przeczytać etykietę tuż przed podaniem.'],['Odkładam ją obok pustej ampułki',0,'Nie.','Ampułka może się przesunąć albo trafić do kosza. Wtedy strzykawka zostaje bez nazwy.'],['Proszę drugą osobę, żeby pamiętała',0,'Nie.','Pamięć zawodzi, a druga osoba może zostać odwołana. Etykieta zostaje.']]},
+ {q:'Na stole leży strzykawka z przezroczystym płynem bez etykiety. Co robisz?',
+  o:[['Pytam, kto ją przygotował, i podaję',0,'Nie.','Ta osoba może mieć na myśli inną strzykawkę. Nikt nie wie na pewno, co jest w środku.'],['Podpisuję ją nazwą brakującego leku',0,'To niebezpieczne.','Etykieta z domysłem jest gorsza niż jej brak, bo następna osoba jej uwierzy.'],['Usuwam ją i przygotowuję nową',1,'Tak.','To najkrótsza droga do pewności. Mogła już być użyta? Zachowaj ją i od razu powiedz lekarzowi.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy bloku lub pracowni',ZA='farmaceuta szpitalny',LE='lekarz kierujący oddziałem lub pracownią';
+const CH=[['Czy u nas leki do wstrzyknięcia zawsze nabiera się prosto z ampułki lub fiolki?',OD],['Czy sól do płukania linii też nigdy nie stoi w otwartej miseczce?',OD],['Czy na jałowym stole zawsze są jałowe etykiety na strzykawki?',OD],['Czy antyseptyk znika ze stołu i z wózków obok, zanim ktoś otworzy pierwszy lek?',LE],['Czy nasze antyseptyki do skóry są barwione albo w aplikatorach?',ZA],['Czy każdy wie, że strzykawki bez podpisu się nie podaje, a użytą zachowuje i zgłasza?',LE]];
+
+// Ćwiczenie. f: 0 miseczki, 1 strzykawka, 2 stół. r = runda, w = wybrana miseczka, po = pomysł; q = pytanie 0-2, a = zła odpowiedź; z = zmiany
+const k='#08212b',PO='#ffd34d',TE='#00606e',CZ='#b3270a',PL='#cfe8f3',RO='#f07fa8';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,o='',f=k)=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${f}" ${o}>${t}</text>`;
+const ety=(x,y,t,c,w=112)=>`<g transform="translate(${x} ${y})"><rect x="${-w/2}" y="-16" width="${w}" height="32" rx="6" fill="${c}" stroke="${k}" stroke-width="3.5"/>${T(0,6,t,'style="font-size:16px"',c===PO||c==='#fff'?k:'#fff')}</g>`;
+// miseczka: środek krawędzi 0,0, szerokość 116
+const miska=(x,y,s=1,pl=PL)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-58 0Q-52 58 -26 62H26Q52 58 58 0Z" fill="#dfe6e9" stroke="${k}" stroke-width="4.5" stroke-linejoin="round"/><ellipse rx="58" ry="15" fill="#fff" stroke="${k}" stroke-width="4.5"/><ellipse cy="3" rx="46" ry="9" fill="${pl}" stroke="${k}" stroke-width="2.5"/><path d="M-22 1q8 -4 18 -3" stroke="#fff" stroke-width="3.5" stroke-linecap="round" fill="none"/></g>`;
+// strzykawka pozioma: początek cylindra 0,0, długość 96
+const strz=(x,y,r=0,e='',c=PO,pl=PL,s=1)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})"><path d="M-46 0H-12" stroke="${k}" stroke-width="4"/><path d="M-14 -5h14v10h-14Z" fill="#fff" stroke="${k}" stroke-width="3.5"/><rect y="-17" width="104" height="34" rx="5" fill="#fff" stroke="${k}" stroke-width="4"/><rect x="4" y="-13" width="76" height="26" fill="${pl}"/><rect x="78" y="-14" width="9" height="28" fill="${k}"/><path d="M87 0h40M127 -14v28" stroke="${k}" stroke-width="5"/>${e?`<rect x="6" y="-13" width="70" height="26" fill="${c}" stroke="${k}" stroke-width="2.5"/>${T(41,6,e,'style="font-size:15px"')}`:''}</g>`;
+const amp=(x,y,t='lek',s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-9 -58H9V-38Q24 -32 24 -18V48Q24 54 18 54H-18Q-24 54 -24 48V-18Q-24 -32 -9 -38Z" fill="${PL}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -44H9" stroke="${k}" stroke-width="3.5"/><rect x="-24" y="-8" width="48" height="36" fill="${PO}" stroke="${k}" stroke-width="3"/>${T(0,16,t,'style="font-size:16px"')}</g>`;
+const aplik=(x,y)=>`<g transform="translate(${x} ${y}) rotate(-24)"><rect x="-56" y="-10" width="78" height="20" rx="8" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M22 -16H46Q54 0 46 16H22Z" fill="${RO}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/></g>`;
+const stol=(y,x=20,w=370)=>`<rect x="${x}" y="${y}" width="${w}" height="18" rx="6" fill="#a9c9dc" stroke="${k}" stroke-width="4"/><path d="M${x+26} ${y+20}v44M${x+w-26} ${y+20}v44" stroke="${k}" stroke-width="7" stroke-linecap="round"/>`;
+const CO=[{A:'antyseptyk',B:'kontrast'},{A:'kontrast',B:'antyseptyk'}];
+const wybor=s=>{const c=CO[s.r];
+if(s.po==='amp')return rama(330,'Lek nabrany prosto z ampułki do podpisanej strzykawki. Na stole nie ma miseczek.',`${amp(84,150,'lek',1.25)}<path d="M126 150h30m-12 -11l13 11 -13 11" fill="none" stroke="${k}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>${strz(214,150,0,'lek',PO,PL,1.12)}${stol(230)}${ety(205,54,'widać nazwę',TE,150)}`);
+if(s.po==='woz')return rama(330,'Dwie takie same miseczki na dwóch osobnych wózkach. Nadal nie widać, co w nich jest.',`${miska(105,150,1.05)}${miska(305,150,1.05)}${stol(216,30,150)}${stol(216,230,150)}${T(105,116,'?','style="font-size:34px"')}${T(305,116,'?','style="font-size:34px"')}${ety(205,54,'osobno, ale takie same',CZ,222)}`);
+if(s.po==='pod')return rama(330,'Dwie miseczki z podpisami. Płyny nadal stoją otwarte.',`${miska(115,140,1.15)}${miska(295,140,1.15)}${stol(212)}${ety(115,180,'kontrast',PO,96)}${ety(295,180,'antyseptyk',PO,104)}${ety(205,54,'podpisane, ale otwarte',CZ,226)}`);
+return rama(330,`Dwie takie same miseczki, A i B. ${s.w?`Strzykawka nabrana z ${s.w}. Okazuje się, że był tam ${c[s.w]}.`:'Płyny wyglądają identycznie.'}`,`${s.w?strz(s.w==='A'?115:295,86,-90,'',PO,PL,.52):''}${miska(115,140,1.15)}${miska(295,140,1.15)}${stol(212)}${['A','B'].map((n,i)=>{const x=115+i*180;return s.w?ety(x,180,c[n],c[n]==='antyseptyk'?CZ:TE,104):`<circle cx="${x}" cy="180" r="17" fill="#fff" stroke="${k}" stroke-width="4"/>${T(x,187,n)}`}).join('')}`)};
+const PYT=[{t:'Skąd nabierasz lek?',o:[['mis','Przelewam do miseczki, będzie szybciej',0],['pro','Prosto z ampułki do strzykawki',1],['res','Z resztki w strzykawce na stole',0]]},
+{t:'Podasz go za kilka minut. Co teraz?',o:[['ety','Naklejam etykietę, zanim odłożę',1],['obo','Kładę strzykawkę obok ampułki',0],['pam','Odkładam i pamiętam, co w niej jest',0]]},
+{t:'Czas podać lek. Na stole są trzy strzykawki.',o:[['bli','Biorę tę, która leży najbliżej',0],['czy','Czytam etykiety na głos i biorę lek',1],['sam','Biorę tę bez etykiety, to na pewno ta',0]]}];
+const ZA_={mis:'W miseczce lek traci nazwę. Za chwilę nikt nie będzie pewny, co tam jest.',res:'Nie wiadomo, co to za płyn ani jak długo leży.',obo:'Ampułka może się przesunąć albo trafić do kosza. Zostanie strzykawka bez nazwy.',pam:'Ktoś cię zawoła, stół się zmieni, a strzykawka zostanie bez podpisu.',bli:'Miejsce na stole to nie nazwa. Ktoś mógł je przesunąć.',sam:'Bez etykiety nikt nie wie, co jest w środku. Taką strzykawkę się usuwa.'};
+const lek=s=>{const q=s.q;return rama(330,q===0?'Ampułka z podpisem i pusta strzykawka.':q===1?'Strzykawka z lekiem, jeszcze bez etykiety, obok ampułka.':q===2?'Trzy strzykawki: dwie podpisane, jedna bez etykiety.':'Podpisana strzykawka z lekiem gotowa do podania.',q===0?`${amp(92,150,'lek',1.25)}${strz(196,150,0,'',PO,'#fff',1.15)}${stol(232)}${ety(205,54,'lek jest w ampułce','#fff',190)}`
+:q===1?`${amp(76,164,'lek',1)}${strz(196,150,0,'',PO,PL,1.15)}${stol(232)}<rect x="202" y="133" width="82" height="34" fill="none" stroke="${CZ}" stroke-width="3.5" stroke-dasharray="7 6"/>${ety(205,54,'na strzykawce nie ma nazwy',CZ,254)}`
+:q===2?`<rect x="24" y="26" width="362" height="276" rx="20" fill="#d3e6ee" stroke="${k}" stroke-width="4"/>${strz(156,84,0,'sól','#fff',PL,1.2)}${strz(156,164,0,'lek',PO,PL,1.2)}${strz(156,244,0,'',PO,PL,1.2)}${T(60,91,'1')}${T(60,171,'2')}${T(60,251,'3')}`
+:`${strz(130,136,0,'lek',PO,PL,1.5)}${stol(232)}<circle cx="205" cy="62" r="24" fill="${TE}"/><path d="M194 62l8 9 15 -18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>`)};
+const ZAB={amp:['Lek','w miseczce','prosto z ampułki'],ety:['Strzykawki','bez podpisu','z etykietą'],zab:['Antyseptyk po odkażeniu','zostaje na stole','zabrany z sali'],kol:['Rodzaj antyseptyku','przezroczysty płyn','barwiony, w aplikatorze']};
+const stolik=z=>rama(300,`Stół zabiegowy. ${z.amp?'Lek w ampułce.':'Lek w otwartej miseczce.'} ${z.ety?'Strzykawki podpisane.':'Strzykawki bez podpisu.'} ${z.zab?'Antyseptyku nie ma na stole.':z.kol?'Na stole leży aplikator z barwionym antyseptykiem.':'Na stole stoi miseczka z przezroczystym antyseptykiem.'}`,`<rect x="24" y="22" width="362" height="250" rx="20" fill="#d3e6ee" stroke="${k}" stroke-width="4"/>
+${z.amp?amp(100,106,'lek',1.08):`${miska(100,98,1)}`}${z.zab?`<rect x="238" y="54" width="136" height="98" rx="12" fill="none" stroke="#6d8792" stroke-width="4" stroke-dasharray="9 8"/>${T(306,98,'antyseptyk','style="font-size:16px"')}${T(306,122,'zabrany','style="font-size:16px"')}`:z.kol?aplik(306,116):miska(306,96,1)}
+${strz(80,218,0,z.ety?'lek':'',PO,PL,.88)}${strz(258,218,0,z.ety?'sól':'','#fff',PL,.88)}
+${T(100,66,z.amp?'':'?','style="font-size:30px"')}${T(306,66,z.zab||z.kol?'':'?','style="font-size:30px"')}`);
+const sim={start:()=>({f:0,r:0,w:'',bylo:[],po:'',q:0,a:'',z:{amp:0,ety:0,zab:0,kol:0}}),
+act(s,t){
+ if(s.f===0&&(t==='A'||t==='B')&&!s.w&&!s.po){s.w=t;s.bylo.push(CO[s.r][t])}
+ else if(s.f===0&&t==='raz'&&s.w&&!s.r){s.r=1;s.w=''}
+ else if(s.f===0&&['pod','woz','amp'].includes(t)&&s.r===1&&s.bylo.length===2&&s.po!=='amp')s.po=t;
+ else if(t==='prz'&&s.f===0&&s.po==='amp')s.f=1;
+ else if(s.f===1&&s.q<3&&PYT[s.q].o.some(o=>o[0]===t)){if(PYT[s.q].o.find(o=>o[0]===t)[2]){s.q++;s.a=''}else s.a=t}
+ else if(t==='sto'&&s.f===1&&s.q===3)s.f=2;
+ else if(s.f===2&&s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ $('pic0').innerHTML=rama(250,'Dwie takie same miseczki z przezroczystym płynem, bez podpisów.',`${miska(115,92,1.2)}${miska(295,92,1.2)}${stol(168)}${T(115,54,'?','style="font-size:36px"')}${T(295,54,'?','style="font-size:36px"')}`);
+ const f=s.f,z=s.z,ile=Object.values(z).filter(x=>!x).length,ot=(z.amp?0:1)+(z.zab||z.kol?0:1),c=s.w?CO[s.r][s.w]:'',dwa=s.bylo.length===2;
+ $('pic1').innerHTML=f===0?wybor(s):f===1?lek(s):stolik(z);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=f===0?(dwa?'Co naprawdę usuwa ryzyko?':'W której jest kontrast?'):f===1?(s.q<3?PYT[s.q].t:'Lek gotowy do podania'):'Zostaw na stole tylko to, co ma nazwę';
+ $('opis').textContent=f===0?(dwa?'Dwie próby, dwa razy bez pewności. Wybierz pomysł.':s.r?'Ktoś mógł przestawić miseczki. Spróbuj jeszcze raz.':'Lekarz prosi o kontrast. Nabierz go do strzykawki.'):f===1?(s.q<3?'Krok '+(s.q+1)+' z 3. Teraz robisz to bez miseczek.':'Trzy kroki i nazwa się nie zgubiła.'):'Włączaj zmiany i patrz, które płyny można jeszcze pomylić.';
+ const w=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f===0){if(s.po){w(1,'Otwarte miseczki',s.po==='amp'?'0':'2',s.po==='amp'?'g':'b');w(2,'Nazwa na płynie',s.po==='woz'?'brak':s.po==='pod'?'na miseczce':'na strzykawce',s.po==='amp'?'g':s.po==='woz'?'b':'')}
+  else{w(1,'W strzykawce',c||'?',c==='antyseptyk'?'b':'');w(2,'Skąd to wiesz?','zgaduję','b')}}
+ else if(f===1){w(1,'Kroki',s.q+' z 3',s.q===3?'g':'');w(2,'Nazwa leku',s.q===0?'na ampułce':s.q===1?'nie na strzykawce':'na etykiecie',s.q===1?'b':s.q>1?'g':'')}
+ else{w(1,'Otwarte płyny',String(ot),ot?'b':'g');w(2,'O pomyłkę',ile===0?'dużo trudniej':ile===4?'bardzo łatwo':'nadal można',ile===0?'g':'b')}
+ $('kom').textContent=f===0?(s.po?{pod:'Lepiej niż bez podpisu. Płyn nadal stoi otwarty: może się zanieczyścić, a ktoś może nabrać go z niewłaściwej miseczki. Alert każe zrezygnować z miseczek.',woz:'Tak stało w jednym ze zgłoszeń: antyseptyk na osobnym wózku. I tak prawie doszło do pomyłki.',amp:'Tak. Lek ani na chwilę nie traci nazwy, a na stole nie ma czego pomylić.'}[s.po]
+   :c?(c==='antyseptyk'?'To był antyseptyk. Czy coś go zdradzało? Nic.':'To był kontrast. Udało się, ale tylko przypadkiem.')+(dwa?' Jak sprawić, żeby nikt nie musiał zgadywać?':'')
+   :'Obie wyglądają tak samo. Na żadnej nie ma podpisu.')
+  :f===1?(s.a?ZA_[s.a]+' Wybierz inaczej.':['Na ampułce jest nazwa. Nie zgub jej po drodze.','Dobrze. Nazwa jest jeszcze na ampułce, ale już nie na strzykawce.','Dobrze, strzykawka jest podpisana. Mija kilka minut.','Dobrze. Bierzesz strzykawkę z nazwą leku. Tej bez etykiety nie podajesz.'][s.q])
+  :ile===4?'Dwie otwarte miseczki i dwie strzykawki bez nazwy. Każdą z tych rzeczy można pomylić.'
+  :ile===0?'Każdy płyn na stole ma nazwę, a antyseptyk zniknął przed pierwszym lekiem.'
+  :!z.amp?'Lek nadal stoi w miseczce i nie ma nazwy. Od tego warto zacząć.'
+  :!z.ety?'Lek jest w ampułce, ale strzykawki nadal nie mają nazw.'
+  :!z.zab?(z.kol?'Barwiony aplikator trudno pomylić z lekiem. Po odkażeniu skóry i tak go zabierz.':'Leki są podpisane. Przezroczysty antyseptyk nadal stoi w zasięgu ręki.')
+  :'Leki są podpisane, a antyseptyku nie ma. Przy następnym odkażaniu znów pojawi się jednak przezroczysty płyn.';
+ const b=(t,x)=>`<button data-t="${t}">${x}</button>`;
+ const v=f===0?(s.po==='amp'?'':dwa?b('pod','Podpisać obie miseczki')+b('woz','Postawić je na osobnych wózkach')+b('amp','Nabrać lek prosto z ampułki'):s.w?'':'<div class="para">'+b('A','Miseczka A')+b('B','Miseczka B')+'</div>'):f===1&&s.q<3?PYT[s.q].o.map(([t,x])=>b(t,x)).join(''):'';
+ $('wyb').innerHTML=v;$('wyb').hidden=!v;
+ $('ctl').innerHTML=f<2?'':Object.entries(ZAB).map(([n,[a,x,c]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?c:x}</span></button>`).join('');$('ctl').hidden=f<2;
+ $('dalej').innerHTML=f===0&&s.w&&!s.r?'<button class="go" data-t="raz">Spróbuj jeszcze raz</button>':f===0&&s.po==='amp'?'<button class="go" data-t="prz">Przygotuj lek</button>':f===1&&s.q===3?'<button class="go" data-t="sto">Uporządkuj stół</button>':'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!s.bylo.length}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

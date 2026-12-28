@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o żelu do USG</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o niejałowym żelu do USG używanym przed wkłuciem. Uczestnik wybiera żel, zagląda pod mikroskop i sprawdza, co igła wnosi do żyły, potem dobiera żel w pięciu sytuacjach i zmienia zasady na oddziale. Krótki test i pytania o własny oddział. Jasnoturkusowe tło, pięć kroków u góry. Szkolenie, e-learning, zakażenia szpitalne, wkłucie pod kontrolą USG, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#aee9d8}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#0c4a3f;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#0c4a3f;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='35',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Butelka żelu była nowa. W&nbsp;środku były już bakterie</h1>
+      <p>W&nbsp;jednym szpitalu w&nbsp;USA w&nbsp;dwa miesiące u&nbsp;ośmiu pacjentów wykryto tę samą, nietypową bakterię.</p>
+      <p>Trop prowadzi do zwykłego żelu do USG. Bakterie rosną z&nbsp;8 na 13 sprawdzonych butelek. Żadna nie była wcześniej otwarta.</p>
+      <p><strong>Co najmniej siedmioro z&nbsp;tych pacjentów miało zabieg pod kontrolą USG. Zwykłego żelu używano na przykład do szukania żyły. Potem igła przechodziła przez to samo miejsce.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Chcesz znaleźć żyłę pod kontrolą USG. Przy aparacie stoi tylko nowa butelka zwykłego żelu. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Zobacz, co wnosi igła</button></div>
+    <p class="note">Zdarzenie z&nbsp;2021 roku opisało CDC, amerykańska agencja zdrowia publicznego. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista do spraw zakażeń szpitalnych.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Zrób wkłucie</li><li>Dobierz żel</li><li>Zmień zasady</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunek jest uproszczony. Prawdziwych bakterii nie widać, a&nbsp;zanieczyszczony żel może wyglądać zupełnie zwyczajnie.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Żel zostaje na skórze, a&nbsp;igła idzie przez niego</h2>
+    <div class="cmp">
+      <div><b>Zwykły żel z&nbsp;butelki</b><div><i>może zawierać bakterie</i><i>zostaje na skórze</i><i class="x">igła może wnieść je do ciała</i></div></div>
+      <div><b>Jałowy żel jednorazowy</b><div><i>otwarty dla jednego pacjenta</i><i>sam nie wnosi bakterii</i><i>skórę i&nbsp;tak trzeba odkazić</i></div></div>
+    </div>
+    <p>Przy badaniu przez zdrową skórę zwykły żel zwykle wystarcza. Jałowy jest potrzebny, gdy w&nbsp;tym miejscu wejdzie igła albo gdy skóra jest uszkodzona. Są też inne sytuacje, wypisane niżej.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Butelka jest nowa i&nbsp;zamknięta”</h3><p>Bakterie były także w&nbsp;nieotwartych butelkach. Żel został zanieczyszczony, zanim trafił do szpitala.</p></div>
+      <div><h3>„I&nbsp;tak odkażę skórę”</h3><p>Żel trudno usunąć do końca. Według CDC ta grupa bakterii jest odporna na część środków odkażających, więc mogły one działać słabiej.</p></div>
+      <div><h3>„Tylko szukam żyły”</h3><p>Igła wchodzi później, ale przez tę samą skórę. Najczęstszym zabiegiem było właśnie wkłucie do żyły obwodowej: 59 ze 103.</p></div>
+      <div><h3>„Na etykiecie jest »bakteriostatyczny«”</h3><p>CDC pisze wprost: „bakteriostatyczny” lub „z&nbsp;konserwantem” to nie to samo co jałowy.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>119</b>zakażeń w&nbsp;10&nbsp;stanach powiązano z&nbsp;tą samą bakterią. W&nbsp;106 przypadkach wykryto ją we krwi.</div>
+    <div><b>103 ze 109</b>chorych, o&nbsp;których były takie dane, miało w&nbsp;szpitalu zabieg z&nbsp;nakłuciem skóry pod kontrolą USG.</div>
+  </div></div>
+  <div class="in" style="padding-bottom:0"><p style="margin:0">Objawy zakażenia miało 59 z&nbsp;87 pacjentów, o&nbsp;których były takie dane. Zmarło 14 ze 102 pacjentów o&nbsp;znanym losie. Przyczynę śmierci znano u&nbsp;10, a&nbsp;zakażeniu tą bakterią przypisano dwie. CDC zastrzega też, że część dodatnich posiewów mogła wynikać z&nbsp;zabrudzenia próbki żelem, a&nbsp;nie z&nbsp;zakażenia.</p></div>
+  <div class="in two top">
+    <div><h2 class="m">Zanim nakłujesz pod kontrolą USG</h2>
+    <ul class="lista"><li><strong>Weź jałowy żel jednorazowy</strong> już do szukania miejsca, a&nbsp;nie dopiero do samego nakłucia.</li><li><strong>Szukaj napisu „jałowy” lub „sterile”.</strong> Uwaga: „niejałowy”, „non-sterile” i&nbsp;przekreślony znak STERILE znaczą coś odwrotnego.</li><li><strong>Odkaź skórę jak zwykle</strong> przed tym zabiegiem. Jałowy żel tego nie zastępuje.</li><li><strong>Osłona na głowicę:</strong> w&nbsp;miarę możliwości z&nbsp;jałowym żelem także w&nbsp;środku.</li></ul>
+    <h2 class="m" data-zwin style="margin-top:28px">Jałowy żel także bez igły</h2>
+    <ul class="lista"><li><strong>Skóra jest uszkodzona</strong> albo obok jest świeża rana.</li><li><strong>Głowica dotyka błony śluzowej,</strong> na przykład w&nbsp;USG przezpochwowym lub przezprzełykowym.</li><li><strong>Badasz tuż obok wkłucia</strong> lub cewnika.</li><li><strong>Nakłucie jest planowane</strong> w&nbsp;tym miejscu w&nbsp;ciągu 24&nbsp;godzin.</li><li><strong>Pacjent leży na intensywnej terapii</strong> albo ma ciężko obniżoną odporność.</li></ul>
+    <p>Pierwszy punkt zaleca CDC. Cała lista pochodzi od UKHSA, brytyjskiej agencji zdrowia publicznego, która dodaje jeszcze niektóre porody.</p>
+    <h2 class="m" data-zwin style="margin-top:28px">Gdy używasz butelki</h2>
+    <ul class="lista"><li>Nie dolewaj. Pustą wyrzuć.</li><li>Końcówką nie dotykaj skóry ani głowicy. Zamykaj butelkę po użyciu.</li><li>Pacjent w&nbsp;izolacji kontaktowej? Po badaniu wyrzuć butelkę.</li><li>Po każdym badaniu usuń cały żel ze skóry.</li></ul></div>
+    <div><h2 class="m">Gdy zwykły żel jest już na skórze</h2>
+    <ul class="lista"><li><strong>Nie wkłuwaj się przez żel.</strong> Usuń go w&nbsp;całości.</li><li><strong>Dopiero potem odkaź skórę</strong> tak jak zwykle przed tym zabiegiem i&nbsp;poczekaj, aż wyschnie.</li><li><strong>Głowica też jest w&nbsp;zwykłym żelu.</strong> Zetrzyj go, zdezynfekuj głowicę zgodnie z&nbsp;instrukcją i&nbsp;załóż nową osłonę.</li><li><strong>Dalej używaj jałowego żelu.</strong></li><li><strong>Pilnego wkłucia nie opóźniaj</strong> z&nbsp;powodu braku saszetki: usuń cały żel, odkaź skórę i&nbsp;działaj.</li></ul>
+    <p>CDC opisuje tak sytuację, gdy zwykłego żelu użyto niechcący, bo zabiegu nikt nie planował. UKHSA dodaje, że taki żel nie powinien opóźniać zabiegu. To wyjście awaryjne, a&nbsp;nie zwykły sposób pracy.</p>
+    <h2 class="m" style="margin-top:28px">Gdy wkłucie już było</h2>
+    <ul class="lista"><li><strong>Powiedz lekarzowi</strong> i&nbsp;zapisz to w&nbsp;dokumentacji. O&nbsp;zmianie wkłucia decyduje lekarz.</li><li><strong>Gorączka, dreszcze, szybkie tętno, ból lub zaczerwienienie w&nbsp;miejscu nakłucia?</strong> Od razu wołaj lekarza i&nbsp;powiedz o&nbsp;żelu.</li><li><strong>Pobierasz krew na posiew?</strong> Nie rób tego przez skórę z&nbsp;resztkami żelu. Wynik może być fałszywie dodatni.</li><li><strong>W&nbsp;posiewie jest Burkholderia lub inna nietypowa bakteria, choćby u&nbsp;jednego pacjenta?</strong> Daj znać zespołowi kontroli zakażeń. Odłóż butelkę i&nbsp;inne z&nbsp;tej serii, nie używaj ich i&nbsp;zapisz numer.</li></ul>
+    <p>Rady „Gdy wkłucie już było” są nasze.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3 data-zwin>To się powtórzyło</h3><p>W&nbsp;latach 2024–2025 CDC badało inną bakterię w&nbsp;niejałowym żelu innego producenta. Do 8&nbsp;maja 2025 roku wiedziało o&nbsp;40 próbkach, głównie z&nbsp;krwi, z&nbsp;czterech stanów i&nbsp;dwóch innych krajów. Większość tych pacjentów prawdopodobnie nie była naprawdę zakażona. Fałszywy wynik też szkodzi: może prowadzić do zbędnego leczenia antybiotykiem.</p></div>
+    <div class="pl" style="margin-top:16px"><h3>W&nbsp;Polsce</h3><p>Nie sprawdziliśmy, czy te partie żelu trafiły do polskich szpitali. Zasada dotyczy jednak każdego niejałowego żelu. Sprawdźcie, czy przy waszym aparacie USG leżą jałowe saszetki.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Będzie igła? Jałowy żel</b>już do szukania żyły</li><li><b>Nowa butelka to nie jałowa</b>czytaj etykietę</li><li><b>Zwykły żel na skórze?</b>usuń cały, odkaź, oczyść głowicę</li><li><b>Pilne wkłucie?</b>brak saszetki go nie opóźnia</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenie, liczby i&nbsp;zalecenia: <a href="https://www.cdc.gov/mmwr/volumes/71/wr/mm7148a3.htm">CDC, MMWR 71(48), „Outbreak of Burkholderia stabilis Infections Associated with Contaminated Nonsterile, Multiuse Ultrasound Gel”</a>, 2 grudnia 2022.</p>
+    <p>Późniejsze zdarzenie i&nbsp;znaczenie napisów na etykiecie: <a href="https://www.cdc.gov/healthcare-associated-infections/bulletins/outbreak-ultrasound-gel.html">CDC, „Alert: Use Only Sterile Ultrasound Gel for Percutaneous Procedures”</a>, 13 maja 2025, przejrzany 15 grudnia 2026.</p>
+    <p>Kiedy jałowy żel jest potrzebny bez nakłucia i&nbsp;co przy pilnym zabiegu: <a href="https://www.gov.uk/government/publications/ultrasound-gel-good-infection-prevention-practice/good-infection-prevention-practice-using-ultrasound-gel">UKHSA, „Good infection prevention practice: using ultrasound gel”</a>, 30 stycznia 2025, na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. UKHSA nie zatwierdziło tej lekcji.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść źródeł: słowa w&nbsp;cudzysłowach przy pułapkach, sytuacje w&nbsp;ćwiczeniu i&nbsp;teście, uwaga o&nbsp;napisie „niejałowy”, czekanie, aż skóra wyschnie, czyszczenie głowicy w&nbsp;trakcie zabiegu, namnażanie się bakterii w&nbsp;dolewanej butelce oraz lista „Gdy wkłucie już było”.</p>
+    <p>Źródło: CDC, amerykańska agencja zdrowia publicznego. Oryginał jest dostępny za darmo na stronie <a href="https://www.cdc.gov/">cdc.gov</a> i&nbsp;<a href="https://www.cdc.gov/other/agencymaterials.html">wolno z&nbsp;niego korzystać</a>. Nie oznacza to, że CDC, amerykański resort zdrowia (HHS) lub rząd USA popiera lub poleca tę lekcję. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. CDC go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista do spraw zakażeń szpitalnych. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="specjalista do spraw zakażeń szpitalnych" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'35',lista:'Żel do USG: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: podejdźcie do aparatu USG i zobaczcie, ile czasu zajmuje znalezienie jałowego żelu.',
+odprawa:`W 2021 roku w USA powiązano 119 zakażeń z niejałowym żelem do USG. Część wyników mogła wynikać z zabrudzenia próbki. Bakterie były nawet w nieotwartych butelkach. Igła prawdopodobnie wnosiła je z żelem do ciała.
+
+Prosimy o cztery rzeczy:
+1. Będzie nakłucie pod kontrolą USG? Bierzemy jałowy żel jednorazowy już do szukania miejsca. Skórę i tak odkażamy.
+2. Czytamy etykietę. „Bakteriostatyczny” lub „z konserwantem” nie znaczy „jałowy”.
+3. Zwykły żel jest już na skórze? Usuwamy go w całości, odkażamy skórę i czyścimy głowicę. Pilnego wkłucia nie opóźniamy.
+4. Butelek nie dolewamy. Pustą wyrzucamy i bierzemy nową.
+
+Gdzie u nas leżą jałowe saszetki z żelem?`};
+const QS=[
+ {o:[['Używam butelki, bo jest nowa i zamknięta',0,'Nowa nie znaczy jałowa.','W opisanym zdarzeniu bakterie były także w nieotwartych butelkach.'],
+     ['Szukam żyły ze zwykłym żelem, a potem wkłuwam się obok',0,'Żel sięga dalej, niż widać.','Igła nadal może przejść przez skórę z resztkami żelu.'],
+     ['Proszę o jałowy żel jednorazowy, zanim zacznę',1,'Tak.','Jest potrzebny już do szukania żyły. Ale pilnego wkłucia nie opóźniaj: usuń cały zwykły żel, odkaź skórę i działaj.']]},
+ {q:'Kiedy zwykły żel z butelki wystarczy?',
+  o:[['Gdy igłę wbijam dopiero po odłożeniu głowicy',0,'Żel zostaje na skórze.','Nie liczy się to, kiedy odkładasz głowicę, tylko którędy przejdzie igła.'],['Gdy badam przez zdrową skórę, bez nakłucia',1,'Zwykle tak.','Po badaniu usuń cały żel. Wyjątki to między innymi intensywna terapia i ciężko obniżona odporność: tam weź jałowy.'],['Gdy na butelce jest napis „z konserwantem”',0,'To nie znaczy, że żel jest jałowy.','CDC każe traktować taki żel jak niejałowy.']]},
+ {q:'Badasz brzuch ze zwykłym żelem. Nagle trzeba nakłuć to miejsce. Co robisz?',
+  o:[['Usuwam cały żel, a potem odkażam skórę',1,'Tak.','Kolejność jest ważna. Zanim znów przyłożysz głowicę, oczyść ją ze zwykłego żelu i weź jałowy.'],['Odkażam skórę przez cienką warstwę żelu',0,'Środek może nie dotrzeć do skóry.','Najpierw trzeba usunąć żel.'],['Przecieram żel gazikiem i od razu nakłuwam',0,'Samo wytarcie nie wystarczy.','Po usunięciu żelu skórę trzeba jeszcze odkazić.']]},
+ {q:'Butelka z żelem przy aparacie jest pusta. Co z nią robisz?',
+  o:[['Dolewam żelu z dużego pojemnika',0,'Nie wolno dolewać.','W starej butelce mogły zostać bakterie i dalej się namnażać.'],['Wyrzucam ją i biorę nową',1,'Tak.','Nowa też nie jest jałowa. Do nakłuć nadal potrzebna jest saszetka.'],['Myję ją, suszę i napełniam jeszcze raz',0,'Butelka jest do jednego napełnienia.','W domowy sposób jej nie wyjałowisz.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',ZA='osoba, która zamawia materiały',ZZ='zespół kontroli zakażeń',SZ='osoba odpowiedzialna za szkolenia';
+const CH=[['Czy przy każdym aparacie USG leży jałowy żel jednorazowy?',OD],['Czy zestaw do wkłucia pod kontrolą USG ma w środku jałowy żel i osłonę na głowicę?',ZA],['Czy wszyscy, którzy używają USG, wiedzą, kiedy potrzebny jest jałowy żel?',SZ],['Czy puste butelki po żelu wyrzucamy, a nie dolewamy do nich?',OD],['Czy zapisujemy lub umiemy ustalić numer serii żelu, gdy pojawi się podejrzenie zakażenia?',ZZ],['Czy ktoś odbiera komunikaty o wycofaniu żelu i przekazuje je oddziałom?',ZA]];
+
+// Ćwiczenie. f: 0 wkłucie, 1 pięć sytuacji, 2 oddział. g = żel ('' | but | sas), w = usunięty i odkażona skóra, i = igła w żyle, l = powiększenie
+// zle = widziano bakterie w żyle, dob = widziano wkłucie z jałowym żelem, n = numer sytuacji, o = odpowiedź, ok = trafne, z = zmiany
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y=36)=>`<rect x="45" y="${y-22}" width="320" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(n,ile,o,y=312)=>Array.from({length:ile},(_,i)=>`<circle cx="${205-(ile-1)*16+i*32}" cy="${y}" r="9" fill="${i<n||(i===n&&o)?k:'#fff'}" stroke="${k}" stroke-width="3.5"/>`).join('');
+const karty=(l,z)=>l.map(([n,a,b,c],i)=>`<g transform="translate(208 ${22+i*76})"><rect width="182" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(91,26,a,15)}${T(91,51,z[n]?c:b,19,z[n]?TE:CZ)}</g>`).join('');
+const osoba=(x,y,n,{bl=0,w=0,wl='#5a3b24',s=1}={})=>`<g transform="translate(${x} ${y}) scale(${s})" ${bl?'opacity=".38"':''}><path d="M-56 76V52Q-56 22 -24 20H24Q56 22 56 52V76Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-8" r="28" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M-28 -12Q-24 -38 0 -38T28 -12Q14 -24 0 -24T-28 -12Z" fill="${wl}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -8h0.1M9 -8h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 6H7" stroke="${k}" stroke-width="3" stroke-linecap="round"/>${T(0,58,n,24)}${w?wir(-38,56,.9)+wir(36,46,.75)+wir(38,66,.6):''}</g>`;
+const wir=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -11V11M-11 0H11M-8 -8L8 8M8 -8L-8 8" stroke="${CZ}" stroke-width="3" stroke-linecap="round"/><circle r="6.5" fill="${CZ}"/></g>`;
+const ZE='#8ed3f2',MI='#f6b7a2',ZY='#7d9bd8';
+const bak=l=>l.map(([x,y,r=0])=>`<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-7" y="-4" width="14" height="8" rx="4" fill="${CZ}" stroke="#5e1202" stroke-width="1.5"/></g>`).join('');
+const butelka=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-7 -44L-4 -62H4L7 -44Z" fill="#fff" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-20 -30Q-18 -44 0 -44T20 -30V36Q20 42 14 42H-14Q-20 42 -20 36Z" fill="${ZE}" stroke="${k}" stroke-width="4.5"/><rect x="-20" y="-14" width="40" height="28" fill="#fff" stroke="${k}" stroke-width="3"/>${T(0,6,'ŻEL',15)}</g>`;
+const saszetka=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-34 -38H34V38H-34Z" fill="#e3f2f1" stroke="${TE}" stroke-width="4.5" stroke-linejoin="round"/><path d="M-34 -26H34" stroke="${TE}" stroke-width="3" stroke-dasharray="5 4"/>${T(0,2,'JAŁOWY',14.5,TE)}${T(0,21,'żel',14.5,TE)}</g>`;
+const glowica=(x,y)=>`<g transform="translate(${x} ${y})"><path d="M0 -82Q-4 -112 -26 -126" stroke="${k}" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M-15 -84H15L20 -34L34 -20V0H-34V-20L-20 -34Z" fill="#dfe6ea" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M-34 -8H34" stroke="${k}" stroke-width="4"/></g>`;
+const skora=(h,y=170)=>`<rect x="6" y="${y+20}" width="398" height="${h-y-26}" fill="${MI}"/><rect x="6" y="${y}" width="398" height="22" fill="${SK}"/><path d="M6 ${y}H404M6 ${y+22}H404" stroke="${k}" stroke-width="4"/>`;
+const igla=(x,y,x2,y2)=>{const a=Math.atan2(y2-y,x2-x)*180/Math.PI,d=Math.hypot(x2-x,y2-y);return `<g transform="translate(${x} ${y}) rotate(${a})"><path d="M0 0H${d}" stroke="${k}" stroke-width="7"/><path d="M2 0H${d-3}" stroke="#e8eef1" stroke-width="3"/><rect x="-34" y="-10" width="38" height="20" rx="5" fill="#f0a35a" stroke="${k}" stroke-width="4"/></g>`};
+// wkłucie: g żel, w usunięty, i igła, l powiększenie
+const wkl=({g,w,i,l})=>{const zel=g&&!w,zly=g==='but',vis=zly&&!w&&(l||i);return `${skora(336)}<path d="M6 244H404V288H6Z" fill="${ZY}"/><path d="M6 244H404M6 288H404" stroke="${k}" stroke-width="4"/>${T(66,272,'żyła',17,'#fff')}
+${zel&&!i?`<path d="M124 194L96 288H204L176 194Z" fill="#fff" opacity=".35"/>`:''}
+${zel?`<path d="M44 170Q46 150 84 152Q150 142 214 152Q286 146 306 170Z" fill="${ZE}" opacity=".85" stroke="${k}" stroke-width="4"/>`:''}
+${!i&&zel?glowica(150,156):''}
+${g?(zly?butelka(58,86,.95):saszetka(62,86,1)):''}
+${i?igla(330,64,236,264):igla(352,46,322,112)}
+${w?`${T(150,140,'skóra odkażona',17,TE)}<path d="M60 160H290" stroke="${TE}" stroke-width="5" stroke-dasharray="3 9" stroke-linecap="round"/>`:''}
+${vis?bak([[92,161,20],[126,158,-30],[182,158,40],[222,161,-10],[258,160,30],[284,163,0]]):''}
+${zly&&!w&&i?bak([[268,196,60],[254,226,60],[222,262,10],[196,270,-20],[166,258,30],[140,272,0],[262,274,20]]):''}`};
+const zab=s=>rama(336,`Przekrój skóry i żyły. ${!s.g?'Nie nałożono jeszcze żelu.':s.w?'Zwykły żel usunięto, skóra jest odkażona.':s.g==='but'?'Na skórze jest zwykły żel z butelki.':'Na skórze jest jałowy żel.'} ${s.i?(s.g==='but'&&!s.w?'Igła przeszła przez żel i wniosła bakterie do żyły.':'Igła jest w żyle.'):s.l&&s.g==='but'?'W powiększeniu widać bakterie w żelu.':''}`,wkl(s));
+// sytuacje: opis, czy potrzebny jałowy, wyjaśnienie, rysunek [igła, rana, dopisek]
+const PR=[
+ ['USG brzucha przez zdrową skórę, bez nakłucia',0,'Zwykły żel tu wystarczy. Po badaniu usuń go ze skóry.',[0,0,'zdrowa skóra']],
+ ['Szukasz żyły w USG. Wkłucie zrobisz za chwilę',1,'Jałowy żel jest potrzebny już przy szukaniu, bo zostaje na skórze.',[1,0,'zaraz wkłucie']],
+ ['USG tuż przy świeżej ranie po operacji. Nakłucia nie będzie',1,'CDC zaleca jałowy żel także na uszkodzonej skórze i obok świeżej rany.',[0,1,'świeża rana']],
+ ['Pacjent w izolacji kontaktowej. USG przez zdrową skórę, bez nakłucia',0,'Zwykły żel wystarczy, ale butelkę po badaniu wyrzuć. Jednorazowa saszetka też jest dobrym wyborem.',[0,0,'izolacja']],
+ ['Nakłucie brzucha w USG. Na butelce napis „bakteriostatyczny”',1,'Taki napis nie znaczy, że żel jest jałowy. Weź jałowy żel jednorazowy.',[1,0,'nakłucie brzucha']]];
+const syt=s=>{const p=PR[s.n],o=s.o!==null,[ig,ra,d]=p[3];return rama(336,`Sytuacja ${s.n+1} z 5. ${p[0]}.${o?p[1]?' Potrzebny jest jałowy żel.':' Zwykły żel wystarczy.':''}`,`${skora(300,196)}<rect x="6" y="286" width="398" height="44" fill="#fffef4"/><path d="M6 286H404" stroke="${k}" stroke-width="4"/>
+<path d="M70 196Q74 180 110 181Q150 172 196 181Q226 178 236 196Z" fill="${ZE}" opacity=".85" stroke="${k}" stroke-width="4"/>${glowica(152,186)}
+${ig?igla(270,110,222,176):''}${ra?`<path d="M256 197Q296 222 336 197" fill="#d1495b" stroke="${k}" stroke-width="4"/><path d="M268 190V214M284 190V222M300 190V222M316 190V214" stroke="${k}" stroke-width="4"/>`:''}
+${T(152,262,d,18)}${o?(p[1]?saszetka(346,88,1.15):butelka(346,100,1.05)):`<circle cx="346" cy="88" r="36" fill="#fff" stroke="${k}" stroke-width="4" stroke-dasharray="8 7"/>${T(346,100,'?',34)}`}
+${kropki(s.n,5,o,308)}`)};
+const ZAB={mie:['Jałowy żel','w magazynie','przy aparacie USG'],zes:['Zestaw do wkłucia','bez żelu','z jałowym żelem i osłoną'],but:['Puste butelki','ktoś do nich dolewa','trafiają do kosza'],szk:['Zasady użycia','zna je kilka osób','zna je każdy, kto robi USG']};
+const oddz=z=>rama(340,`Aparat USG na oddziale i cztery zasady. Zrobione zmiany: ${Object.values(z).filter(x=>x).length} z 4.`,`
+<path d="M58 120V232M34 240H86" stroke="${k}" stroke-width="7" stroke-linecap="round"/><rect x="26" y="36" width="78" height="60" rx="8" fill="#17414d" stroke="${k}" stroke-width="5"/><path d="M65 46L44 86Q65 96 86 86Z" fill="#cfe3e8"/><rect x="22" y="102" width="86" height="22" rx="6" fill="#dfe6ea" stroke="${k}" stroke-width="4.5"/>${T(65,262,'aparat USG',15)}
+${z.mie?saszetka(152,64,.86):`<rect x="124" y="32" width="58" height="64" rx="7" fill="none" stroke="${CZ}" stroke-width="4" stroke-dasharray="8 6"/>${T(153,74,'?',26,CZ)}`}
+<g ${z.but?'opacity=".35"':''}>${butelka(152,160,.72)}</g>${z.but?`<path d="M136 132L168 190M168 132L136 190" stroke="${CZ}" stroke-width="6" stroke-linecap="round"/>`:`<path d="M186 104Q176 92 160 110" stroke="${CZ}" stroke-width="5" fill="none"/><path d="M152 118L156 102L168 112Z" fill="${CZ}"/>`}${T(152,214,z.but?'nie dolewamy':'dolewana',15,z.but?TE:CZ)}
+<rect x="118" y="230" width="72" height="38" rx="7" fill="${z.zes?'#ffe9a8':'#fff'}" stroke="${z.zes?k:CZ}" stroke-width="4" ${z.zes?'':'stroke-dasharray="8 6"'}/>${T(154,255,'zestaw',15,z.zes?k:CZ)}
+<rect x="24" y="280" width="164" height="38" rx="8" fill="${z.szk?TE:'#fff'}" stroke="${z.szk?k:CZ}" stroke-width="4" ${z.szk?'':'stroke-dasharray="8 6"'}/>${T(106,305,z.szk?'igła = jałowy żel':'kiedy jałowy?',17,z.szk?'#fff':CZ)}
+${karty([['mie','Jałowy żel','daleko','przy aparacie'],['zes','Zestaw','bez żelu','z żelem'],['but','Butelki','dolewane','do kosza'],['szk','Zasady','zna kilka osób','zna każdy']],z)}`);
+const sim={start:()=>({f:0,g:'',w:0,i:0,l:0,zle:0,dob:0,n:0,o:null,ok:0,z:{mie:0,zes:0,but:0,szk:0}}),
+act(s,t){
+ if(s.f===0){
+  if(t==='but'||t==='sas'){s.g=t;s.w=0;s.i=0;s.l=0}else if(t==='lup'&&s.g)s.l=1;else if(t==='wyt'&&s.g==='but'&&!s.i)s.w=1
+  else if(t==='igl'&&s.g&&!s.i){s.i=1;if(s.g==='but'&&!s.w)s.zle=1;if(s.g==='sas')s.dob=1}else if(t==='syt'&&s.zle&&s.dob)s.f=1}
+ else if(s.f===1){if((t==='tak'||t==='nie')&&s.o===null){s.o=t==='tak'?1:0;if(s.o===PR[s.n][1])s.ok++}else if(t==='nast'&&s.o!==null&&s.n<4){s.n++;s.o=null}else if(t==='zas'&&s.o!==null&&s.n===4)s.f=2}
+ else if(s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ $('pic0').innerHTML=rama(336,'Przekrój skóry i żyły. Igła przeszła przez żel z butelki i wniosła bakterie do żyły.',wkl({g:'but',w:0,i:1,l:1}));
+ const f=s.f,z=s.z,ile=Object.values(z).filter(x=>!x).length,P=PR[s.n],zly=s.g==='but'&&!s.w;
+ $('pic1').innerHTML=f===0?zab(s):f===1?syt(s):oddz(z);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const W=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?(!s.g?'Wybierz żel':s.i?(zly?'Bakterie są w żyle':'Wkłucie zrobione'):'Szukasz żyły'):f===1?'Który żel wybierasz?':'Ułatw dobry wybór';
+ $('opis').textContent=f===0?'Szukasz żyły w USG i chcesz się wkłuć. Sprawdź oba żele.':f===1?P[0]+'.':'Włączaj zmiany i patrz, gdzie jeszcze łatwo o pomyłkę.';
+ if(f===0){W(1,'Na skórze',!s.g?'nic':s.w?'żel usunięty':s.g==='but'?'zwykły żel':'jałowy żel',s.g==='sas'?'g':'');W(2,'Igła wniosła',!s.i?'jeszcze nic':zly?'bakterie z żelu':s.w?'może resztki żelu':'nic z żelu',!s.i?'':zly?'b':s.w?'':'g')}
+ else if(f===1){W(1,'Sytuacja',s.n+1+' z 5');W(2,'Trafnie',s.ok+' z '+(s.n+(s.o===null?0:1)))}
+ else{W(1,'Gotowe',4-ile+' z 4',ile?'':'g');W(2,'Luki',ile?''+ile:'brak znanych',ile?'b':'g')}
+ $('kom').textContent=f===0?(!s.g?'Oba żele wyglądają tak samo: są przezroczyste i czyste.'
+   :s.i?(zly?'Żel był zanieczyszczony już w butelce. Igła przeszła przez niego prosto do żyły.'+(s.dob?'':' Sprawdź teraz jałowy żel.'):s.w?'Ryzyko jest mniejsze, ale nie znika: żel trudno usunąć do końca, a ta bakteria znosi część środków odkażających.'+(s.zle?s.dob?'':' Sprawdź jeszcze jałowy żel.':' Zobacz też, co się dzieje bez usunięcia żelu: wybierz butelkę i od razu wkłuj igłę.'):'Jałowy żel nie wniósł bakterii. Skórę przed wkłuciem i tak trzeba odkazić.'+(s.zle?'':' Zobacz też zwykły żel: wybierz butelkę i od razu wkłuj igłę.'))
+   :s.w?'Najpierw żel, potem odkażanie: to dobra kolejność. Teraz możesz się wkłuć.'
+   :s.l?(s.g==='but'?'W tej butelce są bakterie. Bez mikroskopu nikt by tego nie zauważył.':'W tym żelu nic nie rośnie. Saszetkę otwierasz dla jednego pacjenta.')
+   :s.g==='but'?'Butelka jest nowa, a żel wygląda czysto. Co dalej?':'Saszetka ma napis „jałowy”. Co dalej?')
+  :f===1?(s.o===null?'Wybierz żel do tej sytuacji.':(s.o===P[1]?'Dobrze. ':s.o?'Można, ale nie trzeba. ':'Lepiej inaczej. ')+P[2])
+  :ile===4?'Dziś najłatwiej sięgnąć po zwykłą butelkę.'
+  :ile===0?'Dobry żel jest teraz najbliżej ręki i każdy wie, kiedy go użyć.'
+  :!z.mie?'Po jałowy żel nadal trzeba iść do magazynu.'
+  :!z.zes?'Przy wkłuciu nadal trzeba osobno pamiętać o żelu.'
+  :!z.szk?'Ktoś nadal może użyć zwykłego żelu „tylko do szukania żyły”.'
+  :'W dolewanych butelkach bakterie nadal mogą się namnażać.';
+ pokaz('wyb',f===0?`<div class="para">${B('but','Zwykły z butelki',s.g==='but')}${B('sas','Jałowy z saszetki',s.g==='sas')}</div>${s.g&&!s.i&&!s.w&&!s.l?B('lup','Obejrzyj żel pod mikroskopem'):''}${s.g==='but'&&!s.i&&!s.w?B('wyt','Usuń cały żel i odkaź skórę'):''}${s.g&&!s.i?B('igl','Wkłuj igłę'):''}`:f===1&&s.o===null?`<div class="para">${B('nie','Zwykły wystarczy')}${B('tak','Potrzebny jałowy')}</div>`:'');
+ if(f===2)zmiany(ZAB,z);else pokaz('ctl','');
+ pokaz('dalej',f===0&&s.zle&&s.dob?'<button class="go" data-t="syt">Dobierz żel w pięciu sytuacjach</button>':f===1&&s.o!==null?(s.n<4?'<button class="go" data-t="nast">Następna sytuacja</button>':'<button class="go" data-t="zas">Zmień zasady na oddziale</button>'):'');$('reset').hidden=!f&&!s.g}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

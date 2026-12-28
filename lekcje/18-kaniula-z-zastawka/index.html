@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o kaniuli z zastawką przy odmie prężnej</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o kaniuli z zastawką, przez którą nie wychodzi powietrze przy odmie prężnej. Uczestnik wybiera jedną z trzech podobnych kaniul, zagląda do jej wnętrza i porządkuje szufladę wózka. Krótki test i pytania o własny oddział. Różowofioletowe tło, rysunki klatki piersiowej i kaniuli, pięć kroków u góry. Szkolenie, e-learning, ratownictwo, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#f3a6de}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb b{display:block;font-weight:600;margin-top:4px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#5c1f4f;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#5c1f4f;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='18',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Kaniula jest na miejscu. Powietrze nie wychodzi</h1>
+      <p>Pacjent ma odmę prężną. Uwięzione powietrze zaburza pracę płuc i&nbsp;serca. Trzeba je natychmiast wypuścić, zanim dojdzie do zatrzymania krążenia.</p>
+      <p>Ktoś wbija kaniulę przez ścianę klatki piersiowej i&nbsp;wyjmuje igłę. Wygląda dobrze, a&nbsp;pacjent dalej słabnie.</p>
+      <p><strong>W&nbsp;środku kaniuli zamknęła się zastawka, o&nbsp;której nikt nie wiedział.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Uzupełniasz wózek reanimacyjny. Przyszły nowe kaniule, prawie takie same jak stare. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Wybierz kaniulę z&nbsp;szuflady</button></div>
+    <p class="note">Przed tym ostrzega alert NHS z&nbsp;2020 roku. Problem zgłosił jeden z&nbsp;oddziałów ratunkowych. Alert nie opisuje jednego pacjenta, więc tę scenę ułożyliśmy z&nbsp;zagrożeń, które wymienia. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista medycyny ratunkowej lub anestezjolog.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Wybierz</li><li>Zajrzyj do środka</li><li>Uporządkuj</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunki są uproszczone i&nbsp;nie pokazują miejsca wkłucia. Ta lekcja uczy wyboru sprzętu. Nie uczy zabiegu. Odbarczenie wykonuje tylko osoba do tego przeszkolona i&nbsp;uprawniona.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>To, co chroni przed krwią, zatrzymuje też powietrze</h2>
+    <div class="cmp">
+      <div><b>Do czego służy zastawka w&nbsp;kaniuli</b><div><i>mniej rozlanej krwi</i><i>mniej kontaktu z&nbsp;krwią</i></div></div>
+      <div><b>Co robi przy odmie prężnej</b><div><i class="x">zatrzymuje powietrze</i></div></div>
+    </div>
+    <p>Taka kaniula nazywa się po angielsku <span lang="en">blood control</span> albo <span lang="en">closed system</span>. Zastawka zamyka się po wyjęciu igły. Otwiera ją dopiero podłączenie linii do wlewu albo strzykawki z&nbsp;końcówką <span lang="en">Luer-lock</span>. Do żyły to dobre rozwiązanie. Do odbarczenia odmy bez dodatkowego sprzętu się nie nadaje.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>Prawie nie widać różnicy</h3><p>Kaniula z&nbsp;zastawką bardzo przypomina zwykłą, także zwykłą z&nbsp;osłoną igły.</p></div>
+      <div><h3>„Jest założona, więc działa”</h3><p>Pacjent szybko się pogarsza, a&nbsp;zespół może szukać innej przyczyny. Tymczasem kaniula jest zamknięta.</p></div>
+      <div><h3>Druga igła też jest ryzykiem</h3><p>Alert ostrzega, że kolejne nakłucie może poważnie uszkodzić płuco, gdy zacznie się ono rozprężać. To nie zakaz. Osoba prowadząca musi jednak wiedzieć, co się stało z&nbsp;pierwszą kaniulą.</p></div>
+      <div><h3>Zmiana zaczyna się w&nbsp;magazynie</h3><p>Nowy rodzaj trafia do szuflady przy zwykłym uzupełnianiu. Osoba przy pacjencie może się o&nbsp;tym nie dowiedzieć.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>3 mln</b>kaniul z&nbsp;zastawką kupiło łącznie w&nbsp;ciągu roku co najmniej 130 organizacji NHS (<span lang="en">trusts</span>).</div>
+    <div><b>?</b>Nie wiadomo, czy i&nbsp;ilu pacjentom to zaszkodziło. Alert wyjaśnia, dlaczego: personel zwykle nie zauważy, że zawiodła kaniula, więc raczej tego nie zgłosi.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Czego wymaga alert</h2>
+    <p>Wszędzie tam, gdzie może być potrzebne odbarczenie, także w&nbsp;karetce:</p>
+    <ul class="lista"><li>kaniule bez zastawki, z&nbsp;osłoną igły, podpisane „do odmy prężnej”</li><li>ostrzeżenie przy kaniulach z&nbsp;zastawką: „nie używać przy odmie prężnej” i&nbsp;wskazówka, gdzie są właściwe</li><li>lista uzupełniania, która rozróżnia oba rodzaje</li><li>informacja dla zespołu i&nbsp;dla osób, które uzupełniają zapasy</li></ul>
+    <p>Wyjątek: jeśli masz specjalny zestaw do odbarczania i&nbsp;cały zespół umie go używać, używaj go dalej. Innym oddziałom alert odradzał wtedy wprowadzanie zestawów, których ludzie nie znają.</p></div>
+    <div><h2 class="m">Gdy pacjent mimo kaniuli słabnie</h2>
+    <ul class="lista"><li><strong>Od razu wezwij pomoc:</strong> w&nbsp;szpitalu zespół reanimacyjny, w&nbsp;karetce wsparcie według waszej procedury.</li><li><strong>Powiedz na głos:</strong> „Ta kaniula może być zamknięta. Jaki to rodzaj?”</li><li>Podaj osobie prowadzącej kaniulę bez zastawki albo zestaw, jeśli zespół umie go używać.</li><li>O&nbsp;następnym kroku decyduje osoba prowadząca, bez zwłoki. Prowadzisz sam? Załóż, że powietrze mogło nie wyjść, i&nbsp;działaj według swojej procedury.</li><li>Nie ma właściwej kaniuli? Powiedz to od razu i&nbsp;wyślij kogoś po najbliższą. Osoba prowadząca może wybrać inną metodę, którą umie wykonać.</li></ul>
+    <p>Kaniula bez zastawki też może zawieść, a&nbsp;odbarczenie jest tylko tymczasowe. Pacjent dalej słabnie? Mów o&nbsp;tym zawsze. Te kroki to nasza podpowiedź, a&nbsp;nie treść alertu.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Nie znaleźliśmy polskiego ostrzeżenia o&nbsp;takich kaniulach. To nie znaczy, że ich nie ma w&nbsp;polskich szpitalach. Nazwy mogą być różne. Sprawdź na opakowaniu lub u&nbsp;dostawcy, czy kaniula ma w&nbsp;środku zastawkę, która zamyka się po wyjęciu igły.</p><p>Według polskiego rozporządzenia ratownik medyczny może samodzielnie odbarczyć odmę prężną przez nakłucie. Rodzaju kaniuli przepis nie podaje.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Zastawka</b>zatrzymuje krew, ale powietrze też</li><li><b>Założona</b>to jeszcze nie znaczy otwarta</li><li><b>Wezwij pomoc i&nbsp;powiedz</b>„ta kaniula może być zamknięta”</li><li><b>Stałe miejsce</b>na właściwe kaniule, z&nbsp;czytelnym napisem</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Opis zagrożenia, liczby i&nbsp;wymagane działania: <a href="https://www.england.nhs.uk/2020/04/blood-control-safety-cannula-and-needle-thoracostomy-for-tension-pneumothorax">alert NatPSA/2020/003/NHSPS z&nbsp;2 kwietnia 2020</a> (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=103498">PDF</a>).</p>
+    <p>Polski kontekst: <a href="https://api.sejm.gov.pl/eli/acts/DU/2025/576/text.pdf">rozporządzenie o&nbsp;medycznych czynnościach ratunkowych</a>, Dz.U. 2025 poz. 576.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: scena z&nbsp;początku, pułapka „Zmiana zaczyna się w&nbsp;magazynie”, przypuszczenie, że zespół może szukać innej przyczyny, pytanie o&nbsp;uzupełnianie wózka, lista „Gdy pacjent mimo kaniuli słabnie”, rada, jak rozpoznać kaniulę z&nbsp;zastawką, i&nbsp;przebieg ćwiczenia.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista medycyny ratunkowej lub anestezjolog. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="specjalista medycyny ratunkowej lub anestezjolog" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'18',lista:'Kaniula z zastawką i odma prężna: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: niech ktoś bez podpowiedzi znajdzie na wózku kaniulę do odmy prężnej.',
+odprawa:`Niektóre nowe kaniule do żył mają w środku zastawkę. Po wyjęciu igły zatrzymuje ona krew, ale powietrze też. Przy odmie prężnej taka kaniula sama nie wypuści powietrza, choć wygląda na dobrze założoną. Brytyjski alert z 2020 roku ostrzega, że kaniule z zastawką są bardzo podobne do zwykłych.
+
+Dlatego dziś trzy prośby:
+1. Sprawdzamy, jakie kaniule leżą na wózku reanimacyjnym i w torbach. Właściwe mają swoje stałe miejsce i napis „do odmy prężnej”. Dopóki ich nie ma, zespół o tym wie i wie, gdzie są najbliższe.
+2. Przychodzi nowy rodzaj kaniul? Zanim trafią do szuflady, sprawdzamy, czy mają zastawkę. Nie mieszamy ich ze zwykłymi.
+3. Jeśli pacjent słabnie mimo założonej kaniuli, od razu wzywamy pomoc i mówimy na głos: „Ta kaniula może być zamknięta”. O następnym kroku decyduje osoba prowadząca.
+
+Odbarczenie wykonuje tylko osoba przeszkolona i uprawniona.`};
+const QS=[
+ {o:[['Dokładam je do szuflady, obok starych kaniul',0,'To właśnie ta pułapka.','W pośpiechu nikt ich nie odróżni. Kaniula z zastawką nie wypuści powietrza przy odmie prężnej.'],
+     ['Sprawdzam, czy mają zastawkę, zanim je dołożę',1,'Tak.','Zajrzyj na opakowanie albo zapytaj dostawcę. Jeśli mają zastawkę, trzymaj je osobno i opisz. Nie wiesz? Nie dokładaj ich, dopóki tego nie ustalisz. Zwykłe kaniule zostają na wózku.'],
+     ['Oddaję je i zamawiam tylko stare kaniule',0,'Nie musisz.','Do żył to dobre rozwiązanie, bo chroni personel przed kontaktem z krwią. Trzeba je tylko oddzielić od kaniul do odmy.']]},
+ {q:'Dlaczego przez kaniulę z zastawką powietrze nie wychodzi po wyjęciu igły?',
+  o:[['Bo wyjęta igła zatyka ją kawałkiem tkanki',0,'Nie o to tu chodzi.','Przyczyną jest zastawka, która jest częścią tej kaniuli.'],['Bo zastawka w środku zamyka się bez igły',1,'Tak.','Otwiera ją dopiero podłączenie linii do wlewu albo strzykawki z końcówką Luer-lock.'],['Bo powietrze jest lżejsze niż krew i się cofa',0,'Nie.','Zastawka zatrzymuje swobodny przepływ w obie strony: krwi, płynu i powietrza.']]},
+ {q:'Kaniula jest już założona, a pacjent z odmą prężną dalej słabnie. Co mówisz zespołowi?',
+  o:[['„Ta kaniula może być zamknięta. Jaki to rodzaj?”',1,'Tak.','Osoba prowadząca musi to wiedzieć, zanim zdecyduje, co dalej. Jeśli jesteście sami, od razu wezwij pomoc.'],['„Odma jest odbarczona, szukajmy innej przyczyny”',0,'Tego nie wiadomo.','Alert ostrzega właśnie przed takim założeniem. Kaniula może wyglądać dobrze i nie działać.'],['Nic, bo zabieg prowadzi ktoś inny i on decyduje',0,'Powiedz to.','Osoba prowadząca może nie wiedzieć, że w szufladzie były kaniule z zastawką.']]},
+ {q:'Co najlepiej pomoże osobie, która w pośpiechu sięga po kaniulę?',
+  o:[['Plakat o nowych kaniulach w pokoju socjalnym',0,'To za daleko.','Ostrzeżenie ma być tam, gdzie leżą kaniule.'],['Szkolenie, po którym każdy zapamięta różnicę',0,'Samo nie wystarczy.','Szkolenie pomaga, ale kaniule są bardzo podobne, a przy pacjencie liczą się sekundy.'],['Właściwa, podpisana kaniula w stałym miejscu',1,'Tak.','Wtedy nie trzeba niczego odróżniać. Tego wymaga alert.']]}];
+const WO='osoba odpowiedzialna za wózek reanimacyjny lub torby',ZA='dział zaopatrzenia lub apteka szpitalna',LE='lekarz odpowiedzialny za szkolenia z reanimacji';
+const CH=[['Czy wiemy, czy nasz szpital kupuje kaniule z zastawką, która zamyka się po wyjęciu igły?',ZA],['Czy na wózku i w torbach są kaniule lub zestawy, które nadają się do odmy prężnej?',WO],['Czy to miejsce ma czytelny napis „do odmy prężnej”?',WO],['Czy przy kaniulach z zastawką jest ostrzeżenie i informacja, gdzie są właściwe?',WO],['Czy lista uzupełniania rozróżnia oba rodzaje kaniul i czy zna ją osoba, która uzupełnia zapasy?',ZA],['Czy osoby, które wykonują odbarczenie, ćwiczyły na sprzęcie, który mamy teraz?',LE]];
+
+// Ćwiczenie. f: 0 wybór, 1 wnętrze, 2 szuflada. kan = założona kaniula, by = wypróbowane, dec = decyzja po kaniuli z zastawką, typ = z|k, poz = ig|wy|st, z = zmiany w szufladzie
+const k='#08212b',PO='#ffd34d',RO='#e8729a';
+const KN={1:['zwykła, bez osłony igły',1],2:['z zastawką',0],3:['zwykła, z osłoną igły',1]};
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fff8fd" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+// mała kaniula leżąca poziomo, 90 px szerokości
+const kan=(x,y,r=0,ig=1)=>`<g transform="translate(${x} ${y}) rotate(${r})">${ig?`<path d="M-62 0h14" stroke="${k}" stroke-width="3"/><rect x="24" y="-6" width="26" height="12" rx="3" fill="#dfe6e9" stroke="${k}" stroke-width="3"/>`:''}<path d="M-50 0H-14" stroke="${k}" stroke-width="9" stroke-linecap="round"/><path d="M-50 0H-14" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M-6 -16h14v32H-6Z" fill="${RO}" stroke="${k}" stroke-width="3" stroke-linejoin="round"/><path d="M-18 -7L24 -9V9L-18 7Z" fill="${RO}" stroke="${k}" stroke-width="3.5" stroke-linejoin="round"/></g>`;
+const strz=(x,y,r,c='#00606e')=>`<g transform="translate(${x} ${y}) rotate(${r})"><path d="M0 0H26" stroke="${c}" stroke-width="6" stroke-linecap="round"/><path d="M22 -9L38 0 22 9Z" fill="${c}"/></g>`;
+// klatka: st '' przed, 'ok' powietrze wychodzi, 'zle' zamknięta
+const klatka=(st,y=0)=>`<g transform="translate(0 ${y})"><path d="M166 6V38Q160 54 96 62 52 68 44 112L36 206H374L366 112Q358 68 314 62 250 54 244 38V6" fill="#f2c9a6" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>
+<path d="M190 74Q128 66 100 112 82 148 84 192 136 202 190 184Z" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M184 82Q134 76 108 116 92 148 93 184 138 192 184 177Z" fill="#f08a96"/><path d="M160 96q-14 30-30 40M168 120q-10 26-34 38" stroke="#c9596a" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M220 74Q282 66 310 112 328 148 326 192 274 202 220 184Z" fill="${PO}" stroke="${k}" stroke-width="4"/>${st==='ok'?`<path d="M226 82Q270 76 292 116 306 148 304 182 264 190 226 177Z" fill="#f08a96" stroke="${k}" stroke-width="3"/>`:`<path d="M226 104Q250 100 254 126 260 156 248 170 236 178 226 172Z" fill="#c9596a" stroke="${k}" stroke-width="3"/>${st===''||st==='zle'?`${strz(270,150,-20,'#8a6400')}${strz(272,176,8,'#8a6400')}${strz(268,122,-50,'#8a6400')}`:''}`}
+${st?`<g transform="translate(332 74) rotate(-45)"><path d="M-46 0H-6" stroke="${k}" stroke-width="9" stroke-linecap="round"/><path d="M-46 0H-6" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M-10 -8L28 -10V10L-10 8Z" fill="${RO}" stroke="${k}" stroke-width="3.5" stroke-linejoin="round"/></g>${st==='ok'?strz(358,46,-45):`<g transform="translate(364 40)"><circle r="17" fill="#b3270a" stroke="#fff" stroke-width="3"/><path d="M-7 -7L7 7M7 -7L-7 7" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g>`}`:''}</g>`;
+const wybor=s=>rama(390,`Szuflada z trzema bardzo podobnymi kaniulami i klatka piersiowa. ${!s.kan?'Kaniula jeszcze niezałożona.':KN[s.kan][1]?'Powietrze wychodzi przez kaniulę, płuco się rozpręża.':'Kaniula jest założona, ale powietrze nie wychodzi. Płuco jest zapadnięte.'}`,`
+${klatka(!s.kan?'':KN[s.kan][1]?'ok':'zle',22)}${!s.kan?`<text x="273" y="104" text-anchor="middle" fill="${k}" style="font-size:0">.</text>`:''}
+<rect x="18" y="250" width="374" height="122" rx="12" fill="#dfe6e9" stroke="${k}" stroke-width="4"/>${[1,2,3].map((n,i)=>`<g transform="translate(${28+i*120} 262)"><rect width="114" height="98" rx="8" fill="${s.kan===n?k:'#fff'}" stroke="${k}" stroke-width="3"/>${s.kan===n?'':kan(62,36,0)}<text x="57" y="84" text-anchor="middle" fill="${s.kan===n?'#fff':k}">nr ${n}</text>${s.kan===n?'<text x="57" y="44" text-anchor="middle" fill="#fff">założona</text>':s.by.includes(n)?`<text x="57" y="16" text-anchor="middle" fill="${KN[n][1]?'#00606e':'#b3270a'}" style="font-size:13px">${KN[n][1]?'bez zastawki':'z zastawką'}</text>`:''}</g>`).join('')}`);
+const wnetrze=s=>{const z=s.typ==='z',ot=!z||s.poz!=='wy';return rama(340,`Przekrój kaniuli ${z?'z zastawką':'zwykłej'}. ${s.poz==='ig'?'Igła jest w środku.':s.poz==='wy'?(z?'Igła wyjęta, zastawka zamknięta, powietrze stoi.':'Igła wyjęta, powietrze wychodzi.'):'Podłączona strzykawka, przepływ jest możliwy.'}`,`
+<text x="205" y="44" text-anchor="middle" fill="${k}" style="font-size:21px">${z?'kaniula z zastawką':'zwykła kaniula'}</text>
+<path d="M6 84H74V270H6Z" fill="${PO}"/><path d="M74 84h24V270H74Z" fill="#eebf99" stroke="${k}" stroke-width="4"/><text x="38" y="112" text-anchor="middle" fill="${k}" style="font-size:14px">powietrze</text><text x="104" y="292" text-anchor="middle" fill="${k}" style="font-size:15px">ściana klatki</text>
+<path d="M44 160H196L214 130H322V224H214L196 194H44Z" fill="#fff" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>
+<path d="M46 164H198V190H46Z" fill="${PO}"/><path d="M198 164L216 134H${ot?320:258}V220H216L198 190Z" fill="${PO}"/>
+${z?(s.poz==='wy'?`<rect x="258" y="130" width="16" height="94" fill="#b3270a" stroke="${k}" stroke-width="4"/>`:`<path d="M258 130h16v${s.poz==='ig'?41:30}h-16ZM258 ${s.poz==='ig'?183:194}h16V224h-16Z" fill="#b3270a" stroke="${k}" stroke-width="4"/>`):''}
+${s.poz==='ig'?`<path d="M30 177H340" stroke="#5d6b72" stroke-width="7"/><path d="M30 177l-14 4 14 3" fill="#5d6b72"/><rect x="336" y="160" width="54" height="34" rx="6" fill="#dfe6e9" stroke="${k}" stroke-width="4"/>`:''}
+${s.poz==='st'?`<path d="M${z?262:282} 164H336V190H${z?262:282}Z" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M336 146h54v62h-54Z" fill="#d8eefb" stroke="${k}" stroke-width="4"/>`:''}
+${s.poz==='ig'?'':ot?`${strz(104,177,0)}${strz(222,177,0)}${s.poz==='wy'?strz(340,177,0):strz(346,177,0)}`:`${strz(104,177,0,'#8a6400')}${strz(206,177,0,'#8a6400')}`}
+${z?`<text x="266" y="252" text-anchor="middle" fill="#b3270a">zastawka</text>`:''}`)};
+const szuf=z=>{const d=z.std;return rama(390,`Szuflada wózka. ${d?'Zwykłe kaniule mają osobne miejsce z napisem.':'Trzy rodzaje kaniul leżą razem.'} ${z.ost?'Przy kaniulach z zastawką jest ostrzeżenie.':''}`,`
+<rect x="20" y="22" width="370" height="224" rx="12" fill="#c8402a" stroke="${k}" stroke-width="4"/><rect x="34" y="36" width="342" height="196" rx="8" fill="#dfe6e9" stroke="${k}" stroke-width="4"/>
+${d?`<path d="M205 36V232" stroke="${k}" stroke-width="4"/><rect x="42" y="46" width="154" height="46" rx="6" fill="#00606e" stroke="${k}" stroke-width="3"/><text x="119" y="66" text-anchor="middle" fill="#fff" style="font-size:16px">do odmy</text><text x="119" y="84" text-anchor="middle" fill="#fff" style="font-size:16px">prężnej</text>${kan(124,124)}${kan(124,162)}${kan(124,200)}${kan(300,z.ost?150:92)}${kan(300,z.ost?196:142)}${z.ost?'':kan(300,192)}`
+:`${kan(112,74,-14)}${kan(236,66,10)}${kan(320,110,-24)}${kan(110,z.ost?196:140,16)}${kan(210,z.ost?204:134,-8)}${kan(300,190,12)}${z.ost?'':kan(140,196,-10)}`}
+${z.ost?`<g transform="translate(${d?214:62} ${d?46:98})"><rect width="${d?154:200}" height="${d?64:60}" rx="6" fill="${PO}" stroke="${k}" stroke-width="3"/><text x="${d?77:100}" y="24" text-anchor="middle" fill="${k}" style="font-size:15px">nie do odmy prężnej</text><text x="${d?77:100}" y="46" text-anchor="middle" fill="${k}" style="font-size:15px">${d?'← właściwe obok':'właściwe: szukaj'}</text></g>`:''}
+<g transform="translate(20 262)"><rect width="176" height="108" rx="10" fill="#fff" stroke="${k}" stroke-width="4"/><text x="88" y="28" text-anchor="middle" fill="${k}">lista uzupełniania</text>${z.lis?`<path d="M18 56l7 7 11-14M18 86l7 7 11-14" fill="none" stroke="#00606e" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><text x="46" y="62" fill="${k}" style="font-size:15px">kaniule zwykłe</text><text x="46" y="92" fill="${k}" style="font-size:15px">kaniule z zastawką</text>`:`<path d="M18 56l7 7 11-14" fill="none" stroke="#5d6b72" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><text x="46" y="62" fill="${k}" style="font-size:15px">kaniule</text>`}</g>
+<g transform="translate(212 262)"><rect width="178" height="108" rx="10" fill="#fff" stroke="${k}" stroke-width="4"/><text x="89" y="28" text-anchor="middle" fill="${k}">zespół i magazyn</text>${[45,89,133].map((x,i)=>`<circle cx="${x}" cy="56" r="10" fill="${['#eebf99','#c98d63','#e2a77f'][i]}" stroke="${k}" stroke-width="3"/><path d="M${x-17} 92q0-20 17-20t17 20Z" fill="${z.zes?['#4f9fd0','#3f9c74','#f2b233'][i]:'#dfe6e9'}" stroke="${k}" stroke-width="3"/>`).join('')}</g>`)};
+const ZAB={std:['Kaniule do odmy prężnej','leżą z innymi','osobno, z napisem'],ost:['Kaniule z zastawką','bez ostrzeżenia','z ostrzeżeniem'],lis:['Lista uzupełniania','„kaniule”','rozróżnia rodzaje'],zes:['Zespół i magazyn','nie wiedzą','wiedzą o zmianie']};
+const D={d1:'Kaniula wygląda dobrze, ale powietrze nadal jest w środku. Pacjent dalej słabnie.',d2:'Najpierw powiedz, że pierwsza kaniula może być zamknięta. Kolejne nakłucie może być potrzebne, ale grozi poważnym uszkodzeniem płuca, gdy zacznie się ono rozprężać. Decyduje osoba prowadząca, bez zwłoki.',d3:'Tak. Teraz osoba prowadząca wie, że powietrze mogło nie wyjść, i od razu zdecyduje, co dalej. Podaj jej kaniulę bez zastawki albo zestaw, jeśli zespół umie go używać. Ktoś w tym czasie wzywa pomoc.'};
+const sim={start:()=>({f:0,kan:0,by:[],dec:'',typ:'z',poz:'ig',wid:[],z:{std:0,ost:0,lis:0,zes:0}}),
+act(s,t){
+ if(s.f===0&&/^k[123]$/.test(t)&&!(s.kan===2&&s.dec!=='d3')){s.kan=+t[1];if(!s.by.includes(s.kan))s.by.push(s.kan)}
+ else if(s.f===0&&s.kan===2&&D[t]&&s.dec!=='d3')s.dec=t;
+ else if(t==='srodek'&&s.f===0&&s.dec==='d3')s.f=1;
+ else if(s.f===1&&(t==='z'||t==='k')){s.typ=t;s.wid.push(s.typ+s.poz)}
+ else if(s.f===1&&['ig','wy','st'].includes(t)){s.poz=t;s.wid.push(s.typ+s.poz)}
+ else if(t==='szuf'&&s.f===1)s.f=2;
+ else if(s.f===2&&s.z[t]!==undefined)s.z[t]=s.z[t]?0:1;
+ s.wid=[...new Set(s.wid)]},
+draw(s){
+ $('pic0').innerHTML=rama(270,'Klatka piersiowa pacjenta z odmą prężną. Kaniula jest założona, ale powietrze nie wychodzi, a płuco jest zapadnięte.',klatka('zle',36));
+ const f=s.f,z=s.z,dz=s.kan&&KN[s.kan][1],ile=Object.values(z).filter(x=>!x).length,dost=s.wid.includes('zwy')&&s.wid.includes('kwy');
+ $('pic1').innerHTML=f===0?wybor(s):f===1?wnetrze(s):szuf(z);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=f===0?'Lekarz prosi o kaniulę. Którą podajesz?':f===1?'Zajrzyj do środka kaniuli':'Zmień szufladę, a nie ludzi';
+ $('opis').textContent=f===0?(s.kan===2?(s.dec==='d3'?'Osoba prowadząca już wie, że kaniula mogła się zamknąć.':'Pacjent dalej słabnie. Co robisz?'):'W szufladzie są trzy podobne kaniule. Pacjent ma odmę prężną. Nie ma czasu na czytanie instrukcji.'):f===1?'Zmieniaj rodzaj kaniuli i to, co w niej tkwi. Patrz, czy powietrze przechodzi.':'Włączaj zmiany i patrz, na co trafi ręka w pośpiechu.';
+ const r=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f===0){r(1,'Kaniula',s.kan?'założona':'w szufladzie','');r(2,'Powietrze',!s.kan?'uwięzione':dz?'wychodzi':'nie wychodzi',!s.kan?'':dz?'g':'b')}
+ else if(f===1){const ot=s.typ==='k'||s.poz!=='wy';r(1,'Zastawka',s.typ==='k'?'nie ma':ot?'otwarta':'zamknięta',s.typ==='z'&&!ot?'b':'');r(2,'Powietrze',s.poz==='ig'?'wyjmij igłę':!ot?'stoi':s.poz==='st'?'może przejść':'wychodzi',s.poz==='ig'||s.poz==='st'?'':ot?'g':'b')}
+ else{r(1,'Ręka trafi na',z.std?'właściwą':'przypadkową',z.std?'g':'b');r(2,'Do zmiany',ile?String(ile):'nic',ile?'':'g')}
+ const sp=s.typ+s.poz;
+ $('kom').textContent=f===0?(!s.kan?'Z zewnątrz nie widać żadnej ważnej różnicy.':s.kan===2?(s.dec?D[s.dec]:'Igła wyjęta, kaniula jest na miejscu. Powietrze jednak nie wychodzi, a pacjent dalej słabnie.'):'Powietrze wychodzi. To była kaniula '+KN[s.kan][0]+'. Tym razem się udało, ale skąd to było wiadomo?'+(s.by.includes(2)?'':' Weź teraz inną.'))
+  :f===1?{zig:'Igła przechodzi przez zastawkę i trzyma ją otwartą. Nic nie ostrzega, co się stanie za chwilę.',zwy:'Igła wyjęta. Zastawka się zamknęła i powietrze stoi w miejscu. Z zewnątrz tego nie widać.',zst:'Końcówka strzykawki otwiera zastawkę. Tak samo działa podłączenie linii do wlewu. Dlatego przy żyle wszystko działa jak trzeba. To pokaz działania zastawki, a nie sposób odbarczania.',kig:'Igła jest jeszcze w środku.',kwy:'Igła wyjęta. W tej kaniuli nie ma zastawki, więc powietrze może wychodzić.',kst:'Zwykła kaniula nie potrzebuje niczego, żeby się otworzyć.'}[sp]+(dost?'':sp==='zwy'?' Porównaj ze zwykłą kaniulą.':'')
+  :ile===4?'Trzy podobne kaniule leżą razem. O wyborze decyduje przypadek.'
+  :ile===0?'Ręka w pośpiechu trafia na właściwą kaniulę. Osoba, która uzupełnia zapasy, też wie, czego pilnować.'
+  :!z.std?(z.ost?'Napis ostrzega, ale właściwych kaniul nadal nikt nie wydzielił.':'O wyborze nadal decyduje przypadek. Najpierw wydziel miejsce na kaniule do odmy.')
+  :!z.lis?'Dziś łatwiej trafić na właściwą kaniulę. Przy następnym uzupełnianiu do tego miejsca może trafić kaniula z zastawką.'
+  :!z.ost?'Właściwe kaniule mają swoje miejsce. Kto w pośpiechu sięgnie obok, nie dostanie ostrzeżenia.'
+  :'Szuflada jest gotowa. Osoba, która ją uzupełnia, nie wie jeszcze, dlaczego to ważne.';
+ const b=(t,x,p)=>`<button data-t="${t}"${p===undefined?'':` aria-pressed="${p}"`}>${x}</button>`;
+ const w=f===0?(s.kan===2&&s.dec==='d3'?'':s.kan===2?b('d1','Zakładam, że kaniula działa, i szukam innej przyczyny')+b('d2','Od razu podaję igłę do drugiego nakłucia')+b('d3','Mówię na głos: „Ta kaniula może być zamknięta”'):[1,2,3].filter(n=>n!==s.kan).map(n=>b('k'+n,`Podaj kaniulę nr ${n}`)).join(''))
+  :f===1?'<b>Rodzaj kaniuli</b>'+b('z','Z zastawką',s.typ==='z')+b('k','Zwykła',s.typ==='k')+'<b>Co jest w środku</b>'+b('ig','Igła',s.poz==='ig')+b('wy','Nic, igła wyjęta',s.poz==='wy')+b('st','Podłączona strzykawka',s.poz==='st'):'';
+ $('wyb').innerHTML=w;$('wyb').hidden=!w;
+ $('ctl').innerHTML=f<2?'':Object.entries(ZAB).map(([n,[a,b,c]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?c:b}</span></button>`).join('');$('ctl').hidden=f<2;
+ $('dalej').innerHTML=f===0&&s.dec==='d3'?'<button class="go" data-t="srodek">Zajrzyj do środka</button>':f===1&&dost?'<button class="go" data-t="szuf">Uporządkuj szufladę</button>':'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!s.kan}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

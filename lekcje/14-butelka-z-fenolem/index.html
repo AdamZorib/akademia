@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o butelce z fenolem</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o stężonym fenolu w butelkach podobnych do leku. Uczestnik wybiera jedną z dwóch prawie takich samych butelek w pośpiechu, widzi skutki rozlania podczas zabiegu, a potem układa bezpieczne wycofanie butelek z gabinetu. Krótki test i pytania o własny oddział. Szałwiowe tło, rysunek brązowych butelek i pięć kroków u góry. Szkolenie, e-learning, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#bcd2a4}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#33441f;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#33441f;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='14',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Prawie taka sama butelka, a&nbsp;w&nbsp;niej żrący fenol</h1>
+      <p>Dziecko ma dostać doodbytniczo lek, którego używa się przy długim napadzie drgawek.</p>
+      <p>Dostaje jednak płyn z&nbsp;innej, bardzo podobnej butelki. To stężony fenol, silnie trujący i&nbsp;żrący. Dziecko trafia do szpitala w&nbsp;trybie nagłym. Potrzebuje intensywnego leczenia, żeby ograniczyć uszkodzenie jelita.</p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Robisz spokojny przegląd szafki. Stoją w&nbsp;niej dwie prawie takie same butelki: lek i&nbsp;stężony fenol. O&nbsp;co pytasz najpierw?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Stań przy tej półce</button></div>
+    <p class="note">To prawdziwe zdarzenie z&nbsp;alertu NHS z&nbsp;2021 roku. Zleconym lekiem był paraldehyd, używany w&nbsp;Wielkiej Brytanii w&nbsp;stanie padaczkowym. Alert nie podaje, gdzie to się stało, kto podał płyn ani jak doszło do pomyłki. Zaznacza za to, że oba opakowania i&nbsp;etykiety były bardzo podobne. Półkę, osoby i&nbsp;pośpiech w&nbsp;ćwiczeniu dopisaliśmy sami. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić farmaceuta szpitalny.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Wybierz lek</li><li>Zrób zabieg</li><li>Usuń ryzyko</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Butelki, etykiety i&nbsp;gabinet są wymyślone i&nbsp;uproszczone. Alert nie pokazuje zdjęć prawdziwych opakowań.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Jedna butelka szkodzi na dwa sposoby</h2>
+    <div class="cmp">
+      <div><b>Pomyłka</b><div><i class="x">podobna butelka</i><i class="x">inny płyn</i><i class="x">trafia do ciała</i></div></div>
+      <div><b>Rozlanie</b><div><i class="x">otwarta butelka</i><i class="x">skóra pacjenta</i><i class="x">ręce personelu</i></div></div>
+    </div>
+    <p>Fenol powoduje oparzenia i&nbsp;ciężko uszkadza tkanki. Szybko się wchłania i&nbsp;może zatruć cały organizm.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>Butelki z&nbsp;apteki są do siebie podobne</h3><p>Preparaty przygotowywane na zamówienie apteki miały bardzo podobne opakowania i&nbsp;etykiety.</p></div>
+      <div><h3>To samo słowo, inny preparat</h3><p>„Fenol” to żrący płyn, ale też słaby roztwór w&nbsp;oleju do zastrzyków. Podczas zabiegu w&nbsp;odbytnicy użyto mocnego zamiast słabego.</p></div>
+      <div><h3>Otwarta butelka przy pacjencie</h3><p>Fenol rozlewał się lub pryskał podczas zabiegów na paznokciach. Oparzył między innymi podudzie dziecka. Zdarzało się, że rany goiły się wolno i&nbsp;trzeba było ocenić krążenie.</p></div>
+      <div><h3>Bywa tam, gdzie już się jej nie zaleca</h3><p>Dane sugerowały niewielkie użycie także w&nbsp;takich miejscach. Butelkę można było zamówić kilkoma drogami, nie tylko przez aptekę.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>31</b>zdarzeń z&nbsp;fenolem w&nbsp;ciągu około pięciu lat. W&nbsp;22 ucierpiał pacjent lub ktoś z&nbsp;personelu. Pozostałe dziewięć to pomyłki przy wyborze butelki, które nie wyrządziły szkody. Pomyłka z&nbsp;naszego przypadku do nich nie należy.</div>
+    <div><b>4</b>z&nbsp;31 zgłoszeń opisywały poważną szkodę: uszkodzenie okolicy odbytnicy u&nbsp;dwóch pacjentów, oparzenie nogi dziecka i&nbsp;oparzenie obu rąk pracownika. Wypadki personelu zwykle nie trafiają do tej bazy.</div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Dlaczego nie wystarczy „uważaj”</h2>
+    <p>NHS nie poprosił o&nbsp;większą ostrożność. Kazał <strong>wycofać butelki</strong> ze stężonym fenolem. Szpital ustala, gdzie się go używa, i&nbsp;zmienia procedury. Zapewnia uzgodniony, bezpieczniejszy zamiennik i&nbsp;dopiero wtedy zabiera butelki. Blokuje też ich zlecanie i&nbsp;zakup, żeby nie wróciły.</p>
+    <p>Do zabiegów na paznokciach brytyjskie towarzystwa zalecają gotowe zestawy: małą ampułkę fenolu z&nbsp;wacikiem na patyczku. Fenol w&nbsp;zestawie jest nawet mocniejszy niż w&nbsp;butelce, więc nadal trzeba chronić skórę i&nbsp;oczy. Jest go jednak mało i&nbsp;nie ma otwartej butelki. W&nbsp;innych zabiegach, które wymienia alert, towarzystwa też odradzają butelki, a&nbsp;w&nbsp;jednym z&nbsp;nich fenol w&nbsp;ogóle.</p>
+    <div class="pl"><h3>Gdy fenol dotknie skóry lub oka</h3><p><strong>Liczy się każda chwila.</strong> Od razu zdejmij skażoną rękawiczkę i&nbsp;odzież i&nbsp;usuń fenol ze skóry. Użyj środka, który szpital przygotował na fenol, a&nbsp;gdy go nie ma, dużej ilości bieżącej wody. Oko od razu płucz wodą. Wołaj pomoc. Potem zawsze ogląda to lekarz, nawet gdy nie boli.</p><p>Jeśli ktoś dostał zły płyn: przerwij podawanie, od razu wezwij lekarza i&nbsp;zachowaj butelkę. Nie czekaj na objawy.</p><p>Tego alert nie opisuje. Źródła różnią się w&nbsp;tym, czym najlepiej zmywać fenol ze skóry, dlatego ustalcie to wcześniej z&nbsp;apteką i&nbsp;służbą BHP.</p></div>
+    <p>Alert nie każe usuwać słabego fenolu w&nbsp;oleju do zastrzyków. W&nbsp;Wielkiej Brytanii to osobny, zarejestrowany lek.</p>
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Polski serwis medyczny podaje, że przy wrastającym paznokciu też stosuje się stężony fenol. Nie wiemy, w&nbsp;jakich opakowaniach trafia do gabinetów, czy takie butelki stoją w&nbsp;szpitalach i&nbsp;czy gotowe zestawy są u&nbsp;nas dostępne. Nie sprawdziliśmy też, czy w&nbsp;Polsce używa się paraldehydu.</p><p>Jeśli Wasza apteka przygotowuje płyny w&nbsp;butelkach, zapytaj farmaceutę, które z&nbsp;nich są żrące i&nbsp;czy łatwo je odróżnić.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Potrzebne?</b>zapytaj, czy ta butelka musi tu stać</li><li><b>Zamiennik</b>jeśli fenol jest używany, najpierw on, potem usunięcie</li><li><b>Etykieta</b>nazwa, stężenie i&nbsp;droga podania, za każdym razem</li><li><b>Od razu zmyj</b>fenol na skórze lub w&nbsp;oku. Nie czekaj na ból</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Przypadek, liczby, zgłoszone problemy i&nbsp;zalecenia: <a href="https://www.england.nhs.uk/2021/08/elimination-of-bottles-of-liquefied-phenol-80/">alert NatPSA/2021/008/NHSPS z&nbsp;25 sierpnia 2021</a> (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=103826">PDF</a>). Dotyczy fenolu skroplonego 80% w&nbsp;butelkach.</p>
+    <p>Polski kontekst: <a href="https://leki.pl/?p=550202">„Chirurgiczne usuwanie wrastającego paznokcia – rodzaje zabiegów”</a>, leki.pl, 2025. To artykuł dla pacjentów, a&nbsp;nie wytyczne.</p>
+    <p>Pierwsza pomoc: <a href="https://www.polsl.pl/rr3-ibhp/wp-content/uploads/sites/467/2021/11/4.-Fenol.pdf">karta fenolu Politechniki Śląskiej</a> i&nbsp;<a href="https://ehs.cornell.edu/node/1486">instrukcja Cornell University</a>. Pierwsza mówi o&nbsp;dużej ilości wody, druga przy skórze o&nbsp;specjalnym środku (PEG). Ten fragment musi zatwierdzić farmaceuta i&nbsp;służba BHP.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: ćwiczenie przy półce, przewrócona butelka, zdanie o&nbsp;ochronie skóry i&nbsp;oczu przy patyczkach, porównanie ilości płynu w&nbsp;butelce i&nbsp;patyczku, postępowanie po podaniu złego płynu, pożyczanie butelki, plakat, podział na dwa sposoby szkodzenia i&nbsp;sprawdzanie nazwy, stężenia i&nbsp;drogi podania.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić farmaceuta szpitalny. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="farmaceuta szpitalny" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'14',lista:'Stężony fenol i inne żrące płyny: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: otwórzcie szafki w gabinecie zabiegowym i przeczytajcie etykiety.',
+odprawa:`W zgłoszeniach do brytyjskiej NHS opisano dziecko, które dostało doodbytniczo stężony fenol zamiast leku na napad drgawek. Butelki i etykiety były bardzo podobne. Fenol jest trujący i żrący, a dziecko wymagało intensywnego leczenia. W innych zdarzeniach rozlany fenol oparzył pacjentów i personel.
+
+Dlatego dziś trzy prośby:
+1. Sprawdzamy, czy na oddziale lub w gabinecie zabiegowym stoją butelki ze stężonym fenolem albo innym żrącym płynem.
+2. Jeśli są, od razu mówimy o tym oddziałowej lub oddziałowemu i dzwonimy do apteki. Apteka ustala, kto i jak je zabierze i co będzie zamiast nich. Sami ich nie przelewamy, nie wylewamy i nie wyrzucamy.
+3. Przy każdej butelce z apteki czytamy nazwę, stężenie i drogę podania, także w pośpiechu.
+
+Jeśli żrący płyn dostanie się na skórę lub do oka, od razu go zmywamy i wołamy pomoc. Nie szukamy najpierw instrukcji i nie czekamy na ból. Jeśli pacjent dostał zły płyn, przerywamy, od razu wzywamy lekarza i zachowujemy butelkę.`};
+const QS=[
+ {o:[['Czy da się je postawić na dwóch końcach półki',0,'To pomaga, ale za mało.','Ktoś może je przestawić. Poza tym otwarta butelka nadal może się rozlać.'],
+     ['Czy fenol w butelce musi tu w ogóle stać',1,'Tak.','Jeśli go nie ma, nie da się go pomylić ani rozlać. Właśnie tak zdecydował NHS.'],
+     ['Czy wszyscy wiedzą, że trzeba czytać etykiety',0,'To ważne, ale za mało.','Etykietę czytamy zawsze. W pośpiechu łatwo jednak zobaczyć to, czego się szuka. A przed rozlaniem etykieta nie chroni.']]},
+ {q:'Gabinet używa fenolu z butelki do zabiegów na paznokciach. Butelki mają zniknąć. Od czego zaczynasz?',
+  o:[['Zabieram wszystkie butelki jeszcze dzisiaj',0,'Kolejność jest odwrotna.','Bez zamiennika zabiegi się zatrzymają albo ktoś przyniesie butelkę skądinąd. Inaczej jest z butelką, której nikt nie używa: ją zgłoś aptece od razu.'],['Zostawiam jedną butelkę na wszelki wypadek',0,'To zostawia ryzyko.','Jedna butelka wystarczy do pomyłki lub rozlania.'],['Pytam, czy uzgodniony zamiennik jest na miejscu',1,'Tak.','Alert każe najpierw zapewnić bezpieczniejszy zamiennik, a potem usunąć butelki.']]},
+ {q:'Kropla stężonego fenolu spadła Ci na rękę. Prawie nie boli. Co robisz?',
+  o:[['Od razu przerywam, zmywam fenol i wołam pomoc',1,'Tak.','Liczy się każda chwila, bo fenol szybko się wchłania. Zdejmij skażoną rękawiczkę. Potem zawsze ogląda to lekarz. Instrukcję przeczytaj, zanim otworzysz fenol, a nie dopiero po wypadku.'],['Obserwuję skórę i zgłoszę to, jeśli zacznie boleć lub zrobi się czerwona',0,'Nie czekaj.','Fenol działa też znieczulająco. Brak bólu nie znaczy, że nic się nie stało.'],['Kończę zabieg i wtedy dokładnie myję ręce',0,'To za późno.','Fenol wchłania się szybko. Ktoś inny może zająć się pacjentem.']]},
+ {q:'Zlecono zastrzyk z fenolu w oleju. W szafce widzisz butelkę z napisem „fenol”. Co robisz?',
+  o:[['Biorę ją, bo nazwa się zgadza',0,'To właśnie ta pułapka.','Podczas jednego z zabiegów użyto żrącego fenolu zamiast słabego roztworu w oleju.'],['Porównuję ze zleceniem stężenie i drogę podania',1,'Tak.','Sama nazwa nie wystarczy. W alercie fenol do zastrzyków był w ampułkach, a nie w butelce. Gdy coś się nie zgadza, nie podawaj. Zadzwoń do apteki, a w stanie nagłym od razu powiedz lekarzowi.'],['Pytam kogoś z zespołu, czy to ta butelka',0,'To za mało.','Druga osoba pomoże dopiero wtedy, gdy też przeczyta całą etykietę i porówna ją ze zleceniem.']]}];
+const AP='apteka szpitalna',OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',LE='lekarze wykonujący zabiegi';
+const CH=[['Czy wiemy, czy na oddziale i w gabinecie zabiegowym są butelki ze stężonym fenolem?',OD],['Czy żrące płyny stoją z dala od leków dla pacjentów?',OD],['Czy tam, gdzie używa się żrących płynów, jest bieżąca woda, środek do zmycia i krótka instrukcja?',OD],['Jeśli robimy zabiegi z fenolem: czy mamy uzgodniony, bezpieczniejszy zamiennik?',LE],['Czy butelki z lekami recepturowymi (robionymi w aptece) da się łatwo odróżnić?',AP],['Czy żrącego płynu nie da się zamówić na oddział bez zgody apteki?',AP]];
+
+// Ćwiczenie. f: 0 półka, 1 zabieg, 2 wycofanie. cz = etykiety przeczytane, b = wybrana butelka, na = narzędzie, tr = potrącone, z = działania
+const k='#08212b';
+const flaszka=(x,y,s=1,op='')=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x="-17" y="-92" width="34" height="22" rx="4" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M-13 -70H13V-58Q38 -50 38 -26V50q0 10-10 10H-28q-10 0-10-10V-26Q-38 -50 -13 -58Z" fill="#8a4b1c" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-28 -28q2-14 14-19" fill="none" stroke="#c98a55" stroke-width="5" stroke-linecap="round"/><rect x="-32" y="-16" width="64" height="56" rx="3" fill="#fff" stroke="${k}" stroke-width="3"/><path d="M-32 -6H32" stroke="#4c7d3a" stroke-width="6"/>${op||`<path d="M-24 8H18M-24 17H24M-24 26H8" stroke="#8ea6ae" stroke-width="3.5"/>`}</g>`;
+const polka=(cz,b)=>`<svg viewBox="0 0 410 370" role="img" aria-label="Półka z dwiema prawie takimi samymi brązowymi butelkami. ${cz?'Lewa: fenol, środek żrący. Prawa: paraldehyd, wlewka doodbytnicza.':'Etykiety mają drobny druk i trudno je odczytać.'}${b?' Wybrano '+(b==='l'?'lewą':'prawą')+' butelkę.':''}">
+<rect x="4" y="4" width="402" height="362" rx="14" fill="#fafcf3" stroke="${k}" stroke-width="4"/><rect x="22" y="${cz?210:250}" width="366" height="14" rx="4" fill="#c79a66" stroke="${k}" stroke-width="4"/>
+${flaszka(118,cz?148:188)}${flaszka(292,cz?148:188)}
+${b?`<rect x="${b==='l'?66:240}" y="${cz?46:86}" width="104" height="${cz?172:172}" rx="14" fill="none" stroke="${b==='l'?'#b3270a':'#00606e'}" stroke-width="6"/>`:''}
+${cz?[['FENOL','80%, żrący',118,'#b3270a'],['PARALDEHYD','doodbytniczo',292,'#08212b']].map(([a,c,x,q])=>`<path d="M${x} 196L${x-16} 250H${x+16}Z" fill="#fff" stroke="${k}" stroke-width="3"/><rect x="${x-84}" y="248" width="168" height="88" rx="8" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M${x-82} 262h164" stroke="#4c7d3a" stroke-width="7"/><text x="${x}" y="296" text-anchor="middle" fill="${q}" style="font-size:21px">${a}</text><text x="${x}" y="321" text-anchor="middle" fill="${k}">${c}</text>`).join(''):`<text x="118" y="306" text-anchor="middle" fill="${k}">lewa</text><text x="292" y="306" text-anchor="middle" fill="${k}">prawa</text>`}</svg>`;
+const patyk=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r})"><path d="M-46 0H18" stroke="${k}" stroke-width="9" stroke-linecap="round"/><path d="M-46 0H18" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="-52" y="-8" width="30" height="16" rx="6" fill="#8a4b1c" stroke="${k}" stroke-width="3"/><ellipse cx="26" rx="13" ry="8" fill="#f6e7c8" stroke="${k}" stroke-width="3"/></g>`;
+const zabieg=(na,tr)=>`<svg viewBox="0 0 410 370" role="img" aria-label="Zabieg na paznokciu dziecka. ${!na?'Na stoliku nie ma jeszcze środka.':na==='b'?(tr?'Butelka się przewróciła i fenol oblał nogę.':'Na stoliku stoi otwarta butelka z fenolem.'):(tr?'Patyczek się przewrócił i zostawił kroplę. Noga jest cała.':'Na stoliku leży patyczek z fenolem.')}">
+<rect x="4" y="4" width="402" height="362" rx="14" fill="#fafcf3" stroke="${k}" stroke-width="4"/><path d="M6 330h398v22a12 12 0 0 1-12 12H18a12 12 0 0 1-12-12Z" fill="#d5dfc4"/>
+<rect x="14" y="244" width="250" height="26" rx="8" fill="#9fc7dc" stroke="${k}" stroke-width="4"/><path d="M40 270v62M236 270v62" stroke="${k}" stroke-width="8" stroke-linecap="round"/>
+<path d="M14 190H176q14 0 18-14l10-44q5-18 21-16 17 3 14 22l-12 76q-4 30-34 30H14Z" fill="#f3c9a5" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M212 118q6-8 14-6" fill="none" stroke="${k}" stroke-width="4" stroke-linecap="round"/><path d="M16 192H86V242H16Z" fill="#7a9fd0" stroke="${k}" stroke-width="4"/>
+<rect x="272" y="200" width="122" height="14" rx="4" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M288 214v118M378 214v118" stroke="${k}" stroke-width="7" stroke-linecap="round"/>
+${na==='b'?(tr?`<path d="M282 194Q214 176 172 188 118 194 108 206 134 224 178 216 236 206 282 200Z" fill="#c43a1d" fill-opacity=".85" stroke="#8b1f0a" stroke-width="3"/><g transform="translate(330 170) rotate(-90)">${flaszka(0,16,.78)}</g>`:flaszka(332,152,.78)):na==='p'?(tr?patyk(330,192,4)+'<circle cx="372" cy="193" r="5" fill="#c43a1d"/>':patyk(330,190,-14)):''}
+${na?`<text x="205" y="44" text-anchor="middle" fill="${k}" style="font-size:20px">${na==='b'?(tr?'fenol na skórze':'otwarta butelka'):tr?'patyczek się przewrócił':'patyczek z zestawu'}</text>`:''}</svg>`;
+const gabinet=z=>`<svg viewBox="0 0 410 370" role="img" aria-label="Szafka w gabinecie. ${z.usu?'Butelek z fenolem nie ma.':'Stoją dwie butelki z fenolem.'} ${z.zam?'Są opakowania z zamiennikiem.':'Nie ma zamiennika.'} ${z.blo?'Zamawianie jest zablokowane.':'Butelkę nadal można zamówić.'} ${z.pla?'Na drzwiach wisi plakat.':''}">
+<rect x="4" y="4" width="402" height="362" rx="14" fill="#fafcf3" stroke="${k}" stroke-width="4"/>
+<rect x="20" y="22" width="232" height="326" rx="8" fill="#e9efdf" stroke="${k}" stroke-width="5"/><path d="M22 184H250" stroke="${k}" stroke-width="6"/>
+${z.usu?`<text x="136" y="112" text-anchor="middle" fill="${k}">puste miejsce</text><rect x="46" y="60" width="180" height="104" rx="8" fill="none" stroke="#8ea6ae" stroke-width="4" stroke-dasharray="10 9"/>`:`${flaszka(88,130,.8)}${flaszka(184,130,.8)}`}
+${z.zam?[0,1,2].map(i=>`<g transform="translate(${66+i*70} 290)"><rect x="-28" y="-52" width="56" height="104" rx="6" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M-26 -34H26" stroke="#00606e" stroke-width="10"/><path d="M0 -12V34" stroke="${k}" stroke-width="7" stroke-linecap="round"/><ellipse cy="-12" rx="8" ry="11" fill="#f6e7c8" stroke="${k}" stroke-width="3"/></g>`).join(''):`<text x="136" y="274" text-anchor="middle" fill="${k}">brak zamiennika</text>`}
+<rect x="270" y="196" width="122" height="86" rx="8" fill="#04151b" stroke="${k}" stroke-width="4"/><path d="M331 282v24M298 310h66" stroke="${k}" stroke-width="8" stroke-linecap="round"/><text x="331" y="222" text-anchor="middle" fill="#d9f3fa" style="font-size:15px">zamówienie</text>${z.blo?`<path d="M318 246v-6a13 13 0 0 1 26 0v6" fill="none" stroke="#7fe3f7" stroke-width="5"/><rect x="311" y="245" width="40" height="28" rx="5" fill="#7fe3f7"/>`:`<text x="331" y="254" text-anchor="middle" fill="#ffb39f" style="font-size:16px">fenol 80%</text><text x="331" y="273" text-anchor="middle" fill="#ffb39f" style="font-size:15px">można kupić</text>`}
+${z.pla?`<g transform="rotate(3 331 100)"><rect x="278" y="40" width="106" height="122" rx="4" fill="#ffd75e" stroke="${k}" stroke-width="4"/><path d="M331 56l32 54h-64Z" fill="#fff" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M331 74v16M331 99v1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><text x="331" y="142" text-anchor="middle" fill="${k}">uważaj!</text></g>`:''}</svg>`;
+const DZ={pla:['Plakat „Uważaj na fenol”','brak','wisi'],usu:['Butelki z fenolem','stoją w szafce','zabrane'],zam:['Uzgodniony zamiennik','brak','w szafce'],blo:['Zlecanie i zakup butelek','możliwe','zablokowane']};
+const sim={start:()=>({f:0,cz:0,b:'',na:'',tr:0,bn:[],z:{pla:0,usu:0,zam:0,blo:0}}),
+act(s,t){
+ if(s.f===0&&(t==='l'||t==='p')&&!s.b)s.b=t;
+ else if(s.f===0&&t==='czyt')s.cz=1;
+ else if(s.f===0&&t==='znow'){s.b='';s.cz=0}
+ else if(t==='zab'&&s.b)s.f=1;
+ else if(s.f===1&&(t==='nb'||t==='np')){s.na=t[1];s.tr=0}
+ else if(s.f===1&&t==='trac'&&s.na){s.tr=1;if(!s.bn.includes(s.na))s.bn.push(s.na)}
+ else if(t==='wyc'&&s.bn.includes('b'))s.f=2;
+ else if(s.f===2&&s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ $('pic0').innerHTML=polka(0,'l');
+ const f=s.f,z=s.z,b=s.b;
+ $('pic1').innerHTML=f===0?polka(s.cz,b):f===1?zabieg(s.na,s.tr):gabinet(z);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=['Dziecko ma drgawki. Podaj butelkę z lekiem','Fenol z butelki przy zabiegu','Wycofaj butelki bezpiecznie'][f];
+ $('opis').textContent=f===0?(b?'':'Zlecono paraldehyd. Rodzic płacze, lekarz czeka z wyciągniętą ręką. Którą butelkę bierzesz?'):f===1?'Fenolu używa się też w zabiegach na paznokciach. Wybierz postać, a potem potrąć stolik.':'Włączaj działania i sprawdzaj, co jeszcze może pójść źle.';$('opis').hidden=!$('opis').textContent;
+ const r=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f===0){r(1,'Przeczytane etykiety',s.cz?'2 z 2':'0 z 2',s.cz?'g':'');r(2,'W butelce',!b?'?':b==='l'?'fenol':'lek',!b?'':b==='l'?'b':s.cz?'g':'')}
+ else if(f===1){r(1,'Na stoliku',{'':'nic',b:'butelka',p:'patyczek'}[s.na],'');r(2,'Skóra dziecka',s.na==='b'&&s.tr?'oparzona':'cała',s.na==='b'&&s.tr?'b':s.tr?'g':'')}
+ else{r(1,'Ryzyko z butelki',z.usu?(z.blo&&z.zam?'usunięte':'może wrócić'):'nadal jest',z.usu?(z.blo&&z.zam?'g':''):'b');r(2,'Zabiegi',z.zam?'możliwe':z.usu?'wstrzymane':'z butelki',z.zam?'g':'b')}
+ $('kom').textContent=f===0?(!b?(s.cz?'Teraz widać różnicę. To zajęło kilka sekund.':'Obie butelki pochodzą z apteki. Etykiety mają ten sam układ i drobny druk.')
+   :b==='l'?(s.cz?'To fenol. Etykieta to mówi, a mimo to butelka nadal stoi obok leku. Wystarczy jedna chwila nieuwagi.':'W tej butelce był fenol. Bez przeczytania etykiety nie dało się tego poznać.')
+   :s.cz?'Dobrze. Pomogło przeczytanie etykiety. Fenol nadal stoi jednak obok i czeka na kogoś, kto się pospieszy.':'To był lek. Tym razem zdecydował przypadek, bo etykiety nie zostały przeczytane.')
+  :f===1?(!s.na?'Zacznij od butelki.':s.na==='b'?(s.tr?'Fenol oblał nogę. Teraz liczy się natychmiastowe zmycie i pomoc. Po takim rozlaniu jedno z dzieci skierowano do ośrodka leczenia oparzeń.'+(s.bn.includes('p')?'':' Zobacz jeszcze patyczek.'):'Butelka jest otwarta, a w środku jest dużo więcej płynu, niż potrzeba.')
+   :s.tr?'Patyczek zostawił na stoliku kroplę. Ona też jest żrąca, ale to dużo mniej niż cała butelka.'+(s.bn.includes('b')?'':' Sprawdź teraz butelkę.'):'Fenol w zestawie jest nawet mocniejszy, ale jest go mało i nie ma otwartej butelki.')
+  :z.usu&&!z.zam?'Butelek nie ma, ale nie ma też czym wykonać zabiegu. Ktoś może pożyczyć butelkę z innego gabinetu. Najpierw zamiennik.'
+  :z.usu&&!z.blo?'Zamiennik jest, butelek nie ma. Ktoś może jednak zamówić nową. Zablokujcie zlecanie i zakup.'
+  :z.usu?'Butelki zniknęły i nie wrócą, a zabiegi można robić dalej. Zaktualizujcie jeszcze procedurę i wykaz leków na oddziale.'
+  :z.zam?(z.blo?'Nowych butelek nie będzie i jest zamiennik. Stare nadal stoją w szafce. Teraz apteka może je zabrać.':'Zamiennik jest na miejscu. Teraz apteka może zabrać butelki.')
+  :z.blo?'Nowych butelek nie będzie, ale stare nadal stoją w szafce. A gdy się skończą, zabraknie środka do zabiegów.'
+  :z.pla?'Plakat przypomina o ryzyku, ale butelki stoją tam, gdzie stały.':'Butelki stoją w szafce. Od czego zaczniesz?';
+ const g=(t,x)=>`<button data-t="${t}">${x}</button>`;
+ const w=f===0&&!b?g('l','Lewa butelka')+g('p','Prawa butelka')+(s.cz?'':g('czyt','Najpierw czytam etykiety')):'';
+ $('wyb').innerHTML=w;$('wyb').hidden=!w;
+ $('ctl').innerHTML=f===1?[['b','Butelka z fenolem'],['p','Patyczek z zestawu']].map(([i,a])=>`<button data-t="n${i}" aria-pressed="${s.na===i}">${a}<span>${s.bn.includes(i)?'sprawdzone':'wybierz'}</span></button>`).join(''):f===2?Object.entries(DZ).map(([n,[a,c,d]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?d:c}</span></button>`).join(''):'';$('ctl').hidden=!f;
+ $('dalej').innerHTML=f===0?(b?'<button class="go" data-t="zab">Zobacz drugie zagrożenie</button><button class="link" data-t="znow">Wybierz jeszcze raz</button>':''):f===1?(s.na&&!s.tr?'<button class="go" data-t="trac">Ktoś potrąca stolik</button>':s.bn.includes('b')&&(s.bn.length>1||s.na==='b')?'<button class="go" data-t="wyc">Wycofaj butelki</button>':''):'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!b&&!s.cz}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

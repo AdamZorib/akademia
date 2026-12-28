@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o leku pozostawionym w kaniuli</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o leku znieczulającym, który został w kaniuli lub rozgałęzieniu po zabiegu. Uczestnik przygotowuje pacjenta do wyjazdu z bloku, podaje lek na oddziale, reaguje na zatrzymanie oddechu i poprawia przekazanie. Krótki test i pytania o własny oddział. Koralowe tło, rysunki linii dożylnych i pięć kroków u góry. Szkolenie, e-learning, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#ffa79b}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#6b231c;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#6b231c;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='16',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Znieczulenie się skończyło. Lek został w&nbsp;kaniuli</h1>
+      <p>Pacjent jest już po operacji i&nbsp;leży na zwykłym oddziale. Ktoś przepłukuje kaniulę (wenflon) w&nbsp;jego dłoni.</p>
+      <p>Od razu potem pacjent czuje ciężkość. Idzie w&nbsp;górę ręki, aż do szczęki. Pacjent przestaje oddychać, ale jest w&nbsp;pełni świadomy.</p>
+      <p><strong>Zespół intensywnej terapii przyszedł natychmiast. Jeszcze tego samego dnia pacjent sam opowiedział, co czuł.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Masz podać antybiotyk do żyły. Nikt nie powiedział, czy kaniulę przepłukano po znieczuleniu. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Prześledź drogę leku</button></div>
+    <p class="note">To zdarzenie z&nbsp;alertu NHS z&nbsp;2014 roku. Pytanie o&nbsp;antybiotyk dopisaliśmy sami. Alert podaje, że reszta leku może trafić do żyły także wtedy, gdy personel oddziału podaje antybiotyk lub lek przeciwbólowy. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Blok</li><li>Oddział</li><li>Przekazanie</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunki są uproszczone. Na oddziale nie widać kroplówki ani drugiej kaniuli. Lek zaznaczyliśmy na fioletowo, żeby było go widać. W&nbsp;prawdziwej linii możesz go nie zauważyć.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego lek zostaje</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Pacjent się obudził, ale lek mógł zostać w&nbsp;linii</h2>
+    <div class="cmp">
+      <div><b>Co widać przy wyjeździe z&nbsp;bloku</b><div><i>zabieg skończony</i><i>kroplówka płynie</i></div></div>
+      <div><b>Gdzie może czekać lek</b><div><i class="x">boczne ramię</i><i class="x">środek rozgałęzienia</i><i class="x">druga kaniula</i></div></div>
+    </div>
+    <p>Taki lek nie działa, dopóki stoi w&nbsp;miejscu. Do żyły wpycha go dopiero następny płyn albo następny lek. Może wtedy odebrać siłę mięśniom, świadomość, a&nbsp;nawet zatrzymać oddech i&nbsp;serce.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>Dwie kaniule, przepłukana jedna</h3><p>Podczas znieczulenia bywają założone dwie kaniule. Potem ktoś może przepłukać tylko jedną z&nbsp;nich.</p></div>
+      <div><h3>Kaniula „tylko do znieczulenia”</h3><p>Niektóre kaniule zakłada się wyłącznie po to, żeby podać leki do znieczulenia. Po zabiegu nie zawsze ktoś je usuwa.</p></div>
+      <div><h3>Przepłukane, ale nie wszędzie</h3><p>Gdy do jednej kaniuli podłączono kilka linii, lek może się cofnąć do jednej z&nbsp;nich. Może też zostać w&nbsp;samym rozgałęzieniu, na przykład w&nbsp;kraniku trójdrożnym. Zwykłe przepłukanie nie zawsze go stamtąd usunie.</p></div>
+      <div><h3>Skutek pojawia się gdzie indziej</h3><p>Lek zostaje na bloku, a&nbsp;do żyły trafia na oddziale. Przepłukuje kaniulę ktoś, kogo przy znieczuleniu nie było.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>58</b>podobnych zdarzeń zgłoszono do brytyjskiego systemu w&nbsp;ciągu trzech lat po pierwszym alercie. Dotyczyły leków znieczulających lub uspokajających, u&nbsp;dorosłych i&nbsp;u&nbsp;dzieci.</div>
+    <div><b>18</b>z&nbsp;nich opisano jako zatrzymanie oddechu. W&nbsp;pozostałych były między innymi przejściowe porażenie, skurcze mięśni i&nbsp;trudności z&nbsp;oddychaniem. Dzieci są bardziej zagrożone, bo są mniejsze.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Zanim pacjent wyjedzie</h2>
+    <p>Alert każe dopisać do karty okołooperacyjnej potwierdzenie, że:</p>
+    <ul class="lista"><li>usunięto linie i&nbsp;przedłużacze, przez które nic nie płynie</li><li>zdjęto rozgałęzienie, jeśli płyn nie płynie przez wszystkie jego ramiona</li><li>odnaleziono każdą kaniulę i&nbsp;każdą usunięto albo dobrze przepłukano</li></ul>
+    <p>Wyjątek: pacjent nie zniesie nawet krótkiej przerwy w&nbsp;ważnym wlewie. Wtedy rozgałęzienie zostaje, ale trzeba dobrze przepłukać <strong>wszystkie</strong> ramiona.</p>
+    <p>Płukanie też wpycha resztę leku do żyły. Dlatego jego miejsce jest na bloku, gdy anestezjolog jest przy pacjencie. To nasz wniosek.</p>
+    <p>To samo potwierdza się <strong>na piśmie i&nbsp;na głos</strong> przy każdym przekazaniu: na salę wybudzeń i&nbsp;dalej na oddział.</p></div>
+    <div><h2 class="m">Gdy pacjent nagle słabnie</h2>
+    <p>Po podaniu czegoś przez kaniulę pacjent traci siłę, ma skurcze albo kłopot z&nbsp;oddychaniem:</p>
+    <ul class="lista"><li><strong>Od razu wołaj zespół reanimacyjny.</strong></li><li>Nie podawaj nic więcej przez tę kaniulę.</li><li>Zostań przy pacjencie. Gdy nie oddycha, wspomagaj oddech tak, jak uczy szkolenie. Gdy nie ma oznak krążenia, zacznij resuscytację.</li><li>Powiedz zespołowi: „To stało się zaraz po podaniu przez kaniulę”. Podaj, kiedy pacjent był znieczulany lub dostał leki uspokajające.</li><li>Mów do pacjenta. Może wszystko słyszeć.</li></ul><p>Tę listę ułożyliśmy sami. Alert nie opisuje kolejności działań.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>Pacjent już leży na oddziale, a&nbsp;nikt nic nie wie</h3><p>Nie sprawdzaj tego przez przepłukanie. Zadzwoń na salę wybudzeń lub do anestezjologa. Ustal, czy kaniulę usunąć, czy przepłukać, kto ma to zrobić i&nbsp;czy kroplówka ma płynąć dalej. Przy płukaniu na oddziale musi być ktoś, kto umie wspomagać oddech.</p><p>Nikt nie odbiera? Zadzwoń do lekarza dyżurnego. Lek jest pilny? Powiedz o&nbsp;tym i&nbsp;poproś o&nbsp;pomoc w&nbsp;założeniu nowego dojścia. Pacjent jest w&nbsp;stanie nagłym? Nie czekaj na telefon, wołaj zespół reanimacyjny. To nasza rada, a&nbsp;nie treść alertu.</p></div>
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Okołooperacyjna karta kontrolna jest częścią dokumentacji medycznej (§&nbsp;15 i&nbsp;19 rozporządzenia, Dz.U. 2026 poz. 1391). Przepis nie wymienia przepłukania kaniul. Nie znaleźliśmy też polskiego dokumentu, który mówi wprost o&nbsp;przepłukiwaniu kaniul po znieczuleniu. Możecie dopisać to do własnej karty.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Znajdź</b>każdą kaniulę, także pod przykryciem</li><li><b>Usuń przed wyjazdem</b>nieczynne linie i&nbsp;rozgałęzienia; kaniulę usuń albo dobrze przepłucz</li><li><b>Powiedz i&nbsp;zapisz</b>co zrobiono z&nbsp;każdą kaniulą</li><li><b>Nie wiesz? Zapytaj</b>zanim cokolwiek podasz, także płyn do płukania</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Opis zdarzenia, dwie kaniule i&nbsp;ryzyko u&nbsp;dzieci: alert NHS England NHS/PSA/W/2014/008 z&nbsp;14 kwietnia 2014 (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=101895">PDF</a>).</p>
+    <p>Liczby, rozgałęzienia i&nbsp;wymagane działania: <a href="https://www.england.nhs.uk/publication/confirming-removal-or-flushing-of-lines-and-cannulae-after-procedures/">alert NHS/PSA/D/2017/006 z&nbsp;9 listopada 2017</a> (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=102863">PDF</a>). 58 zgłoszeń obejmuje okres od maja 2014 do końca września 2017.</p>
+    <p>Polska: §&nbsp;15 i&nbsp;19 <a href="https://api.sejm.gov.pl/eli/acts/DU/2026/1391/text.pdf">rozporządzenia o&nbsp;dokumentacji medycznej</a>, Dz.U. 2026 poz. 1391.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: rada dla oddziału, gdy nie wiadomo, czy kaniulę przepłukano, kolejność działań przy nagłym osłabieniu, mówienie do pacjenta, płukanie na bloku przy anestezjologu, uwaga o&nbsp;niewidocznym leku i&nbsp;przebieg ćwiczenia.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="anestezjolog" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'16',lista:'Lek pozostawiony w kaniuli: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: weźcie kartę przekazania jednego pacjenta i poszukajcie informacji o każdej kaniuli.',
+odprawa:`W brytyjskim szpitalu ktoś przepłukał kaniulę u pacjenta po operacji. Pacjent od razu poczuł ciężkość idącą w górę ręki aż do szczęki i przestał oddychać. Był przy tym w pełni świadomy. W linii po znieczuleniu może zostać lek, a następny płyn wpycha go do żyły. W ciągu trzech lat zgłoszono 58 podobnych zdarzeń, w tym 18 zatrzymań oddechu.
+
+Dlatego dziś trzy prośby:
+1. Zanim pacjent wyjedzie z bloku lub pracowni, szukamy wszystkich kaniul i linii. Nieczynne linie i rozgałęzienia usuwamy. Każdą kaniulę usuwamy albo dobrze przepłukujemy.
+2. Przy każdym przekazaniu mówimy na głos i zapisujemy, co zrobiono z każdą kaniulą.
+3. Na oddziale nie wiemy, czy kaniulę przepłukano? Nic przez nią nie podajemy, także płynu do płukania. Od razu dzwonimy na salę wybudzeń lub do anestezjologa. Gdy nikt nie odbiera, dzwonimy do lekarza dyżurnego.
+
+Jeśli pacjent nagle słabnie albo ma kłopot z oddychaniem, natychmiast wołamy zespół reanimacyjny i nie podajemy nic więcej przez tę kaniulę. Gdy nie oddycha, wspomagamy oddech. Mówimy do pacjenta, bo może wszystko słyszeć.`};
+const QS=[
+ {o:[['Najpierw płuczę kaniulę, potem podaję antybiotyk',0,'To właśnie ta pułapka.','W opisanym zdarzeniu pacjent przestał oddychać zaraz po przepłukaniu kaniuli. Płyn może wepchnąć do żyły lek, który w niej został.'],
+     ['Podaję antybiotyk powoli i patrzę na pacjenta',0,'To nie chroni.','Już pierwsza porcja płynu może wepchnąć do żyły resztę leku. Pacjent może przestać oddychać na Twoich oczach.'],
+     ['Nie używam tej kaniuli, dopóki tego nie wyjaśnię',1,'Tak.','Od razu zadzwoń na salę wybudzeń lub do anestezjologa. Antybiotyk jest pilny? Powiedz o tym w tej rozmowie i poproś o pomoc w założeniu nowego dojścia.']]},
+ {q:'Pacjent ma wyjechać z bloku. Kroplówka płynie przez rozgałęzienie. W jego bocznym ramieniu nic nie płynie. Czy wystarczy przepłukać główną linię?',
+  o:[['Nie, lek może czekać w bocznym ramieniu',1,'Tak.','Lek mógł się tam cofnąć albo zostać w samym rozgałęzieniu. Trzeba je zdjąć. Gdy ważnego wlewu nie da się przerwać nawet na chwilę, przepłukuje się wszystkie ramiona.'],['Tak, bo płyn wypłucze całe rozgałęzienie',0,'Niekoniecznie.','Płyn idzie główną drogą. Alert ostrzega, że przepłukanie może nie usunąć leku, który cofnął się do innej linii.'],['Tak, jeśli w linii nie widać żadnego leku',0,'Wygląd nie wystarczy.','Na naszym rysunku lek jest fioletowy. W prawdziwej linii możesz go nie zauważyć.']]},
+ {q:'Zaraz po przepłukaniu kaniuli pacjent mówi, że ciężkość idzie mu w górę ręki. Co robisz najpierw?',
+  o:[['Sprawdzam w dokumentacji, jaki lek dostał na bloku',0,'Nie teraz.','Za chwilę pacjent może przestać oddychać. Najpierw pomoc. Nazwę leku może sprawdzić ktoś inny.'],['Wołam zespół reanimacyjny i pilnuję oddechu',1,'Tak.','Nie podawaj nic więcej przez tę kaniulę. Gdy pacjent nie oddycha, wspomagaj oddech tak, jak uczy szkolenie. Mów do niego. Może wszystko słyszeć.'],['Uspokajam pacjenta i czekam kilka minut, aż to minie',0,'Nie czekaj.','To może być początek zatrzymania oddechu. Mów do pacjenta, ale najpierw wezwij pomoc.']]},
+ {q:'Pacjent wyjeżdża z sali operacyjnej. Jak przekazać informację o kaniulach?',
+  o:[['Wpisuję w kartę: „wszystkie dojścia do żył sprawdzone”',0,'To za mało.','Nie wiadomo, co zrobiono i z którą kaniulą. Alert wymaga też potwierdzenia na głos.'],['Mówię na głos: „z kaniulami wszystko w porządku”',0,'To za mało.','Kolejna zmiana tego nie usłyszy. Alert wymaga też zapisu.'],['Mówię i wpisuję, co zrobiono z każdą kaniulą',1,'Tak.','Na przykład: „prawa ręka: usunięta; lewa ręka: rozgałęzienie zdjęte, kroplówka płynie”.']]}];
+const BL='osoba kierująca zespołem pielęgniarskim bloku operacyjnego',WY='osoba odpowiedzialna za salę wybudzeń',OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',AN='anestezjolog odpowiedzialny za blok operacyjny';
+const CH=[['Czy karta okołooperacyjna pyta o kaniule i linie, zanim pacjent wyjedzie z sali?',BL],['Czy przy przekazaniu na salę wybudzeń ktoś mówi i zapisuje, co zrobiono z każdą kaniulą i linią?',WY],['Czy karta przekazania na oddział mówi, co zrobiono z każdą kaniulą, i czy ktoś to regularnie sprawdza?',WY],['Czy każdy na oddziale wie, że nieprzepłukana kaniula po znieczuleniu może zatrzymać oddech?',OD],['Czy wiemy, do kogo zadzwonić, gdy nie wiadomo, czy kaniulę przepłukano, także w nocy?',AN],['Czy pracownie podające leki uspokajające, na przykład endoskopia, mają taką samą zasadę?',AN]];
+
+// Ćwiczenie. f: 0 blok, 1 oddział, 2 przekazanie. pl = przepłukana główna linia A, roz = zdjęte rozgałęzienie, pod = odkryta kaniula B, b = '' | us | pl, mow = przekazano na głos i na piśmie,
+// w = którędy podano na oddziale, zat = brak oddechu, po = reakcja, z = bramki
+const k='#08212b',LEK='#7a2fd0',PL='#7cc4e4',SK='#eebf99';
+const rura=(d,c,w=11,kl='')=>`<path d="${d}" fill="none" stroke="${k}" stroke-width="${w+7}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>${kl?`<path d="${d}" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="7 11" class="plyn"/>`:''}`;
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fff7f5" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const blok=s=>{const a=s.roz?'rozgałęzienie zdjęte, kroplówka płynie':'w bocznym ramieniu rozgałęzienia został lek',b=!s.pod?'pod przykryciem, niewidoczna':s.b==='us'?'usunięta':s.b==='pl'?'przepłukana':'w środku został lek';
+return rama(420,`Pacjent po operacji i dwa zbliżenia. Kaniula A: ${a}. Kaniula B: ${b}.`,`
+<rect x="56" y="24" width="298" height="112" rx="16" fill="#fff" stroke="${k}" stroke-width="4"/><rect x="66" y="42" width="58" height="76" rx="14" fill="#dfe9ee" stroke="${k}" stroke-width="3"/>
+<path d="M146 52Q190 34 232 36" fill="none" stroke="${k}" stroke-width="22" stroke-linecap="round"/><path d="M146 52Q190 34 232 36" fill="none" stroke="${SK}" stroke-width="15" stroke-linecap="round"/>
+<path d="M146 108Q190 126 232 122" fill="none" stroke="${k}" stroke-width="22" stroke-linecap="round"/><path d="M146 108Q190 126 232 122" fill="none" stroke="${SK}" stroke-width="15" stroke-linecap="round"/>
+<path d="M130 80q0-32 34-32H330q14 0 14 14V98q0 14-14 14H164q-34 0-34-32Z" fill="#8fc1b4" stroke="${k}" stroke-width="4"/>${s.pod?'':`<path d="M150 104H262V132q-56 12-112-4Z" fill="#8fc1b4" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>`}
+<circle cx="100" cy="80" r="25" fill="${SK}" stroke="${k}" stroke-width="4"/><path d="M78 72Q74 54 100 54t22 18Q100 62 78 72Z" fill="#40291c"/><path d="M89 82q4 4 8 0M104 82q4 4 8 0M96 94h9" stroke="${k}" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="238" cy="36" r="15" fill="${k}"/><text x="238" y="42" text-anchor="middle" fill="#fff">A</text><circle cx="238" cy="122" r="15" fill="${k}"/><text x="238" y="128" text-anchor="middle" fill="#fff">${s.pod?'B':'?'}</text>
+<g transform="translate(16 152)"><rect width="184" height="216" rx="12" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M2 168H182v34a12 12 0 0 1-12 12H14a12 12 0 0 1-12-12Z" fill="${SK}"/><path d="M2 168H182" stroke="${k}" stroke-width="4"/><text x="92" y="202" text-anchor="middle" fill="${k}">kaniula A</text>
+${s.roz?'':rura('M66 96H128V54',LEK)}${rura('M66 14V150',PL,11,1)}${s.roz?'':`<circle cx="66" cy="96" r="19" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M66 82a14 14 0 0 1 0 28Z" fill="${LEK}"/><path d="M66 82a14 14 0 0 0 0 28Z" fill="${PL}"/><rect x="115" y="34" width="26" height="18" rx="4" fill="#f2b233" stroke="${k}" stroke-width="3.5"/><text x="146" y="100" fill="${LEK}">lek</text>`}
+<path d="M54 150h24l-6 30H60Z" fill="#e8729a" stroke="${k}" stroke-width="4" stroke-linejoin="round"/></g>
+<g transform="translate(210 152)">${s.pod?`<rect width="184" height="216" rx="12" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M2 168H182v34a12 12 0 0 1-12 12H14a12 12 0 0 1-12-12Z" fill="${SK}"/><path d="M2 168H182" stroke="${k}" stroke-width="4"/><text x="92" y="202" text-anchor="middle" fill="${k}">${s.b==='us'?'B: usunięta':'kaniula B'}</text>${s.b==='us'?`<g transform="rotate(-14 92 160)"><rect x="56" y="150" width="72" height="22" rx="11" fill="#f6dcc3" stroke="${k}" stroke-width="3.5"/><rect x="82" y="150" width="20" height="22" fill="#fff" stroke="${k}" stroke-width="2.5"/></g>`:`${rura('M92 78V150',s.b==='pl'?PL:LEK)}<rect x="77" y="52" width="30" height="20" rx="4" fill="#f2b233" stroke="${k}" stroke-width="3.5"/><path d="M80 150h24l-6 30H86Z" fill="#e8729a" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><text x="116" y="118" fill="${s.b==='pl'?'#00606e':LEK}">${s.b==='pl'?'płyn':'lek'}</text>`}`
+:`<rect width="184" height="216" rx="12" fill="#8fc1b4" stroke="${k}" stroke-width="4"/><path d="M22 50q34 22 70 0t70 0M22 176q34 22 70 0t70 0" stroke="#5f9788" stroke-width="5" fill="none" stroke-linecap="round"/><text x="92" y="128" text-anchor="middle" fill="${k}" style="font-size:44px">?</text>`}</g>
+<rect x="24" y="381" width="18" height="18" rx="4" fill="${LEK}" stroke="${k}" stroke-width="2.5"/><text x="50" y="396" fill="${k}">lek, który został</text><rect x="218" y="381" width="18" height="18" rx="4" fill="${PL}" stroke="${k}" stroke-width="2.5"/><text x="244" y="396" fill="${k}">zwykły płyn</text>`)};
+// Pacjent na oddziale. st: '' spokojnie, zle = brak oddechu, pom = pomoc przy pacjencie
+const oddz=(st,strz=1)=>rama(380,st===''?'Pacjent leży na oddziale z kaniulą w dłoni i spokojnie oddycha.':'Pacjent na oddziale. Fioletowa smuga idzie od kaniuli w dłoni przez ramię do szczęki. Pacjent ma otwarte oczy.'+(st==='pom'?' Ktoś wspomaga jego oddech maską.':''),`
+<rect x="22" y="54" width="300" height="304" rx="20" fill="#fff" stroke="${k}" stroke-width="4"/><rect x="50" y="72" width="172" height="108" rx="24" fill="#dfe9ee" stroke="${k}" stroke-width="4"/>
+<path d="M200 226C246 230 282 246 326 270" fill="none" stroke="${k}" stroke-width="44" stroke-linecap="round"/><path d="M200 226C246 230 282 246 326 270" fill="none" stroke="${SK}" stroke-width="36" stroke-linecap="round"/>
+<rect x="120" y="158" width="32" height="44" fill="${SK}" stroke="${k}" stroke-width="4"/><path d="M60 356V236q0-44 44-44h64q44 0 44 44V356Z" fill="#a9c7d8" stroke="${k}" stroke-width="4"/>
+<circle cx="136" cy="126" r="46" fill="${SK}" stroke="${k}" stroke-width="4"/><path d="M92 114Q88 76 136 76t44 38Q160 92 136 94T92 114Z" fill="#6b3b20"/>
+${st?`<circle cx="120" cy="124" r="7" fill="#fff" stroke="${k}" stroke-width="3"/><circle cx="120" cy="124" r="2.5" fill="${k}"/><circle cx="152" cy="124" r="7" fill="#fff" stroke="${k}" stroke-width="3"/><circle cx="152" cy="124" r="2.5" fill="${k}"/>`:`<circle cx="120" cy="124" r="4" fill="${k}"/><circle cx="152" cy="124" r="4" fill="${k}"/><path d="M124 148q12 9 24 0" stroke="${k}" stroke-width="4" fill="none" stroke-linecap="round"/>`}
+${st?`<path d="M318 266C282 246 246 232 204 226Q158 216 146 166" fill="none" stroke="${LEK}" stroke-width="11" stroke-linecap="round"/><path d="M318 266C282 246 246 232 204 226Q158 216 146 166" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="7 11" class="plyn"/>`:''}
+${st==='zle'?`<path d="M126 151h20" stroke="${k}" stroke-width="4" stroke-linecap="round"/>`:''}
+${st==='pom'?`<path d="M112 158Q112 136 136 136t24 22Q136 172 112 158Z" fill="#cfeaf2" stroke="${k}" stroke-width="4"/><path d="M8 64L118 146" stroke="${k}" stroke-width="30"/><path d="M8 64L118 146" stroke="#3f9c74" stroke-width="23"/><circle cx="118" cy="147" r="11" fill="#e2a77f" stroke="${k}" stroke-width="3"/>`:''}
+<g transform="translate(322 264) rotate(-42)"><rect x="-6" y="-7" width="24" height="14" rx="4" fill="#e8729a" stroke="${k}" stroke-width="3.5"/>${strz?`<rect x="18" y="-12" width="66" height="24" rx="4" fill="${PL}" stroke="${k}" stroke-width="4"/><path d="M84 0h20M104 -11v22" stroke="${k}" stroke-width="5" stroke-linecap="round"/>`:`<rect x="18" y="-9" width="12" height="18" rx="3" fill="#f2b233" stroke="${k}" stroke-width="3"/>`}</g>
+${st?`<path d="M204 16H386a10 10 0 0 1 10 10V76a10 10 0 0 1-10 10H226L196 100 204 76Z" fill="${k}"/><text x="300" y="45" text-anchor="middle" fill="#fff">może wszystko słyszeć,</text><text x="300" y="69" text-anchor="middle" fill="#fff">nie może oddychać</text>`:''}`);
+// Droga leku przez trzy miejsca i trzy sprawdzenia
+const droga=z=>{const st=z.kart?122:z.wyb?154:z.odd?282:0,X=st?st-20:372;return rama(330,`Droga pacjenta: blok, sala wybudzeń, oddział. ${st?'Lek zostaje zauważony po drodze.':'Lek dojeżdża na oddział i nikt go nie zauważa.'}`,`
+<text x="205" y="42" text-anchor="middle" fill="${k}" style="font-size:20px">Dokąd dojedzie lek?</text>
+${[[16,100,'blok',''],[164,108,'sala','wybudzeń'],[294,100,'oddział','']].map(([x,w,a,b])=>`<rect x="${x}" y="96" width="${w}" height="132" rx="10" fill="#fff" stroke="${k}" stroke-width="4"/><text x="${x+w/2}" y="124" text-anchor="middle" fill="${k}">${a}</text><text x="${x+w/2}" y="144" text-anchor="middle" fill="${k}">${b}</text>`).join('')}
+<path d="M40 192H${X}" stroke="${st?'#00606e':LEK}" stroke-width="9" stroke-linecap="round"/><path d="M${X} 168q20 24 0 36q-20-12 0-36Z" fill="${LEK}" stroke="${k}" stroke-width="3.5"/>
+${[[122,'kart'],[154,'wyb'],[282,'odd']].map(([x,i])=>z[i]?`<path d="M${x} 84V240" stroke="#00606e" stroke-width="9" stroke-linecap="round"/><circle cx="${x}" cy="76" r="15" fill="#00606e"/><path d="M${x-7} 76l5 6 9-11" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`:`<path d="M${x} 84V240" stroke="#c99a92" stroke-width="4" stroke-dasharray="6 9"/>`).join('')}
+<text x="205" y="286" text-anchor="middle" fill="${st?'#00606e':'#b3270a'}" style="font-size:20px">${st?(z.kart?'Zostaje usunięty na bloku':z.wyb?'Wychwycony na sali wybudzeń':'Wychwycony przed oddziałem'):'Czeka w linii na oddziale'}</text>`)};
+const ZAB={kart:['Karta przed wyjazdem z sali','nie pyta o kaniule','pyta o każdą'],wyb:['Przekazanie na salę wybudzeń','bez słowa','na głos i na piśmie'],odd:['Przekazanie na oddział','bez słowa','na głos i na piśmie'],aud:['Sprawdzanie, czy to działa','nikt','regularnie']};
+const PO={p2:'Pacjent nie oddycha. Nie czekaj.',p3:'Nazwa leku może poczekać. Pacjent nie oddycha.'};
+const sim={start:()=>({f:0,pl:0,roz:0,pod:0,b:'',mow:0,o:'',w:'',zat:0,po:'',z:{kart:0,wyb:0,odd:0,aud:0}}),
+act(s,t){
+ if(s.f===0){
+  if(t==='pl'&&!s.roz){s.pl=1;s.o=t}else if(t==='roz'){s.roz=1;s.o=t}else if(t==='pod'){s.pod=1;s.o=t}
+  else if((t==='us'||t==='bp')&&s.pod&&!s.b){s.b=t==='us'?'us':'pl';s.o=t}
+  else if(t==='jedz'||t==='jedzm'){s.f=1;s.mow=t==='jedzm'?1:0}}
+ else if(s.f===1&&!s.w&&['wa','wb','wt'].includes(t)){if(t==='wb'&&s.b==='us')return;s.w=t;s.zat=(t==='wa'&&!s.roz)||(t==='wb'&&!s.b)?1:0}
+ else if(s.f===1&&s.zat&&s.po!=='p1'&&['p1','p2','p3'].includes(t))s.po=t;
+ else if(s.f===1&&t==='zgl'&&s.w&&!s.zat)Object.assign(s,{roz:0,pl:1,b:'',mow:0,w:'wb',zat:1,po:''});
+ else if(s.f===1&&t==='popraw'&&s.w&&(!s.zat||s.po==='p1'))s.f=2;
+ else if(s.f===2&&s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ $('pic0').innerHTML=oddz('zle');
+ const f=s.f,z=s.z,cz=s.roz&&s.b,stoi=z.kart||z.wyb||z.odd,ile=Object.values(z).filter(x=>!x).length;
+ $('pic1').innerHTML=f===0?blok(s):f===1?oddz(s.zat?(s.po==='p1'?'pom':'zle'):'',s.w==='wa'||s.w==='wb'?1:0):droga(z);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=f===0?'Przygotuj pacjenta do wyjazdu z bloku':f===1?(s.zat?(s.po==='p1'?'Pomoc jest przy pacjencie':'Pacjent przestaje oddychać'):'Później, na oddziale'):'Zmień przekazanie, a nie ludzi';
+ const karta=s.mow?'W karcie: „A: '+(s.roz?'rozgałęzienie zdjęte, kroplówka płynie':'kroplówka płynie'+(s.pl?', linia przepłukana':''))+(s.b==='us'?'; B: usunięta':s.b==='pl'?'; B: przepłukana':s.pod?'; B: jest, nic nie zrobiono':'')+'”.':'W karcie nie ma słowa o kaniulach.';
+ $('opis').textContent=f===0?'Zabieg się skończył. Zrób, co uważasz za potrzebne, i przewieź pacjenta, kiedy chcesz.':f===1?(s.w?'':karta+' Masz podać antybiotyk do żyły.'):'Włączaj sprawdzenia i patrz, dokąd dojedzie lek.';$('opis').hidden=!$('opis').textContent;
+ const r=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f===0){r(1,'Kaniula A',s.roz?'bez resztek':'lek z boku',s.roz?'g':'b');r(2,s.pod?'Kaniula B':'Inne kaniule',!s.pod?'?':s.b==='us'?'usunięta':s.b?'przepłukana':'lek w środku',!s.pod?'':s.b?'g':'b')}
+ else if(f===1){r(1,'Informacja o kaniulach',s.w==='wt'?'z telefonu':!s.mow?'brak':cz?'pełna':'niepełna',s.w==='wt'?'':s.mow&&cz?'g':'b');r(2,'Oddech',s.zat?(s.po==='p1'?'wspomagany':'brak'):'prawidłowy',s.zat?(s.po==='p1'?'':'b'):'g')}
+ else{r(1,'Kto zauważa lek',z.kart?'blok':z.wyb?'sala wybudzeń':z.odd?'przekazanie':'nikt',stoi?'g':'b');r(2,'Do zmiany',ile?String(ile):'nic',ile?'':'g')}
+ $('kom').textContent=f===0?({'':'Kroplówka płynie. Pacjent spokojnie się budzi.',
+   pl:'Płyn przeszedł główną drogą. W bocznym ramieniu lek został.'+(s.pod?'':' Czy to jedyna kaniula?'),
+   roz:'Bocznego ramienia już nie ma. Kroplówka płynie prosto do kaniuli.'+(s.pod?'':' Czy to jedyna kaniula?'),
+   pod:'Jest druga kaniula. Założono ją tylko do znieczulenia i nikt jej nie przepłukał.',
+   us:'Nie będzie już potrzebna, więc nic przez nią nie wpłynie.',bp:'Zostaje jako zapasowa. Płukanie też wepchnęło resztę leku do żyły, ale tu anestezjolog jest przy pacjencie i może wspomóc oddech.'}[s.o]+(cz?' W liniach nie ma już leku. Skąd oddział będzie o tym wiedział?':s.o&&s.o!=='pl'&&s.pod&&!s.roz?' W rozgałęzieniu kaniuli A nadal jest lek.':s.b||!s.pod||s.o==='pod'||!s.roz?'':' W kaniuli B nadal jest lek.'))
+  :f===1?(!s.w?(s.mow?'Karta coś mówi. Czy mówi o miejscu, przez które chcesz podać lek?':'Pacjent czuje się dobrze i rozmawia.'):
+   s.zat?(s.po==='p1'?'Tak. Nie podawaj nic więcej przez tę kaniulę. Powiedz zespołowi, że to się stało zaraz po podaniu leku i że pacjent był znieczulany. Mów też do pacjenta. Może wszystko słyszeć.':PO[s.po]||'Antybiotyk wepchnął do żyły lek, który został '+(s.w==='wa'?'w bocznym ramieniu':'w kaniuli B')+'. Pacjent traci siłę i nie może oddychać. Co robisz najpierw?')
+   :s.w==='wt'?(cz?'Dowiadujesz się, że w liniach nie ma już leku.'+(s.mow?' Karta mówiła to samo.':' W karcie tego zabrakło.'):'Anestezjolog ustala, że w linii mógł zostać lek. Mówi, co z nią zrobić i kto ma się tym zająć. Dopiero potem podajesz antybiotyk.')
+   :(s.mow?'Nic złego się nie stało. Karta mówiła, co zrobiono z tą kaniulą.':'Nic złego się nie stało, ale nie było skąd o tym wiedzieć. W karcie nie było słowa o kaniulach.')+(cz?'':s.w==='wa'?' W drugiej kaniuli nadal czeka lek.':' W bocznym ramieniu kaniuli A nadal czeka lek.'))
+  :!stoi?(z.aud?'Regularnie sprawdzacie coś, czego jeszcze nie ma. Lek nadal dojeżdża na oddział.':'Nikt nie pyta o kaniule. Lek dojeżdża na oddział i czeka na pierwszy płyn.')
+  :ile===0?'Są trzy sprawdzenia po drodze i ktoś pilnuje, żeby nie zniknęły. Gdy jedno zawiedzie w pośpiechu, zostają kolejne.'
+  :!z.kart?'Lek zostaje zauważony, ale dopiero poza blokiem. Najbezpieczniej usunąć go, zanim pacjent wyjedzie z sali.'
+  :!(z.wyb&&z.odd)?'Lek zostaje usunięty na bloku. A gdy ktoś w pośpiechu pominie ten punkt? Dodaj sprawdzenie przy każdym przekazaniu.'
+  :'Są trzy sprawdzenia. Kto za pół roku zauważy, że przestały działać?';
+ const b=(t,x)=>`<button data-t="${t}">${x}</button>`;
+ const w=f===0?[!s.pl&&!s.roz&&['pl','Przepłucz główną linię kaniuli A'],!s.roz&&['roz','Zdejmij rozgałęzienie z kaniuli A'],!s.pod&&['pod','Zajrzyj pod przykrycie'],s.pod&&!s.b&&['us','Usuń kaniulę B'],s.pod&&!s.b&&['bp','Przepłucz kaniulę B i zostaw']].filter(Boolean).map(x=>b(...x)).join('')
+  :f===1&&!s.w?b('wa',s.roz?'Podaj przez kaniulę A':'Podaj przez boczne ramię kaniuli A')+(s.b==='us'?'':b('wb','Podaj przez drugą kaniulę'))+b('wt','Najpierw zadzwoń na salę wybudzeń')
+  :f===1&&s.zat&&s.po!=='p1'?b('p2','Czekam, aż lek przestanie działać')+b('p3','Szukam w karcie nazwy leku')+b('p1','Wołam zespół reanimacyjny i wspomagam oddech'):'';
+ $('wyb').innerHTML=w;$('wyb').hidden=!w;
+ $('ctl').innerHTML=f<2?'':Object.entries(ZAB).map(([n,[a,b,c]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?c:b}</span></button>`).join('');$('ctl').hidden=f<2;
+ $('dalej').innerHTML=f===0?`<button class="go" data-t="jedz">Przewieź pacjenta</button><button class="go" data-t="jedzm">Powiedz, zapisz i przewieź</button>`:f===1&&s.w&&(!s.zat||s.po==='p1')?'<button class="go" data-t="popraw">Popraw przekazanie</button>'+(s.zat?'':'<button class="link" data-t="zgl">Zobacz, co się dzieje, gdy lek zostanie</button>'):'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!s.o}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o gorączce i wenflonie</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o wenflonie, który został w żyle mimo gorączki. Uczestnik szuka źródła gorączki, a kolejne doby mijają. Potem decyduje o pięciu wenflonach i zmienia zasady na oddziale. Krótki test i pytania o własny oddział. Jasnopomarańczowe tło, pięć kroków u góry. Szkolenie, e-learning, zakażenia szpitalne, kaniula obwodowa, zapalenie żyły, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#ffd7a8}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#5e3a08;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#5e3a08;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='36',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Szukano przyczyny gorączki. Była przy wenflonie</h1>
+      <p>Pacjentka jest po udanej operacji jelita. W&nbsp;drugiej dobie dostaje gorączki. Nikt nie znajduje przyczyny.</p>
+      <p>W&nbsp;trzeciej dobie gorączka rośnie. Antybiotyk nie pomaga. Dopiero w&nbsp;piątej dobie chirurg zauważa silne zapalenie żyły przy wenflonie i&nbsp;go usuwa.</p>
+      <p><strong>Nie kontrolowano skóry przy wenflonie. Nie zapisano też, od kiedy tkwi w&nbsp;żyle. Pacjentka wyszła do domu osiem dni później, niż planowano.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Druga doba po operacji. Pacjent gorączkuje, a&nbsp;rana wygląda dobrze. Od czego zaczynasz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Znajdź źródło gorączki</button></div>
+    <p class="note">Zdarzenie z&nbsp;Francji opisał w&nbsp;2023 roku HAS, urząd do spraw jakości opieki zdrowotnej. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista do spraw zakażeń szpitalnych.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Znajdź źródło</li><li>Zostawić czy usunąć?</li><li>Zmień zasady</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">HAS nie pisze, od której doby zmiany były widoczne. Wygląd skóry w&nbsp;kolejnych dobach to nasze założenie.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Wenflon łatwo przestać zauważać</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i>gorączka</i><i>antybiotyk</i><i class="x">wenflon zostaje do piątej doby</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>gorączka</i><i>oglądam każde wkłucie</i><i>podejrzany wenflon usuwam</i></div></div>
+    </div>
+    <p>HAS pisze jasno: każdy objaw zakażenia u&nbsp;pacjenta z&nbsp;wkłuciem ma obudzić podejrzenie, że źródłem jest wkłucie, i&nbsp;prowadzić do jego usunięcia. Przypomina też, że u&nbsp;najsłabszych pacjentów, a&nbsp;zwłaszcza u&nbsp;noworodków, objawy zakażenia bywają nietypowe.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Po operacji gorączka się zdarza”</h3><p>Szukano przyczyny, ale nie sprawdzono skóry przy wenflonie. Antybiotyk nie usuwa źródła.</p></div>
+      <div><h3>„Są dwa różne zlecenia”</h3><p>Zlecenia chirurga i&nbsp;protokół szybszego powrotu do zdrowia mówiły co innego. Zespół nie znał jeszcze tego protokołu i&nbsp;nie dostał szkolenia.</p></div>
+      <div><h3>„Zajmiemy się tym po święcie”</h3><p>Zdarzenie przypadło na dzień wolny. HAS nazywa taki czas okresem większego ryzyka.</p></div>
+      <div><h3>„Ledwo się udało założyć”</h3><p>W&nbsp;drugim zdarzeniu wkłucie było trudne, dlatego wenflon zostawiono na cztery doby. HAS uznał ten czas za uzasadniony. Nie zapisano jednak, od kiedy tam jest i&nbsp;jak wygląda skóra. Nasz wniosek: trudne żyły nie są powodem, żeby zostawić wenflon przy objawach zapalenia.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>1 na 3</b>pacjentów w&nbsp;szpitalach we Francji miał co najmniej jeden cewnik, na przykład wenflon lub wkłucie centralne. To dane z&nbsp;2022 roku.</div>
+    <div><b>30%</b>z&nbsp;ponad 9&nbsp;tysięcy zakażeń krwi związanych z&nbsp;opieką było powiązanych z&nbsp;cewnikiem. HAS nie podaje, ile dotyczyło wenflonów.</div>
+  </div></div>
+  <div class="in" style="padding-bottom:0"><p style="margin:0">W&nbsp;drugim zdarzeniu wenflon został zanieczyszczony już przy zakładaniu. Wkłucie było trudne, oddział miał dużo pracy, a&nbsp;zespół nie znał dobrze zasad zakładania. Po dwóch dobach 78-letni pacjent miał zapalenie żyły, a&nbsp;potem zakażenie krwi gronkowcem złocistym. Zmarł.</p></div>
+  <div class="in two top">
+    <div><h2 class="m">Na każdej zmianie, przy każdym wenflonie</h2>
+    <ul class="lista"><li><strong>Zobacz skórę:</strong> zaczerwienienie, obrzęk, wyciek, ropa, twarda lub czerwona żyła.</li><li><strong>Zapytaj pacjenta:</strong> czy boli lub piecze?</li><li><strong>Czy wenflon jest jeszcze potrzebny?</strong> Nie? Uzgodnij usunięcie.</li><li><strong>Zapisz</strong> datę założenia i&nbsp;wygląd skóry.</li><li><strong>Nie widać skóry?</strong> Zmień opatrunek zgodnie z&nbsp;zasadami aseptyki, najlepiej na przezroczysty.</li></ul>
+    <p>HAS zaleca ocenę i&nbsp;zapis codziennie, polscy eksperci: co najmniej raz na każdej zmianie. Lista objawów i&nbsp;pytanie do pacjenta to nasze rady.</p>
+    <h2 class="m" style="margin-top:28px">Który wenflon jest podejrzany?</h2>
+    <ul class="lista"><li>Skóra lub żyła przy nim jest zmieniona. Gorączka nie jest do tego potrzebna.</li><li>Skóra jest czysta, ale pacjent gorączkuje i&nbsp;nie widać innej przyczyny.</li><li>Jest inna wyraźna przyczyna gorączki? HAS nie robi tu wyjątku, więc zapytaj lekarza, czy wenflon może zostać.</li></ul></div>
+    <div><h2 class="m">Gdy pacjent z&nbsp;wenflonem gorączkuje</h2>
+    <ul class="lista"><li><strong>Splątanie, dreszcze, szybki oddech, niskie ciśnienie?</strong> To może być sepsa, także bez gorączki. Natychmiast wołaj lekarza lub zespół wczesnego reagowania.</li><li><strong>Obejrzyj każde wkłucie</strong> i&nbsp;miejsca po poprzednich.</li><li><strong>Powiedz lekarzowi, co widzisz i&nbsp;od kiedy jest wenflon.</strong> Zapytaj o&nbsp;posiew krwi przed antybiotykiem. Nie pobieraj jej ze starego wenflonu. Przy podejrzeniu sepsy posiew nie może opóźnić antybiotyku.</li><li><strong>Ciężki stan, jedyne wkłucie albo lek, którego nie wolno przerwać?</strong> Najpierw nowe wkłucie, potem usuń stare. Nie udaje się? Od razu wołaj lekarza.</li><li><strong>Miejsce puchnie, lek idzie poza żyłę?</strong> Zatrzymaj wlew, wołaj lekarza i&nbsp;postępuj według procedury wynaczynienia.</li><li><strong>W&nbsp;pozostałych sytuacjach usuńcie podejrzany wenflon od razu.</strong> Nowy załóżcie tylko wtedy, gdy jest potrzebny, i&nbsp;w&nbsp;innym miejscu.</li></ul>
+    <p>Usunięcie wenflonu zaleca HAS. Pozostałe kroki to nasza rada. Pierwszeństwo ma procedura szpitala.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>Wkłucie centralne to inna sprawa</h3><p>Też może być źródłem gorączki, ale o&nbsp;jego usunięciu decyduje lekarz. Dotyczy to także cewnika PICC, portu i&nbsp;cewnika do dializy. HAS pisze ogólnie o&nbsp;cewnikach, a&nbsp;to rozróżnienie jest nasze. Jak bezpiecznie usunąć wkłucie centralne, pokazuje lekcja 30.</p></div>
+    <div class="pl" style="margin-top:16px"><h3>W&nbsp;Polsce</h3><p>Polscy eksperci zalecają od razu usunąć wenflon przy podejrzeniu zapalenia żyły, a&nbsp;także wtedy, gdy nikt go nie używa od 24&nbsp;godzin. Nie wyznaczają najdłuższego czasu, przez który może zostać: liczy się to, co widać i&nbsp;czy jest potrzebny. Ustalcie w&nbsp;procedurze, kiedy pielęgniarka lub pielęgniarz usuwa wenflon bez pytania i&nbsp;od razu mówi o&nbsp;tym lekarzowi.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Gorączka? Obejrzyj wenflon</b>każdy, od razu</li><li><b>Zmieniona skóra albo gorączka bez jasnej przyczyny? Usuń</b>w&nbsp;ciężkim stanie najpierw nowe wkłucie</li><li><b>Czy jest jeszcze potrzebny?</b>pytanie na każdą zmianę</li><li><b>Zapisz datę i&nbsp;wygląd skóry</b>następna zmiana to przeczyta</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenia, przyczyny, liczby i&nbsp;zalecenia: <a href="https://www.has-sante.fr/jcms/p_3473102">HAS, Flash sécurité patient: „Cathéters et infections associées aux soins. Trop longtemps il restera, une infection tu risqueras”</a>, 9 listopada 2023.</p>
+    <p>Zalecenia polskie: <a href="https://raszeja.poznan.pl/wp-content/uploads/2023/12/Raport-Rekomendacje-Ekspertow-Grupy-Roboczej-Bezpieczny-Dostep-Naczyniowy_WWW-1-003.pdf">„Bezpieczny dostęp naczyniowy. Rekomendacje Ekspertów Grupy Roboczej”</a>, Koalicja na Rzecz Bezpieczeństwa Szpitali i&nbsp;Polskie Towarzystwo Pielęgniarstwa Infuzyjnego, 2023, punkty 1.12.2, 2.6.2 i&nbsp;2.9. Autorzy nie sprawdzali tej lekcji.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść HAS: słowa w&nbsp;cudzysłowach przy pułapkach, zdanie, że wenflon łatwo przestać zauważać, wygląd skóry w&nbsp;ćwiczeniu, sytuacje w&nbsp;ćwiczeniu i&nbsp;teście, opis, który wenflon jest podejrzany, oraz większość listy „Gdy pacjent z&nbsp;wenflonem gorączkuje”.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista do spraw zakażeń szpitalnych. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="specjalista do spraw zakażeń szpitalnych" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'36',lista:'Wenflon i gorączka: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: wybierzcie trzech pacjentów i zobaczcie, czy z karty da się odczytać, od kiedy mają wenflon.',
+odprawa:`We Francji pacjentka gorączkowała po operacji. Szukano przyczyny i podano antybiotyk. Dopiero w piątej dobie zauważono silne zapalenie żyły przy wenflonie. Wyszła do domu osiem dni później, niż planowano.
+
+Prosimy o pięć rzeczy:
+1. Pacjent gorączkuje? Od razu oglądamy każde wkłucie i mówimy lekarzowi.
+2. Wenflon usuwamy, gdy skóra lub żyła jest zmieniona albo gdy nie widać innej przyczyny gorączki. W ciężkim stanie najpierw zakładamy nowy. O wkłuciu centralnym decyduje lekarz.
+3. Na każdej zmianie oglądamy skórę, zapisujemy to i pytamy, czy wenflon jest jeszcze potrzebny.
+4. Data założenia ma być w karcie.
+5. Splątanie, dreszcze, szybki oddech lub niskie ciśnienie, nawet bez gorączki? Natychmiast wołamy lekarza.
+
+Który pacjent na naszym oddziale ma dziś wenflon, z którego nikt nie korzysta?`};
+const QS=[
+ {o:[['Czekam do jutra, bo po operacji gorączka się zdarza',0,'Można stracić kilka dni.','W opisanym zdarzeniu przyczynę zauważono dopiero w piątej dobie.'],
+     ['Proszę o antybiotyk i mierzę temperaturę co kilka godzin',0,'Źródło zostaje w żyle.','Pacjentka też dostała antybiotyk, a gorączka nie ustąpiła.'],
+     ['Oglądam wszystkie wkłucia i mówię lekarzowi, co widzę',1,'Tak.','To zajmuje chwilę. Rana to tylko jedno z miejsc, w których może być źródło.']]},
+ {q:'Wenflon założono z wielkim trudem. Po czterech dobach skóra wokół jest czerwona i boli. Co robisz?',
+  o:[['Zostawiam go, bo trudno będzie założyć nowy',0,'To już objawy zapalenia.','Trudne wkłucie nie jest powodem, żeby zostawić chory wenflon.'],['Usuwam go i proszę o pomoc przy nowym wkłuciu',1,'Tak. Od razu powiedz o tym lekarzowi.','Trudne żyły? Poproś najbardziej doświadczoną osobę albo wkłucie pod kontrolą USG, z jałowym żelem jednorazowym. Pacjent w ciężkim stanie? Najpierw nowe wkłucie.'],['Zmieniam opatrunek i sprawdzam znowu jutro',0,'Do jutra może być gorzej.','Sam nowy opatrunek nie usuwa przyczyny.']]},
+ {q:'Pacjent gorączkuje. Przez wenflon leci lek, którego nie wolno przerwać. Co robisz?',
+  o:[['Zakładam nowe wkłucie w innym miejscu, potem usuwam stare',1,'Tak.','Lek płynie dalej, a podejrzane wkłucie znika. O wszystkim wie lekarz.'],['Od razu usuwam wenflon, a o leku pomyślę za chwilę',0,'Nagła przerwa może być groźna.','Najpierw przygotuj nowe wkłucie.'],['Zostawiam wenflon, dopóki cały lek się nie skończy',0,'Źródło zakażenia zostaje w żyle.','Nowe wkłucie można założyć już teraz.']]},
+ {q:'W karcie nie ma daty założenia wenflonu, a pacjent nie pamięta. Co robisz?',
+  o:[['Wpisuję dzisiejszą datę, żeby nie było pustego miejsca',0,'To wprowadzi w błąd następną zmianę.','Napisz wprost, że daty nie znacie.'],['Zapisuję „data nieznana”, oglądam skórę i pytam, czy go wymienić',1,'Tak.','Bez daty nie wiadomo, ile dni wenflon już jest w żyle.'],['Nic nie robię, dopóki wenflon działa i nie boli',0,'Działający wenflon też może być źródłem zakażenia.','Zapis pomoże zauważyć zmianę w porę.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',LE='lekarz kierujący oddziałem',ZZ='zespół kontroli zakażeń',ZA='osoba, która zamawia materiały';
+const CH=[['Czy z karty pacjenta da się odczytać, kiedy założono wenflon?',OD],['Czy na każdej zmianie ktoś ogląda skórę przy wenflonie i to zapisuje?',OD],['Czy na obchodzie pada pytanie, czy wenflon jest jeszcze potrzebny?',LE],['Czy jest ustalone, kiedy pielęgniarka lub pielęgniarz sam usuwa wenflon, a kiedy pyta lekarza?',LE],['Czy procedura zakładania i pielęgnacji wenflonu jest aktualna i łatwo ją znaleźć?',ZZ],['Czy nasze opatrunki pozwalają zobaczyć skórę przy wkłuciu?',ZA]];
+
+// Ćwiczenie. f: 0 szukanie, 1 pięć wenflonów, 2 oddział. d = doba, m = oglądane miejsce, sp = sprawdzone dziś, jest = znaleziono, kiedy = doba znalezienia
+// n = numer wenflonu, o = odpowiedź, ok = trafne, z = zmiany
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y=36)=>`<rect x="45" y="${y-22}" width="320" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(n,ile,o,y=312)=>Array.from({length:ile},(_,i)=>`<circle cx="${205-(ile-1)*16+i*32}" cy="${y}" r="9" fill="${i<n||(i===n&&o)?k:'#fff'}" stroke="${k}" stroke-width="3.5"/>`).join('');
+const karty=(l,z)=>l.map(([n,a,b,c],i)=>`<g transform="translate(208 ${22+i*76})"><rect width="182" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(91,26,a,15)}${T(91,51,z[n]?c:b,19,z[n]?TE:CZ)}</g>`).join('');
+const osoba=(x,y,n,{bl=0,w=0,wl='#5a3b24',s=1}={})=>`<g transform="translate(${x} ${y}) scale(${s})" ${bl?'opacity=".38"':''}><path d="M-56 76V52Q-56 22 -24 20H24Q56 22 56 52V76Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-8" r="28" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M-28 -12Q-24 -38 0 -38T28 -12Q14 -24 0 -24T-28 -12Z" fill="${wl}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -8h0.1M9 -8h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 6H7" stroke="${k}" stroke-width="3" stroke-linecap="round"/>${T(0,58,n,24)}${w?wir(-38,56,.9)+wir(36,46,.75)+wir(38,66,.6):''}</g>`;
+const wir=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -11V11M-11 0H11M-8 -8L8 8M8 -8L-8 8" stroke="${CZ}" stroke-width="3" stroke-linecap="round"/><circle r="6.5" fill="${CZ}"/></g>`;
+const RZ='#e0523a',NI='#7d9bd8';
+// przedramię z wenflonem: c stopień zapalenia 0-3, op 'p' przezroczysty | 'b' bandaż | '' brak wenflonu, li podłączony wlew, da data na opatrunku
+const reka=(x,y,s,{c=0,op='p',li=0,da=0}={})=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-104 -38Q0 -48 104 -28V28Q0 48 -104 38Z" fill="${SK}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-100 4Q0 -4 100 0" stroke="${c>1?RZ:NI}" stroke-width="${c>1?9:5}" opacity="${c>1?.75:.55}" fill="none"/>
+${c?`<ellipse cx="14" cy="0" rx="${16+c*9}" ry="${11+c*5}" fill="${RZ}" opacity="${.25+c*.15}"/>`:''}
+${op?`${li?`<path d="M-44 -4Q-70 -10 -78 -60" stroke="#cfe3e8" stroke-width="7" fill="none"/><path d="M-44 -4Q-70 -10 -78 -60" stroke="${k}" stroke-width="2" fill="none" transform="translate(-4 0)"/>`:''}<path d="M-14 0H18" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M-14 0H18" stroke="${k}" stroke-width="2"/><path d="M-22 -18L-8 -7V7L-22 18Z" fill="#8fc7e8" stroke="${k}" stroke-width="3" stroke-linejoin="round"/><rect x="-46" y="-8" width="34" height="16" rx="4" fill="#8fc7e8" stroke="${k}" stroke-width="3"/>`:''}
+${op==='p'?`<rect x="-40" y="-27" width="82" height="54" rx="10" fill="#fff" opacity=".28"/><rect x="-40" y="-27" width="82" height="54" rx="10" fill="none" stroke="${k}" stroke-width="2" stroke-dasharray="4 4"/>${da?`<rect x="12" y="-26" width="44" height="17" rx="3" fill="#fff" stroke="${k}" stroke-width="2"/>${T(34,-13,'data',12)}`:''}`:op==='b'?`<path d="M-54 -45Q0 -50 54 -39V39Q0 50 -54 45Z" fill="#f6efe0" stroke="${k}" stroke-width="3.5"/><path d="M-38 -45L-18 46M-10 -46L10 45M18 -44L38 42" stroke="#cbbf a5" stroke-width="3"/>`:''}</g>`.replace('#cbbf a5','#c9bda3');
+const punkt=(x,y,on,t)=>`<circle cx="${x}" cy="${y}" r="15" fill="${on?TE:'#fff'}" stroke="${on?k:TE}" stroke-width="4"/>${T(x,y+6,on?'✓':t,16,on?'#fff':TE)}`;
+const OP={ra:'rana czysta',pl:'oddech bez zmian',mo:'mocz bez zmian',we:'zapalenie żyły'};
+const lupa=(m,c)=>`<circle cx="312" cy="184" r="78" fill="#fff" stroke="${k}" stroke-width="5"/>${m==='ra'?`<circle cx="312" cy="184" r="74" fill="${SK}"/><path d="M262 184H362" stroke="#b06a4a" stroke-width="6" stroke-linecap="round"/>${[274,293,312,331,350].map(x=>`<path d="M${x} 172V196" stroke="${k}" stroke-width="4"/>`).join('')}`
+ :m==='pl'?`<path d="M306 138V176Q300 184 286 188" stroke="${k}" stroke-width="6" fill="none"/><path d="M318 138V176Q324 184 338 188" stroke="${k}" stroke-width="6" fill="none"/><path d="M300 156Q262 164 258 224Q284 234 302 218Z" fill="#f3a9a0" stroke="${k}" stroke-width="4.5"/><path d="M324 156Q362 164 366 224Q340 234 322 218Z" fill="#f3a9a0" stroke="${k}" stroke-width="4.5"/>`
+ :m==='mo'?`<path d="M284 156H340L335 230H289Z" fill="#fff" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M288 184H336L333 227H291Z" fill="#ffd34d"/><path d="M322 196H332M323 210H331" stroke="${k}" stroke-width="3"/><rect x="276" y="140" width="72" height="17" rx="5" fill="#e8776a" stroke="${k}" stroke-width="5"/>`
+ :m==='we'?`<g transform="translate(-2 0)">${reka(312,184,.68,{c})}</g>`:T(312,202,'?',52,TE)}${T(312,290,m?OP[m]:'wybierz miejsce',17,m==='we'?CZ:TE)}`;
+const lozko=s=>rama(330,`Pacjent w łóżku, ${s.d}. doba po operacji, gorączka. ${s.m?'Sprawdzasz: '+OP[s.m]+'.':'Wybierz miejsce do sprawdzenia.'}`,`
+<rect x="20" y="54" width="196" height="256" rx="16" fill="#dfe9ee" stroke="${k}" stroke-width="5"/><rect x="44" y="66" width="148" height="56" rx="14" fill="#fff" stroke="${k}" stroke-width="4"/>
+<path d="M64 300V176Q64 142 98 140H138Q172 142 172 176V300Z" fill="#8fc7b8" stroke="${k}" stroke-width="5"/>
+<path d="M72 168Q46 196 48 262" stroke="${k}" stroke-width="27" fill="none" stroke-linecap="round"/><path d="M72 168Q46 196 48 262" stroke="${SK}" stroke-width="18" fill="none" stroke-linecap="round"/>
+<circle cx="118" cy="104" r="29" fill="#f5b8a0" stroke="${k}" stroke-width="5"/><path d="M90 98Q94 74 118 74T146 98Q132 88 118 88T90 98Z" fill="#5a3b24" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M106 106Q110 110 114 106M122 106Q126 110 130 106M112 120Q118 116 124 120" stroke="${k}" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M56 254H188Q196 254 196 262V304H44V262Q44 254 56 254Z" fill="#a9d3f0" stroke="${k}" stroke-width="4"/>
+<rect x="37" y="214" width="26" height="20" rx="4" fill="#f6efe0" stroke="${k}" stroke-width="3.5"/>
+${s.nr===0?'':punkt(118,166,s.sp.includes('pl'),'1')+punkt(118,214,s.sp.includes('ra'),'2')+punkt(118,280,s.sp.includes('mo'),'3')+punkt(84,236,s.sp.includes('we'),'4')}
+${T(118,38,'gorączka',17,CZ)}${T(312,38,s.d+'. doba po operacji',17)}${[2,3,4,5].map(x=>`<circle cx="${252+(x-2)*40}" cy="66" r="13" fill="${x<=s.d?(x===5?CZ:k):'#fff'}" stroke="${k}" stroke-width="3.5"/>${T(252+(x-2)*40,72,x,15,x<=s.d?'#fff':k)}`).join('')}
+${lupa(s.m,s.d-2>2?3:s.d-1)}`);
+// wenflony: opis, odpowiedzi, numer trafnej, wyjaśnienie, rysunek przed i po, podpis
+const PR=[
+ ['Skóra czysta. Dziś pacjent dostaje przez wenflon lek',['Zostaje. Zapisuję wygląd skóry','Usuwam na wszelki wypadek'],0,'Jest potrzebny i nic się nie dzieje. Na następnej zmianie zapytaj znowu.',{li:1,da:1},{li:1,da:1},'bez gorączki'],
+ ['Skóra czysta. Od wczoraj nic nie leci, leki są już w tabletkach',['Zostaje, bo może się jeszcze przydać','Uzgadniam usunięcie jeszcze dziś'],1,'Niepotrzebny wenflon to samo ryzyko bez korzyści.',{da:1},{op:''},'bez gorączki'],
+ ['Czerwona, bolesna smuga wzdłuż żyły. Temperatura w normie',['Czekam, bo nie ma gorączki','Usuwam i mówię lekarzowi'],1,'To objawy zapalenia żyły. Na gorączkę nie trzeba czekać.',{c:2,da:1},{c:2,op:''},'bez gorączki'],
+ ['Gorączka bez jasnej przyczyny. Skóra przy wenflonie wygląda dobrze, nic teraz nie leci',['Mówię lekarzowi i usuwamy wenflon','Zostaje, bo skóra wygląda dobrze'],0,'HAS zaleca usunięcie przy każdym objawie zakażenia. Potrzebne jest nowe wkłucie? Załóżcie je w innym miejscu, a w ciężkim stanie jeszcze przed usunięciem starego.',{da:1},{op:''},'gorączka'],
+ ['Wenflon owinięty bandażem. Skóry nie widać, daty też nie ma',['Odsłaniam skórę i sprawdzam, co pod spodem','Zapisuję „bez zmian”, bo pacjent nie narzeka'],0,'Pod bandażem było już zaczerwienienie. Taki wenflon trzeba usunąć i powiedzieć o tym lekarzowi.',{op:'b'},{c:1,op:''},'bez gorączki']];
+const wen=s=>{const p=PR[s.n],o=s.o!==null;return rama(320,`Wenflon ${s.n+1} z 5. ${p[0]}.`,`${reka(205,160,1.62,p[o?5:4])}<rect x="${p[6]==='gorączka'?125:115}" y="22" width="${p[6]==='gorączka'?160:180}" height="36" rx="18" fill="${p[6]==='gorączka'?CZ:'#fff'}" stroke="${k}" stroke-width="4"/>${T(205,47,p[6],18,p[6]==='gorączka'?'#fff':k)}${o?T(205,262,(s.o===p[2]?'':'lepiej: ')+['zostaje','usunięty','usunięty','usunięty','odsłonięty i usunięty'][s.n],19,TE):''}${kropki(s.n,5,o,290)}`)};
+const ZAB={dat:['Data założenia','trzeba zgadywać','w karcie i na opatrunku'],oko:['Opatrunek','zasłania skórę','widać przez niego skórę'],pyt:['Stałe pytanie','zostaje, bo jest','czy jest jeszcze potrzebny?'],gor:['Gdy jest gorączka','każdy szuka po swojemu','wkłucia oglądamy najpierw']};
+const oddz=z=>rama(340,`Przedramię z wenflonem i cztery zasady. Zrobione zmiany: ${Object.values(z).filter(x=>x).length} z 4.`,`
+${reka(106,86,.84,{op:z.oko?'p':'b',da:z.dat})}
+<rect x="24" y="150" width="164" height="74" rx="8" fill="#fff" stroke="${k}" stroke-width="4"/>${T(106,172,'karta pacjenta',14)}<path d="M38 180H174" stroke="${k}" stroke-width="2.5"/>${T(106,200,z.dat?'wenflon od: jest data':'wenflon od: ?',15,z.dat?TE:CZ)}${T(106,218,z.pyt?'potrzebny? tak / nie':'—',14,z.pyt?TE:CZ)}
+<rect x="24" y="242" width="164" height="70" rx="8" fill="${z.gor?TE:'#fff'}" stroke="${z.gor?k:CZ}" stroke-width="4" ${z.gor?'':'stroke-dasharray="8 6"'}/>${T(106,270,'gorączka?',17,z.gor?'#fff':CZ)}${T(106,296,z.gor?'1. obejrzyj wkłucia':'od czego zacząć?',16,z.gor?'#fff':CZ)}
+${karty([['dat','Data założenia','nieznana','zapisana'],['oko','Opatrunek','zasłania','widać skórę'],['pyt','Potrzebny?','nikt nie pyta','na każdej zmianie'],['gor','Gorączka','po swojemu','najpierw tu']],z)}`);
+const sim={start:()=>({f:0,d:2,m:'',sp:[],jest:0,n:0,o:null,ok:0,z:{dat:0,oko:0,pyt:0,gor:0}}),
+act(s,t){
+ if(s.f===0){
+  if(['ra','pl','mo','we'].includes(t)&&!s.jest){s.m=t;if(!s.sp.includes(t))s.sp=[...s.sp,t];if(t==='we')s.jest=1}
+  else if(t==='jut'&&!s.jest&&s.d<5){s.d++;s.m='';s.sp=[];if(s.d===5){s.m='we';s.sp=['we'];s.jest=2}}
+  else if(t==='dal'&&s.jest)s.f=1}
+ else if(s.f===1){if((t==='o0'||t==='o1')&&s.o===null){s.o=+t[1];if(s.o===PR[s.n][2])s.ok++}else if(t==='nast'&&s.o!==null&&s.n<4){s.n++;s.o=null}else if(t==='zas'&&s.o!==null&&s.n===4)s.f=2}
+ else if(s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ $('pic0').innerHTML=lozko({d:5,m:'we',sp:['we'],nr:0});
+ const f=s.f,z=s.z,ile=Object.values(z).filter(x=>!x).length,P=PR[s.n];
+ $('pic1').innerHTML=f===0?lozko(s):f===1?wen(s):oddz(z);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?(s.jest===2?'Piąta doba':s.jest?'Prawdopodobne źródło':'Skąd ta gorączka?'):f===1?'Zostawić czy usunąć?':'Ułatw szybkie znalezienie';
+ $('opis').textContent=f===0?'Wybierz, co sprawdzasz. Możesz też czekać i zobaczyć, co się stanie.':f===1?P[0]+'.':'Włączaj zmiany i patrz, gdzie jeszcze łatwo coś przeoczyć.';
+ if(f===0){w(1,'Doba po operacji',s.d+'.',s.d>3?'b':'');w(2,'Od kiedy jest wenflon','nie zapisano','b')}
+ else if(f===1){w(1,'Wenflon',s.n+1+' z 5');w(2,'Trafnie',s.ok+' z '+(s.n+(s.o===null?0:1)))}
+ else{w(1,'Gotowe',4-ile+' z 4',ile?'':'g');w(2,'Luki',ile?''+ile:'brak znanych',ile?'b':'g')}
+ $('kom').textContent=f===0?(s.jest===2?'Tak było w opisanym zdarzeniu. Dopiero w piątej dobie chirurg zauważył zapalenie i usunął wenflon.'
+   :s.jest?(s.d===2?'Znalezione od razu, w drugiej dobie.':'Znalezione w '+s.d+'. dobie. Im dłużej wenflon zostaje, tym większe ryzyko.')+' Usuwamy go i mówimy lekarzowi. '+(s.sp.length<4?'Resztę też sprawdzamy, bo przyczyn może być więcej.':'')
+   :s.sp.length===3?'Rana, płuca i mocz bez zmian. Co jeszcze jest w ciele pacjenta od dnia operacji?'
+   :s.m?'Tu nic nie widać. Szukaj dalej.'
+   :s.d===2?'Pacjent gorączkuje. Lekarz pyta, co widać.':'Gorączka rośnie. Pacjent dostaje antybiotyk, ale to nie pomaga.')
+  :f===1?(s.o===null?'Wybierz, co zrobisz.':(s.o===P[2]?'Dobrze. ':'Lepiej inaczej. ')+P[3])
+  :ile===4?'Dziś zapalenie widać dopiero wtedy, gdy ktoś przypadkiem spojrzy.'
+  :ile===0?'Wenflon widać, wiadomo, od kiedy jest, a na każdej zmianie ktoś go ogląda.'
+  :!z.gor?'Przy gorączce wenflon nadal może zostać sprawdzony na końcu.'
+  :!z.pyt?'Niepotrzebne wenflony nadal zostają w żyle.'
+  :!z.oko?'Skóry pod opatrunkiem nadal nie widać.'
+  :'Nadal nie wiadomo, od ilu dni wenflon jest w żyle.';
+ pokaz('wyb',f===0&&!s.jest?`${B('pl','1. Oddech i płuca',s.sp.includes('pl'))}${B('ra','2. Rana na brzuchu',s.sp.includes('ra'))}${B('mo','3. Mocz',s.sp.includes('mo'))}${B('we','4. Wenflon na ręce',s.sp.includes('we'))}${B('jut','Czekam do jutra')}`:f===1&&s.o===null?P[1].map((x,i)=>B('o'+i,x)).join(''):'');
+ if(f===2)zmiany(ZAB,z);else pokaz('ctl','');
+ pokaz('dalej',f===0&&s.jest?'<button class="go" data-t="dal">Zdecyduj o pięciu wenflonach</button>':f===1&&s.o!==null?(s.n<4?'<button class="go" data-t="nast">Następny wenflon</button>':'<button class="go" data-t="zas">Zmień zasady na oddziale</button>'):'');$('reset').hidden=!f&&s.d===2&&!s.m}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

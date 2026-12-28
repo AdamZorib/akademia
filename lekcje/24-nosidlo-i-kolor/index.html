@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o upadku z podnośnika pacjenta</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o źle dobranym nosidle i niepewnych zaczepach podnośnika pacjenta. Uczestnik wybiera nosidło po metce, zatrzymuje podnoszenie i sprawdza cztery haki, a potem przygotowuje sprzęt na oddziale. Krótki test i pytania o własny oddział. Zielone tło, rysunki podnośnika i nosideł, pięć kroków u góry. Szkolenie, e-learning, przenoszenie pacjenta, upadki, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#8adfb0}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .trzy{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}#wyb .trzy button{text-align:center;padding:11px 4px}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#0e4a2e;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#0e4a2e;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='24',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Nosidło wyglądało tak samo. Rozmiar był inny</h1>
+      <p>Dom opieki. Opiekunowie przygotowują pacjenta do przeniesienia podnośnikiem. Na miejscu są nosidła kilku producentów, a&nbsp;każdy oznacza rozmiary innymi kolorami.</p>
+      <p>Wybierają nosidło podobne do właściwego. Rozmiar jest zły. Pacjent umiera.</p>
+      <p><strong>Ten sam kolor u&nbsp;dwóch producentów może oznaczać dwa różne rozmiary.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Pacjent potrzebuje nosidła w&nbsp;rozmiarze M. W&nbsp;szafie wiszą dwa zielone, różnych firm. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Wybierz nosidło</button></div>
+    <p class="note">Zdarzenie opisuje MHRA, brytyjski urząd nadzorujący leki i&nbsp;wyroby medyczne, w&nbsp;materiale z&nbsp;września 2026 roku. Nie podaje koloru ani rozmiaru, więc zielony i&nbsp;M to nasz przykład. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić fizjoterapeuta lub specjalista od bezpiecznego przemieszczania pacjentów.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Wybierz nosidło</li><li>Stop i&nbsp;sprawdź</li><li>Zmień zasady</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Firmy Alfa i&nbsp;Beta są zmyślone, a&nbsp;rysunek podnośnika jest uproszczony. Wasz może mieć klipsy zamiast haków. Zawsze obowiązuje jego instrukcja.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Krótki postój może zapobiec upadkowi</h2>
+    <div class="cmp">
+      <div><b>Bezpieczne podnoszenie</b><div><i>metka</i><i>zaczepy</i><i>lekko w&nbsp;górę</i><i>stop i&nbsp;sprawdź</i><i>podnieś</i></div></div>
+      <div><b>Droga do upadku</b><div><i class="x">kolor</i><i class="x">zaczepy na oko</i><i class="x">od razu do góry</i></div></div>
+    </div>
+    <p>Alert zaleca jeden wyraźny krok, szczególnie ważny przy nosidłach z&nbsp;pętlami: zatrzymaj, gdy nosidło jest napięte, a&nbsp;łóżko nadal podtrzymuje część ciężaru pacjenta. Sprawdź wszystkie zaczepy. Dopiero wtedy podnieś.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Zielone to M”</h3><p>Każdy producent ma własne kolory i&nbsp;własną tabelę rozmiarów. Kolor mówi coś tylko razem z&nbsp;nazwą firmy.</p></div>
+      <div><h3>„Nowe jest pewniejsze”</h3><p>Nowe nosidło bywa sztywne. Pętla może nie wejść do końca na hak i&nbsp;zsunąć się przy podnoszeniu.</p></div>
+      <div><h3>„Zawsze tak wieszamy”</h3><p>W&nbsp;szpitalu do podnośnika dołączono wagę tak, że ciężar wisiał na zatrzaskach, a&nbsp;nie na haku. Przez jakiś czas nic się nie działo. Potem zatrzaski puściły i&nbsp;pacjent spadł. Dodatki też muszą pasować.</p></div>
+      <div><h3>„Właśnie wrócił z&nbsp;serwisu”</h3><p>W&nbsp;domu opieki złożyły się nogi podnośnika i&nbsp;zmarła starsza osoba. Pokrętło blokujące było dokręcone za mocno, prawdopodobnie podczas serwisu albo po nim.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>22</b>zgłoszenia śmiertelnych zdarzeń przy przenoszeniu podnośnikiem dostała MHRA w&nbsp;latach 2015-2025. To średnio dwa rocznie. Urząd zaznacza, że prawdziwa liczba jest prawdopodobnie większa.</div>
+    <div><b>4</b>przypadki MHRA opisała dokładniej. W&nbsp;jednym zginął pracownik domu opieki. Przewoził pusty podnośnik windą i&nbsp;został przez niego przygnieciony.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Zanim podniesiesz</h2>
+    <ul class="lista"><li><strong>Metka:</strong> firma, typ i&nbsp;rozmiar zgodne z&nbsp;kartą pacjenta. Nosidło toaletowe daje mało podparcia.</li><li><strong>Para:</strong> to nosidło pasuje do tego podnośnika według instrukcji albo listy na oddziale.</li><li><strong>Stan:</strong> haki, zatrzaski, pętle i&nbsp;szwy są całe i&nbsp;na miejscu.</li><li><strong>Stop:</strong> unieś tylko do napięcia nosidła, sprawdź każdy zaczep i&nbsp;dopiero podnieś.</li><li><strong>Zmiana:</strong> pacjent jest słabszy, cięższy, obolały albo gorzej siedzi? Albo zmienił się sprzęt? Najpierw potrzebna jest nowa ocena.</li></ul>
+    <p>Te punkty wynikają z&nbsp;alertu i&nbsp;materiału MHRA.</p></div>
+    <div><h2 class="m">Gdy coś jest nie tak</h2>
+    <ul class="lista"><li><strong>Pacjent spadł?</strong> Zostań przy nim, wołaj pomoc i&nbsp;nie podnoś go przed oceną. Nie reaguje i&nbsp;nie oddycha prawidłowo? Od razu zacznij resuscytację, a&nbsp;ktoś inny wzywa zespół reanimacyjny, poza szpitalem 112. Nie ma nikogo obok? Najpierw zadzwoń, włącz głośnik i&nbsp;od razu zacznij.</li><li>Pętla zsuwa się, a&nbsp;pacjent jest w&nbsp;górze? Nie podnoś wyżej. Podtrzymujcie go i&nbsp;opuśćcie na łóżko lub najbliższe bezpieczne miejsce, wołając pomoc.</li><li>Podnośnik stanął z&nbsp;pacjentem w&nbsp;górze? Zostań przy nim, wołaj pomoc i&nbsp;użyj awaryjnego opuszczania według instrukcji.</li><li>Jesteś bez drugiej osoby? Nie zaczynaj, jeśli plan pacjenta wymaga dwóch.</li><li>Nie ma właściwego nosidła, także w&nbsp;nocy? Nie używaj innego i&nbsp;nie dźwigajcie pacjenta ręcznie. Niech zostanie tam, gdzie jest bezpieczny. Poproś o&nbsp;nosidło sąsiedni oddział lub osobę kierującą dyżurem. Przy zagrożeniu życia działajcie według procedury.</li><li>Sprzęt jest uszkodzony lub po terminie przeglądu? Wycofaj go, powieś kartkę „NIE UŻYWAĆ” i&nbsp;zgłoś.</li></ul>
+    <p>Wycofanie i&nbsp;oznaczenie sprzętu zaleca alert. Reszta to nasza rada.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Nie znaleźliśmy polskiego ostrzeżenia dla wszystkich podnośników. Komunikaty producentów o&nbsp;pojedynczych modelach publikuje URPL. Brytyjskie przepisy wymagają szczegółowej kontroli co najmniej raz na pół roku. U&nbsp;was terminy podaje instrukcja producenta i&nbsp;dział techniczny.</p><p><strong>Sprzęt zaszkodził pacjentowi?</strong> Odstawcie go i&nbsp;zachowajcie do badania. Poważny incydent szpital musi niezwłocznie zgłosić producentowi, a&nbsp;kopię wysłać do Prezesa URPL. Zapytajcie, kto u&nbsp;was to robi.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Metka, nie kolor</b>firma, typ i&nbsp;rozmiar</li><li><b>Napnij, zatrzymaj, sprawdź</b>każdy zaczep przed podniesieniem</li><li><b>Uszkodzone?</b>wycofaj, oznacz i&nbsp;zgłoś</li><li><b>Pacjent spadł?</b>wołaj pomoc i&nbsp;nie podnoś go przed oceną</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zasady, przyczyny i&nbsp;krok „zatrzymaj i&nbsp;sprawdź”: <a href="https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-patient-hoists-and-slings-all-types-risk-of-death-and-serious-harm-from-falls-natpsa-slash-2026-slash-005-slash-mhra">alert NatPSA/2026/005/MHRA z&nbsp;16 września 2026</a>.</p>
+    <p>Cztery przypadki i&nbsp;liczba zgłoszeń: <a href="https://www.gov.uk/government/publications/national-patient-safety-alert-supporting-information-patient-hoists-and-slings-incidents-and-case-examples/national-patient-safety-alert-supporting-information-patient-hoists-and-slings-incidents-and-case-examples">materiał uzupełniający MHRA z&nbsp;16 września 2026</a>. Przypadki wybrano jako przykłady, nie pokazują wszystkich zdarzeń. MHRA nie zatwierdziła tej lekcji.</p>
+    <p>Polska: art. 48 <a href="https://api.sejm.gov.pl/eli/acts/DU/2024/1620/text.pdf">ustawy o&nbsp;wyrobach medycznych</a>, Dz.U. 2024 poz. 1620.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: kolory, rozmiary i&nbsp;firmy w&nbsp;ćwiczeniu, zaznaczone rady z&nbsp;listy „Gdy coś jest nie tak” i&nbsp;przebieg ćwiczenia.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić fizjoterapeuta lub specjalista od bezpiecznego przemieszczania pacjentów. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="fizjoterapeuta lub specjalista od bezpiecznego przemieszczania pacjentów" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'24',lista:'Podnośniki i nosidła: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: weźcie jedno nosidło z szafy i pokażcie na metce firmę, typ i rozmiar.',
+odprawa:`W brytyjskim domu opieki pacjent zmarł po przenoszeniu w nosidle o złym rozmiarze. Wyglądało podobnie do właściwego. Każdy producent ma własne kolory rozmiarów. W latach 2015-2025 brytyjski urząd dostał 22 zgłoszenia śmiertelnych zdarzeń z podnośnikami.
+
+Prosimy o cztery rzeczy:
+1. Czytamy metkę: firma, typ i rozmiar. Nie wybieramy po kolorze. Nosidło musi pasować do pacjenta i do podnośnika.
+2. Podnosimy tylko do napięcia nosidła, zatrzymujemy i sprawdzamy każdy zaczep. Dopiero potem podnosimy pacjenta.
+3. Uszkodzony sprzęt albo minął termin przeglądu? Wycofujemy go, wieszamy kartkę „NIE UŻYWAĆ” i zgłaszamy.
+4. Pacjent spadł? Wołamy pomoc i nie podnosimy go przed oceną. Gdy nie reaguje i nie oddycha prawidłowo, zaczynamy resuscytację i wzywamy zespół reanimacyjny, a poza szpitalem 112.
+
+Pusty podnośnik też może przygnieść człowieka. Ustalamy, jak bezpiecznie przewozić go windą.`};
+const QS=[
+ {o:[['Biorę to bliżej, bo zielone to przecież M',0,'To właśnie ta pułapka.','U jednej firmy zielony może oznaczać M, a u drugiej L. Sam kolor nie wystarczy.'],
+     ['Czytam na metce firmę, typ i rozmiar',1,'Tak.','Porównaj metkę z kartą pacjenta. Sprawdź też, czy nosidło pasuje do tego podnośnika.'],
+     ['Biorę większe, będzie pacjentowi wygodniej',0,'To niebezpieczne.','Z za dużego nosidła pacjent może się wysunąć. Rozmiar musi pasować do ciała.']]},
+ {q:'Pętle wiszą na hakach. Kiedy zatrzymujesz podnośnik i sprawdzasz zaczepy?',
+  o:[['Gdy nosidło się napnie, przed podniesieniem',1,'Tak.','Napięte nosidło pokazuje, czy pętle siedzą do końca. Łóżko nadal podtrzymuje pacjenta.'],['Gdy pacjent jest wysoko i dobrze widać haki',0,'Za późno.','Jeśli pętla się zsunie, pacjent spadnie z wysokości.'],['Raz na zmianę, przy odbiorze podnośnika',0,'To za mało.','Pętle zakłada się przy każdym podnoszeniu, więc za każdym razem trzeba je sprawdzić.']]},
+ {q:'Podnośnik wrócił dziś z serwisu. Co robisz przed pierwszym użyciem?',
+  o:[['Pomijam kontrolę, bo jest świeżo po przeglądzie',0,'Nie.','W jednym z opisanych przypadków usterka powstała prawdopodobnie podczas serwisu albo po nim.'],['Czekam, aż ktoś inny użyje go pierwszy',0,'To nie jest kontrola.','Ryzyko poniesie wtedy pacjent tej osoby.'],['Sprawdzam go tak samo jak zawsze',1,'Tak.','Zapytaj też, czy po serwisie ktoś sprawdził, jak działa. Przegląd nie zastępuje kontroli przed użyciem.']]},
+ {q:'Zatrzask przy haku jest ułamany, ale pętla się trzyma. Co robisz?',
+  o:[['Podnoszę powoli, w dwie osoby',0,'Nie.','Dwie osoby mogą nie utrzymać pacjenta, gdy pętla się zsunie.'],['Wycofuję go, oznaczam i zgłaszam',1,'Tak.','Kartka „NIE UŻYWAĆ” chroni też następną zmianę. Pacjenta przenosisz innym, sprawnym podnośnikiem, do którego pasuje jego nosidło.'],['Zaklejam zatrzask do końca dyżuru',0,'Nie.','Taśma nie utrzyma pętli, a uszkodzenie przestanie być widoczne.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',TC='dział techniczny lub aparatura medyczna',FI='fizjoterapeuta';
+const CH=[['Czy w karcie pacjenta jest firma, typ i rozmiar jego nosidła?',FI],['Czy mamy listę, które nosidła pasują do których podnośników?',TC],['Czy przed każdym podniesieniem zatrzymujemy się i sprawdzamy zaczepy?',OD],['Czy wszystkie podnośniki i nosidła mają aktualny przegląd?',TC],['Czy uszkodzony sprzęt od razu dostaje kartkę „NIE UŻYWAĆ”?',OD],['Czy każdy, kto używa podnośnika, ćwiczył na tym modelu?',FI]];
+
+// Ćwiczenie. f: 0 nosidło, 1 podnoszenie, 2 oddział. n = wybrane 1-3, me = obejrzane metki, br = wzięte; h: 0 na łóżku, 1 napięte, 2 upadek, 3 podniesiony; sp = sprawdzone haki; na = naprawione; z = zmiany
+const k='#08212b',TE='#00606e',CZ='#b3270a',ZI='#4fae72',ZO='#ffd34d',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k)=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const nos=(x,y,s,kol)=>`<g transform="translate(${x} ${y}) scale(${s})">${[[-40,-54],[40,-54],[-30,62],[30,62]].map(([a,b])=>`<rect x="${a-7}" y="${b-14}" width="14" height="26" rx="7" fill="none" stroke="${k}" stroke-width="5"/>`).join('')}<path d="M-46 -50H46L54 8Q50 52 32 62L16 58 12 26Q0 18 -12 26L-16 58 -32 62Q-50 52 -54 8Z" fill="#cfd9de" stroke="${k}" stroke-width="4.5" stroke-linejoin="round"/><path d="M-46 -50H46L48 -32H-48Z" fill="${kol}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/></g>`;
+const N={1:['Beta','L',ZI],2:['Alfa','S',ZO],3:['Alfa','M',ZI]};
+const szafa=s=>rama(330,`Trzy nosidła w szafie: zielone, żółte i zielone. ${s.me.length?'Odczytane metki: '+s.me.map(n=>`nosidło ${n}, ${N[n][0]}, ${N[n][1]}`).join('; ')+'.':'Metki jeszcze nieodczytane.'}`,`
+<g transform="translate(24 20)"><rect width="362" height="50" rx="10" fill="#fff" stroke="${TE}" stroke-width="4"/>${T(181,32,'Karta: nosidło Alfa, rozmiar M',19)}</g><path d="M30 92H380" stroke="${k}" stroke-width="7" stroke-linecap="round"/>
+${[1,2,3].map(n=>{const x=78+(n-1)*127,m=s.me.includes(n),ok=n===3;return `${s.n===n?`<rect x="${x-59}" y="104" width="118" height="206" rx="12" fill="#e3f2f1" stroke="${TE}" stroke-width="4"/>`:''}<path d="M${x} 92v12" stroke="${k}" stroke-width="5"/>${nos(x,178,.9,N[n][2])}<g transform="translate(${x} 274)"><rect x="-46" y="-22" width="92" height="46" rx="7" fill="${m?(ok?TE:CZ):'#fff'}" stroke="${k}" stroke-width="3.5" ${m?'':'stroke-dasharray="6 5"'}/>${m?T(0,-3,N[n][0],15,'#fff')+T(0,17,N[n][1],18,'#fff'):T(0,7,'nr '+n,17)}</g>`}).join('')}`);
+const HX=[86,150,236,300];
+const podn=s=>{const zla=!s.na,f=s.h,up=f===3?-34:0,y0=62;
+const hak=(x,i)=>{const nie=i===2&&zla,sp=s.sp.includes(i+1);return `<path d="M${x} ${y0}v18q0 14 12 14t12 -14v-7" fill="none" stroke="${k}" stroke-width="7" stroke-linecap="round"/>${f===2&&i===2?'':`<rect x="${nie?x+15:x+4}" y="${nie?y0+3:y0+15}" width="16" height="32" rx="8" fill="none" stroke="${ZI}" stroke-width="6"/>`}${sp?`<g transform="translate(${x+12} ${y0-34})"><circle r="13" fill="${nie?CZ:TE}" stroke="#fff" stroke-width="3"/><path d="${nie?'M-5 -5l10 10M5 -5l-10 10':'M-6 0l4 5 8 -9'}" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>`:f===1?T(x+12,y0-28,String(i+1),17):''}`};
+const luz=f===0?12:0;
+return rama(372,`${['Pacjent leży na łóżku, pętle nosidła wiszą na czterech hakach.','Nosidło napięte, pacjent nadal częściowo oparty o łóżko. Można sprawdzić cztery haki.','Pętla zsunęła się z trzeciego haka. Nosidło się przechyla, a pacjent się zsuwa.','Pacjent podniesiony, wszystkie cztery pętle siedzą na hakach.'][f]}`,`
+<rect x="60" y="306" width="290" height="26" rx="8" fill="#a9c9dc" stroke="${k}" stroke-width="4"/><path d="M84 334v18M326 334v18" stroke="${k}" stroke-width="7" stroke-linecap="round"/>
+<g transform="translate(0 ${f===1?6:0})"><rect x="70" y="${y0-14}" width="270" height="14" rx="6" fill="#dfe6e9" stroke="${k}" stroke-width="4"/>${f===1||s.sp.length?'':`<path d="M205 8v40" stroke="${k}" stroke-width="12"/>`}
+${HX.map(hak).join('')}
+${f===2?`<path d="M${HX[0]+12} 108Q90 160 122 200M${HX[1]+12} 108Q158 160 160 212M${HX[3]+12} 108Q322 180 276 258M250 246Q262 214 246 196" fill="none" stroke="${ZI}" stroke-width="8" stroke-linecap="round"/><rect x="236" y="168" width="16" height="32" rx="8" fill="none" stroke="${ZI}" stroke-width="6"/>`:''}<g transform="translate(0 ${up}) ${f===2?'rotate(18 122 204)':''}"><path d="${f===2?'':`M${HX[0]+12} ${f===3?142:108}Q${HX[0]+luz} 170 130 214M${HX[1]+12} ${f===3?142:108}Q${HX[1]+8+luz} 160 172 226M${HX[3]+12} ${f===3?142:108}Q${HX[3]+14-luz} 170 282 214M${HX[2]+(zla?23:12)} ${f===3?142:zla?96:108}Q${HX[2]+16-luz} 160 240 226`}" fill="none" stroke="${ZI}" stroke-width="8" stroke-linecap="round"/>
+<circle cx="206" cy="196" r="30" fill="${SK}" stroke="${k}" stroke-width="4"/><path d="M176 192Q176 162 206 162T236 192Q222 176 206 176T176 192Z" fill="#c9ccd0" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M196 198h0.1M216 198h0.1" stroke="${k}" stroke-width="7" stroke-linecap="round"/><path d="${f===2?'M200 214q6 -7 12 0':f===3?'M198 210q8 7 16 0':'M199 212h14'}" fill="none" stroke="${k}" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M118 206Q130 296 206 298T294 206Q276 240 206 240T118 206Z" fill="#cfd9de" stroke="${k}" stroke-width="5" stroke-linejoin="round"/></g></g>
+${f===2?`<g transform="translate(205 30)"><rect x="-92" y="-18" width="184" height="36" rx="18" fill="${CZ}" stroke="#fff" stroke-width="3"/>${T(0,7,'pętla spadła z haka',17,'#fff')}</g>`:''}`)};
+const ZAB={par:['Podnośnik i nosidło','dobierane z pamięci','lista pasujących par'],sto:['Przed podniesieniem','bez zatrzymania','stop i sprawdź'],kar:['Uszkodzony sprzęt','odstawiony w kąt','kartka i zgłoszenie'],prz:['Przegląd','po terminie','aktualny']};
+const oddz=z=>rama(340,`Podnośnik na oddziale. Zrobione zmiany: ${Object.values(z).filter(x=>x).length} z 4.`,`
+<g transform="translate(20 30)"><path d="M30 262H152" stroke="${k}" stroke-width="14" stroke-linecap="round"/><circle cx="36" cy="276" r="11" fill="#fff" stroke="${k}" stroke-width="5"/><circle cx="146" cy="276" r="11" fill="#fff" stroke="${k}" stroke-width="5"/><path d="M50 258V44L150 30" fill="none" stroke="${k}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 258V44L150 30" fill="none" stroke="#dfe6e9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M148 34v26M118 62h62" stroke="${k}" stroke-width="7" stroke-linecap="round"/>${nos(149,140,.86,ZI)}</g>
+${[['par','Pary',z.par?'lista':'?'],['sto','Stop',z.sto?'zawsze':'nie'],['kar','Usterka',z.kar?'NIE UŻYWAĆ':'ktoś weźmie'],['prz','Przegląd',z.prz?'aktualny':'minął']].map(([n,a,b],i)=>`<g transform="translate(232 ${22+i*76})"><rect width="156" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(78,26,a,15)}${T(78,51,b,19,z[n]?TE:CZ)}</g>`).join('')}`);
+const sim={start:()=>({f:0,n:0,me:[],br:0,h:0,sp:[],na:0,z:{par:0,sto:0,kar:0,prz:0}}),
+act(s,t){
+ const gotowe=s.br===3&&s.me.includes(3);
+ if(s.f===0&&/^n[123]$/.test(t)&&!gotowe){s.n=+t[1];s.br=0}
+ else if(s.f===0&&t==='met'&&s.n&&!s.me.includes(s.n)){s.me.push(s.n);s.br=0}
+ else if(s.f===0&&t==='bio'&&s.n)s.br=s.n;
+ else if(t==='pod'&&s.f===0&&gotowe)s.f=1;
+ else if(s.f===1&&t==='gora'&&(s.h===0||(s.h===1&&s.sp.length===4)))s.h=s.na?3:2;
+ else if(s.f===1&&t==='nap'&&s.h===0){s.h=1;s.sp=[]}
+ else if(s.f===1&&/^h[1234]$/.test(t)&&s.h===1&&!s.sp.includes(+t[1]))s.sp.push(+t[1]);
+ else if(s.f===1&&t==='pop'&&s.h===1&&s.sp.length===4&&!s.na){s.na=1;s.sp=[]}
+ else if(s.f===1&&t==='cof'&&s.h===2){s.h=0;s.sp=[]}
+ else if(t==='odd'&&s.f===1&&s.h===3)s.f=2;
+ else if(s.f===2&&s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ $('pic0').innerHTML=rama(260,'Dwa bardzo podobne nosidła z zielonym paskiem i znakiem zapytania.',`<path d="M40 40H370" stroke="${k}" stroke-width="7" stroke-linecap="round"/><path d="M118 40v14M292 40v14" stroke="${k}" stroke-width="5"/>${nos(118,144,1.12,ZI)}${nos(292,144,1.2,ZI)}${T(205,160,'?',52)}`);
+ const f=s.f,z=s.z,ile=Object.values(z).filter(x=>!x).length,m=s.n&&s.me.includes(s.n),got=s.br===3&&s.me.includes(3),all=s.sp.length===4;
+ $('pic1').innerHTML=f===0?szafa(s):f===1?podn(s):oddz(z);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=f===0?'Które nosidło weźmiesz?':f===1?['Pętle są na hakach. Co teraz?','Zatrzymane. Sprawdź cztery haki','Pętla zsunęła się z haka','Pacjent bezpiecznie w górze'][s.h]:'Ułatw bezpieczne podnoszenie';
+ $('opis').textContent=f===0?(got?'Właściwe nosidło jest wybrane.':'Pacjent ma zapisane nosidło firmy Alfa w rozmiarze M.'):f===1?['Nosidło pasuje do pacjenta i do podnośnika. Pacjent leży na łóżku.',s.na&&!s.sp.length?'Pętla poprawiona. Znów napinasz nosidło i sprawdzasz od początku.':'Nosidło jest napięte, a łóżko nadal podtrzymuje pacjenta.',all?'Tak może się skończyć podniesienie mimo źle założonej pętli.':'Tak może się skończyć podniesienie bez zatrzymania.','Wszystkie zaczepy sprawdzone przed podniesieniem.'][s.h]:'Włączaj zmiany i patrz, co jeszcze może zawieść.';
+ const w=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f===0){w(1,'Metka',s.n?(m?N[s.n][0]+', '+N[s.n][1]:'nieczytana'):'?',m?(s.n===3?'g':'b'):'');w(2,'Pasuje do karty?',m?(s.n===3?'tak':'nie'):'nie wiadomo',m?(s.n===3?'g':'b'):'')}
+ else if(f===1){w(1,'Pacjent',['na łóżku','częściowo oparty','zsuwa się','podniesiony'][s.h],s.h===2?'b':s.h===3?'g':'');w(2,'Sprawdzone haki',s.h===3?'4 z 4':s.sp.length+' z 4',s.h===2?'b':s.h===3||all?'g':'')}
+ else{w(1,'Gotowe',4-ile+' z 4',ile?'':'g');w(2,'Może zawieść',ile?ile+(ile===1?' rzecz':' rzeczy'):'mało co',ile?'b':'g')}
+ $('kom').textContent=f===0?(s.br?(got?'Dobrze. Firma i rozmiar zgadzają się z kartą, a to nosidło jest na liście do tego podnośnika.':s.br===3?'Może to właściwe, ale jeszcze tego nie wiesz. Przeczytaj metkę, zanim zapniesz pacjenta.':m?(s.br===1?'To rozmiar L innej firmy. Pacjent może się z niego wysunąć. Wybierz inne.':'To rozmiar S. Jest za małe i nie podtrzyma pacjenta tak, jak trzeba. Wybierz inne.'):'Skąd wiesz, że pasuje? Kolor to za mało. Przeczytaj metkę.')
+   :m?(s.n===3?'Alfa, M. Zgadza się z kartą.':s.n===1?'Też zielone, ale to firma Beta i rozmiar L.':'Firma się zgadza, ale to rozmiar S.')
+   :s.n?(s.n===2?'Żółte. Na karcie nie ma nic o kolorze.':'Zielone. Dwa nosidła mają taki sam kolor.'):'W szafie wiszą trzy nosidła. Dwa są zielone.')
+  :f===1?(s.h===0?'Na pierwszy rzut oka wszystkie pętle wiszą na hakach.':s.h===2?(all?'Trzy pętle nie wystarczą. Od razu opuść pacjenta na łóżko i wołaj pomoc. Potem cofnij i popraw trzecią.':'Pętla nie siedziała do końca. Od razu opuść pacjenta na łóżko i wołaj pomoc. Potem cofnij i spróbuj z zatrzymaniem.'):s.h===3?'Dobrze. Krótki postój na dole pokazał, że jedna pętla nie siedziała do końca.'
+   :all?(s.na?'Cztery pętle siedzą głęboko na hakach. Teraz można podnieść.':'Trzecia pętla wisi na czubku haka. Reszta jest dobra. Co robisz?'):s.sp.length?(s.sp[s.sp.length-1]===3&&!s.na?'Ta pętla wisi na samym czubku haka. Sprawdź jeszcze pozostałe.':'Ta pętla siedzi głęboko na haku. Dobrze.'):'Obejrzyj każdy hak. Pętla ma leżeć na samym dole haka.')
+  :ile===4?'Podnośnik wygląda zwyczajnie. Nic nie ostrzega przed pomyłką.'
+  :ile===0?'Dobra para, zatrzymanie, przegląd i jasny znak na zepsutym sprzęcie.'
+  :!z.sto?'Bez zatrzymania nikt nie zauważy źle założonej pętli.'
+  :!z.par?'Zaczepy są sprawdzane, ale nosidło może nie pasować do podnośnika.'
+  :!z.kar?'Zepsuty podnośnik stoi w kącie. Następna zmiana może go użyć.'
+  :'Kontrola przed użyciem nie wykryje wszystkiego. Potrzebny jest też przegląd.';
+ const b=(t,x,p)=>`<button data-t="${t}"${p===undefined?'':` aria-pressed="${p}"`}>${x}</button>`;
+ const v=f===0?(got?'':'<div class="trzy">'+[1,2,3].map(n=>b('n'+n,'Nr '+n,s.n===n)).join('')+'</div>'+(s.n?(m?'':b('met','Przeczytaj metkę'))+b('bio','Biorę to nosidło'):''))
+  :f===1?(s.h===0?b('gora','Podnieś pacjenta od razu')+b('nap','Napnij nosidło i zatrzymaj'):s.h===2?b('cof','Cofnij i spróbuj inaczej'):s.h===1?(all?(s.na?b('gora','Podnieś pacjenta'):b('gora','Podnieś, trzy pętle wystarczą')+b('pop','Opuść, popraw pętlę i sprawdź jeszcze raz')):'<div class="para">'+[1,2,3,4].filter(i=>!s.sp.includes(i)).map(i=>b('h'+i,'Hak '+i)).join('')+'</div>'):''):'';
+ $('wyb').innerHTML=v;$('wyb').hidden=!v;
+ $('ctl').innerHTML=f<2?'':Object.entries(ZAB).map(([n,[a,x,c]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?c:x}</span></button>`).join('');$('ctl').hidden=f<2;
+ $('dalej').innerHTML=f===0&&got?'<button class="go" data-t="pod">Podnieś pacjenta</button>':f===1&&s.h===3?'<button class="go" data-t="odd">Zmień zasady na oddziale</button>':'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!s.n}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

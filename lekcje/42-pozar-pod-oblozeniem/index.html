@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o pożarze pod obłożeniem</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o pożarze na sali operacyjnej. Uczestnik sprawdza, kiedy alkohol, tlen i iskra dają ogień, przygotowuje pacjenta do zabiegu i gasi płonące obłożenie. Krótki test i pytania o własny oddział. Pomarańczowe tło, pięć kroków u góry. Szkolenie, e-learning, blok operacyjny, nóż elektryczny, diatermia, dezynfekcja skóry, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#ffcba4}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#652b10;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#652b10;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='42',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Płyn miał schnąć co najmniej trzy minuty. Obłożenie położono od razu</h1>
+      <p>USA, 2014 rok. Pacjentka ma dostać stymulator serca. Skórę odkażono płynem z&nbsp;alkoholem. Przez maskę płynie tlen.</p>
+      <p>Po nacięciu skóry zespół włącza nóż elektryczny, czyli diatermię. Przeskakuje iskra. Pojawia się żółty płomień i&nbsp;zajmuje pole operacyjne.</p>
+      <p><strong>Pacjentka ma oparzoną twarz i&nbsp;mocno osmalone włosy. Zabieg przerwano. Po pobycie na intensywnej terapii wróciła do domu.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Skóra jest odkażona, ale jeszcze wilgotna. Wszyscy czekają na obłożenie. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Sprawdź, kiedy wybucha ogień</button></div>
+    <p class="note">Zdarzenie pochodzi z&nbsp;rejestru FDA, amerykańskiego urzędu do spraw leków i&nbsp;sprzętu medycznego. To zgłoszenie producenta noża elektrycznego. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog i&nbsp;osoba, która pracuje jako instrumentariusz lub instrumentariuszka.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Co daje ogień</li><li>Przygotuj pacjenta</li><li>Ugaś ogień</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">W&nbsp;ćwiczeniu ten sam zestaw zawsze daje ten sam wynik. Na sali ogień może wybuchnąć albo nie i&nbsp;nie da się tego przewidzieć. Trzy minuty to najkrótszy czas dla płynu ze zdarzenia. Liczy się to, czy skóra jest sucha, a&nbsp;nie sam zegar.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Ogień potrzebuje trzech rzeczy. Na sali operacyjnej są wszystkie</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i>płyn jeszcze schnął</i><i>tlen z&nbsp;maski</i><i class="x">iskra</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>sucho, także pod plecami</i><i>jak najmniej tlenu przy nożu</i><i>nóż w&nbsp;kaburze</i></div></div>
+    </div>
+    <p>Na mokry płyn i&nbsp;tlen wskazuje producent noża. Uważa, że najpewniej zawinił sposób użycia, a&nbsp;nie jego sprzęt. Szpital też nie uznał noża za przyczynę, ale nie pokazał swojego raportu. Pewności więc nie ma.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Wyschnie pod obłożeniem”</h3><p>W&nbsp;zdarzeniu obłożenie położono od razu, w&nbsp;czasie schnięcia. Płyn i&nbsp;jego pary zostają wtedy pod spodem. Nie mają jak uciec.</p></div>
+      <div><h3>„Skóra jest już sucha”</h3><p>Na górze tak. FDA ostrzega przed kałużami pod pacjentem. Dłużej schną też włosy i&nbsp;fałdy skóry.</p></div>
+      <div><h3>„To tylko tlen w&nbsp;masce”</h3><p>Przy tlenie wszystko zapala się łatwiej i&nbsp;pali szybciej. Także materiały opisane jako trudnopalne.</p></div>
+      <div><h3>„Odłożę nóż na chwilę”</h3><p>Nieużywany nóż odkłada się do kabury, czyli do osłony na uchwyt. Nie na pacjenta i&nbsp;nie na obłożenie.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>550–650</b>pożarów na salach operacyjnych rocznie w&nbsp;USA. To szacunek instytutu ECRI, podany przez FDA w&nbsp;2012 roku. Dziś liczba może być inna. Operacji było około 50&nbsp;milionów rocznie.</div>
+    <div><b>Do godziny</b>może schnąć we włosach płyn użyty w&nbsp;zdarzeniu. Na skórze bez włosów co najmniej 3&nbsp;minuty.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Zanim włączysz nóż elektryczny</h2>
+    <ul class="lista"><li><strong>Czekaj, aż płyn całkiem wyschnie.</strong> Czas z&nbsp;ulotki to minimum, a&nbsp;nie każda ulotka go podaje. „Czas działania” to nie czas schnięcia. Dopiero na suchą skórę załóż obłożenie.</li><li><strong>Sprawdźcie włosy i&nbsp;fałdy skóry.</strong> Tam schnie dłużej.</li><li><strong>Sprawdźcie pod pacjentem.</strong> Robi to osoba, która nie jest jałowo ubrana. Usuwa mokre podkłady i&nbsp;osusza to miejsce.</li><li><strong>Tlen: tyle, ile pacjent potrzebuje, i&nbsp;nie więcej.</strong> Decyduje osoba, która go podaje. Gdy trzeba dużo tlenu, FDA radzi układ zamknięty, jeśli to możliwe.</li><li><strong>Praca blisko tlenu?</strong> Uprzedź, że zaraz użyjesz noża. Poczekajcie, aż tlenu przy polu operacyjnym będzie mniej.</li><li><strong>Nóż po użyciu:</strong> do kabury. Zapalić mogą też laser i&nbsp;źródło światła.</li><li><strong>Coś cię niepokoi?</strong> Powiedz od razu. Może to zrobić każdy.</li></ul>
+    <p>To zalecenia FDA zapisane naszymi słowami. Nasze rady to: kto zagląda pod pacjenta, osuszanie i&nbsp;uprzedzanie o&nbsp;użyciu noża. Największe ryzyko jest przy głowie, szyi i&nbsp;górnej części klatki piersiowej, blisko tlenu.</p>
+    <h2 class="m" data-zwin style="margin-top:28px">Co ustalić przed operacją</h2>
+    <ul class="lista"><li>Ryzyko pożaru jako punkt rozmowy tuż przed zabiegiem.</li><li>Kto co robi, gdy wybuchnie ogień.</li><li>Gdzie stoi sól fizjologiczna i&nbsp;właściwa gaśnica.</li><li>Jak ewakuować pacjenta i&nbsp;zespół.</li><li>Kiedy następne ćwiczenia.</li></ul>
+    <p>To także zalecenia FDA.</p></div>
+    <div><h2 class="m">Gdy zapali się obłożenie</h2>
+    <ul class="lista"><li><strong>Krzyknij „pożar”.</strong> Odłóż nóż i&nbsp;wyłącz aparat. Jedna osoba od razu wzywa pomoc i&nbsp;przynosi gaśnicę.</li><li><strong>Naraz, w&nbsp;kilka osób:</strong> zamknijcie na czas gaszenia tlen i&nbsp;podtlenek azotu, zdejmijcie maskę, zerwijcie z&nbsp;pacjenta wszystko, co się pali, i&nbsp;polejcie ogień solą fizjologiczną. Zerwane obłożenie odrzućcie z&nbsp;dala od pacjenta i&nbsp;tlenu. Je też ugaście.</li><li><strong>Nie gaśnie?</strong> Użyjcie gaśnicy śniegowej (CO₂). Uruchomcie alarm i&nbsp;zacznijcie ewakuację.</li><li><strong>Zgasło? Sprawdźcie, czy nic się nie tli,</strong> najpierw przy twarzy. Zaraz potem oddech i&nbsp;krążenie.</li><li><strong>Pacjent nie oddycha prawidłowo?</strong> Wentylujcie go. Tlen włączcie znowu, gdy nic się nie tli, tyle, ile pacjent potrzebuje. Nie ma krążenia? Zacznijcie resuscytację.</li><li>Obejrzyjcie skórę, twarz i&nbsp;drogi oddechowe. Zachowajcie sprzęt i&nbsp;obłożenie do wyjaśnienia. Zgłoście zdarzenie w&nbsp;szpitalu.</li></ul>
+    <p>To nasza rada, oparta na brytyjskiej <a href="https://www.wuth.nhs.uk/media/21633/qrh-patient-fire.pdf">karcie postępowania</a>. Pierwszeństwo ma procedura szpitala. <strong>Pożar w&nbsp;drogach oddechowych, na przykład rurki w&nbsp;tchawicy, to osobna sytuacja.</strong> Kolejność działań jest inna. Zespół musi ją znać i&nbsp;przećwiczyć osobno.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Płyny do odkażania skóry z&nbsp;alkoholem są też u&nbsp;nas. Przykład: urzędowy opis leku Kodan Tinktur forte ostrzega, że jest łatwopalny. Każe usunąć nadmiar płynu i&nbsp;poczekać z&nbsp;narzędziem, które przypala tkanki, aż skóra dokładnie wyschnie. Folię operacyjną też nakleja się dopiero na suchą skórę.</p><p><strong>Sprzęt zaszkodził pacjentowi?</strong> Odstawcie go i&nbsp;zachowajcie do badania. Poważny incydent szpital musi niezwłocznie zgłosić producentowi, a&nbsp;kopię wysłać do Prezesa URPL. Zapytajcie, kto u&nbsp;was to robi.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Najpierw sucho</b>potem obłożenie</li><li><b>Zajrzyj pod plecy</b>tam zbiera się płyn</li><li><b>Tlen i&nbsp;nóż</b>uzgodnijcie na głos</li><li><b>Pali się?</b>nóż wyłącz, tlen zamknij, obłożenie zerwij, polej solą</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenie: <a href="https://api.fda.gov/device/event.json?search=mdr_report_key:4251949">openFDA, zgłoszenie 4251949</a>, zdarzenie z&nbsp;23 lipca 2014, zgłoszenie z&nbsp;listopada 2014. To niesprawdzony opis producenta. Nie wiadomo, kto i&nbsp;jak ugasił ogień.</p>
+    <p>Zalecenia i&nbsp;liczby: <a href="https://www.fda.gov/media/83903/download">FDA, „Practical Advice for Preventing Surgical Fires”</a>, 12 czerwca 2012, slajdy FDA.</p>
+    <p>Czas schnięcia płynu: <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/020832Orig1s034,%20021555Orig1s019lbl.pdf">etykieta ChloraPrep, FDA</a>, 2014. Gaszenie: <a href="https://www.wuth.nhs.uk/media/21633/qrh-patient-fire.pdf">Association of Anaesthetists, karta 3-7 „Patient fire”</a>, 2018.</p>
+    <p>Polska: <a href="https://gdziepolek.blob.core.windows.net/product-documents/doc193468/kodan-tinktur-forte-barwiony-dokument.pdf">Charakterystyka produktu leczniczego Kodan Tinktur forte barwiony</a>, odczyt 28 grudnia 2026.</p>
+    <p>Polska: art. 48 <a href="https://api.sejm.gov.pl/eli/acts/DU/2024/1620/text.pdf">ustawy o&nbsp;wyrobach medycznych</a>, Dz.U. 2024 poz. 1620.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść FDA: słowa w&nbsp;cudzysłowach przy pułapkach, całe ćwiczenie, lista „Gdy zapali się obłożenie” i&nbsp;rady zaznaczone w&nbsp;tekście.</p>
+    <p>Źródło: FDA, amerykańska agencja do spraw żywności i&nbsp;leków. Teksty FDA są <a href="https://www.fda.gov/about-fda/about-website/website-policies">w&nbsp;domenie publicznej</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. FDA go nie zatwierdziła i&nbsp;nie poleca.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog oraz instrumentariusz lub instrumentariuszka. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="anestezjolog oraz instrumentariusz lub instrumentariuszka" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'42',lista:'Pożar na sali operacyjnej: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: przy następnym zabiegu zmierzcie czas od odkażenia skóry do założenia obłożenia.',
+odprawa:`W USA pacjentka miała dostać stymulator serca. Obłożenie położono, zanim wysechł płyn z alkoholem. Z maski płynął tlen. Iskra z noża elektrycznego wywołała pożar. Pacjentka miała oparzoną twarz.
+
+Prosimy o pięć rzeczy:
+1. Czekamy, aż płyn całkiem wyschnie, także we włosach. Dopiero potem zakładamy obłożenie.
+2. Sprawdzamy pod pacjentem. Usuwamy mokre podkłady i osuszamy to miejsce.
+3. Blisko głowy, szyi i klatki piersiowej uzgadniamy tlen: tyle, ile trzeba, i chwila przerwy przed użyciem noża.
+4. Nieużywany nóż odkładamy do kabury, nie na pacjenta.
+5. Pali się? Krzyczymy „pożar”, jedna osoba wzywa pomoc i niesie gaśnicę. Wyłączamy nóż, zamykamy tlen, zrywamy obłożenie, lejemy sól fizjologiczną. Zgasło? Od razu oddech i krążenie.
+
+Gdzie na naszej sali stoją sól fizjologiczna i gaśnica?`};
+const QS=[
+ {o:[['Zakładam obłożenie, a nóż włączymy później',0,'Płyn i pary zostaną pod spodem.','W zdarzeniu obłożenie też położono w czasie schnięcia.'],
+     ['Osuszam skórę gazikiem i zakładam obłożenie',0,'Samo osuszenie nie wystarczy.','Czy wolno wycierać, mówi ulotka. I tak trzeba poczekać, aż wszystko wyschnie, także włosy i fałdy skóry.'],
+     ['Mówię „jeszcze schnie” i czekamy do końca',1,'Tak.','Jeśli ulotka podaje czas, to jest to minimum. Na koniec sprawdź, czy skóra jest naprawdę sucha.']]},
+ {q:'Skóra na górze jest sucha. Pod plecami pacjenta widzisz kałużę płynu z alkoholem. Co robisz?',
+  o:[['Mówię o tym. Zmieniamy podkład i osuszamy',1,'Tak.','Zanim założycie obłożenie, sprawdźcie, czy pod plecami jest już sucho.'],['Zakładam obłożenie, bo pole jest suche',0,'Kałuża zostanie pod obłożeniem.','Pary alkoholu nie widać, a wystarczy iskra.'],['Czekam jeszcze trzy minuty i zaczynamy',0,'Kałuża może w tym czasie nie wyschnąć.','Trzeba ją usunąć razem z mokrym podkładem.']]},
+ {q:'Zabieg na szyi. Pacjent oddycha tlenem z maski. Zaraz potrzebny będzie nóż elektryczny. Co robisz?',
+  o:[['Zaczynam, bo tlen jest tylko w masce',0,'Tlen wypływa z maski.','Zbiera się pod obłożeniem, blisko miejsca, gdzie będzie iskra.'],['Uprzedzam osobę, która podaje tlen',1,'Tak.','Ustalicie, ile tlenu pacjent potrzebuje i kiedy można użyć noża.'],['Proszę o dodatkową serwetę na maskę',0,'Pod serwetą tlen się gromadzi, i to blisko noża.','Najpierw porozmawiajcie o samym tlenie.']]},
+ {q:'Obłożenie się pali, a płomień rośnie. Co robicie?',
+  o:[['Naraz: wyłączyć nóż i tlen, zerwać obłożenie, lać sól',1,'Tak.','Zabieracie ogniowi iskrę, tlen i paliwo, a sól go gasi.'],['Jedna osoba biegnie po gaśnicę, reszta czeka',0,'Ogień w tym czasie rośnie.','Po gaśnicę może iść jedna osoba, ale pozostałe od razu działają.'],['Przykrywamy płomień drugim, suchym obłożeniem',0,'Suche obłożenie też może się zapalić.','Co innego gaziki mocno namoczone w soli fizjologicznej.']]}];
+const IN='oddziałowa lub oddziałowy bloku operacyjnego',AN='anestezjolog kierujący zespołem',OD='kierownik bloku operacyjnego',PP='inspektor ochrony przeciwpożarowej';
+const CH=[['Czy wiemy, ile co najmniej ma schnąć płyn, którym odkażamy skórę?',IN],['Czy ktoś sprawdza, że jest sucho, zanim założymy obłożenie?',IN],['Czy tuż przed zabiegiem mówimy na głos o ryzyku pożaru?',OD],['Czy uzgadniamy tlen, zanim użyjemy noża blisko głowy lub szyi?',AN],['Czy te same zasady działają poza blokiem, na przykład w pracowni wszczepiania stymulatorów?',OD],['Czy ćwiczyliśmy pożar na sali i każdy zna swoją rolę?',PP]];
+
+// Ćwiczenie. f: 0 trójkąt ognia, 1 przygotowanie, 2 gaszenie. a = alkohol (1 mokry), t = tlen (1 dużo), g = nóż włączony, byl = sprawdzone; m = minuty, p = pod plecami (0 nie wiem, 1 kałuża, 2 usunięta), u = tlen uzgodniony, e = próba ('' | sch | kal | tle | ok); r = działania, x = ostatnie złe
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y=36)=>`<rect x="45" y="${y-22}" width="320" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(n,ile,o,y=312)=>Array.from({length:ile},(_,i)=>`<circle cx="${205-(ile-1)*16+i*32}" cy="${y}" r="9" fill="${i<n||(i===n&&o)?k:'#fff'}" stroke="${k}" stroke-width="3.5"/>`).join('');
+const karty=(l,z)=>l.map(([n,a,b,c],i)=>`<g transform="translate(208 ${22+i*76})"><rect width="182" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(91,26,a,15)}${T(91,51,z[n]?c:b,19,z[n]?TE:CZ)}</g>`).join('');
+const osoba=(x,y,n,{bl=0,w=0,wl='#5a3b24',s=1}={})=>`<g transform="translate(${x} ${y}) scale(${s})" ${bl?'opacity=".38"':''}><path d="M-56 76V52Q-56 22 -24 20H24Q56 22 56 52V76Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-8" r="28" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M-28 -12Q-24 -38 0 -38T28 -12Q14 -24 0 -24T-28 -12Z" fill="${wl}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -8h0.1M9 -8h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 6H7" stroke="${k}" stroke-width="3" stroke-linecap="round"/>${T(0,58,n,24)}${w?wir(-38,56,.9)+wir(36,46,.75)+wir(38,66,.6):''}</g>`;
+const wir=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -11V11M-11 0H11M-8 -8L8 8M8 -8L-8 8" stroke="${CZ}" stroke-width="3" stroke-linecap="round"/><circle r="6.5" fill="${CZ}"/></g>`;
+const plom=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0C-34 -4 -40 -34 -22 -54C-20 -42 -14 -38 -10 -40C-16 -64 -2 -84 12 -96C10 -76 30 -66 32 -40C34 -16 22 0 0 0Z" fill="#ff8a1f" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M2 -4C-14 -6 -16 -24 -4 -38C0 -28 6 -30 8 -42C20 -30 20 -6 2 -4Z" fill="#ffe14d"/></g>`;
+// sala: al = płyn (0-3 ile mokrego), ob = obłożenie, tl = ile kropek tlenu, no = '' | pole | kab, og = wielkość ognia, kal = '' | q | jest | brak
+const sala=({al=0,ob=1,tl=0,no='kab',og=0,kal='',maska=1})=>`
+<path d="M34 262H376V278H34ZM84 278V306M326 278V306" fill="#c6d3d9" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>
+<path d="M52 262V226Q54 200 90 198H262Q296 200 298 226V262Z" fill="${SK}" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M52 262V226Q54 200 90 198H150V262Z" fill="#8fb9d6" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="332" cy="228" r="32" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M340 197Q368 202 364 236Q358 258 336 260Q352 244 348 226Q346 208 340 197Z" fill="#5a3b24" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M320 226q5 4 10 0" stroke="${k}" stroke-width="3" fill="none"/>
+${maska?`<path d="M296 214Q296 190 322 194L318 214Q308 222 296 214Z" fill="#cdeee6" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M304 194Q306 168 340 164Q386 160 386 130" stroke="${k}" stroke-width="4" fill="none"/>`:''}
+${al?`<path d="M190 199H284" stroke="#e8862a" stroke-width="9" stroke-linecap="round"/>${[202,222,246,270].slice(0,al+1).map((x,i)=>`<path d="M${x} 188q-6 -7 0 -13t0 -13" stroke="#e8862a" stroke-width="3.5" fill="none" stroke-linecap="round"/>`).join('')}`:`<path d="M190 199H284" stroke="#f0b98a" stroke-width="5" stroke-linecap="round"/>`}
+${kal==='jest'?`<ellipse cx="232" cy="262" rx="52" ry="7" fill="#e8862a" stroke="${k}" stroke-width="3"/>`:kal==='q'?`<circle cx="232" cy="250" r="13" fill="#fff" stroke="${k}" stroke-width="3"/>${T(232,256,'?',17,CZ)}`:kal==='brak'?`<circle cx="232" cy="248" r="13" fill="${TE}" stroke="${k}" stroke-width="3"/><path d="M225 248l5 6l9 -11" stroke="#fff" stroke-width="4" fill="none"/>`:''}
+${Array.from({length:tl},(_,i)=>`<circle cx="${(286+(i*.7549%1)*90).toFixed(0)}" cy="${(158+(i*.5698%1)*34).toFixed(0)}" r="4.5" fill="#2f6fd0"/>`).join('')}
+${ob?`<path d="M150 262V196Q170 150 224 170L230 198V262Z" fill="#4f9c8f" fill-opacity=".5" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M264 262V198L270 162Q310 122 386 150V262Z" fill="#4f9c8f" fill-opacity=".3" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>`:''}
+${og?plom(248,204,og):''}
+${no==='pole'?`<g transform="translate(248 196) rotate(-24)"><path d="M0 0V-26" stroke="#8a969c" stroke-width="6"/><rect x="-8" y="-104" width="16" height="78" rx="7" fill="#ffd34d" stroke="${k}" stroke-width="4"/></g>${og?'':`<path d="M240 190l-10 -8M256 190l10 -8" stroke="${CZ}" stroke-width="4" stroke-linecap="round"/>`}`:no==='kab'?`<rect x="28" y="70" width="34" height="62" rx="6" fill="#dfe6ea" stroke="${k}" stroke-width="4"/><rect x="38" y="30" width="14" height="52" rx="6" fill="#ffd34d" stroke="${k}" stroke-width="4"/>${T(45,152,'kabura',13.5)}`:''}`;
+const plak=(x,y,w,t,c,f='#fff')=>`<rect x="${x}" y="${y}" width="${w}" height="30" rx="15" fill="${c}" stroke="${k}" stroke-width="3"/>${T(x+w/2,y+20,t,14.5,f)}`;
+const WY={'11':[1.1,'pożar'],'10':[1.1,'pożar'],'01':[1.1,'pożar'],'00':[0,'brak']};
+const troj=s=>{const W=WY[''+s.a+s.t];return rama(322,`Pacjent pod obłożeniem. Płyn na skórze: ${s.a?'mokry':'suchy'}. Tlen: ${s.t?'dużo':'mało'}. Nóż ${s.g?'włączony':'w kaburze'}. Ogień: ${s.g?W[1]:'brak'}.`,sala({al:s.a?3:0,tl:s.t?14:3,no:s.g?'pole':'kab',og:s.g?W[0]:0})+plak(78,20,102,s.a?'alkohol':'sucho',s.a?'#e8862a':'#fff',k)+plak(188,20,102,s.t?'dużo tlenu':'mało tlenu',s.t?'#2f6fd0':'#fff',s.t?'#fff':k)+plak(298,20,90,s.g?'iskra':'bez iskry',s.g?CZ:'#fff',s.g?'#fff':k))};
+const zeg=m=>`<circle cx="372" cy="58" r="27" fill="#fff" stroke="${k}" stroke-width="4"/>${m===3?`<circle cx="372" cy="58" r="24" fill="${TE}"/>`:m?`<path d="M372 58V34A24 24 0 ${m>1?1:0} 1 ${(372+24*Math.sin(m*2*Math.PI/3)).toFixed(1)} ${(58-24*Math.cos(m*2*Math.PI/3)).toFixed(1)}Z" fill="#ffd34d"/>`:''}${T(372,63,m+'',18,m===3?'#fff':k)}`;
+const przyg=s=>rama(322,`Przygotowanie do zabiegu. Płyn schnie ${s.m} z 3 minut. Pod plecami: ${['nie sprawdzono','kałuża','usunięta'][s.p]}. Tlen ${s.u?'uzgodniony':'nieuzgodniony'}. ${s.e&&s.e!=='ok'?'Ogień.':''}`,sala({al:3-s.m,ob:!!s.e,tl:s.u?3:14,no:s.e?'pole':'kab',og:s.e&&s.e!=='ok'?1.1:0,kal:s.e==='kal'?'jest':['q','jest','brak'][s.p]})+zeg(s.m)+plak(78,20,124,s.m===3?'skóra sucha':'schnie',s.m===3?TE:'#fff',s.m===3?'#fff':k)+plak(210,20,122,s.u?'tlen: ustalony':'tlen: ?',s.u?TE:'#fff',s.u?'#fff':k));
+const DZ={k:['Przykryć ogień suchym obłożeniem',0,'Suche obłożenie też może się zapalić, a ogień i tlen zostają przy skórze.'],t:['Zamknąć tlen i zdjąć maskę',1],o:['Zerwać palące się obłożenie',1],g:['Wyjść po gaśnicę, a potem działać',0,'To trwa za długo. Po gaśnicę może iść jedna osoba, ale reszta działa od razu.'],n:['Odłożyć i wyłączyć nóż',1],s:['Polać ogień solą fizjologiczną',1,'Najpierw odłóżcie i wyłączcie nóż. Potem lejcie sól.']};
+const gas=s=>{const n=s.r.length,z=x=>s.r.includes(x),og=n===4?0:[1.45,1.2,.95,.65][n];return rama(322,`Gaszenie. Wykonane działania: ${n} z 4. ${n===4?'Ogień zgaszony.':'Pali się.'}`,sala({ob:!z('o'),tl:z('t')?0:12,no:z('n')?'kab':'pole',og:z('o')?0:og,maska:!z('t')})+(z('o')?`<path d="M20 302L42 282L78 288L104 300Z" fill="#4f9c8f" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>${og?plom(62,290,og*.7)+(z('s')?'':plom(246,202,og*.75)):''}`:'')+(z('s')?`<g transform="translate(196 104) rotate(118)"><path d="M-22 -34H22V22L9 34V46H-9V34L-22 22Z" fill="#d5ecf7" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-14 -22H14V8H-14Z" fill="#fff" stroke="${k}" stroke-width="2.5"/>${T(0,-3,'NaCl',11)}</g>${[[158,142],[168,160],[178,148],[176,176],[160,180]].map(([x,y])=>`<path d="M${x} ${y}q-5 8 0 11q5 -3 0 -11Z" fill="#2f8fd0"/>`).join('')}`:'')+plak(128,20,n===4?150:120,n===4?'ogień zgaszony':'pali się!',n===4?TE:CZ))};
+const sim={start:()=>({f:0,a:1,t:1,g:0,byl:[],m:0,p:0,u:0,e:'',r:[],x:''}),
+act(s,t){
+ if(s.f===0){if(t==='mok'||t==='suc'){s.a=t==='mok'?1:0;s.g=0}else if(t==='duz'||t==='mal'){s.t=t==='duz'?1:0;s.g=0}
+  else if(t==='noz'){s.g=s.g?0:1;const q=''+s.a+s.t;if(s.g&&!s.byl.includes(q))s.byl=[...s.byl,q]}else if(t==='prz'&&s.byl.length===4)s.f=1}
+ else if(s.f===1){if(t==='cof')s.e='';else if(t==='gas'&&s.e==='ok')s.f=2;
+  else if(!s.e){if(t==='min'&&s.m<3)s.m++;else if(t==='ple'&&s.p<2)s.p++;else if(t==='uzg')s.u=1;else if(t==='zac')s.e=s.m<3?'sch':s.p<2?'kal':!s.u?'tle':'ok'}}
+ else if(DZ[t]&&!s.r.includes(t)){if(DZ[t][1]&&(t!=='s'||s.r.includes('n'))){s.r=[...s.r,t];s.x=''}else s.x=t}},
+draw(s){
+ $('pic0').innerHTML=rama(322,'Pacjent na stole operacyjnym. Pod obłożeniem są pary alkoholu i tlen z maski. Przy polu operacyjnym wybucha ogień.',sala({al:3,tl:14,no:'pole',og:1.2})+plak(26,20,112,'alkohol','#e8862a',k)+plak(149,20,112,'tlen','#2f6fd0')+plak(272,20,112,'iskra',CZ));
+ const f=s.f,q=''+s.a+s.t,n=s.r.length;
+ $('pic1').innerHTML=f===0?troj(s):f===1?przyg(s):gas(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?'Kiedy wybucha ogień?':f===1?'Przygotuj pacjenta':'Pali się!';
+ $('opis').textContent=f===0?'Ustaw płyn i tlen. Potem użyj noża. Sprawdź wszystkie cztery zestawy.':f===1?'Skóra jest świeżo odkażona. Zrób to, co trzeba, i zacznij zabieg.':'Płonie obłożenie. Wybierz cztery rzeczy, które robicie od razu.';
+ if(f===0){w(1,'Ogień',s.g?WY[q][1]:'brak',s.g?(q==='00'?'g':'b'):'');w(2,'Sprawdzone',s.byl.length+' z 4',s.byl.length===4?'g':'')}
+ else if(f===1){w(1,'Schnięcie',s.m+' z 3 min',s.m===3?'g':'');w(2,'Pod plecami',['nie wiadomo','kałuża','sucho'][s.p],s.p===2?'g':s.p?'b':'')}
+ else{w(1,'Zrobione',n+' z 4',n===4?'g':'');w(2,'Ogień',n===4?'zgaszony':'pali się',n===4?'g':'b')}
+ $('kom').textContent=f===0?(!s.g?(s.byl.length===4?'Znasz już wszystkie zestawy. Alkohol i tlen to dwa osobne zagrożenia.':'Nóż jest w kaburze. Nie ma iskry, więc nic się nie dzieje.')
+   :q==='11'?'Pożar. Alkohol, tlen i iskra spotkały się pod obłożeniem. Na taki układ wskazuje producent noża.'
+   :q==='10'?'Pożar. Pary alkoholu palą się także w zwykłym powietrzu.'
+   :q==='01'?'Pożar, chociaż płyn wysechł. Przy dużej ilości tlenu obłożenie, gaziki i włosy zapalają się łatwiej i palą mocniej.'
+   :'Tym razem bez ognia. Ryzyko jest najmniejsze, ale nie zerowe.')
+  :f===1?(s.e==='sch'?`Pożar. ${s.m?'Płyn nie wysechł do końca':'Płyn nie miał kiedy wyschnąć'}. Pary zostały pod obłożeniem. Producent noża wskazuje to jako jedną z dwóch przyczyn zdarzenia. Drugą był tlen.`
+   :s.e==='kal'?(s.p?'Pożar. Kałuża pod plecami parowała pod obłożeniem.':'Pożar. Skóra była sucha, ale pod plecami została kałuża. Z góry nie było jej widać.')
+   :s.e==='tle'?'Pożar. Pod obłożeniem zebrał się tlen z maski. Zabrakło rozmowy i chwili przerwy przed użyciem noża.'
+   :s.e==='ok'?'Spokojny początek. Sucho na górze i pod plecami, mniej tlenu przy nożu. A gdyby mimo to się zapaliło?'
+   :s.p===1?'Pod plecami jest kałuża. Sama szybko nie wyschnie.'
+   :s.u&&s.m===3&&s.p===2?'Wszystko gotowe.'
+   :s.u&&s.m<3?'Ustalone: najmniej tlenu, ile pacjentowi wystarcza, i przerwa przed nożem. Jak długa, mówi osoba, która podaje tlen.':s.m===3?'Skóra jest sucha. Czy to już wszystko?':'Zespół czeka. Możesz zacząć w każdej chwili, ale co wtedy?')
+  :s.x?DZ[s.x][2]
+  :n===4?'Ogień zgaszony. Sprawdźcie, czy nic się nie tli, i od razu oddech i krążenie. Tlen wraca, gdy nic się nie tli.'
+  :n===0?'Liczą się sekundy. W ćwiczeniu klikasz po kolei, na sali robicie to naraz.'
+  :!s.r.includes('n')?'Dobrze, ale nóż nadal może iskrzyć.'
+  :!s.r.includes('t')?'Dobrze, ale tlen nadal płynie i karmi ogień.'
+  :!s.r.includes('o')?'Dobrze, ale palące się obłożenie nadal leży na pacjencie.'
+  :'Dobrze, ale ogień jeszcze nie zgasł.';
+ pokaz('wyb',f===0?`<p class="gr">Płyn na skórze</p><div class="para">${B('mok','jeszcze mokry',s.a)}${B('suc','całkiem suchy',!s.a)}</div><p class="gr">Tlen pod obłożeniem</p><div class="para">${B('duz','dużo',s.t)}${B('mal','mało',!s.t)}</div>`
+  :f===1&&!s.e?`${s.m<3?B('min','Poczekaj minutę'):''}${s.p<2?B('ple',s.p?'Zmień podkład i osusz plecy':'Zajrzyj pod plecy'):''}${s.u?'':B('uzg','Uzgodnij tlen i przerwę przed nożem')}`
+  :f===2&&n<4?Object.keys(DZ).filter(x=>!s.r.includes(x)).map(x=>B(x,DZ[x][0])).join(''):'');
+ pokaz('ctl','');
+ pokaz('dalej',f===0?`<button class="go" data-t="noz">${s.g?'Odłóż nóż do kabury':'Użyj noża elektrycznego'}</button>${s.byl.length===4?'<button class="go" data-t="prz">Przygotuj pacjenta</button>':''}`
+  :f===1?(!s.e?'<button class="go" data-t="zac">Załóż obłożenie i zacznij</button>':s.e==='ok'?'<button class="go" data-t="gas">Przećwicz gaszenie</button>':'<button class="go" data-t="cof">Cofnij i popraw</button>'):'');
+ $('reset').hidden=!f&&!s.byl.length&&s.a===1&&s.t===1}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

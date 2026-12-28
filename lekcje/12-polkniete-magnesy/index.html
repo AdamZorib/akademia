@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o połkniętych magnesach</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o połknięciu silnych magnesów neodymowych. Uczestnik wybiera, co połknął pacjent, i patrzy, co dzieje się w jelicie, ogląda zdjęcie rentgenowskie z dwóch stron i podejmuje decyzję na SOR. Krótki test i pytania o własny oddział. Srebrne tło, rysunek pętli jelita i pięć kroków u góry. Szkolenie, e-learning, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#c6d0da}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#313e4b;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#313e4b;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='12',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>To nie jest zwykłe „samo wyjdzie”</h1>
+      <p>Pacjent połyka kilka małych, silnych magnesów i&nbsp;inne metalowe przedmioty. Na oddziale ratunkowym dostaje lek przeczyszczający i&nbsp;wraca do domu.</p>
+      <p>Inny pacjent po połknięciu magnesów wychodzi bez leczenia i&nbsp;bez konsultacji chirurga. Tydzień później trzeba go pilnie operować.</p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Dziecko mogło połknąć dwa małe magnesy. Brzuch go nie boli. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Zobacz, co robią magnesy</button></div>
+    <p class="note">To dwa prawdziwe zdarzenia z&nbsp;alertu NHS z&nbsp;2021 roku. Alert opisuje każde jednym zdaniem i&nbsp;nie podaje wieku pacjentów ani dalszych losów pierwszego z&nbsp;nich. Pytanie o&nbsp;dziecko dodaliśmy sami. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz, najlepiej chirurg dziecięcy lub lekarz medycyny ratunkowej.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Połknięcie</li><li>Zdjęcie</li><li>Decyzja</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunki są uproszczone. Prawdziwe jelito jest dłuższe i&nbsp;bardziej poplątane, a&nbsp;czas do uszkodzenia bywa różny. Ćwiczenie nie zastępuje procedury Twojego szpitala.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd opóźnienia</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Dwa magnesy przyciągają się przez ściany jelita</h2>
+    <div class="cmp">
+      <div><b>Zwykły mały przedmiot</b><div><i>przesuwa się</i><i>czasem wystarczy obserwacja</i></div></div>
+      <div><b>Magnes i&nbsp;drugi magnes lub metal</b><div><i class="x">mogą się zatrzymać</i><i class="x">ściskają jelito</i><i class="x">możliwa martwica i&nbsp;dziura</i></div></div>
+    </div>
+    <p>Jelito lub naczynie krwionośne może zostać przebite w&nbsp;ciągu godzin. Dotyczy to dzieci i&nbsp;dorosłych, niezależnie od wzrostu i&nbsp;wagi.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Samo wyjdzie”</h3><p>Przy innych połkniętych przedmiotach obserwacja w&nbsp;domu bywa właściwa. Tu łatwo zastosować tę samą zasadę z&nbsp;przyzwyczajenia. Baterii też to nie dotyczy: one również wymagają pilnej pomocy.</p></div>
+      <div><h3>Nikt nie widział połknięcia</h3><p>U&nbsp;małego dziecka przeoczono rozpoznanie. Połknięcia nikt nie widział, a&nbsp;małe dziecko może o&nbsp;nim nie powiedzieć.</p></div>
+      <div><h3>„Jedno zdjęcie wystarczy”</h3><p>W&nbsp;zgłoszeniach opisano wątpliwości, czy po zdjęciu brzucha z&nbsp;przodu potrzebne jest jeszcze zdjęcie z&nbsp;boku. Alert wymaga obu.</p></div>
+      <div><h3>Brak procedury</h3><p>Według lekarzy, których pytał NHS, niewiele szpitali miało opisaną ścieżkę na taki przypadek.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>65 i&nbsp;26</b>zgłoszeń o&nbsp;prawdopodobnym połknięciu silnych magnesów: 65 dotyczyło dzieci, a&nbsp;26 dorosłych. To zgłoszenia do brytyjskiej NHS z&nbsp;trzech i&nbsp;pół roku.</div>
+    <div><b>24</b>z&nbsp;nich opisywały opóźnienie oceny lub leczenia. Szkodę oceniono jako umiarkowaną, małą lub żadną. Trudno ją oddzielić od skutków samego połknięcia. Każde opóźnienie może jednak zwiększyć ryzyko poważnej szkody.</div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Gdzie są takie magnesy</h2>
+    <p>W&nbsp;zabawkach, ozdobach i&nbsp;sztucznym piercingu na magnes. Są małe, a&nbsp;przy tym dużo silniejsze od zwykłych. Dlatego pytaj nie tylko „co połknęło?”, ale też „czym się bawiło?” i&nbsp;„czy czegoś brakuje?”.</p>
+    <h2 class="m" style="margin-top:1.4em">Czego wymaga alert</h2>
+    <p>Każdy, kto połknął taki magnes albo mógł go połknąć, ma trafić na oddział ratunkowy jako <strong>stan nagły</strong>. Gdy chodzi o&nbsp;więcej niż jeden magnes albo o&nbsp;magnes i&nbsp;metalowy przedmiot, także gdy to tylko podejrzenie, potrzebne są zdjęcia brzucha z&nbsp;przodu i&nbsp;z&nbsp;boku. Mają być pilnie ocenione, a&nbsp;potem powtarzane co 6–12 godzin, jeśli pacjent nie był operowany. Każdego pacjenta z&nbsp;objawami pilnie ogląda chirurg.</p>
+    <p>W&nbsp;zgłoszeniach opóźniało się też przekazanie do szpitala, który mógł leczyć pacjenta. Jeśli nie ma u&nbsp;Was właściwego chirurga, organizujcie je od razu.</p>
+    <div class="pl"><h3>Gdy pacjent się krztusi</h3><p>Alert opisuje magnesy w&nbsp;jelitach. Nie mówi, co robić, gdy magnes utknął w&nbsp;przełyku lub drogach oddechowych. Jeśli pacjent krztusi się, sinieje lub trudno mu oddychać, <strong>natychmiast wołaj pomoc</strong>, poza szpitalem 112. Zostań przy nim. Przestał reagować? Działaj tak, jak uczy szkolenie z&nbsp;resuscytacji. To nasza rada.</p></div>
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>W&nbsp;2021 roku przed magnetycznymi kulkami ostrzegali chirurdzy dziecięcy z&nbsp;jednego z&nbsp;polskich szpitali. Mówili, że po połknięciu małego przedmiotu objawy mogą pojawić się dopiero po kilku dniach. Odradzali wywoływanie wymiotów i&nbsp;środki przeczyszczające. Ich zdaniem połknięcie takich kulek zawsze wymaga interwencji chirurgicznej, a&nbsp;alert NHS zostawia tę decyzję po pilnej ocenie.</p><p>Nie znaleźliśmy polskich wytycznych na ten temat. Zapytaj, jaka procedura obowiązuje u&nbsp;Was.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Magnes</b>połknięty lub podejrzenie? To stan nagły</li><li><b>Ile</b>magnesów mogło być więcej albo był też metal</li><li><b>Dwa zdjęcia</b>z&nbsp;przodu i&nbsp;z&nbsp;boku, ocenione od razu</li><li><b>Chirurg</b>pilnie, gdy są objawy, kilka magnesów albo magnes i&nbsp;metal</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Przypadki, liczby, przyczyny i&nbsp;zalecenia: <a href="https://www.england.nhs.uk/2021/05/urgent-assessment-treatment-following-ingestion-of-super-strong-magnets/">alert NatPSA/2021/002/NHSPS z&nbsp;19 maja 2021</a> (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=103799">PDF</a>). Alert powołuje się na wytyczne brytyjskiego kolegium medycyny ratunkowej (RCEM). Nie tłumaczymy ich, bo mają innego właściciela. Lekarz, który sprawdza lekcję, powinien też przeczytać <a href="https://rcem.ac.uk/wp-content/uploads/2024/12/Ingestion-of-Super-Strong-Magnets-in-Children-Safety-Flash.pdf">nowszy komunikat RCEM z&nbsp;2024 roku</a>.</p>
+    <p>Polski kontekst: <a href="https://www.mp.pl/pacjent/pediatria/aktualnosci/badania/271642,apel-chirurgow-w-sprawie-niebezpiecznych-zabawek">„Apel chirurgów w&nbsp;sprawie niebezpiecznych zabawek”</a>, Medycyna Praktyczna za PAP, 28 maja 2021.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: przykład dwóch magnesów, które na jednym zdjęciu wyglądają jak jeden, zakładanie, że magnesów było więcej, ocena chirurga przed każdym wypisem, przekazanie od razu, rada na wypadek krztuszenia, uwaga o&nbsp;lekach przeczyszczających w&nbsp;ćwiczeniu i&nbsp;pytania do rodziny. Zdanie o&nbsp;bateriach pochodzi z&nbsp;polskiego artykułu. Wszystko musi sprawdzić lekarz.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz, najlepiej chirurg dziecięcy lub lekarz medycyny ratunkowej. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="lekarz, najlepiej chirurg dziecięcy lub lekarz medycyny ratunkowej" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'12',lista:'Połknięte silne magnesy: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: niech ktoś z nocnej zmiany pokaże, gdzie jest ta procedura.',
+odprawa:`W zgłoszeniach do brytyjskiej NHS opisano pacjenta, który połknął kilka silnych magnesów i inne metalowe przedmioty. Dostał na SOR lek przeczyszczający i wrócił do domu. Inny wyszedł bez konsultacji chirurga i tydzień później wymagał pilnej operacji. Dwa magnesy przyciągają się przez ściany jelita. Tak samo działa magnes i inny metalowy przedmiot. Jelito może zostać przebite w ciągu godzin.
+
+Dlatego dziś trzy prośby:
+1. Połknięty silny magnes albo samo podejrzenie traktujemy jako stan nagły, także gdy pacjent nie ma objawów. Poza SOR: od razu kierujemy go na SOR.
+2. Pytamy: ile magnesów, kiedy, co jeszcze połknięto i czy zabawka lub ozdoba jest kompletna. Od razu mówimy to lekarzowi.
+3. Pacjenta z objawami, po kilku magnesach albo po magnesie i metalu pilnie ogląda chirurg. Nikogo nie wypisujemy, dopóki lekarz nie oceni zdjęć z przodu i z boku, a chirurg nie obejrzy pacjenta.
+
+Polscy chirurdzy odradzają wywoływanie wymiotów i środki przeczyszczające. Jeśli pacjent krztusi się albo trudno mu oddychać, natychmiast wołamy pomoc.`};
+const QS=[
+ {o:[['Proszę rodzica, żeby obserwował stolce',0,'Nie przy magnesach.','Przy innych przedmiotach to bywa właściwe. Dwa silne magnesy mogą się zatrzymać i ściskać jelito.'],
+     ['Czekam na pierwsze objawy, na przykład ból lub wymioty',0,'Nie czekaj.','Jelito może zostać uszkodzone w ciągu godzin, a objawy bywają opóźnione.'],
+     ['Traktuję to jako stan nagły',1,'Tak.','Wystarczy podejrzenie. Alert NHS każe kierować takich pacjentów od razu na oddział ratunkowy.']]},
+ {q:'Dwulatek ma ból brzucha. Rodzic mówi, że z zabawki zniknęły magnetyczne kulki, ale nikt nie widział, żeby je połknął. Co robisz?',
+  o:[['Od razu zgłaszam lekarzowi podejrzenie połknięcia magnesów',1,'Tak.','Brak świadka niczego nie wyklucza. W jednym ze zgłoszeń nikt nie widział połknięcia i rozpoznanie przeoczono. To dziecko ma objawy, więc pilnie musi je obejrzeć także chirurg.'],['Zapisuję ból brzucha, a o kulkach wspomnę przy obchodzie',0,'To za późno.','Brakujące kulki to najważniejsza informacja. Lekarz musi ją dostać od razu.'],['Proszę rodzica, żeby najpierw dokładnie poszukał kulek w domu',0,'Nie czekaj na to.','Ktoś może szukać w domu, ale dziecko zostaje w szpitalu i lekarz ocenia je teraz.']]},
+ {q:'Na zdjęciu z przodu widać jeden magnes. Czy to wystarczy?',
+  o:[['Tak, bo jeden magnes przejdzie sam',0,'Tego nie wiesz.','Dwa magnesy mogą na jednym zdjęciu nakładać się na siebie.'],['Nie, potrzebne jest też zdjęcie z boku',1,'Tak.','Alert wymaga obu projekcji, gdy pacjent mógł połknąć więcej niż jeden magnes. Oba zdjęcia trzeba pilnie ocenić.'],['Tak, jeśli pacjenta nie boli brzuch',0,'Nie.','Brak bólu nie mówi, ile magnesów jest w środku.']]},
+ {q:'Pacjent połknął kilka magnesów i czuje się dobrze. Lekarz myśli o wypisie do domu. O co pytasz?',
+  o:[['O receptę na środek przeczyszczający',0,'Nie.','Taki lek przepisano w jednym ze zgłoszeń. Polscy chirurdzy odradzają środki przeczyszczające po połknięciu magnesów.'],['O termin kontrolnego zdjęcia w przyszłym tygodniu',0,'To za późno.','Alert każe powtarzać zdjęcia co 6–12 godzin. W jednym ze zgłoszeń po tygodniu potrzebna była pilna operacja.'],['O to, czy widział go chirurg',1,'Tak.','W jednym ze zgłoszeń pacjent wyszedł bez niej, a w innych się opóźniła. Jeśli chirurg go nie widział, powiedz lekarzowi, że potrzebna jest pilna ocena.']]}];
+const LS='lekarz kierujący SOR lub izbą przyjęć',RT='pracownia RTG',OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy';
+const CH=[['Czy mamy procedurę na połknięcie silnych magnesów, osobną od innych przedmiotów?',LS],['Czy wiemy, który chirurg ocenia dziecko, a który dorosłego, także w nocy?',LS],['Czy wiemy, dokąd pilnie przekazać pacjenta, gdy nie ma u nas takiego chirurga?',LS],['Czy RTG zrobi od razu zdjęcie z przodu i z boku i kto je pilnie oceni, także w nocy?',RT],['Czy przy segregacji pacjentów połknięty magnes jest traktowany jako stan nagły?',OD],['Czy mamy kartkę dla pacjenta i rodziny: przy jakich objawach natychmiast wrócić?',OD]];
+
+// Ćwiczenie. f: 0 połknięcie, 1 zdjęcie, 2 decyzja. co = co połknięto, h = minęły godziny, pr = projekcja, by = obejrzane projekcje, d = decyzja
+const k='#08212b';
+const mag=(x,y,r=11)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#dbe3ea" stroke="${k}" stroke-width="3.5"/><circle cx="${x-r*.3}" cy="${y-r*.35}" r="${r*.28}" fill="#fff"/>`;
+const RZECZ={j:['Jeden magnes','sprawdź'],d:['Dwa magnesy, jeden po drugim','sprawdź'],m:['Magnes i metalowa nakrętka','sprawdź'],g:['Plastikowy guzik','sprawdź']};
+// Jelito: cztery rzędy jednej rury. b = o ile dwa środkowe rzędy są ściągnięte do siebie
+const jelito=(co,h)=>{const dwa=co==='d'||co==='m',b=dwa?18:0,P=`M52 62H308A39 39 0 0 1 308 140H246C224 140 220 ${140+b} 205 ${140+b} S186 140 164 140H102A39 39 0 0 0 102 218H164C186 218 190 ${218-b} 205 ${218-b} S224 218 246 218H308A39 39 0 0 1 308 296H52`,
+drugi=(x,y)=>co==='m'?`<path d="M${x-12} ${y}l6-11h12l6 11-6 11h-12Z" fill="#c9a45c" stroke="${k}" stroke-width="3.5" stroke-linejoin="round"/><circle cx="${x}" cy="${y}" r="4.5" fill="${k}"/>`:mag(x,y);
+return `<svg viewBox="0 0 410 370" role="img" aria-label="Pętle jelita. ${!co?'Jelito jest puste.':dwa?(h?'Dwa przedmioty ściskają ściany dwóch pętli. W tym miejscu jelito jest uszkodzone.':'Dwa przedmioty w sąsiednich pętlach przyciągają się przez ściany jelita.'):(h?'Przedmiot przesunął się dalej.':'W jelicie jest jeden przedmiot.')}">
+<rect x="4" y="4" width="402" height="362" rx="14" fill="#fdf6f3" stroke="${k}" stroke-width="4"/>
+<path d="${P}" fill="none" stroke="${k}" stroke-width="58" stroke-linecap="round"/><path d="${P}" fill="none" stroke="#f0a99a" stroke-width="51" stroke-linecap="round"/><path d="${P}" fill="none" stroke="#fbe0d8" stroke-width="30" stroke-linecap="round"/>
+<path d="M30 62H76M64 50l14 12-14 12" fill="none" stroke="#00606e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+${dwa&&h?`<ellipse cx="205" cy="179" rx="40" ry="17" fill="#5d2434"/><path d="M182 179l12-8 10 6 11-8 12 9-9 9-13-4-12 7Z" fill="#b3270a" stroke="${k}" stroke-width="2.5"/>`:dwa?`<ellipse cx="205" cy="179" rx="36" ry="14" fill="#e06a55"/>`:''}
+${dwa?`${mag(205,155)}${drugi(205,203)}<path d="M172 150Q150 179 172 208M238 150Q260 179 238 208" fill="none" stroke="#00606e" stroke-width="4" stroke-dasharray="6 7"/>`:''}
+${co==='j'?(h?mag(92,296):mag(205,140)):co==='g'?`<g transform="translate(${h?'92 296':'205 140'})"><circle r="13" fill="#7a5fc0" stroke="${k}" stroke-width="3.5"/><circle cx="-4" cy="-3" r="2" fill="#fff"/><circle cx="4" cy="-3" r="2" fill="#fff"/><circle cx="-4" cy="4" r="2" fill="#fff"/><circle cx="4" cy="4" r="2" fill="#fff"/></g>`:''}
+<text x="205" y="352" text-anchor="middle" fill="${k}">pętle jelita w powiększeniu</text></svg>`};
+const rtg=p=>`<svg viewBox="0 0 410 370" role="img" aria-label="${p==='ap'?'Zdjęcie rentgenowskie brzucha z przodu. Widać jeden jasny punkt.':'Zdjęcie rentgenowskie brzucha z boku. Widać dwa osobne jasne punkty.'}">
+<rect x="4" y="4" width="402" height="362" rx="14" fill="#0a1319" stroke="${k}" stroke-width="4"/>
+${p==='ap'?`<path d="M96 24Q84 120 100 190 84 270 92 346H318Q326 270 310 190 326 120 314 24Z" fill="#26343d"/>${[0,1,2,3,4,5].map(i=>`<rect x="186" y="${32+i*37}" width="38" height="29" rx="6" fill="#8496a1"/>`).join('')}<path d="M186 262Q120 236 106 290 118 338 168 330 186 316 192 290ZM224 262Q290 236 304 290 292 338 242 330 224 316 218 290Z" fill="#71838e"/><path d="M190 262h30l-8 44h-14Z" fill="#8496a1"/><path d="M184 44Q130 40 112 84M184 70Q136 70 112 116M226 44Q280 40 298 84M226 70Q274 70 298 116" fill="none" stroke="#5f717c" stroke-width="9" stroke-linecap="round"/><circle cx="154" cy="196" r="11" fill="#fff"/>`
+:`<path d="M112 24Q92 120 84 200 96 290 128 346H286Q312 280 292 200 306 110 292 24Z" fill="#26343d"/>${[0,1,2,3,4,5].map(i=>`<rect x="${[238,232,228,228,234,242][i]}" y="${32+i*37}" width="36" height="29" rx="6" fill="#8496a1" transform="rotate(${[-6,-4,0,3,8,12][i]} 250 ${46+i*37})"/>`).join('')}<path d="M236 262Q180 256 168 300 176 338 224 336 262 326 268 280Z" fill="#71838e"/><path d="M240 40Q160 46 122 110M236 68Q168 78 122 146" fill="none" stroke="#5f717c" stroke-width="9" stroke-linecap="round"/><circle cx="142" cy="196" r="11" fill="#fff"/><circle cx="170" cy="197" r="11" fill="#fff"/>`}
+<text x="26" y="42" fill="#fff">${p==='ap'?'z przodu':'z boku'}</text></svg>`;
+// Oś czasu: jak długo magnesy uciskają jelito
+const os=d=>{const X={'':392,p:392,j:234,b:352,c:92}[d],c=d==='c'?'#00606e':'#b3270a';return `<svg viewBox="0 0 410 330" role="img" aria-label="Oś czasu od połknięcia. ${{'':'Nie podjęto decyzji.',p:'Magnesy zostają w brzuchu, nie wiadomo jak długo.',j:'Operacja opóźnia się co najmniej o dzień.',b:'Pilna operacja po tygodniu.',c:'Chirurg pilnie ocenia pacjenta.'}[d]}">
+<rect x="4" y="4" width="402" height="322" rx="14" fill="#fdf6f3" stroke="${k}" stroke-width="4"/><text x="24" y="44" fill="${k}">magnesy uciskają jelito</text>
+<path d="M40 130H392" stroke="#b9c4cc" stroke-width="18" stroke-linecap="round"/><path d="M40 130H${X}" stroke="${c}" stroke-width="18" ${d&&d!=='p'?'stroke-linecap="round"':'stroke-dasharray="16 10"'}/>
+${mag(40,130,17)}${d&&d!=='p'?`<g transform="translate(${X} 130)"><circle r="31" fill="#fff" stroke="${c}" stroke-width="5"/><circle cy="-7" r="9" fill="#f3c9a5" stroke="${k}" stroke-width="2.5"/><path d="M-10 -10Q-10 -20 0 -20T10 -10Z" fill="#2f8f6b" stroke="${k}" stroke-width="2.5"/><path d="M-9 -4h18v6q-9 6-18 0Z" fill="#cfeee0" stroke="${k}" stroke-width="2"/><path d="M-16 20q2-14 16-14t16 14Z" fill="#2f8f6b" stroke="${k}" stroke-width="2.5"/></g>`:`<g transform="translate(362 130)"><circle r="27" fill="#fff" stroke="${c}" stroke-width="5"/><text y="10" text-anchor="middle" fill="${k}" style="font-size:28px">?</text></g>`}
+${[['dziś',92],['jutro',214],['za tydzień',340]].map(([t,x])=>`<path d="M${x} 176v14" stroke="${k}" stroke-width="4" stroke-linecap="round"/><text x="${x}" y="212" text-anchor="middle" fill="${k}">${t}</text>`).join('')}
+<text x="205" y="274" text-anchor="middle" fill="${k}" style="font-size:20px">${{'':'Kto to przerwie i kiedy?',p:'Nie wiemy, co było dalej',j:'Operacja opóźniona',b:'Pilna operacja po tygodniu',c:'Pilna ocena chirurga'}[d]}</text></svg>`};
+const DEC={p:'Lek przeczyszczający i do domu',b:'Wypis bez konsultacji chirurga',c:'Pilna konsultacja chirurga',j:'Do domu, jutro kontrolne zdjęcie'};
+const TXD={p:'Taką decyzję opisano w zgłoszeniu o innym pacjencie. Alert nie podaje, co było dalej. Magnesów, które trzymają się przez ściany jelita, taki lek nie rozdzieli.',b:'Taką decyzję opisano w zgłoszeniu o innym pacjencie. Tydzień później potrzebna była pilna operacja.',j:'Taką decyzję opisano w zgłoszeniu o innym pacjencie. Pilna operacja się opóźniła i potrzebny był rozleglejszy zabieg.',c:'Chirurg pilnie ocenia pacjenta i decyduje, co dalej. Każde opóźnienie może zwiększyć ryzyko poważnej szkody.'};
+const sim={start:()=>({f:0,co:'',h:0,pr:'ap',by:['ap'],d:'',bd:[]}),
+act(s,t){
+ if(s.f===0&&RZECZ[t]){s.co=t;s.h=0}
+ else if(s.f===0&&t==='czas'&&s.co)s.h=1
+ else if(s.f===0&&t==='zdj'&&(s.co==='d'||s.co==='m'))s.f=1;
+ else if(s.f===1&&(t==='ap'||t==='bok')){s.pr=t;if(!s.by.includes(t))s.by.push(t)}
+ else if(t==='dec'&&s.by.length>1)s.f=2;
+ else if(s.f===2&&t[0]==='x'&&DEC[t[1]]){s.d=t[1];if(!s.bd.includes(s.d))s.bd.push(s.d)}},
+draw(s){
+ $('pic0').innerHTML=jelito('d',0);
+ const f=s.f,co=s.co,dwa=co==='d'||co==='m';
+ $('pic1').innerHTML=f===0?jelito(co,s.h):f===1?rtg(s.pr):os(s.d);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=['Co połknął pacjent?','Ile magnesów jest w brzuchu?','Co dalej z tym pacjentem?'][f];
+ $('opis').textContent=['Wybierz rzecz, a potem przesuń czas o kilka godzin.','Teraz inny pacjent. Połknął magnesy, ale nie wie, ile ich było. Obejrzyj zdjęcie z dwóch stron.','Na zdjęciach są dwa magnesy, a pacjent czuje się dobrze. Sprawdź każdą decyzję.'][f];
+ const r=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f===0){r(1,co==='m'||co==='d'?'Przedmioty':'Przedmiot',!co?'?':dwa?'zatrzymane':s.h?'przesunął się':'w jelicie',dwa?'b':'');r(2,'Jelito',!co?'zdrowe':dwa?(s.h?'uszkodzone':'ściśnięte'):'całe',dwa?'b':'')}
+ else if(f===1){r(1,'Widać magnesów',s.pr==='ap'?'1':'2','');r(2,'Obejrzane strony',s.by.length+' z 2',s.by.length>1?'g':'')}
+ else{r(1,'Ucisk na jelito',{'':'trwa',p:'trwa dalej',j:'co najmniej do jutra',b:'przez tydzień',c:'najkrócej'}[s.d],s.d==='c'?'g':s.d?'b':'');r(2,'Sprawdzone decyzje',s.bd.length+' z 4',s.bd.length===4?'g':'')}
+ $('kom').textContent=f===0?(!co?'Zacznij od guzika albo od razu od magnesów.'
+   :co==='g'?(s.h?'Plastikowy guzik (nie bateria) przesuwa się dalej. Przy takich przedmiotach obserwacja bywa właściwa, ale decyduje lekarz. Sprawdź teraz dwa magnesy.':'Guzik jest w jelicie i nic go nie zatrzymuje.')
+   :co==='j'?(s.h?'Jeden magnes może się przesunąć. Ale skąd wiesz, że był tylko jeden? Dlatego każdy taki pacjent ma trafić na SOR. Sprawdź teraz dwa magnesy.':'Jeden magnes może się przesuwać. Chyba że w jelicie jest drugi magnes albo metal, a tego bez zdjęć nie wiesz.')
+   :s.h?'Ściśnięte ściany mogą obumrzeć i może powstać dziura. Alert ostrzega, że wystarczą na to godziny.':(co==='d'?'Drugi magnes trafił do sąsiedniej pętli. Przyciągają się przez ściany jelita i mogą się już nie przesunąć.':'Magnes przyciąga nakrętkę z sąsiedniej pętli. Metalowy przedmiot działa tak samo jak drugi magnes.'))
+  :f===1?(s.pr==='ap'?(s.by.length>1?'Z przodu znowu widać jeden punkt, a wiesz już, że są dwa.':'Z przodu widać jeden jasny punkt. Czy to na pewno jeden magnes?'):'Z boku widać dwa magnesy, a między nimi cienką ścianę jelita. Z przodu zasłaniały się nawzajem. Alert wymaga obu zdjęć.')
+  :s.d?TXD[s.d]:'Trzy z tych decyzji pochodzą z prawdziwych zgłoszeń.';
+ $('ctl').innerHTML=f===0?Object.entries(RZECZ).map(([i,[a]])=>`<button data-t="${i}" aria-pressed="${co===i}">${a}</button>`).join(''):f===1?[['ap','Zdjęcie z przodu'],['bok','Zdjęcie z boku']].map(([i,a])=>`<button data-t="${i}" aria-pressed="${s.pr===i}">${a}<span>${s.by.includes(i)?'obejrzane':'zrób'}</span></button>`).join(''):Object.entries(DEC).map(([i,a])=>`<button data-t="x${i}" aria-pressed="${s.d===i}">${a}</button>`).join('');
+ $('dalej').innerHTML=f===0?(dwa?'<button class="go" data-t="zdj">Od razu zrób zdjęcie RTG</button>'+(s.h?'':'<button class="link" data-t="czas">Zobacz, co będzie za kilka godzin</button>'):co&&!s.h?'<button class="go" data-t="czas">Mija kilka godzin</button>':''):f===1&&s.by.length>1?'<button class="go" data-t="dec">Podejmij decyzję</button>':'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!co}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

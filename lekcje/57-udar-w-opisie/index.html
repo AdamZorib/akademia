@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o udarze ukrytym w opisie badania</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku dla SOR, pracowni obrazowych i oddziałów o udarze, którego zabrakło we wnioskach opisu. Uczestnik czyta opis, porównuje objawy z wynikiem moczu i ćwiczy trzy sytuacje. Krótki test i pytania o własny oddział. Piaskowe tło, pięć kroków u góry. Szkolenie, e-learning, udar mózgu, tomografia, opis badania, SOR, wypis, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#e6c3a8}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#533721;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#533721;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='57',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Udar był w&nbsp;opisie badania. We wnioskach go zabrakło</h1>
+      <p>Francja, SOR. Pacjent po osiemdziesiątce jest splątany, mówi niewyraźnie, traci równowagę, widzi nieostro i&nbsp;ma słabe nogi. Zrobiono tomografię naczyń głowy i&nbsp;szyi oraz badania z&nbsp;krwi i&nbsp;moczu.</p>
+      <p>Pasek moczu jest dodatni. Pacjent wraca do domu z&nbsp;antybiotykiem na zakażenie dróg moczowych.</p>
+      <p><strong>W opisie tomografii był udar, ale tylko w&nbsp;środku tekstu. Dwa dni później pacjent wraca w&nbsp;gorszym stanie. Rezonans pokazuje udar. Po kilku dniach pacjent umiera.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Wnioski z&nbsp;tomografii: „bez krwawienia”. Pacjent nadal mówi niewyraźnie i&nbsp;się zatacza. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Przeczytaj opis</button></div>
+    <p class="note">Zdarzenie opisał w&nbsp;kwietniu 2025 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. Zaznacza, że opis nie jest pełny. Nie podaje treści wniosków: „bez krwawienia” to nasz przykład. W&nbsp;tytule pisze, że opóźnione rozpoznanie doprowadziło do śmierci. Nie wyjaśnia, czy szybsze uratowałoby pacjenta. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić neurolog, radiolog i&nbsp;lekarz medycyny ratunkowej.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Cały opis</li><li>Jedna przyczyna?</li><li>Trzy sytuacje</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Pacjent, opis badania i&nbsp;rozmowy w&nbsp;ćwiczeniu są wymyślone.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Dodatni pasek zamknął sprawę za wcześnie</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i>„niepilny”</i><i>pasek moczu dodatni</i><i>udar w&nbsp;środku opisu</i><i class="x">dom z&nbsp;antybiotykiem</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>nagłe objawy: podejrzenie udaru</i><i>ktoś czyta cały opis</i><i>telefon do neurologa</i></div></div>
+    </div>
+    <p>Każdy krok z&nbsp;osobna wyglądał zwyczajnie. Razem przepuściły udar.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Przeczytam wnioski, reszta to szczegóły”</h3><p>Opis przygotował lekarz w&nbsp;trakcie szkolenia. Nikt starszy go nie sprawdził. Udar był w&nbsp;tekście, a&nbsp;we wnioskach nie. Lekarz SOR go nie zauważył.</p></div>
+      <div><h3>„Pasek dodatni, mamy przyczynę”</h3><p>Rozpoznano zakażenie moczu. U&nbsp;starszych osób bakterie w&nbsp;moczu są częste także bez choroby. Dodatni pasek nie rozstrzyga, skąd biorą się nagłe kłopoty z&nbsp;mową, widzeniem i&nbsp;równowagą.</p></div>
+      <div><h3>„Może poczekać”</h3><p>Przy pierwszej ocenie uznano, że to nic pilnego. Objawy, które wskazywały na udar, zostały pominięte.</p></div>
+      <div><h3>„Nie wiem, do kogo tu dzwonić”</h3><p>Lekarz pracował na zastępstwie i&nbsp;nie znał zasad tego szpitala. Nikt nie zapytał neurologa. SOR i&nbsp;pracownia miały bardzo dużo pracy.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>o 2 dni</b>opóźniło się rozpoznanie udaru.</div>
+    <div><b>około połowa</b>osób w&nbsp;domach opieki w&nbsp;wieku 80 lat może mieć bakterie w&nbsp;moczu bez zakażenia. U&nbsp;osób, które mieszkają u&nbsp;siebie, zdarza się to rzadziej. Tak podaje brytyjski urząd UKHSA.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Nagle coś jest nie tak? Myśl: udar</h2>
+    <ul class="lista"><li><strong>U</strong>trudniona mowa, <strong>d</strong>łoń opada, <strong>a</strong>symetria ust, <strong>r</strong>ozmazane widzenie. Wystarczy jeden objaw.</li><li><strong>Zapytaj też o chód.</strong> Nagła utrata równowagi, zawroty głowy i&nbsp;podwójne widzenie to też objawy udaru. Skrót U-D-A-R o&nbsp;chód nie pyta.</li><li><strong>Objawy minęły?</strong> To nadal pilne.</li></ul>
+    <p>Objawy podaje pacjent.gov.pl.</p>
+    <h2 class="m" style="margin-top:28px">Co robisz od razu</h2>
+    <ul class="lista"><li><strong>W&nbsp;szpitalu:</strong> wołaj lekarza słowami „podejrzenie udaru”. <strong>Poza szpitalem:</strong> 112 lub 999.</li><li><strong>Liczy się każda minuta.</strong> Lekarz od razu dzwoni do neurologa lub na oddział udarowy. Nie ma ich u&nbsp;Was? Dzwoni do najbliższego oddziału udarowego i&nbsp;ustala przewiezienie. Nie czekajcie na wynik moczu.</li><li><strong>Zapytaj: „Kiedy ostatnio wszystko było w&nbsp;porządku?”</strong> Zapisz godzinę. Od niej zależy leczenie. Pacjent obudził się z&nbsp;objawami? Zapisz, kiedy ktoś ostatnio widział go zdrowego.</li><li><strong>Zapytaj o&nbsp;leki przeciwkrzepliwe</strong> i&nbsp;godzinę ostatniej dawki.</li><li><strong>Zmierz cukier,</strong> ale nie opóźniaj wezwania lekarza. Niski? Powiedz to od razu. Trzeba go leczyć natychmiast, ale nie przez usta, dopóki nie sprawdzono połykania.</li><li><strong>Nic do jedzenia, picia ani połykania,</strong> także leków, dopóki ktoś nie sprawdzi połykania. Od razu powiedz lekarzowi, które stałe leki czekają. Zapytaj, które podać inną drogą, a&nbsp;które wstrzymać.</li><li><strong>Gorączka lub bardzo niska temperatura, szybki oddech, niskie ciśnienie?</strong> Powiedz też: „podejrzenie sepsy”. Udar i&nbsp;zakażenie mogą być naraz.</li><li><strong>Nie zostawiaj pacjenta bez opieki.</strong> Może upaść.</li><li>Nie reaguje, ale oddycha normalnie? Połóż na bok i&nbsp;wołaj pomoc. Nie oddycha normalnie? Zacznij resuscytację.</li></ul>
+    <p>Godzinę bez objawów, leki przeciwkrzepliwe, cukier i&nbsp;oddział udarowy wymieniają dobre praktyki Ministerstwa Zdrowia dla ratowników. Reszta to nasza rada. Musi ją sprawdzić neurolog.</p></div>
+    <div><h2 class="m">Czytasz opis badania</h2>
+    <ul class="lista"><li><strong>Przeczytaj cały tekst,</strong> nie tylko wnioski.</li><li><strong>Coś się nie zgadza z&nbsp;pacjentem?</strong> Zadzwoń do osoby, która opisywała badanie. Powiedz, jakie są objawy.</li><li><strong>Spokojny opis nie wyklucza udaru.</strong> Tomografia może nie pokazać świeżego udaru. Objawy są albo właśnie minęły? Pytaj neurologa.</li></ul>
+    <h2 class="m" data-zwin style="margin-top:28px">Opisujesz badanie</h2>
+    <ul class="lista"><li><strong>Najgroźniejsze na początku wniosków.</strong></li><li><strong>Zadzwoń do lekarza</strong> i&nbsp;poproś, żeby powtórzył wynik. Zapisz godzinę i&nbsp;nazwisko.</li><li><strong>Uczysz się?</strong> Poproś starszego lekarza o&nbsp;sprawdzenie opisu, zanim wyjdzie z&nbsp;pracowni.</li></ul>
+    <h2 class="m" style="margin-top:28px">Zanim pacjent wyjdzie z&nbsp;SOR</h2>
+    <ul class="lista"><li><strong>Czy mówi, widzi i&nbsp;chodzi jak przed chorobą?</strong> Zapytaj bliskich.</li><li><strong>Czy rozpoznanie tłumaczy każdy objaw?</strong> Nie? Jeszcze nie wychodzi.</li><li><strong>Objawy, z&nbsp;którymi trzeba wrócić,</strong> daj na piśmie.</li></ul>
+    <p>HAS zaleca, żeby starszy lekarz był stale dostępny i&nbsp;żeby ustalić, kiedy sprawdza opisy i&nbsp;wypisy oraz kiedy pytać specjalistę. Zaleca też rozmowę z&nbsp;rodziną, objawy na piśmie i&nbsp;ustalenie, jak szybko pracownia przekazuje groźne wyniki. Reszta to nasza rada.</p></div>
+  </div>
+  <div class="in two top" style="padding-top:0">
+    <div class="pl"><h3>Pasek moczu po 65. roku życia</h3><p>UKHSA radzi personelowi podstawowej opieki w&nbsp;Anglii: przy podejrzeniu zakażenia moczu po 65. roku życia zwykle nie rób paska, bo z&nbsp;wiekiem jest mniej wiarygodny. Najpierw sprawdź, czy to nie sepsa.</p><p>Przy nagłym splątaniu bez objawów z&nbsp;dróg moczowych każe szukać innych przyczyn. Polskie zalecenia mogą być inne.</p></div>
+    <div class="pl"><h3>W&nbsp;Polsce: zdalny opis badania</h3><p>Przepis dotyczy tylko badań opisywanych zdalnie. Tomografię może tak opisać tylko lekarz specjalista. Opis ma podawać nieprawidłowości, ich rozmiar i&nbsp;miejsce oraz zalecenia. Nie znaleźliśmy w&nbsp;nim słowa o&nbsp;wnioskach ani o&nbsp;telefonie w&nbsp;pilnej sprawie.</p><p>Standardy akredytacyjne szpitali z&nbsp;2024 roku (dobrowolne) wymagają szybkiego kontaktu radiologa z&nbsp;lekarzami szpitala i&nbsp;procedury na wypadek udaru. Resztę ustalcie z&nbsp;pracownią.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Nagle? Myśl: udar</b>zapytaj też o&nbsp;chód i&nbsp;równowagę</li><li><b>Czytaj cały opis</b>nie tylko wnioski</li><li><b>Dodatni pasek nie rozstrzyga</b>szukaj udaru i&nbsp;sepsy</li><li><b>Zatacza się? Nie wychodzi</b>najpierw lekarz</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenie, przyczyny i&nbsp;zalecenia: HAS, Flash sécurité patient: <a href="https://www.has-sante.fr/jcms/p_3598581">„Erreurs diagnostiques dans les services des urgences. Diagnostic manqué, urgence aggravée”</a>, kwiecień 2025, zdarzenie 1.</p>
+    <p>Pasek moczu i&nbsp;splątanie: UKHSA, <a href="https://www.gov.uk/government/publications/urinary-tract-infection-diagnosis/diagnosis-of-urinary-tract-infections-quick-reference-tools-for-primary-care">Diagnosis of urinary tract infections</a>, wersja z&nbsp;7 lipca 2025, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Objawy udaru: <a href="https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar">pacjent.gov.pl</a>, 4 października 2024. Zdalne opisy: <a href="https://api.sejm.gov.pl/eli/acts/DU/2019/834/text.html">Dz.U. 2019 poz. 834</a>, § 4 i&nbsp;5, i&nbsp;<a href="https://api.sejm.gov.pl/eli/acts/DU/2026/362/text.pdf">zmiana z&nbsp;2026 roku</a>. <a href="https://dziennikmz.mz.gov.pl/DUM_MZ/2024/73/akt.pdf">Standardy akredytacyjne</a>, Dz. Urz. MZ 2024 poz. 73. <a href="https://www.gov.pl/attachment/144a1e0b-9658-4d5b-8a23-6d4bf99bb7a2">Dobre praktyki przy podejrzeniu udaru</a>, Ministerstwo Zdrowia, kopia bez daty. Odczyt 28 grudnia 2026.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść źródeł: słowa w&nbsp;cudzysłowach przy pułapkach, treść opisu i&nbsp;całe ćwiczenie, sytuacje w&nbsp;teście, porównanie paska z&nbsp;udarem i&nbsp;listy oznaczone jako nasza rada.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić neurolog, radiolog i lekarz medycyny ratunkowej. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="neurolog, radiolog i lekarz medycyny ratunkowej" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'57',lista:'Udar i opisy badań: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: weźcie pięć ostatnich opisów tomografii głowy i porównajcie wnioski z całym tekstem.',
+odprawa:`We Francji pacjent trafił na SOR splątany. Mówił niewyraźnie, widział nieostro i tracił równowagę. Pasek moczu był dodatni, więc dostał antybiotyk i wrócił do domu. W opisie tomografii był udar, ale zabrakło go we wnioskach. Rozpoznano go dwa dni później. Pacjent zmarł.
+
+Prosimy o sześć rzeczy:
+1. Nagłe kłopoty z mową, widzeniem, twarzą, ręką, nogą lub równowagą? „Podejrzenie udaru”: od razu lekarz, poza szpitalem 112. Także gdy objawy minęły.
+2. Pytamy, kiedy ostatnio wszystko było w porządku. Zapisujemy godzinę.
+3. Do sprawdzenia połykania nic do ust, także leków. Pytamy lekarza, które stałe leki podać inną drogą, a które wstrzymać.
+4. Czytamy cały opis badania. Spokojny opis nie wyklucza udaru. Nie zgadza się z objawami? Lekarz od razu dzwoni do neurologa i radiologa.
+5. Opisujemy badanie? Najgroźniejsze na początku wniosków i telefon do lekarza.
+6. Dodatni pasek moczu nie wyklucza udaru. Mówi, widzi lub chodzi gorzej niż dawniej? Nie wychodzi bez oceny lekarza.
+
+Pod jaki numer dzwonimy przy podejrzeniu udaru?`};
+const QS=[
+ {o:[['Krwawienia nie ma, więc szukam przyczyny poza głową',0,'Brak krwawienia to nie brak udaru.','Większość udarów to niedokrwienie. Objawy nadal na nie wskazują.'],
+     ['Czytam cały opis i od razu pytam neurologa',1,'Tak.','Udar może być opisany w środku tekstu albo jeszcze niewidoczny. Objawy są ważniejsze niż spokojne wnioski.'],
+     ['Leczę zakażenie, bo pasek moczu jest dodatni',0,'Pasek nie rozstrzyga, co to jest.','U starszych osób bakterie w moczu są częste także bez choroby.']]},
+ {q:'Pacjentka, 78 lat, od rana jest splątana i widzi podwójnie. Pasek moczu dodatni. Co mówisz lekarzowi?',
+  o:[['„Pasek dodatni, chyba zakażenie moczu”',0,'To może zamknąć sprawę za wcześnie.','Podwójne widzenie wymaga innego wyjaśnienia.'],['„Jest splątana, ale ma swoje lata”',0,'Wiek nie tłumaczy nagłej zmiany.','Zapytaj bliskich, jaka była wczoraj.'],['„Podejrzenie udaru. Widzi podwójnie, ostatnio zdrowa o 22”',1,'Tak.','Najpierw to, co najgroźniejsze, i godzina, o której ostatnio było dobrze. O pasku powiedz potem.']]},
+ {q:'Objawy udaru minęły po 20 minutach. Pacjent czuje się dobrze i chce iść do domu. Co robisz?',
+  o:[['Proszę, żeby poczekał, i wołam lekarza',1,'Tak.','Krótkie objawy mogą zapowiadać większy udar. Nadal potrzebna jest pilna ocena.'],['Zapisuję go do poradni na przyszły tydzień',0,'To za późno.','Większy udar może przyjść w ciągu 48 godzin.'],['Skoro minęło, może iść',0,'To nadal pilne.','Lekarz musi go zbadać, zanim wyjdzie.']]},
+ {q:'Opisujesz tomografię. W środku tekstu jest świeże niedokrwienie. Co jeszcze jest potrzebne?',
+  o:[['Nic, opis jest pełny',0,'Udar w środku tekstu łatwo przeoczyć.','W opisanym zdarzeniu lekarz SOR go nie zauważył.'],['Udar na początku wniosków i telefon do lekarza',1,'Tak.','Poproś o powtórzenie wyniku. Zapisz godzinę i nazwisko.'],['Pogrubienie tego zdania w opisie',0,'To za mało.','Ktoś, kto czyta same wnioski, i tak go nie zobaczy.']]}];
+const OR='lekarz kierujący SOR lub oddziałem',KO='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',RA='kierownik pracowni obrazowej';
+const CH=[['Czy każdy z nas wie, gdzie dzwonić przy podejrzeniu udaru i dokąd przewozimy pacjenta, także w nocy?',OR],['Czy przy przyjęciu pytamy też o nagłą utratę równowagi i podwójne widzenie?',KO],['Czy pracownia dzwoni do nas, gdy znajdzie udar lub inny groźny wynik?',RA],['Czy opisy lekarzy w trakcie szkolenia sprawdza ktoś starszy, zanim do nas trafią?',RA],['Czy lekarz na zastępstwie dostaje od nas kartkę z numerami i zasadami?',OR],['Czy przed wypisem z SOR sprawdzamy, jak pacjent chodzi i mówi?',KO]];
+
+// Ćwiczenie. f: 0 opis, 1 objawy, 2 sytuacje. q = przeczytane części, x = ostatnia; z = sprawdzone objawy; n = sytuacja, o = odpowiedź
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y=36)=>`<rect x="45" y="${y-22}" width="320" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(n,ile,o,y=312)=>Array.from({length:ile},(_,i)=>`<circle cx="${205-(ile-1)*16+i*32}" cy="${y}" r="9" fill="${i<n||(i===n&&o)?k:'#fff'}" stroke="${k}" stroke-width="3.5"/>`).join('');
+const karty=(l,z)=>l.map(([n,a,b,c],i)=>`<g transform="translate(208 ${22+i*76})"><rect width="182" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(91,26,a,15)}${T(91,51,z[n]?c:b,19,z[n]?TE:CZ)}</g>`).join('');
+const osoba=(x,y,n,{bl=0,w=0,wl='#5a3b24',s=1}={})=>`<g transform="translate(${x} ${y}) scale(${s})" ${bl?'opacity=".38"':''}><path d="M-56 76V52Q-56 22 -24 20H24Q56 22 56 52V76Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-8" r="28" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M-28 -12Q-24 -38 0 -38T28 -12Q14 -24 0 -24T-28 -12Z" fill="${wl}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -8h0.1M9 -8h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 6H7" stroke="${k}" stroke-width="3" stroke-linecap="round"/>${T(0,58,n,24)}${w?wir(-38,56,.9)+wir(36,46,.75)+wir(38,66,.6):''}</g>`;
+const wir=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -11V11M-11 0H11M-8 -8L8 8M8 -8L-8 8" stroke="${CZ}" stroke-width="3" stroke-linecap="round"/><circle r="6.5" fill="${CZ}"/></g>`;
+const ma=(s,q)=>s.q.includes(q);
+const CZE=[['pocz','Początek opisu',['Bez krwawienia.','Drobne stare zmiany.'],'Na początku nie ma nic nowego.'],['srod','Środek opisu',['Móżdżek po prawej:','możliwe świeże niedokrwienie.'],'Jest: możliwy świeży udar w móżdżku. Ta część mózgu odpowiada za równowagę.'],['kon','Koniec opisu',['Tętnice głowy i szyi:','bez zamknięcia.'],'Duże tętnice są drożne. Objawy jednak nie minęły.']];
+const pis=s=>{const d=ma(s,'srod');return rama(310,`Opis tomografii. Przeczytane części: ${s.q.length} z 4. ${d?'W środku opisu jest świeże niedokrwienie.':''}`,
+`<rect x="24" y="16" width="362" height="278" rx="8" fill="#fff" stroke="${k}" stroke-width="5"/>${T(42,43,'Tomografia głowy i tętnic',17.5,k,'start')}<path d="M42 53H368" stroke="${k}" stroke-width="3"/>
+${CZE.map(([n,,t],i)=>{const y=62+i*50,o=ma(s,n),r=n==='srod'&&o;return `${r?`<rect x="34" y="${y}" width="342" height="48" rx="6" fill="#fbe3dd" stroke="${CZ}" stroke-width="4"/>`:''}${o?t.map((z,j)=>T(46,y+20+j*20,z,16,r?CZ:k,'start')).join(''):[0,1].map(j=>`<path d="M46 ${y+15+j*18}H${[330,268,352][i]-j*46}" stroke="#c3ccd0" stroke-width="7" stroke-linecap="round"/>`).join('')}`}).join('')}
+<rect x="40" y="222" width="330" height="60" rx="6" fill="${ma(s,'wn')?'#fff6d6':'#f3f1e6'}" stroke="${k}" stroke-width="4"/>${T(54,246,'Wnioski',16.5,k,'start')}${ma(s,'wn')?T(54,270,'Bez krwawienia.',17,k,'start'):`<path d="M56 264H238" stroke="#c3ccd0" stroke-width="7" stroke-linecap="round"/>`}`)};
+// objawy: czy dodatni pasek je tłumaczy
+const OB=[['mow','Niewyraźna mowa','mowa',0,'Nagle niewyraźna mowa to objaw udaru. Zdarza się też w sepsie. Jedno i drugie jest pilne, a pasek nie powie, co to jest.'],['wid','Nieostre widzenie','widzenie',0,'Nagłe kłopoty z widzeniem pasują do udaru. Dodatni pasek ich nie wyjaśnia.'],['row','Utrata równowagi','równowaga',0,'Nagłe zataczanie się to też objaw udaru. Skrót U-D-A-R o nie nie pyta. Nie zakładaj, że to osłabienie od zakażenia.'],['spl','Splątanie','splątanie',1,'Splątanie dają i zakażenie, i udar. Ani ono, ani pasek niczego nie rozstrzyga.'],['nog','Słabe nogi','nogi',1,'Każda choroba może osłabić starszą osobę. Nagłą słabość nóg trzeba jednak zbadać.']];
+const obj=s=>rama(300,`Pięć objawów. Dodatni pasek moczu nie rozstrzyga żadnego z nich. Do udaru pasuje ${s.z.length} sprawdzonych.`,
+`<g transform="translate(88 44)"><rect x="-46" y="-12" width="92" height="24" rx="6" fill="#fff" stroke="${k}" stroke-width="4.5"/><rect x="-34" y="-7" width="14" height="14" fill="#cfe0a0"/><rect x="-12" y="-7" width="14" height="14" fill="#b56fa0"/><rect x="10" y="-7" width="14" height="14" fill="#ffd97a"/></g>${T(88,80,'dodatni pasek',16.5)}
+<g transform="translate(322 40)"><path d="M-34 6C-40 -14 -22 -28 -6 -24C6 -32 26 -26 30 -12C40 -4 36 14 22 16C16 24 -2 24 -8 17C-20 22 -32 18 -34 6Z" fill="#f0b7a6" stroke="${k}" stroke-width="4.5" stroke-linejoin="round"/><path d="M-20 -6Q-10 -14 0 -6T20 -6M-16 7Q-6 0 4 7" fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="8" r="8" fill="${CZ}"/></g>${T(322,80,'udar',16.5)}
+<path d="M24 92H386" stroke="${k}" stroke-width="3"/>
+${OB.map(([n,,h,p],i)=>{const y=120+i*38,o=s.z.includes(n),zn=(x,c)=>c===1?`<g transform="translate(${x} ${y-5})"><circle r="14" fill="${TE}"/><path d="M-6 0L-2 5L7 -5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>`:c===2?`<g transform="translate(${x} ${y-5})"><circle r="14" fill="#fff" stroke="#7a5a14" stroke-width="4"/>${T(0,6,'?',18,'#7a5a14')}</g>`:`<g transform="translate(${x} ${y-5})"><circle r="14" fill="#fff" stroke="${CZ}" stroke-width="4"/><path d="M-5 -5L5 5M5 -5L-5 5" stroke="${CZ}" stroke-width="4" stroke-linecap="round"/></g>`;
+return `${T(205,y,h,17,o?k:'#7c8a90')}${o?zn(88,2)+zn(322,1):`<path d="M74 ${y-5}H102M308 ${y-5}H336" stroke="#c3ccd0" stroke-width="5" stroke-linecap="round"/>`}`}).join('')}`);
+const RP=[
+ ['SOR, przyjęcie. Córka mówi: „Od rana niewyraźnie mówi i się zatacza”. Uśmiech jest równy, ręce nie opadają.',['Twarz i ręce w porządku, może poczekać','Od razu wołam lekarza: „podejrzenie udaru”'],1,['Jeden objaw wystarczy. Mowa jest zmieniona, a nagła utrata równowagi też może znaczyć udar.','Dobrze. Zapytaj też, kiedy ostatnio wszystko było w porządku, i zapisz godzinę. „Od rana” to za mało.']],
+ ['Pracownia. Widzisz świeży udar i masz go w opisie. Czeka już kolejne badanie.',['Piszę udar na początku wniosków i dzwonię na SOR','Jest w opisie, lekarz przeczyta'],0,['Dobrze. Poproś, żeby lekarz powtórzył wynik. Zapisz godzinę i nazwisko.','Tak umknął udar w opisanym zdarzeniu. Sam opis nie wystarczył.']],
+ ['SOR, wypis z antybiotykiem. Pacjent zatacza się w drodze do drzwi i mówi niewyraźnie.',['Proszę rodzinę, żeby go w domu pilnowała','Sadzam go i od razu wołam lekarza'],1,['Rodzina nie zastąpi badania. W domu udar może się pogłębić.','Dobrze. Powiedz: „Podejrzenie udaru. Mówi niewyraźnie i się zatacza. Proszę go zbadać teraz”.']]];
+const dy=(x,y,w,a,b,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${b?62:40}" rx="10" fill="#fff" stroke="${c||k}" stroke-width="4.5"/>${T(x+w/2,y+26,a,16.5,c||k)}${b?T(x+w/2,y+48,b,16.5,c||k):''}`;
+const syt=s=>s.n===0?rama(250,'Córka i pacjent przy przyjęciu. Pacjent się chwieje.',`${osoba(92,170,'',{s:1,wl:'#5a3b24'})}<g transform="rotate(9 250 220)">${osoba(236,170,'',{s:1,wl:'#e9e9e6'})}</g>${dy(24,18,176,'„niewyraźnie mówi','i się zatacza”')}<path d="M306 116Q318 128 306 140M322 108Q340 128 322 148" fill="none" stroke="${CZ}" stroke-width="5" stroke-linecap="round"/>${T(334,60,'od rana',17,CZ)}`)
+ :s.n===1?rama(250,'Ekran z obrazem głowy. Obok opis, w którym udar jest w środku, i telefon.',`<rect x="24" y="24" width="190" height="150" rx="8" fill="#1b2a30" stroke="${k}" stroke-width="6"/><ellipse cx="119" cy="98" rx="54" ry="64" fill="#5f727a" stroke="#e8eef0" stroke-width="7"/><path d="M119 40V112" stroke="#36474e" stroke-width="4"/><path d="M82 118Q119 100 156 118Q150 148 119 151Q88 148 82 118Z" fill="#8b9da4"/><circle cx="100" cy="130" r="12" fill="#2a3a41" stroke="${CZ}" stroke-width="4"/><path d="M119 177V204M82 210H156" stroke="${k}" stroke-width="7" stroke-linecap="round"/><rect x="246" y="24" width="140" height="142" rx="6" fill="#fff" stroke="${k}" stroke-width="5"/>${T(316,48,'opis',16)}<path d="M262 62H368M262 100H370" stroke="#c3ccd0" stroke-width="6" stroke-linecap="round"/>${T(316,86,'świeży udar',16,CZ)}<rect x="258" y="112" width="116" height="42" rx="5" fill="#fff6d6" stroke="${k}" stroke-width="3.5"/>${T(316,138,'wnioski: ?',16)}<g transform="translate(316 206)"><rect x="-54" y="-20" width="108" height="40" rx="10" fill="#8fc3b4" stroke="${k}" stroke-width="4.5"/>${T(0,7,'telefon',16.5)}</g>`)
+ :rama(250,'Pacjent z receptą przy drzwiach. Chwieje się.',`<rect x="286" y="26" width="98" height="202" fill="#c9d6da" stroke="${k}" stroke-width="6"/><circle cx="302" cy="132" r="6" fill="${k}"/>${T(335,64,'wyjście',16.5)}<g transform="rotate(10 180 220)">${osoba(168,164,'',{s:1.05,wl:'#e9e9e6'})}</g><path d="M246 104Q260 118 246 132M262 96Q282 118 262 140" fill="none" stroke="${CZ}" stroke-width="5" stroke-linecap="round"/><rect x="22" y="112" width="104" height="66" rx="6" fill="#fff" stroke="${k}" stroke-width="4.5"/>${T(74,138,'recepta',16)}${T(74,161,'antybiotyk',16)}${dy(24,22,176,'„idziemy do domu”','')}`);
+const sim={start:()=>({f:0,q:[],x:'',z:[],n:0,o:null}),
+act(s,t){
+ if(s.f===0){if(t==='dal'&&s.q.length===4){s.f=1;s.x=''}else if((t==='wn'||CZE.some(c=>c[0]===t))){if(!ma(s,t))s.q=[...s.q,t];s.x=t}}
+ else if(s.f===1){if(OB.some(o=>o[0]===t)){if(!s.z.includes(t))s.z=[...s.z,t];s.x=t}else if(t==='dal'&&s.z.length===5){s.f=2;s.x=''}}
+ else{const ok=s.o===RP[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=rama(270,'Kartka z opisem badania. W środku tekstu jest udar, a w ramce z wnioskami go nie ma.',`<rect x="76" y="18" width="258" height="234" rx="8" fill="#fff" stroke="${k}" stroke-width="5.5"/>${T(96,46,'opis badania',17,k,'start')}<path d="M96 57H314" stroke="${k}" stroke-width="3"/><path d="M98 76H300M98 94H282M98 152H306M98 170H262" stroke="#c3ccd0" stroke-width="8" stroke-linecap="round"/><rect x="92" y="106" width="226" height="32" rx="6" fill="#fbe3dd" stroke="${CZ}" stroke-width="4"/>${T(205,129,'…udar…',18,CZ)}<rect x="92" y="190" width="226" height="48" rx="6" fill="#fff6d6" stroke="${k}" stroke-width="4"/>${T(106,220,'wnioski:',17,k,'start')}<path d="M182 215H300" stroke="#c3ccd0" stroke-width="7" stroke-dasharray="1 14" stroke-linecap="round"/><path d="M26 214H62M52 204L64 214L52 224" fill="none" stroke="${k}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`);
+ const f=s.f,R=RP[s.n],ok=s.o===R[2],d=ma(s,'srod'),wn=ma(s,'wn'),go=s.q.length===4;
+ $('pic1').innerHTML=f===0?pis(s):f===1?obj(s):syt(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?(d?'Udar jest w środku opisu':'Przeczytaj opis badania'):f===1?(s.z.length===5?'Pasek niczego nie rozstrzyga':'Co tłumaczy te objawy?'):'Co robisz?';
+ $('opis').textContent=f===0?'Pacjent mówi niewyraźnie i się zatacza. Przyszedł opis tomografii. Co czytasz?':f===1?(s.z.length===5?'Wszystkie objawy pasują do udaru. Lekarz musi go teraz wykluczyć. Sprawdza też, czy to nie sepsa.':'Pasek moczu jest dodatni. Sprawdź po kolei, czy on coś rozstrzyga.'):R[0];
+ if(f===0){w(1,'Przeczytane',s.q.length+' z 4');w(2,'Udar',d?'jest':'?',d?'b':'')}
+ else if(f===1){w(1,'Pasek rozstrzyga',s.z.length?'0 z '+s.z.length:'?');w(2,'Pasuje do udaru',s.z.length?s.z.length+' z '+s.z.length:'?',s.z.length?'b':'')}
+ else{w(1,'Sytuacja',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':ok?'dobra':'do zmiany',s.o===null?'':ok?'g':'b')}
+ $('kom').textContent=f===0?(go?'We wnioskach nie ma ani słowa o udarze. Od razu dzwonisz do neurologa. Radiologa prosisz o poprawienie wniosków.':!s.x?'SOR jest pełny. Masz chwilę na jedno spojrzenie.':(s.x==='wn'?(d?'We wnioskach nie ma ani słowa o udarze.':'Brzmi spokojnie. Ale pacjent nadal mówi niewyraźnie i się zatacza.'):CZE.find(c=>c[0]===s.x)[3])+' Czytaj dalej.'):f===1?(s.x?OB.find(o=>o[0]===s.x)[4]:'Wybierz objaw.')
+  :s.o===null?'Co robisz?':R[3][s.o]+(ok&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?(go?'':B('wn','Wnioski',wn)+CZE.map(([n,t])=>B(n,t,ma(s,n))).join('')):f===1?(s.z.length===5?'':OB.map(([n,t])=>B(n,t,s.z.includes(n))).join('')):s.o===null?R[1].map((x,i)=>B('o'+i,x)).join(''):'');
+ pokaz('ctl','');
+ pokaz('dalej',f===0?(go?'<button class="go" data-t="dal">A dodatni pasek moczu?</button>':''):f===1?(s.z.length===5?'<button class="go" data-t="dal">Trzy sytuacje</button>':''):s.o===null?'':!ok?'<button class="go" data-t="cof">Zrób to inaczej</button>':s.n<2?'<button class="go" data-t="nast">Dalej</button>':'');
+ $('reset').hidden=!f&&!s.q.length}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

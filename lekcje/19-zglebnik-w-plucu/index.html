@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o zgłębniku, który trafił do płuca</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o zgłębniku nosowo-żołądkowym, który trafił do płuca. Uczestnik wybiera sposób sprawdzenia położenia, ocenia trzy rysunki zdjęć RTG za pomocą czterech pytań i poprawia zasady oddziału. Krótki test i pytania o własny oddział. Chabrowe tło, rysunki zdjęć klatki piersiowej, pięć kroków u góry. Szkolenie, e-learning, żywienie przez zgłębnik, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#8fb8ff}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb b{display:block;font-weight:600;margin-top:4px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#1c3a70;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#1c3a70;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='19',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Zgłębnik wszedł gładko. Prosto do płuca</h1>
+      <p>Pacjent po udarze nie może bezpiecznie połykać. Dostaje zgłębnik przez nos. Rurka wchodzi bez oporu, pacjent nie kaszle.</p>
+      <p>Ktoś zerka na zdjęcie RTG i&nbsp;mówi: „Jest dobrze”. Rusza żywienie.</p>
+      <p><strong>Końcówka zgłębnika leży w&nbsp;płucu. Na zdjęciu było to widać.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Zgłębnik jest świeżo założony, a&nbsp;pacjent nie kaszle. Co robisz najpierw?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Sprawdź, gdzie jest końcówka</button></div>
+    <p class="note">Alert NHS z&nbsp;2016 roku nie opisuje jednego pacjenta. Tę scenę ułożyliśmy z&nbsp;błędu, który według alertu zdarzał się najczęściej: złego odczytania zdjęcia. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz, najlepiej anestezjolog lub specjalista żywienia klinicznego.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Sprawdź</li><li>Oceń zdjęcia</li><li>Zmień zasady</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div class="ctl" id="ctl"></div>
+        <div id="wyb"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunki są uproszczone. Prawdziwe zdjęcie bywa dużo mniej czytelne. To ćwiczenie nie daje uprawnień do oceny zdjęć: robi to osoba przeszkolona i&nbsp;sprawdzona.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Z&nbsp;zewnątrz nie widać, dokąd poszedł zgłębnik</h2>
+    <div class="cmp">
+      <div><b>Tym sprawdzasz (brytyjskie zasady)</b><div><i>najpierw pH cofniętej treści</i><i>potem RTG, gdy pH nie potwierdza</i></div></div>
+      <div><b>Temu nie ufaj</b><div><i class="x">słuchanie powietrza</i><i class="x">wygląd treści</i><i class="x">papierek lakmusowy</i></div></div>
+    </div>
+    <p>W&nbsp;brytyjskich zasadach bezpieczne pH to od 1 do 5,5. Próg w&nbsp;Twoim szpitalu może być inny. Do potwierdzenia przez zgłębnik nie podaje się niczego, także wody i&nbsp;leków.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Zdjęcie jest, więc wiadomo”</h3><p>Najczęstszy błąd to złe odczytanie RTG przez lekarzy, którzy, jak się wydaje, nie przeszli wymaganego szkolenia. Zdjęcie pomaga tylko wtedy, gdy ktoś umie je ocenić.</p></div>
+      <div><h3>„Siedem to prawie dobrze”</h3><p>Alert z&nbsp;2011 roku opisuje siedem zdarzeń, w&nbsp;których podano żywienie, płyn lub lek mimo pH od 6 do 8. Dwie osoby zmarły.</p></div>
+      <div><h3>„To tylko trochę wody”</h3><p>Woda i&nbsp;lek też mogą trafić do płuca. Alert z&nbsp;2011 roku traktuje je tak samo jak żywienie.</p></div>
+      <div><h3>„Ktoś to na pewno sprawdził”</h3><p>W&nbsp;dziewięciu zdarzeniach z&nbsp;alertu z&nbsp;2011 roku nikt nie sprawdził położenia. W&nbsp;lokalnych analizach powtarzało się, że przed podaniem nie zapisano pH ani tego, jak odczytano zdjęcie.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>95</b>zgłoszonych zdarzeń od września 2011 do marca 2016. Płyn lub lek trafił przez źle położony zgłębnik do dróg oddechowych albo opłucnej. NHS zużył w&nbsp;tym czasie ponad 3&nbsp;miliony zgłębników.</div>
+    <div><b>32</b>pacjentów z&nbsp;tych zgłoszeń później zmarło. Wielu było już wcześniej w&nbsp;ciężkim stanie, więc nie zawsze wiadomo, czy przyczyną był zgłębnik.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Zanim cokolwiek podasz</h2>
+    <ul class="lista"><li>Zmierz pH cofniętej treści. Papierek ma być przeznaczony do ludzkiej treści żołądkowej.</li><li>Zapisz wynik od razu na karcie przy łóżku.</li><li>pH nie potwierdza albo nic się nie cofa? Potrzebne jest RTG. Na skierowaniu napisz: „położenie zgłębnika przed żywieniem”.</li><li>Zdjęcie ocenia osoba, która ma sprawdzone umiejętności. Upewnia się, że to najnowsze zdjęcie i&nbsp;właściwy pacjent. Zapisuje decyzję, datę i&nbsp;godzinę i&nbsp;się podpisuje.</li><li>Jakakolwiek wątpliwość? Powtórz zdjęcie albo zapytaj kogoś bardziej doświadczonego.</li></ul>
+    <p>Zgłębnik może się też przesunąć później, na przykład po wymiotach lub silnym kaszlu. Sprawdzaj go przed każdym podaniem, według zasad oddziału.</p></div>
+    <div><h2 class="m">Gdy coś już podano, a&nbsp;masz wątpliwość</h2>
+    <ul class="lista"><li><strong>Natychmiast zatrzymaj podawanie i&nbsp;wołaj lekarza</strong>, nawet gdy pacjent wygląda dobrze.</li><li>Pacjent wymiotuje, krztusi się, kaszle, ma duszność, sinieje, blednie albo spada mu saturacja? Wezwij pomoc jak przy stanie zagrożenia życia.</li><li>Nie przepłukuj zgłębnika i&nbsp;nic więcej przez niego nie podawaj.</li><li>Powiedz, co podano, ile i&nbsp;od kiedy.</li></ul>
+    <p>To nasza rada, a&nbsp;nie treść alertu. Alert z&nbsp;2011 roku mówi jedno: zgłębnik rozpoznany w&nbsp;płucu usuwa się od razu, nawet w&nbsp;pracowni RTG. Kto to robi, określają zasady szpitala.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>Jest noc i&nbsp;nie ma kto ocenić położenia. Co teraz?</h3><p>Według alertu z&nbsp;2011 roku zakładanie zgłębnika wtedy się odkłada, chyba że sprawa jest pilna. Powód decyzji zapisuje się w&nbsp;dokumentacji. Pilne założenie nie zwalnia ze sprawdzenia: lekarz ustala, kto potwierdzi położenie, a&nbsp;do tego czasu nadal nic przez zgłębnik.</p><p>Pacjent ma ważne leki doustne albo nic nie je? Nie czekaj po cichu do rana. Od razu powiedz lekarzowi, że trzeba ustalić inną drogę podania. Lekarz nie odbiera? Dzwoń do kolejnego dyżurnego. To nasza rada.</p></div>
+    <div class="pl"><h3>pH też może zmylić</h3><p>Brytyjski raport z&nbsp;2021 roku zwraca uwagę na dwie rzeczy. Leki zmniejszające kwas mogą sprawić, że pH niczego nie rozstrzygnie. Taki lek może tłumaczyć wysokie pH, ale nie potwierdza żołądka: nadal potrzebne jest RTG. Paski różnych firm mają też różne skale barw, więc porównuj pasek tylko ze skalą z&nbsp;jego opakowania.</p><p>Raport opisuje też pacjenta, u&nbsp;którego pH uznano za prawidłowe, a&nbsp;zgłębnik był w&nbsp;płucach. Pacjent źle znosi podawanie? Zatrzymaj je mimo dobrego pH i&nbsp;wołaj lekarza.</p></div>
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Polska prezentacja szkoleniowa o&nbsp;powikłaniach żywienia wymienia nierozpoznane wprowadzenie zgłębnika do drzewa oskrzelowego. Nie znaleźliśmy jednego ogólnopolskiego standardu sprawdzania położenia. To nie znaczy, że go nie ma. Zapytaj, co mówi procedura Twojego szpitala.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Najpierw dowód</b>do tego czasu nic przez zgłębnik, nawet wody</li><li><b>Nie słuchaj powietrza</b>i&nbsp;nie oceniaj po kolorze</li><li><b>Cztery razy „tak”</b>na zdjęciu musi się zgadzać cała droga i&nbsp;końcówka</li><li><b>Wątpliwość?</b>Zatrzymaj podawanie i&nbsp;wołaj lekarza</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Najczęstszy błąd i&nbsp;liczby 95 i&nbsp;32: alert NHS/PSA/RE/2016/006 z&nbsp;22 lipca 2016 (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=102536">PDF</a>). Ten alert jest skierowany do zarządów szpitali.</p>
+    <p>Zasady sprawdzania, cztery pytania do zdjęcia i&nbsp;zdarzenia z&nbsp;pH: powołujemy się na <a href="https://rcr.ac.uk/media/2gzh5qgp/rcr-audits_reducing-the-harm-caused-by-misplaced-nasogastric-feeding-tubes-in-adults-children-and-infants_2011.pdf">alert NPSA/2011/PSA002 z&nbsp;10 marca 2011</a>. Opisujemy go własnymi słowami, bo prawa do niego są zastrzeżone.</p>
+    <p>Ograniczenia pH: powołujemy się na <a href="https://www.hssib.org.uk/patient-safety-investigations/placement-of-nasogastric-tubes/investigation-report/">raport HSIB z&nbsp;22 kwietnia 2021</a>. Przesuwanie się zgłębnika i&nbsp;objawy u&nbsp;dziecka: <a href="https://www.dbth.nhs.uk/wp-content/uploads/2017/07/nasogastric-feeding-tube-info-for-parents-polish-translation.pdf">ulotka brytyjskiego szpitala dla rodziców, po polsku</a>, 2015. Powikłania: <a href="https://polspen.pl/wp-content/uploads/2020/12/powiklania-zywienie-dojelitowe.pdf">prezentacja na stronie POLSPEN</a>.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertów: scena z&nbsp;początku, lista „Gdy coś już podano”, rada na noc o&nbsp;pilnym założeniu i&nbsp;innej drodze podania leków, rada, by przerwać podawanie mimo dobrego pH, rysunki zdjęć i&nbsp;przebieg ćwiczenia.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz, najlepiej anestezjolog lub specjalista żywienia klinicznego. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="lekarz, najlepiej anestezjolog lub specjalista żywienia klinicznego" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'19',lista:'Zgłębnik nosowo-żołądkowy: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: otwórzcie kartę jednego pacjenta ze zgłębnikiem i poszukajcie zapisu, kto i jak potwierdził położenie.',
+odprawa:`Zgłębnik założony przez nos może trafić do płuca, a z zewnątrz tego nie widać. Brytyjski alert z 2016 roku podaje 95 takich zdarzeń z niecałych pięciu lat: płyn lub lek trafił do dróg oddechowych albo opłucnej. Najczęściej ktoś źle odczytał zdjęcie RTG.
+
+Dlatego dziś trzy prośby:
+1. Dopóki położenie nie jest potwierdzone i zapisane, przez zgłębnik nie podajemy niczego. Także wody i leków. O pilnych lekach od razu mówimy lekarzowi.
+2. Nie sprawdzamy położenia przez słuchanie powietrza ani po wyglądzie treści. Mierzymy pH, a gdy nie potwierdza, prosimy o RTG. Zdjęcie ocenia osoba, która ma do tego sprawdzone umiejętności. Położenie sprawdzamy przed każdym podaniem, także po wymiotach i silnym kaszlu.
+3. Jest wątpliwość albo pacjent źle się czuje w trakcie podawania? Natychmiast zatrzymujemy i wołamy lekarza. Przy duszności, sinieniu lub spadku saturacji wzywamy pomoc jak przy zagrożeniu życia.
+
+Próg pH i kolejność kroków sprawdzamy w procedurze naszego szpitala.`};
+const QS=[
+ {o:[['Podaję trochę wody, żeby sprawdzić drożność',0,'Jeszcze nie.','Woda też może trafić do płuca. Do potwierdzenia położenia przez zgłębnik nie podaje się niczego.'],
+     ['Cofam treść ze zgłębnika i mierzę jej pH',1,'Tak.','To pierwszy krok według brytyjskich zasad. Brak kaszlu nie potwierdza położenia.'],
+     ['Wtłaczam powietrze i słucham nad żołądkiem',0,'Ten sposób zawodzi.','Alert z 2011 roku mówi, żeby nigdy nie potwierdzać w ten sposób położenia zgłębnika.']]},
+ {q:'pH cofniętej treści wynosi 7. Pacjent czeka na ważne leki. Co robisz?',
+  o:[['Nic nie podaję, zgłaszam potrzebę RTG i mówię o lekach',1,'Tak.','pH 7 nie potwierdza żołądka. Lekarz musi od razu wiedzieć, że ważne leki czekają, i może zmienić drogę podania.'],['Podaję same leki, bo to mała ilość płynu, a żywienie odkładam',0,'Nie.','Lek też może trafić do płuca. Mała ilość niczego tu nie zmienia.'],['Powtarzam pomiar tyle razy, aż wynik będzie prawidłowy',0,'Nie.','Kolejne próby, aż któraś się uda, nie są dowodem. Gdy pH nie potwierdza położenia, potrzebne jest RTG.']]},
+ {q:'Na zdjęciu końcówka zgłębnika wydaje się leżeć pod przeponą po lewej stronie. Czy to wystarczy?',
+  o:[['Tak, bo właśnie tam leży żołądek',0,'To za mało.','Alert z 2011 roku pokazuje takie zdjęcie. Zgłębnik szedł wzdłuż lewego oskrzela i leżał w płucu.'],['Tak, o ile pacjent nie kaszle',0,'Nie.','Brak kaszlu nie dowodzi, że zgłębnik jest w żołądku.'],['Nie, trzeba prześledzić całą drogę',1,'Tak.','Liczą się cztery pytania: droga, rozwidlenie tchawicy, linia środkowa i końcówka. Jedno „nie” albo wątpliwość wystarczy, żeby nie podawać.']]},
+ {q:'Kończący dyżur mówi: „Zgłębnik sprawdzony, można podawać”. W karcie nic nie ma. Co robisz?',
+  o:[['Podaję, bo sprawdziła to osoba, której ufam',0,'Jeszcze nie.','Tu nie chodzi o zaufanie. Bez zapisu nie wiadomo, jak sprawdzono położenie i z jakim wynikiem.'],['Pytam, jak sprawdzono, i nie podaję bez zapisu',1,'Tak.','Brak zapisu powtarzał się w analizach takich zdarzeń. Gdy nie da się tego ustalić, sprawdź położenie od nowa.'],['Dopisuję do karty „sprawdzono” i podaję',0,'Nie.','Zapis robi osoba, która sprawdziła. Musi z niego wynikać, jak to zrobiła i co wyszło.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',ZA='apteka szpitalna lub dział zaopatrzenia',LE='ordynator lub lekarz kierujący oddziałem';
+const CH=[['Czy nasze paski pH są przeznaczone do ludzkiej treści żołądkowej i leżą razem ze swoją skalą barw?',ZA],['Czy nasze zgłębniki do żywienia widać na RTG na całej długości i czy mają podziałkę?',ZA],['Czy karta przy łóżku ma miejsce na wynik pH i ocenę zdjęcia?',OD],['Czy wiadomo, kto na dyżurze, także nocnym, ma sprawdzone umiejętności oceny zgłębnika na zdjęciu?',LE],['Czy nasza procedura zakazuje potwierdzania położenia przez słuchanie powietrza i wygląd treści?',OD],['Czy wiemy, co robić z pilnymi lekami, gdy położenia nie da się potwierdzić?',LE]];
+
+// Ćwiczenie. f: 0 sposób sprawdzenia, 1 zdjęcia, 2 oddział. w = pokazany sposób, by = wypróbowane, dec = po pH; x = zdjęcie 0-2, p = sprawdzone pytania, dc = decyzja; z = zmiany
+const k='#08212b',PO='#ffd34d',TE='#00606e',CZ='#b3270a',RU='#7b3fa0';
+const rama=(h,o,x,t='#f8faff')=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="${t}" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+// Tułów z głową. gdzie: '' nie wiadomo, 'pl' płuco
+const tulow=(gdzie,y=0)=>`<g transform="translate(0 ${y})"><path d="M176 74V104Q170 116 118 122 78 128 70 168L62 262H348L340 168Q332 128 292 122 240 116 234 104V74Z" fill="#f2c9a6" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>
+<path d="M160 44Q160 8 205 8T250 44Q250 92 205 96 160 92 160 44Z" fill="#f2c9a6" stroke="${k}" stroke-width="4"/><path d="M160 40Q158 4 205 4T250 40Q236 20 205 22 174 20 160 40Z" fill="#5a4636" stroke="${k}" stroke-width="3"/><path d="M180 48h12M218 48h12" stroke="${k}" stroke-width="4" stroke-linecap="round"/><path d="M196 80q9 5 18 0" stroke="${k}" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M205 50q-7 14 0 16" stroke="${k}" stroke-width="3" fill="none"/>
+${gdzie?`<path d="M186 142Q132 134 110 170 98 200 100 232 146 238 186 224Z" fill="#f08a96" stroke="${k}" stroke-width="4"/><path d="M226 142Q280 134 302 170 314 200 312 226 270 232 226 222Z" fill="#f08a96" stroke="${k}" stroke-width="4"/><path d="M226 240Q270 226 288 240 292 258 262 258 232 260 226 240Z" fill="#e2a77f" stroke="${k}" stroke-width="4"/>
+<path d="M212 62Q206 66 206 80V140Q206 152 180 168 152 184 142 206" fill="none" stroke="${k}" stroke-width="10" stroke-linecap="round"/><path d="M212 62Q206 66 206 80V140Q206 152 180 168 152 184 142 206" fill="none" stroke="${PO}" stroke-width="5" stroke-linecap="round"/>${[[134,216],[146,220],[126,204]].map(([x,z])=>`<circle cx="${x}" cy="${z}" r="6" fill="#fff" stroke="${k}" stroke-width="2.5"/>`).join('')}`
+:`<path d="M212 62Q206 66 206 80V124" fill="none" stroke="${k}" stroke-width="10" stroke-linecap="round"/><path d="M212 62Q206 66 206 80V124" fill="none" stroke="${PO}" stroke-width="5" stroke-linecap="round"/><rect x="110" y="136" width="192" height="112" rx="16" fill="#fff" stroke="${k}" stroke-width="3" stroke-dasharray="8 7"/><text x="206" y="212" text-anchor="middle" fill="${k}" style="font-size:56px">?</text>`}
+<path d="M212 62Q250 66 268 40T330 30" fill="none" stroke="${k}" stroke-width="10" stroke-linecap="round"/><path d="M212 62Q250 66 268 40T330 30" fill="none" stroke="${PO}" stroke-width="5" stroke-linecap="round"/></g>`;
+const strzyk=(x,y,c,fill=1)=>`<g transform="translate(${x} ${y})"><rect x="0" y="-14" width="66" height="28" rx="4" fill="#fff" stroke="${k}" stroke-width="3.5"/>${fill?`<rect x="3" y="-11" width="38" height="22" fill="${c}"/>`:''}<path d="M42 -12V12M42 0H86M86 -12V12" stroke="${k}" stroke-width="4"/><path d="M0 0H-16" stroke="${k}" stroke-width="6"/></g>`;
+const pasek=w=>`<g transform="translate(20 296)">`+({
+'':`<rect width="370" height="84" rx="10" fill="#fff" stroke="${k}" stroke-width="3" stroke-dasharray="8 7"/><text x="185" y="49" text-anchor="middle" fill="${k}">którędy poszedł zgłębnik?</text>`,
+os:`<rect width="370" height="84" rx="10" fill="#fff" stroke="${k}" stroke-width="3"/><circle cx="42" cy="42" r="18" fill="#dfe6e9" stroke="${k}" stroke-width="4"/><path d="M72 28q9 14 0 28M86 20q15 22 0 44" fill="none" stroke="${k}" stroke-width="4" stroke-linecap="round"/><text x="122" y="36" fill="${k}">słychać powietrze</text><text x="122" y="62" fill="${CZ}">to nie jest dowód</text>`,
+kol:`<rect width="370" height="84" rx="10" fill="#fff" stroke="${k}" stroke-width="3"/>${strzyk(26,42,'#d9dfa8')}<text x="136" y="36" fill="${k}">jakaś treść się cofnęła</text><text x="136" y="62" fill="${CZ}">wygląd to nie dowód</text>`,
+wod:`<rect width="370" height="84" rx="10" fill="#fff" stroke="${CZ}" stroke-width="4"/>${strzyk(26,42,'#a8d8f2')}<text x="136" y="36" fill="${CZ}">nie podawaj wody</text><text x="136" y="62" fill="${k}">może trafić do płuca</text>`,
+ph:`<rect width="370" height="84" rx="10" fill="#fff" stroke="${k}" stroke-width="3"/><text x="18" y="24" fill="${k}" style="font-size:15px">pH</text>${[1,2,3,4,5,6,7,8].map(n=>`<text x="${26+(n-1)*44+18}" y="78" text-anchor="middle" fill="${k}" style="font-size:15px">${n}</text>`).join('')}<path d="M44 48H352" stroke="#c4ced4" stroke-width="12" stroke-linecap="round"/><path d="M44 48H242" stroke="${TE}" stroke-width="12" stroke-linecap="round"/><text x="143" y="34" text-anchor="middle" fill="${TE}" style="font-size:15px">bezpieczny zakres (UK)</text><circle cx="308" cy="48" r="12" fill="${CZ}" stroke="#fff" stroke-width="3"/><text x="308" y="28" text-anchor="middle" fill="${CZ}">wynik: 7</text>`}[w])+'</g>';
+const krok1=s=>rama(396,`Pacjent ze zgłębnikiem w nosie. ${{'':'Nie wiadomo, gdzie jest końcówka.',os:'Słychać powietrze, ale to nie jest dowód.',kol:'Cofnęła się jakaś treść, jej wygląd niczego nie dowodzi.',wod:'Wody nie wolno podawać przed potwierdzeniem.',ph:'Wynik pH 7, poza zakresem od 1 do 5,5.'}[s.w]}`,tulow('',18)+pasek(s.w));
+// Rysunki zdjęć RTG. Lewa strona pacjenta jest po prawej stronie rysunku.
+const RTG=[
+ {t:'Zdjęcie Twojego pacjenta',d:'M205 14L204 116Q194 142 174 172 156 200 150 234',end:[150,234],car:0,ekg:1,odp:['nie','nie','nie','nie'],opis:'zgłębnik skręca do prawego oskrzela, końcówka leży nad przeponą',
+  tak:'Zatrzymaj się. Jedno „nie” wystarczy, żeby niczego nie podawać. Tu zgłębnik skręca do prawego oskrzela.',nie:'Dobrze. Zgłębnik jest w prawym płucu. Alert z 2011 roku każe usunąć go od razu. Robi to osoba uprawniona według zasad szpitala. Nowy zgłębnik sprawdza się od początku. Cienkie linie na zdjęciu to przewody EKG, które utrudniają ocenę.'},
+ {t:'Zdjęcie drugiego pacjenta',d:'M205 14L206 116Q220 138 248 162 272 196 286 238 294 266 296 306',end:[296,306],car:0,odp:['nie','nie','nie','pozornie'],opis:'zgłębnik idzie wzdłuż lewego oskrzela, końcówka wydaje się leżeć pod przeponą',
+  tak:'Łatwo tu o pomyłkę, bo końcówka wydaje się być w dobrym miejscu. Prześledź jednak drogę od góry: zgłębnik skręca do lewego oskrzela.',nie:'Dobrze. Końcówka wydaje się leżeć pod przeponą, ale zgłębnik idzie wzdłuż oskrzela i leży w lewym płucu. Jego też trzeba od razu usunąć. Bardzo podobne zdjęcie z alertu ktoś uznał za prawidłowe.'},
+ {t:'Zdjęcie trzeciego pacjenta',d:'M205 14L206 116 208 262Q212 306 262 322',end:[262,322],car:1,odp:['tak','tak','tak','tak'],opis:'zgłębnik biegnie prosto w dół przez środek przepony, końcówka leży pod przeponą po lewej stronie pacjenta',
+  tak:'Dobrze. Cztery razy „tak”. Osoba, która oceniła zdjęcie, zapisuje decyzję, datę i godzinę i się podpisuje. Dopiero wtedy można podawać.',nie:'Tu odpowiedź cztery razy brzmi „tak”. Jeśli jednak masz wątpliwość, dobrze robisz, że nie podajesz. Powtórz zdjęcie albo zapytaj kogoś bardziej doświadczonego.'}];
+const PYT=['Idzie wzdłuż przełyku i omija oskrzela?','Wyraźnie przecina na pół rozwidlenie tchawicy lub oskrzela?','Przechodzi przez przeponę pośrodku?','Końcówkę widać wyraźnie pod przeponą, po lewej stronie pacjenta?'];
+const zdj=s=>{const r=RTG[s.x],K=o=>o==='tak'?'#5fe0c0':o==='nie'?'#ff9a86':'#ffd34d',nr=(n,x,y)=>`<circle cx="${x}" cy="${y}" r="13" fill="${K(r.odp[n])}" stroke="#0c1317" stroke-width="2"/><text x="${x}" y="${y+6}" text-anchor="middle" fill="#0c1317" style="font-size:17px">${n+1}</text>`;
+return rama(396,`Rysunek zdjęcia RTG klatki piersiowej: ${r.opis}.`,`
+<rect x="16" y="16" width="378" height="364" rx="6" fill="#27343b"/><path d="M46 380V150Q50 92 118 78L178 60V16H232V60L292 78Q360 92 364 150V380Z" fill="#54666f"/>
+<path d="M188 92Q132 84 98 134 72 190 72 272 128 238 190 268Z" fill="#0c1317"/><path d="M222 92Q278 84 312 134 338 190 338 286 296 254 262 268 246 210 222 186Z" fill="#0c1317"/>
+<path d="M190 268Q128 238 72 272V380H338V286Q296 254 262 268Z" fill="#74868e"/><path d="M194 16H216V380H194Z" fill="#83959d" opacity=".55"/>
+${[0,1,2,3,4].map(i=>`<path d="M186 ${104+i*34}Q126 ${84+i*36} 84 ${140+i*32}M226 ${104+i*34}Q284 ${84+i*36} 326 ${140+i*32}" fill="none" stroke="#a7b8c0" stroke-width="5" opacity=".28"/>`).join('')}
+<path d="M205 16V122M205 118Q192 142 172 172M205 118Q224 138 254 164" fill="none" stroke="#0c1317" stroke-width="17" stroke-linecap="round" opacity=".75"/>
+<ellipse cx="270" cy="318" rx="42" ry="20" fill="#0c1317" opacity=".45"/>
+${r.ekg?`<path d="M96 100Q150 150 150 250T126 340M318 104Q276 170 288 260T318 340" fill="none" stroke="#dfe6e9" stroke-width="2.5" opacity=".75"/><circle cx="96" cy="100" r="8" fill="#dfe6e9"/><circle cx="318" cy="104" r="8" fill="#dfe6e9"/>`:''}
+<path d="${r.d}" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/><circle cx="${r.end[0]}" cy="${r.end[1]}" r="6" fill="#fff"/>
+${s.p[0]?`<path d="${r.d}" fill="none" stroke="${K(r.odp[0])}" stroke-width="5.5" stroke-dasharray="2 11" stroke-linecap="round"/>${nr(0,s.x===0?122:s.x===1?316:170,s.x===2?200:196)}`:''}
+${s.p[1]?`<circle cx="205" cy="122" r="21" fill="none" stroke="${K(r.odp[1])}" stroke-width="4"/>${nr(1,244,110)}`:''}
+${s.p[2]?`<circle cx="207" cy="268" r="19" fill="none" stroke="${K(r.odp[2])}" stroke-width="4" ${r.odp[2]==='nie'?'stroke-dasharray="6 5"':''}/>${nr(2,170,286)}`:''}
+${s.p[3]?`<circle cx="${r.end[0]}" cy="${r.end[1]}" r="18" fill="none" stroke="${K(r.odp[3])}" stroke-width="4"/>${nr(3,r.end[0]+(s.x?34:-34),r.end[1]+(s.x?16:8))}`:''}
+<text x="34" y="44" fill="#fff">P</text><text x="376" y="44" text-anchor="end" fill="#fff">L</text><text x="205" y="372" text-anchor="middle" fill="#fff" style="font-size:15px">P i L: prawa i lewa strona pacjenta</text>`,'#0c1317')};
+const ZAB={pap:['Paski pH','przypadkowe','do treści żołądkowej'],kar:['Karta przy łóżku','bez miejsca na wynik','pH, RTG i podpis'],ski:['Skierowanie na RTG','„klatka piersiowa”','podaje cel: zgłębnik'],umi:['Kto ocenia zdjęcie','kto akurat jest','osoba ze sprawdzoną umiejętnością']};
+const oddz=z=>{const pole=(i,on,t,r)=>`<g transform="translate(${i%2?212:20} ${i>1?204:20})"><rect width="178" height="172" rx="12" fill="${on?'#fff':'#e9edf0'}" stroke="${on?TE:k}" stroke-width="${on?5:3}"/><text x="89" y="30" text-anchor="middle" fill="${k}">${t}</text>${r}${on?`<circle cx="154" cy="148" r="14" fill="${TE}"/><path d="M147 148l5 6 9-11" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`:''}</g>`,l=(y,w,c='#b9c6cd')=>`<path d="M48 ${y}h${w}" stroke="${c}" stroke-width="6" stroke-linecap="round"/>`;
+return rama(396,`Cztery zabezpieczenia: paski pH, karta przy łóżku, skierowanie i osoba oceniająca. Działa ${Object.values(z).filter(Boolean).length} z 4.`,
+pole(0,z.pap,'paski pH',`<rect x="44" y="52" width="90" height="88" rx="6" fill="${z.pap?'#cfe0ff':'#fff'}" stroke="${k}" stroke-width="4"/><text x="89" y="88" text-anchor="middle" fill="${k}" style="font-size:${z.pap?15:24}px">${z.pap?'treść':'?'}</text>${z.pap?`<text x="89" y="106" text-anchor="middle" fill="${k}" style="font-size:15px">żołądkowa</text><path d="M56 124H116" stroke="${TE}" stroke-width="8"/>`:''}`)
++pole(1,z.kar,'karta przy łóżku',`<rect x="34" y="48" width="106" height="104" rx="6" fill="#fff" stroke="${k}" stroke-width="4"/>${z.kar?['pH','RTG','podpis'].map((t,i)=>`<text x="44" y="${74+i*30}" fill="${k}" style="font-size:15px">${t}</text><path d="M${i>1?94:80} ${74+i*30}H128" stroke="${TE}" stroke-width="4"/>`).join(''):l(72,76)+l(94,60)+l(116,70)}`)
++pole(2,z.ski,'skierowanie',`<rect x="26" y="48" width="122" height="104" rx="6" fill="#fff" stroke="${k}" stroke-width="4"/><text x="38" y="72" fill="${k}" style="font-size:15px">RTG klatki</text>${z.ski?`<text x="38" y="98" fill="${TE}" style="font-size:15px">cel: zgłębnik</text><text x="38" y="118" fill="${TE}" style="font-size:15px">przed</text><text x="38" y="138" fill="${TE}" style="font-size:15px">żywieniem</text>`:`<path d="M40 96h76M40 118h54" stroke="#b9c6cd" stroke-width="6" stroke-linecap="round"/>`}`)
++pole(3,z.umi,'kto ocenia',`<circle cx="89" cy="78" r="20" fill="#e2a77f" stroke="${k}" stroke-width="4"/><path d="M52 146q0-40 37-40t37 40Z" fill="${z.umi?'#4f9fd0':'#dfe6e9'}" stroke="${k}" stroke-width="4"/>${z.umi?`<rect x="98" y="122" width="22" height="16" rx="3" fill="${PO}" stroke="${k}" stroke-width="2.5"/>`:`<text x="138" y="82" text-anchor="middle" fill="${k}" style="font-size:28px">?</text>`}`))};
+const M={os:'Ten test jest zawodny. Alert z 2011 roku mówi, żeby nigdy nie potwierdzać nim położenia. Nadal nie wiesz, gdzie jest końcówka.',kol:'Wygląd treści też jest zawodny. Tę samą treść możesz jednak sprawdzić paskiem pH.',wod:'Stop. Woda też może trafić do płuca. Do potwierdzenia przez zgłębnik nie podaje się niczego.',ph:'pH 7 jest poza bezpiecznym zakresem z brytyjskich zasad. To nie potwierdza żołądka. Co dalej?'};
+const D={d1:'Zatrzymaj podawanie i wołaj lekarza. Alert z 2011 roku opisuje siedem zdarzeń, w których podano coś mimo pH od 6 do 8. Dwie osoby zmarły.',d2:'To za mało. Jutro położenie nadal będzie niepotwierdzone, a pacjent zostanie bez jedzenia i leków. Trzeba to wyjaśnić teraz.',d3:'Tak. Gdy pH nie potwierdza, potrzebne jest RTG. Do tego czasu nic przez zgłębnik. Zapisz wynik pH i powiedz lekarzowi, jeśli czekają pilne leki.'};
+const sim={start:()=>({f:0,w:'',by:[],dec:'',x:0,p:[0,0,0,0],dc:'',z:{pap:0,kar:0,ski:0,umi:0}}),
+act(s,t){
+ if(s.f===0&&M[t]&&s.w!=='ph'){s.w=t;if(!s.by.includes(t))s.by.push(t)}
+ else if(s.f===0&&s.w==='ph'&&D[t]&&s.dec!=='d3')s.dec=t;
+ else if(t==='rtg'&&s.f===0&&s.dec==='d3')s.f=1;
+ else if(s.f===1&&/^p[0-3]$/.test(t))s.p[+t[1]]=1;
+ else if(s.f===1&&(t==='tak'||t==='nie'))s.dc=t;
+ else if(s.f===1&&t==='nast'&&s.dc){if(s.x<2){s.x++;s.p=[0,0,0,0];s.dc=''}else s.f=2}
+ else if(s.f===2&&s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ $('pic0').innerHTML=rama(290,'Pacjent ze zgłębnikiem założonym przez nos. Zgłębnik skręca do płuca i tam trafia żywienie.',tulow('pl',14));
+ const f=s.f,z=s.z,r=RTG[s.x],ile=Object.values(z).filter(x=>!x).length,np=s.p.filter(Boolean).length,jest=s.p.some((v,i)=>v&&r.odp[i]==='nie'),moze=jest||np===4,dobrze=s.x===2?'tak':'nie',kon=s.dc===dobrze||s.x===2&&!!s.dc;
+ $('pic1').innerHTML=f===0?krok1(s):f===1?zdj(s):oddz(z);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=f===0?'Gdzie jest końcówka? Wybierz sposób':f===1?r.t+' ('+(s.x+1)+' z 3)':'Utrudnij następny błąd';
+ $('opis').textContent=f===0?(s.dec==='d3'?'Pacjent jedzie na zdjęcie.':s.w==='ph'?'Pacjent czeka na żywienie i leki.':'Zgłębnik jest założony. Wypróbuj różne sposoby sprawdzenia.'):f===1?'Zadaj zdjęciu pytania po kolei. Odpowiedź zobaczysz na rysunku.':'Włączaj zmiany i patrz, którędy błąd nadal może przejść.';
+ const w=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f===0){w(1,'Położenie','nie wiadomo','b');w(2,'Przez zgłębnik',s.dec==='d1'?'żywienie':'nic','' +(s.dec==='d1'?'b':''))}
+ else if(f===1){w(1,'Sprawdzone pytania',np+' z 4','');w(2,'Twoja decyzja',!s.dc?'brak':s.dc==='tak'?'podawać':'nie podawać',!s.dc?'':s.dc===dobrze?'g':s.x===2?'':'b')}
+ else{w(1,'Działa',4-ile+' z 4','');w(2,'Błąd',ile===4?'przejdzie łatwo':ile?'może przejść':'trudniej przejdzie',ile?'b':'g')}
+ $('kom').textContent=f===0?(s.dec?D[s.dec]:s.w?M[s.w]:'Z zewnątrz tego nie widać. Pacjent nie kaszle, ale to też niczego nie dowodzi.')
+  :f===1?(s.dc?r[s.dc]:np===0?'Nie zaczynaj od końcówki. Prześledź zgłębnik od góry.':jest?'Co najmniej raz odpowiedź brzmi „nie”. Możesz już zdecydować albo sprawdzić resztę.':np===4?'Masz komplet odpowiedzi. Zdecyduj.':s.x===1&&s.p[3]&&np===1?'Końcówka wygląda dobrze. Samo to nie wystarczy. Sprawdź drogę zgłębnika.':'Na razie dobrze. Sprawdź pozostałe pytania.')
+  :ile===4?'Dziś wszystko zależy od tego, kto akurat ma dyżur i co zapamięta.'
+  :ile===0?'Każde sprawdzenie ma narzędzie, zapis i osobę. Nikt nie musi zgadywać.'
+  :!z.umi?'Najczęstszy błąd nadal może przejść: zdjęcie ocenia osoba, której umiejętności nikt nie sprawdził.'
+  :!z.kar?'Nawet gdy położenie sprawdzono, nie ma gdzie tego zapisać. Następna zmiana znów będzie zgadywać.'
+  :!z.pap?'Pasek do innych badań może dać zły odczyt pH.'
+  :'Osoba przy aparacie nie wie, że na zdjęciu ma być widać cały zgłębnik.';
+ const b=(t,x)=>`<button data-t="${t}">${x}</button>`,bc=(t,a,c,on)=>`<button data-t="${t}" aria-pressed="${on}">${a}<span>${c}</span></button>`;
+ $('ctl').innerHTML=f===1?PYT.map((t,i)=>bc('p'+i,(i+1)+'. '+t,s.p[i]?r.odp[i]:'sprawdź',!!s.p[i])).join(''):f===2?Object.entries(ZAB).map(([n,[a,x,c]])=>bc(n,a,z[n]?c:x,!!z[n])).join(''):'';$('ctl').hidden=!f;
+ const v=f===0?(s.w!=='ph'?[['os','Wtłocz powietrze i słuchaj'],['kol','Obejrzyj cofniętą treść'],['ph','Zmierz pH cofniętej treści'],['wod','Podaj trochę wody i obserwuj']].filter(([t])=>!s.by.includes(t)).map(([t,x])=>b(t,x)).join(''):s.dec!=='d3'?b('d1','Podaję powoli i obserwuję pacjenta')+b('d3','Nic nie podaję i zgłaszam potrzebę RTG')+b('d2','Nic nie podaję i czekam do jutra'):'')
+  :f===1&&moze&&!kon?'<b>Czy można podawać żywienie?</b>'+b('tak','Tak, można podawać')+b('nie','Nie, nic nie podajemy'):'';
+ $('wyb').innerHTML=v;$('wyb').hidden=!v;$('wyb').style.marginTop=f===1?'12px':'';
+ $('dalej').innerHTML=f===0&&s.dec==='d3'?'<button class="go" data-t="rtg">Zobacz zdjęcie</button>':f===1&&kon?`<button class="go" data-t="nast">${s.x<2?'Następne zdjęcie':'Zmień zasady na oddziale'}</button>`:'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!s.w}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

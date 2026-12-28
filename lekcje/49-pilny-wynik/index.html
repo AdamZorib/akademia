@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o pilnym wyniku z laboratorium</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o pilnym wyniku badania, o którym pacjentka się nie dowiedziała. Uczestnik odbiera telefon z laboratorium, powtarza wynik na głos, podaje go dalej i rozmawia z pacjentką. Krótki test i pytania o własny oddział. Morskie tło, pięć kroków u góry. Szkolenie, e-learning, wynik krytyczny, wartość krytyczna, posiew krwi, SOR, laboratorium, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#c9dfe0}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#23484b;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#23484b;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='49',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Laboratorium zadzwoniło. Pacjentka się nie dowiedziała</h1>
+      <p>Francja, SOR. Kobieta około dwudziestki ma objawy sepsy: gorączkę, ból karku i&nbsp;głowy. Pobrano krew na posiew. Tego samego dnia wróciła do domu z&nbsp;receptą na paracetamol.</p>
+      <p>Dzień później laboratorium dzwoni: we krwi są groźne bakterie, meningokoki. Telefon odbiera lekarz w&nbsp;trakcie szkolenia. Nie rozpoznaje, że to pilne. Nie mówi o&nbsp;tym ani starszemu lekarzowi, ani pacjentce.</p>
+      <p><strong>Dwa dni po pierwszej wizycie kobieta wraca w&nbsp;cięższym stanie, z&nbsp;krwotoczną wysypką. Ma zapalenie opon mózgowych. Trafia na oddział intensywnej opieki.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Odbierasz telefon: „Posiew krwi dodatni”. Pacjentka wczoraj wyszła do domu. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Odbierz telefon</button></div>
+    <p class="note">Zdarzenie opisał w&nbsp;2025 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. Nie podaje, co było z&nbsp;pacjentką później ani czy szybszy telefon zmieniłby przebieg choroby. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz medycyny ratunkowej i&nbsp;diagnosta laboratoryjny.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Zapisz</li><li>Podaj dalej</li><li>Porozmawiaj</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Osoby, dane i&nbsp;godziny w&nbsp;ćwiczeniu są wymyślone.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Odebrany telefon to dopiero początek</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i>laboratorium dzwoni</i><i>jedna osoba zna wynik</i><i class="x">pacjentka nic nie wie</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>zapis i&nbsp;powtórzenie na głos</i><i>starszy lekarz wie od razu</i><i>pacjentka wie i&nbsp;wraca</i></div></div>
+    </div>
+    <p>Sprawa jest zamknięta dopiero wtedy, gdy ktoś zajął się pacjentem. To nasz wniosek.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Wynik już przekazany”</h3><p>Lekarz w&nbsp;trakcie szkolenia odebrał telefon, ale nie wiedział, że trzeba działać od razu. Laboratorium nie zawiadomiło starszego lekarza. SOR był przeciążony, a&nbsp;pracę ciągle przerywano. Już przy pierwszej wizycie objawy nie zaniepokoiły zespołu wystarczająco.</p></div>
+      <div><h3>„Numer jest w&nbsp;spisie”</h3><p>Był tam tylko telefon stacjonarny na SOR. Bezpośrednich numerów do starszych lekarzy laboratorium nie miało.</p></div>
+      <div><h3>„System to pokaże”</h3><p>Program nie wyróżniał nowych wyników, nawet krytycznych.</p></div>
+      <div><h3>„Przeczytam wnioski, reszta to szczegóły”</h3><p>Inny pacjent, po osiemdziesiątce, trafił na SOR z&nbsp;objawami udaru. W&nbsp;opisie badania był udar, ale w&nbsp;środku tekstu, a&nbsp;nie we wnioskach. Pacjent wrócił do domu z&nbsp;antybiotykiem. Udar rozpoznano dwa dni później. Pacjent zmarł.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>2 dni</b>minęły między pierwszą a&nbsp;drugą wizytą. Wynik był znany już po jednym.</div>
+    <div><b>2. miejsce</b>zajmują błędy w&nbsp;rozpoznaniu wśród bezpośrednich przyczyn ciężkich zdarzeń na SOR zgłaszanych do HAS.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Gdy laboratorium dzwoni z&nbsp;pilnym wynikiem</h2>
+    <ol class="lista"><li><strong>Zapisz</strong> badanie, wynik z&nbsp;jednostką, kto dzwoni, numer zwrotny i&nbsp;godzinę.</li><li><strong>Ustal pacjenta:</strong> nazwisko oraz PESEL albo data urodzenia.</li><li><strong>Powtórz wszystko na głos</strong> i&nbsp;poczekaj na „zgadza się”. Była poprawka? Powtórz jeszcze raz.</li><li><strong>Nie wiesz, co wynik znaczy?</strong> Zapytaj: „Czy to pilne? Czym to grozi?”.</li><li><strong>Od razu powiedz lekarzowi, który podejmie decyzję:</strong> „Wynik krytyczny, potrzebna decyzja teraz”. Jesteś lekarzem w&nbsp;trakcie szkolenia? Powiedz starszemu lekarzowi. Nie możesz go znaleźć? Dzwoń do następnego, aż ktoś przejmie sprawę.</li><li><strong>Ustalcie, kto zawiadomi pacjenta.</strong> Zapiszcie nazwisko i&nbsp;godzinę.</li></ol>
+    <p><strong>Odebrała rejestracja?</strong> Prosi laboratorium, żeby się nie rozłączało, i&nbsp;od razu woła pielęgniarkę, ratownika lub lekarza.</p>
+    <h2 class="m" style="margin-top:28px">Zanim pacjent wyjdzie, a&nbsp;wynik jeszcze nie przyszedł</h2>
+    <ul class="lista"><li>Sprawdź numer telefonu. Zapisz drugi, do bliskiej osoby.</li><li>Ustalcie, kto odbierze wynik, także w&nbsp;nocy i&nbsp;w&nbsp;święta.</li><li>Powiedz i&nbsp;daj na piśmie, przy jakich objawach wrócić od razu.</li></ul>
+    <p>Objawy na piśmie zaleca HAS. Reszta obu list to nasza rada.</p></div>
+    <div><h2 class="m">Gdy pacjent jest już w&nbsp;domu</h2>
+    <ul class="lista"><li><strong>Dzwoni lekarz albo osoba, której to zlecił.</strong> Sprawdź imię, nazwisko i&nbsp;datę urodzenia. Zapytaj: jak się pan lub pani czuje? Gdzie pan lub pani jest? Kto jest obok? Zapisz adres.</li><li><strong>Pacjent jest senny, splątany, ma drgawki, trudno mu oddychać albo ma plamki, które nie bledną pod naciskiem?</strong> Wystarczy jeden objaw: 112 od razu, bez czekania na lekarza. Zostań na linii. Druga osoba dzwoni pod 112 i&nbsp;podaje adres. Pacjent jest sam? Niech otworzy drzwi i&nbsp;się nie rozłącza.</li><li><strong>Sztywny kark, wymioty, światłowstręt albo zimne dłonie i&nbsp;stopy przy gorączce?</strong> Powiedz lekarzowi teraz. Plamek może nie być.</li><li><strong>Czuje się lepiej?</strong> To nie odwołuje wyniku. Lekarz mówi, kiedy ma wrócić. Przy podejrzeniu zapalenia opon lub sepsy: teraz. Pacjent nie prowadzi i&nbsp;nie jedzie sam. Nie ma go kto przywieźć? 112. Uprzedź SOR, że nie może czekać w&nbsp;kolejce.</li><li><strong>Nie odbiera?</strong> Dzwoń też do bliskich z&nbsp;dokumentacji. Powiedz, że to pilne i&nbsp;że pacjent ma od razu zadzwonić do szpitala. Wyniku nie podawaj i&nbsp;nie nagrywaj na pocztę głosową. Gdy zagrożone jest życie, przepisy pozwalają powiedzieć więcej. Decyduje lekarz.</li><li><strong>Dalej nic?</strong> Nie czekaj do rana. Powiedz lekarzowi i&nbsp;zadzwońcie pod 112. Podajcie adres i&nbsp;powiedzcie, że życie pacjenta może być zagrożone.</li><li><strong>Meningokoki?</strong> Domownicy i&nbsp;osoby z&nbsp;bliskiego kontaktu mogą potrzebować leku ochronnego. Lekarz ustala, kto.</li><li><strong>Zapisuj każdą próbę</strong> i&nbsp;godzinę.</li></ul>
+    <p>To nasza rada, a&nbsp;nie treść HAS. Musi ją sprawdzić lekarz.</p>
+    <h2 class="m" style="margin-top:28px" data-zwin>Co zaleca HAS</h2>
+    <ul class="lista"><li>Opiszcie drogę wyniku krytycznego: jak szybko i&nbsp;jak go przekazać.</li><li>Ustawcie w&nbsp;programie wyraźne alerty.</li><li>Zadbajcie, żeby starszy lekarz był stale dostępny.</li><li>Ustalcie, kiedy musi zatwierdzić decyzję, na przykład przy wypisie.</li><li>Pytajcie też rodzinę i&nbsp;opiekunów.</li></ul></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>W&nbsp;Polsce: czego nie ma w&nbsp;przepisie</h3><p>Od 2025 roku standardy jakości mówią wprost: o&nbsp;wyniku krytycznym laboratorium niezwłocznie powiadamia zleceniodawcę. Zapisuje, co zrobiło, w&nbsp;tym datę, godzinę i&nbsp;dane diagnosty.</p><p>Przepis nie mówi wprost, że trzeba zapisać, <strong>kto odebrał telefon</strong>, ani co ma dalej zrobić oddział. To trzeba ustalić u&nbsp;siebie. Na zleceniu ma być numer do osoby zlecającej. Sprawdźcie, czy ktoś odbierze go też w&nbsp;nocy. Zapytajcie też laboratorium, jakie wyniki uznaje za krytyczne.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Powtórz na głos</b>pacjent, wynik, numer zwrotny</li><li><b>Powiedz temu, kto decyduje</b>teraz, nie na kartce</li><li><b>„Kto dzwoni do pacjenta?”</b>ustalcie to z&nbsp;nazwiska</li><li><b>Zamknij sprawę</b>dopiero gdy pacjent wie i&nbsp;ma pomoc</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenia, przyczyny, liczby i&nbsp;zalecenia HAS: Flash sécurité patient: <a href="https://www.has-sante.fr/jcms/p_3598581">„Erreurs diagnostiques dans les services des urgences. Diagnostic manqué, urgence aggravée”</a>, kwiecień 2025.</p>
+    <p>Polska: załącznik nr 1 i&nbsp;2, pkt 1.2 i&nbsp;7.1 <a href="https://api.sejm.gov.pl/eli/acts/DU/2025/961/text.pdf">rozporządzenia w&nbsp;sprawie standardów jakości dla laboratoriów</a>, Dz.U. 2025 poz. 961. Objawy zakażenia meningokokami: <a href="https://www.gov.pl/web/gis/meningokoki">Główny Inspektorat Sanitarny</a>. Leki dla osób z&nbsp;kontaktu: <a href="https://www.mp.pl/szczepienia/praktyka/przypadki/218016,inwazyjna-choroba-meningokokowa">Medycyna Praktyczna</a>, 2019. Tajemnica: art. 14 ustawy o&nbsp;prawach pacjenta. Odczyt 28 grudnia 2026.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść HAS: słowa w&nbsp;cudzysłowach przy pułapkach, całe ćwiczenie, sytuacje w&nbsp;teście, próba z&nbsp;naciskaniem plamek i&nbsp;listy oznaczone jako nasza rada.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz medycyny ratunkowej i diagnosta laboratoryjny. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="lekarz medycyny ratunkowej i diagnosta laboratoryjny" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'49',lista:'Pilne wyniki badań: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: umówcie się z laboratorium na próbny telefon w nocy i zobaczcie, kto odbierze i co zrobi.',
+odprawa:`We Francji kobieta około dwudziestki wróciła z SOR do domu. Dzień później laboratorium zadzwoniło, że ma we krwi meningokoki. Osoba, która odebrała telefon, nie wiedziała, że to pilne. Nie powiedziała starszemu lekarzowi ani pacjentce. Kobieta wróciła w cięższym stanie i trafiła na intensywną opiekę.
+
+Prosimy o sześć rzeczy:
+1. Dzwoni laboratorium? Zapisujemy wynik, kto dzwoni, numer zwrotny i godzinę. Pacjenta sprawdzamy po nazwisku oraz numerze PESEL lub dacie urodzenia.
+2. Powtarzamy wszystko na głos i czekamy na „zgadza się”.
+3. Od razu mówimy lekarzowi, który podejmie decyzję: „Wynik krytyczny, potrzebna decyzja teraz”. Nie może? Dzwonimy do następnego.
+4. Ustalamy z nazwiska, kto zadzwoni do pacjenta, i zapisujemy godzinę.
+5. Pacjent w domu jest senny, splątany, ma drgawki, plamki na skórze albo trudno mu oddychać? Od razu 112. Podajemy jego adres.
+6. Nie odbiera? Dzwonimy do bliskich i mówimy lekarzowi. Nadal nic? 112. Kończymy dopiero, gdy pacjent wie i ma pomoc.
+
+Pod jaki numer dzwoni do nas laboratorium o trzeciej w nocy?`};
+const QS=[
+ {o:[['Zapisuję wynik w dokumentacji i wracam do pracy',0,'Zapis nikogo nie ostrzeże.','Pacjentka jest w domu i nie wie, że grozi jej niebezpieczeństwo.'],
+     ['Powtarzam wynik na głos i od razu mówię lekarzowi',1,'Tak.','Lekarz ocenia wynik i ustala, kto zadzwoni do pacjentki. Zapisz, komu i o której go podano.'],
+     ['Proszę laboratorium o przesłanie wyniku na piśmie',0,'To zabierze czas.','Wynik na piśmie i tak przyjdzie. Działać trzeba już po telefonie.']]},
+ {q:'Diagnostka mówi szybko przez telefon: „Potas osiem i dwa u pana Kowalskiego”. Co robisz najpierw?',
+  o:[['Powtarzam wynik na głos i pytam o numer PESEL',1,'Tak.','Osiem i dwa czy dwa i osiem? I który pan Kowalski? To kilka sekund. Potem od razu do lekarza.'],['Biegnę z tym od razu do lekarza dyżurnego',0,'Pośpiech jest dobry, ale najpierw kilka sekund na powtórzenie.','Pomylony pacjent lub liczba może zaszkodzić dwóm osobom.'],['Zapisuję i sprawdzę później w programie',0,'„Później” może być za późno.','Program nie zawsze wyróżnia wyniki krytyczne.']]},
+ {q:'Lekarz jest przy ciężko chorym pacjencie. Masz dla niego wynik krytyczny innej osoby. Co robisz?',
+  o:[['Zostawiam kartkę na jego biurku',0,'Może ją zobaczyć za kilka godzin.','Kartka nie powie, że sprawa jest pilna.'],['Czekam, aż skończy',0,'Nie wiesz, ile to potrwa.','Wynik krytyczny wymaga decyzji teraz.'],['Mówię jednym zdaniem, o co chodzi, albo dzwonię do drugiego lekarza',1,'Tak.','„Wynik krytyczny, potrzebna decyzja teraz”. Lekarz wybierze, kto się tym zajmie.']]},
+ {q:'Pacjent z dodatnim posiewem krwi mówi przez telefon: „Czuję się lepiej, przyjdę za kilka dni”. Co odpowiadasz?',
+  o:[['„Dobrze, ale proszę mierzyć gorączkę”',0,'Lek przeciwgorączkowy może ukryć pogorszenie.','Wynik nadal jest groźny.'],['„Wynik jest pilny. Proszę się nie rozłączać, daję lekarza”',1,'Tak.','Lekarz mówi, kiedy pacjent ma wrócić. Przy podejrzeniu sepsy: od razu.'],['„Proszę zgłosić się do lekarza rodzinnego”',0,'To odkłada pomoc.','Szpital zna wynik, więc szpital mówi, co robić.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',LE='lekarz kierujący oddziałem',LA='kierownik laboratorium',IT='osoba odpowiedzialna za system informatyczny';
+const CH=[['Czy wiemy, jakie wyniki laboratorium uznaje za krytyczne?',LA],['Czy laboratorium ma numer, który ktoś odbierze także w nocy?',LE],['Czy zapisujemy, kto odebrał wynik i komu go przekazał?',OD],['Czy wynik przez telefon zawsze powtarzamy na głos?',OD],['Czy wiadomo, kto odbiera wyniki pacjentów, którzy już wyszli?',LE],['Czy program wyraźnie pokazuje nowe wyniki krytyczne?',IT]];
+
+// Ćwiczenie. f: 0 zapis, 1 sztafeta, 2 rozmowa. p = zapytane, r = powtórzono, x = ostatnie; j = krok sztafety, o = odpowiedź, m = minuty; n = rozmowa
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y=36)=>`<rect x="45" y="${y-22}" width="320" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(n,ile,o,y=312)=>Array.from({length:ile},(_,i)=>`<circle cx="${205-(ile-1)*16+i*32}" cy="${y}" r="9" fill="${i<n||(i===n&&o)?k:'#fff'}" stroke="${k}" stroke-width="3.5"/>`).join('');
+const karty=(l,z)=>l.map(([n,a,b,c],i)=>`<g transform="translate(208 ${22+i*76})"><rect width="182" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(91,26,a,15)}${T(91,51,z[n]?c:b,19,z[n]?TE:CZ)}</g>`).join('');
+const osoba=(x,y,n,{bl=0,w=0,wl='#5a3b24',s=1}={})=>`<g transform="translate(${x} ${y}) scale(${s})" ${bl?'opacity=".38"':''}><path d="M-56 76V52Q-56 22 -24 20H24Q56 22 56 52V76Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-8" r="28" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M-28 -12Q-24 -38 0 -38T28 -12Q14 -24 0 -24T-28 -12Z" fill="${wl}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -8h0.1M9 -8h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 6H7" stroke="${k}" stroke-width="3" stroke-linecap="round"/>${T(0,58,n,24)}${w?wir(-38,56,.9)+wir(36,46,.75)+wir(38,66,.6):''}</g>`;
+const wir=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -11V11M-11 0H11M-8 -8L8 8M8 -8L-8 8" stroke="${CZ}" stroke-width="3" stroke-linecap="round"/><circle r="6.5" fill="${CZ}"/></g>`;
+const PY={kto:['Kto dzwoni i jaki numer?','Laboratorium, wewn. 214','Dobrze. Teraz możesz oddzwonić, gdy lekarz będzie miał pytania.'],dat:['Jaka data urodzenia?','ur. 4.03.2004','Dobrze. Nazwisko to za mało. Nowaków może być kilkoro.'],wyn:['Co dokładnie wyszło?','posiew krwi: meningokoki','Dobrze. Słowo „dodatni” nie mówi, jak bardzo to pilne. Meningokoki we krwi to stan nagły.']},PN=Object.keys(PY);
+const kop=(x,y)=>`<g transform="translate(${x} ${y})"><rect x="-27" y="-18" width="54" height="36" rx="4" fill="#fff" stroke="${CZ}" stroke-width="4.5"/><path d="M-25 -15L0 6L25 -15" stroke="${CZ}" stroke-width="4" fill="none" stroke-linejoin="round"/></g>`;
+const zap=s=>{return rama(330,`Rozmowa z laboratorium i kartka. A. Nowak, ${s.p.includes('dat')?(s.r?'urodzona 14 marca 2004':'urodzona 4 marca 2004'):'data urodzenia nieznana'}. Wynik: ${s.p.includes('wyn')?PY.wyn[1]:'dodatni'}. Dzwoni: ${s.p.includes('kto')?PY.kto[1]:'nieznany numer'}. ${s.r?'Wszystko powtórzone na głos.':''}`,
+`<path d="M24 22H386V84H86L52 106L58 84H24Z" fill="#fff" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>${T(205,48,s.r?'„Czternasty marca, nie czwarty.':'„Tu laboratorium. Pani Nowak,',17)}${T(205,71,s.r?'Teraz wszystko się zgadza”':'posiew krwi dodatni”',17)}
+<g transform="rotate(-1 205 215)"><rect x="52" y="116" width="306" height="196" rx="4" fill="#fff8c9" stroke="${k}" stroke-width="5"/>${[['Pacjentka:','A. Nowak',1],['',s.p.includes('dat')?(s.r?'ur. 14.03.2004':'ur. 4.03.2004'):'ur. ?',s.p.includes('dat')],['Wynik:',s.p.includes('wyn')?'krew: meningokoki':'„dodatni”',s.p.includes('wyn')],['Dzwoni:',s.p.includes('kto')?'lab., wewn. 214':'?',s.p.includes('kto')],['Godzina:','14:20',1]].map(([a,b,d],i)=>`${T(70,148+i*36,a,16,k,'start')}${s.r&&i===1?`<rect x="154" y="${128+i*36}" width="150" height="29" rx="6" fill="#d5eceb"/>`:''}${T(162,148+i*36,b,18,d?(s.r&&i===1?TE:k):CZ,'start')}`).join('')}</g>`)};
+// sztafeta: opis, odpowiedzi, trafna, minuty po dobrej i złej, komentarze
+const SZ=[
+ ['Masz sprawdzony wynik na kartce. Lekarka dyżurna jest u innego pacjenta.',['Kładę kartkę na jej biurku','Podchodzę: „Wynik krytyczny, decyzja teraz”'],1,5,360,['Minęło sześć godzin. Kartkę przykryły inne papiery.','Dobrze. Jedno zdanie wystarczyło. Lekarka już wie.']],
+ ['Lekarka zna wynik. Pacjentka od wczoraj jest w domu.',['Ustalamy: lekarka dzwoni do niej teraz','Lekarka dopisuje wynik do karty'],0,5,720,['Dobrze. Jedna osoba, z nazwiska, robi to teraz.','Karta jest pełna. Minęło pół doby, a pacjentka nadal nic nie wie.']],
+ ['Pacjentka nie odbiera telefonu.',['Spróbujemy jutro rano','Dzwonimy do siostry z dokumentacji'],1,10,900,['Do rana jej stan mógł się bardzo pogorszyć.','Dobrze. Siostra jest obok i podaje telefon. Gdyby nikt nie odbierał: 112, adres i słowa, że życie pacjentki może być zagrożone.']]];
+const czas=m=>m<60?m+' min':(m-m%60)/60+' godz.'+(m%60?' '+m%60+' min':'');
+const ile=s=>s.m+(s.o===null?0:s.o===SZ[s.j][2]?SZ[s.j][3]:SZ[s.j][4]);
+const szt=s=>{const S3=SZ[s.j],ok=s.o===S3[2],g=s.o===null?s.j:ok?Math.min(s.j+1,3):s.j,po=[0,1,1,2][g],m=ile(s),zle=s.o!==null&&!ok;
+ return rama(330,`Droga wyniku: Ty, lekarka, pacjentka. Wynik jest teraz ${['u Ciebie','u lekarki','u pacjentki'][po]}. Od telefonu z laboratorium minęło ${czas(m)}.`,
+`<rect x="105" y="20" width="200" height="44" rx="22" fill="${zle?CZ:TE}"/>${T(205,49,'minęło: '+czas(m),18,'#fff')}
+${[0,1].map(i=>`<path d="M${122+i*136} 216H${152+i*136}" stroke="${po>i?TE:'#9fb0b7'}" stroke-width="6" stroke-linecap="round" ${po>i?'':'stroke-dasharray="4 11"'}/>`).join('')}
+${[['Ty','#5a3b24'],['lekarka','#b9c0c4'],['pacjentka','#1f2a30']].map(([a,w],i)=>`${osoba(70+i*136,204,'',{s:.86,wl:w})}${T(70+i*136,302,a,17,po===i?k:'#56656c')}`).join('')}
+${zle?`<g opacity=".9">${kop(70+po*136,134)}</g>${T(70+po*136,104,'leży',17,CZ)}`:kop(70+po*136,134)}`)};
+// rozmowa: wypowiedź, odpowiedzi, trafna, komentarze
+const RP=[
+ [['„Po paracetamolu trochę','lepiej. Mogę przyjść','w poniedziałek?”'],['„Proszę wrócić do szpitala teraz”','„Dobrze, byle w tym tygodniu”'],0,['Dobrze. Lepsze samopoczucie nie odwołuje wyniku. Zapytaj teraz o senność, plamki i oddech. Nie może prowadzić ani jechać sama.','Paracetamol obniża gorączkę, ale nie leczy zakażenia. Meningokoki mogą szybko zagrozić życiu.']],
+ [['„Jestem bardzo senna.','Mam fioletowe plamki','na nogach”'],['„Proszę przyjechać samochodem”','„Wzywamy 112. Nie zostaje pani sama”'],1,['Nie samochodem, nawet gdy prowadzi ktoś inny. Jej stan może się szybko pogorszyć.','Dobrze. Senność i takie plamki to objawy alarmowe. Zostań na linii. Druga osoba dzwoni pod 112, podaje adres i mówi lekarce.']],
+ [['„Mieszkam z koleżanką.','Czy jej coś grozi?”'],['„Raczej nie, proszę się nie martwić”','„Lekarz to sprawdzi. Jak ona się nazywa?”'],1,['Tego nie wiadomo. Osoby, które razem mieszkają, mogą potrzebować leku ochronnego.','Dobrze. Zapisz też siostrę. Lekarz ustali, kto potrzebuje leku. Gorączka, senność lub plamki u którejś z nich? Od razu SOR albo 112.']]];
+const rop=s=>{const R=RP[s.n];return rama(310,`Rozmowa ${s.n+1} z 3. Pacjentka mówi: ${R[0].join(' ')}`,`${osoba(92,212,'',{s:1.15,wl:'#1f2a30'})}<rect x="118" y="178" width="18" height="42" rx="5" fill="${k}" transform="rotate(12 127 199)"/><path d="M146 28H384V${64+R[0].length*25}H196L160 ${92+R[0].length*25}L166 ${64+R[0].length*25}H146Z" fill="#fff" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>${R[0].map((q,i)=>T(265,62+i*25,q,18)).join('')}
+${s.n===1?`<path d="M250 210V292M300 210V292" stroke="${k}" stroke-width="35" stroke-linecap="round"/><path d="M250 210V292M300 210V292" stroke="${SK}" stroke-width="26" stroke-linecap="round"/>${[[246,214],[255,232],[245,250],[256,266],[296,220],[305,240],[295,258],[304,276]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4" fill="#6b2f7a"/>`).join('')}`:s.n===2?osoba(300,212,'?',{s:1,wl:'#b06a2c'}):`<rect x="246" y="196" width="104" height="72" rx="8" fill="#fff" stroke="${k}" stroke-width="4.5"/>${T(298,226,'para-',17)}${T(298,248,'cetamol',17)}`}`)};
+const sim={start:()=>({f:0,p:[],r:0,x:'',j:0,o:null,m:0,n:0}),
+act(s,t){
+ if(s.f===0){if(PY[t]){if(!s.p.includes(t))s.p=[...s.p,t];s.x=t}else if(t==='pow'){if(s.p.length===3)s.r=1;s.x='pow'}else if(t==='dal'&&s.r){s.f=1;s.x=''}}
+ else if(s.f===1){const ok=s.o===SZ[s.j][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok){s.m=ile(s);s.o=null;if(s.j<2)s.j++;else s.f=2}}
+ else{const ok=s.o===RP[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=rama(300,'Laboratorium przekazuje wynik lekarzowi. Dalej strzałka się urywa. Pacjentka w domu nie wie o wyniku.',`${osoba(70,176,'',{s:.86,wl:'#b9c0c4'})}${T(70,274,'laboratorium',15.5)}${osoba(206,176,'',{s:.86,wl:'#5a3b24'})}${T(206,274,'SOR',17)}${osoba(342,176,'',{s:.86,wl:'#1f2a30'})}${T(342,274,'pacjentka',17)}<path d="M122 188H152" stroke="${TE}" stroke-width="6" stroke-linecap="round"/><path d="M258 188H290" stroke="${CZ}" stroke-width="6" stroke-linecap="round" stroke-dasharray="3 12"/>${kop(206,104)}${T(342,112,'?',46,CZ)}${T(205,46,'Wynik utknął na SOR',19)}`);
+ const f=s.f,S3=SZ[s.j],R=RP[s.n],ok=f===1?s.o===S3[2]:s.o===R[2],m=ile(s);
+ $('pic1').innerHTML=f===0?zap(s):f===1?szt(s):rop(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?'Dzwoni laboratorium':f===1?'Kto teraz wie o wyniku?':'Pacjentka jest przy telefonie';
+ $('opis').textContent=f===0?'Usłyszałaś lub usłyszałeś tylko tyle. Zapytaj o to, czego brakuje, i powtórz całość.':f===1?S3[0]:'Lekarka zdecydowała: pacjentka ma wrócić teraz. Prosi, żeby jej to przekazać. Co odpowiadasz?';
+ if(f===0){w(1,'Zapisane',s.p.length+' z 3',s.p.length===3?'g':'');w(2,'Powtórzone na głos',s.r?'tak':'nie',s.r?'g':'b')}
+ else if(f===1){w(1,'Od telefonu',czas(m),s.o!==null&&!ok?'b':'');w(2,'Kontakt z pacjentką',s.j===2&&ok?'jest':'nie ma',s.j===2&&ok?'g':'b')}
+ else{w(1,'Rozmowa',s.n+1+' z 3');w(2,'Twoja odpowiedź',s.o===null?'?':ok?'dobra':'do zmiany',s.o===null?'':ok?'g':'b')}
+ $('kom').textContent=f===0?(s.x==='pow'?(s.r?'Pomyłka wykryta: czternasty, a nie czwarty marca. Poprawkę też powtarzasz na głos. Bez tego można by szukać innej osoby.':'Za wcześnie. Na kartce nadal czegoś brakuje.'):s.x?PY[s.x][2]:'Kartka jest prawie pusta.')
+  :s.o===null?'Co robisz?':(f===1?S3[5]:R[3])[s.o]+(f===2&&ok&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?(s.r?'':PN.map(n=>B(n,PY[n][0],s.p.includes(n))).join('')+B('pow','Powtarzam wszystko na głos')):s.o!==null?'':(f===1?S3:R)[1].map((x,i)=>B('o'+i,x)).join(''));
+ pokaz('ctl','');
+ pokaz('dalej',f===0?(s.r?'<button class="go" data-t="dal">Podaj wynik dalej</button>':''):s.o===null?'':!ok?'<button class="go" data-t="cof">Zrób to inaczej</button>':f===1?`<button class="go" data-t="nast">${s.j<2?'Dalej':'Porozmawiaj z pacjentką'}</button>`:s.n<2?'<button class="go" data-t="nast">Dalej</button>':'');
+ $('reset').hidden=!f&&!s.x}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

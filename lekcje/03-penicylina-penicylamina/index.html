@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o wpisie uczulenia</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o uczuleniu na penicylinę zapisanym jako uczulenie na penicylaminę. Uczestnik wpisuje uczulenie do ćwiczebnego programu, widzi skutek na innym oddziale, włącza zabezpieczenia, rozwiązuje krótki test i sprawdza własny oddział. Miętowe tło, karta uczuleń i pięć kroków u góry. Szkolenie, e-learning, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja: kolor i ćwiczebny program */
+:root{--air:#93d8c3}
+.karta{background:var(--card);border:3px solid var(--line);border-radius:14px;overflow:hidden}
+.karta header{background:var(--btn);color:var(--btnt);padding:10px 16px;font-weight:600}
+.karta dl{margin:0;padding:4px 16px 16px}.karta dt{font-size:15px;margin-top:12px}.karta dd{margin:0;font:700 30px/1.1 "Barlow Semi Condensed","Arial Narrow",sans-serif;overflow-wrap:anywhere}
+.karta dd small{display:block;font:500 16px/1.35 Barlow,sans-serif;margin-top:4px}
+.prog{padding:14px 16px 16px}.prog label{font-weight:600;display:block}
+.prog input{font:600 19px/1.3 Barlow,sans-serif;width:100%;min-height:50px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:8px 12px;margin-top:6px}
+.szyb{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.szyb button{background:var(--soft);border:2px solid transparent;border-radius:999px;padding:6px 16px}.szyb button[aria-pressed=true]{border-color:var(--line)}
+.wyn{display:grid;gap:8px;margin-top:12px}.wyn button{text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:9px 14px}.wyn small{display:block;font-weight:500;font-size:15px}
+.stan{border-radius:10px;padding:14px 16px;margin-top:12px;font-weight:500;background:var(--soft)}.stan b{display:block;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.stan.stop{background:var(--bad);color:var(--ld3)}
+.slowa{display:grid;gap:4px;margin:18px 0 0;font:700 clamp(38px,11vw,84px)/1.05 "Barlow Semi Condensed","Arial Narrow",sans-serif}.slowa mark{background:var(--ink);color:var(--air);border-radius:8px;padding:0 .08em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff;--ld3:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#114539;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20;--ld3:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#114539;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20;--ld3:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='03',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Uczulenie było w&nbsp;dokumentacji. Na zły lek</h1>
+      <p>Osoba mieszkająca w&nbsp;domu opieki ma zakażenie. Wiadomo, że jest uczulona na penicylinę. W&nbsp;dokumentacji lekarza rodzinnego ktoś zapisał jednak inną, bardzo podobną nazwę.</p>
+      <p>Teraz ma dostać antybiotyk z&nbsp;grupy penicylin.</p>
+    </div>
+    <div class="karta" role="img" aria-label="Dokumentacja pacjenta. Uczulenia: penicylamina. Zlecenie: penicylina.">
+      <header>Dokumentacja pacjenta</header>
+      <dl><dt>Uczulenia</dt><dd>penicylamina</dd><dt>Nowe zlecenie</dt><dd>penicylina<small>powód: zakażenie</small></dd></dl>
+    </div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Widzisz taki wpis. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Wpisz uczulenie samodzielnie</button></div>
+    <p class="note">To prawdziwe zdarzenie z&nbsp;alertu NHS z&nbsp;2025 roku. Karta na rysunku jest uproszczona. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz lub farmaceuta.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Wpis</li><li>Zlecenie</li><li>Zabezpieczenia</li></ol>
+    <div class="two top">
+      <div>
+        <p id="opis" style="margin-top:0"></p>
+        <div class="fb" id="kom" aria-live="polite"></div>
+        <div class="dal" id="dalej"></div>
+      </div>
+      <div class="karta">
+        <header id="pas"></header>
+        <div class="prog" id="p0">
+          <label for="szuk">Na co pacjentka jest uczulona?</label>
+          <input id="szuk" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="wpisz początek nazwy">
+          <div class="szyb"><button data-t="wpisz">Wpisz „penicyl”</button><button data-t="grupy" id="bg">Szukaj w&nbsp;grupach leków</button></div>
+          <div class="wyn" id="wyn"></div>
+        </div>
+        <div class="prog" id="p1"><div id="rek"></div></div>
+        <div class="prog ctl" id="p2"></div>
+      </div>
+    </div>
+    <button class="link" id="reset" style="margin-top:14px">Zacznij ćwiczenie od nowa</button>
+  </div></div>
+  <div class="in"><p style="margin:0">Pacjentka i&nbsp;program są wymyślone. Alert opisuje dwa sposoby wyszukiwania, które prowadzą do tej pomyłki. Ćwiczenie pokazuje pierwszy z&nbsp;nich. Programy w&nbsp;polskich szpitalach mogą działać inaczej, więc sprawdź swój.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Dwie litery zmieniają antybiotyk w&nbsp;zupełnie inny lek</h2>
+    <div class="slowa" role="img" aria-label="penicylina, penicylamina: różnią się literami a i m"><span>penicylina</span><span>penicyl<mark>am</mark>ina</span></div>
+    <p>Penicylina to cała grupa antybiotyków. Penicylamina to jeden lek, który nie jest antybiotykiem. Stosuje się go między innymi w&nbsp;chorobie Wilsona i&nbsp;ciężkim reumatoidalnym zapaleniu stawów.</p>
+    <p>W&nbsp;opisanym zdarzeniu osoba dostała penicylinę, miała reakcję anafilaktyczną i&nbsp;zmarła.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>Lista bez właściwej nazwy</h3><p>Gdy program szuka tylko w&nbsp;nazwach leków, penicyliny tam nie ma, bo to nazwa grupy. Po wpisaniu początku słowa zostaje jedna pozycja: penicylamina.</p></div>
+      <div><h3>Alfabet podsuwa złą nazwę</h3><p>Gdy program pokazuje leki i&nbsp;grupy razem, penicylamina stoi na liście nad penicyliną.</p></div>
+      <div><h3>Wpis wygląda na kompletny</h3><p>Pole „uczulenia” jest wypełnione, a&nbsp;nazwa brzmi znajomo. Nic nie wskazuje na błąd.</p></div>
+      <div><h3>Błąd wędruje dalej</h3><p>Dokumentację czytają kolejne placówki. Pomyłka z&nbsp;jednego miejsca może trafić do wszystkich następnych.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>315</b>takich zgłoszeń znaleziono w&nbsp;brytyjskich systemach za lata 2021-2023. Zaliczono je do tego problemu po przeglądzie klinicznym.</div>
+    <div><b>1</b>osoba zmarła. Pozostałe zdarzenia oceniono jako niską szkodę lub jej brak, bo personel zauważył pomyłkę w&nbsp;porę. Wśród zgłoszeń były jednak także wysypka, obrzęk naczynioruchowy i&nbsp;anafilaksja.</div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Druga strona: uczulenie, którego nie ma</h2>
+    <p>Według alertu w&nbsp;Wielkiej Brytanii około 6% osób ma w&nbsp;dokumentacji uczulenie na penicylinę, ale nawet 90-95% tych wpisów może być nieprawdziwych. Część pacjentów miała na przykład nudności, a&nbsp;nie reakcję alergiczną. Dostają potem inne antybiotyki, co może oznaczać słabsze leczenie ciężkich zakażeń i&nbsp;dłuższy pobyt.</p>
+    <p>Dlatego sama nazwa nie wystarczy. Zapisz też, co się wtedy stało. Wpisu nie usuwaj na własną rękę: zmianę musi poprzedzić ocena kliniczna. <strong>Do czasu tej oceny traktuj uczulenie na penicylinę jak prawdziwe.</strong></p>
+    <div class="pl" style="margin-bottom:18px"><h3>Antybiotyk już podany osobie uczulonej?</h3><p>Przerwij podawanie i&nbsp;od razu wołaj lekarza, nawet gdy pacjent czuje się dobrze. Lek płynie do żyły? Nie przepłukuj i&nbsp;nie usuwaj wkłucia, bo może być potrzebne do leczenia. Duszność, obrzęk twarzy lub języka, nagła wysypka, omdlenie? To może być anafilaksja. Wezwij zespół reanimacyjny, poza szpitalem 112, i&nbsp;działaj według szpitalnej procedury. Zostań przy pacjencie. Nie reaguje i&nbsp;nie oddycha prawidłowo? Zacznij resuscytację, a&nbsp;ktoś inny wzywa pomoc. Nie ma nikogo obok? Najpierw zadzwoń, włącz głośnik i&nbsp;od razu zacznij. To nasza rada, a&nbsp;nie treść alertu.</p></div><div class="pl"><h3>W&nbsp;Polsce</h3><p>Penicylaminę zarejestrowano u&nbsp;nas pod nazwą Cuprenil. Po polsku obie nazwy zaczynają się tak samo i&nbsp;w&nbsp;alfabecie penicylamina też stoi wyżej. Charakterystyka tego leku ostrzega, że osoby z&nbsp;nadwrażliwością na penicylinę mogą być uczulone także na penicylaminę. To kolejny powód, żeby taki wpis wyjaśnić, a&nbsp;nie po prostu skasować.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Końcówka</b>przeczytaj nazwę do ostatniej litery</li><li><b>Grupa</b>penicylin szukaj w&nbsp;grupach leków</li><li><b>Objawy</b>zapytaj i&nbsp;zapisz, co się wtedy stało</li><li><b>Zdziwienie</b>widzisz „penicylamina”? Od razu powiedz lekarzowi</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Przypadek, liczby, przyczyny i&nbsp;zalecenia: <a href="https://www.england.nhs.uk/2025/11/harm-from-incorrect-recording-of-penicillin-allergy-as-penicillamine-allergy/">alert NatPSA/2025/006/NHSPS z&nbsp;20 listopada 2025</a> (<a href="https://www.nss.nhs.scot/media/6391/natpsa-2025-006-nhsps.pdf">kopia PDF na stronie NHS Scotland</a>). Polska nazwa handlowa i&nbsp;nadwrażliwość krzyżowa: <a href="https://gdziepolek.blob.core.windows.net/product-documents/doc192340/cuprenil-dokument.pdf">charakterystyka produktu leczniczego Cuprenil</a>, wersja z&nbsp;12 kwietnia 2022.</p>
+    <p>Alert opisuje programy anglojęzyczne. To, że po polsku kolejność alfabetyczna jest taka sama, oraz opis pola, które „wygląda na kompletne”, to nasze obserwacje.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz lub farmaceuta. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="lekarz lub farmaceuta" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'03',lista:'Uczulenie na penicylinę i penicylaminę: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: wpiszcie „penicyl” i „penicil” w waszym programie.',
+odprawa:`W Wielkiej Brytanii zmarła osoba uczulona na penicylinę. W dokumentacji miała wpisane uczulenie na penicylaminę. To zupełnie inny lek, a różnią się tylko dwiema literami.
+
+Dlatego dziś trzy prośby:
+1. Uczulenia na penicylinę szukamy w grupach leków i czytamy nazwę do końca.
+2. Pytamy pacjenta, co się stało po leku, i to zapisujemy.
+3. Kto zobaczy w uczuleniach „penicylamina”, od razu mówi o tym lekarzowi, zanim pacjent dostanie antybiotyk.
+
+Antybiotyk już podany osobie uczulonej? Przerywamy, nie przepłukujemy, zostawiamy wkłucie i od razu wołamy lekarza. Przy duszności, obrzęku lub omdleniu wzywamy zespół reanimacyjny, poza szpitalem 112.
+
+Niczego nie kasujemy sami. Wpis wyjaśnia lekarz.`};
+const QS=[
+ {o:[['Podaję lek, bo program nie pokazał ostrzeżenia',0,'Brak ostrzeżenia nie znaczy, że jest bezpiecznie.','Program porównuje zlecenie z tym, co ktoś wpisał. Przy błędnym wpisie ostrzeżenia może nie być.'],
+     ['Nie podaję i od razu wyjaśniam wpis z lekarzem',1,'Tak.','Lekarz zdecyduje o leczeniu, żeby pacjent nie czekał na antybiotyk. W opisanym zdarzeniu penicylina została podana i doszło do śmiertelnej reakcji.'],
+     ['Podaję lek, bo penicylamina to coś innego niż penicylina',0,'To prawda, że to inny lek.','Taki wpis bardzo często jest jednak pomyłką. Uczulenie na samą penicylaminę może mieć tylko mniejszość tych osób.']]},
+ {q:'W polu „uczulenia” wpisujesz „penicyl”. Program pokazuje tylko jedną pozycję: penicylamina. Co robisz?',
+  o:[['Wybieram ją, to pewnie pełna nazwa penicyliny',0,'Nie.','To inny lek. Po takim wpisie program może nie ostrzec przed penicyliną.'],['Zostawiam puste pole i dopisuję uczulenie w uwagach',0,'To ryzykowne.','Puste pole wygląda jak brak uczuleń. Jeśli nie możesz znaleźć właściwej pozycji, zapytaj farmaceutę lub osobę od systemu.'],['Szukam penicylin w grupach leków',1,'Tak.','Penicylina to nazwa grupy, dlatego może jej nie być wśród nazw pojedynczych leków.']]},
+ {q:'Przyjmujesz pacjenta. W dokumentacji ma uczulenie na penicylaminę. Co z tego wynika?',
+  o:[['To na pewno pomyłka, więc usuwam wpis',0,'Za szybko.','Część pacjentów może naprawdę być uczulona na penicylaminę. Zmianę musi poprzedzić ocena kliniczna.'],['Może chodzić o penicylinę, więc pytam i zgłaszam lekarzowi',1,'Tak.','Alert zaleca sprawdzać i poprawiać wpisy o uczuleniach przy przyjęciu i przy wypisie.'],['Penicylinę można podać bez obaw',0,'Nie.','W opisanym zdarzeniu penicylina zlecona przy takim wpisie doprowadziła do śmierci.']]},
+ {q:'Pacjentka mówi: „Mam uczulenie na penicylinę, było mi po niej niedobrze”. Co robisz z tą informacją?',
+  o:[['Zapisuję lek i objaw, a ocenę zostawiam lekarzowi',1,'Tak.','Same nudności mogą oznaczać nietolerancję, a nie uczulenie. Rozstrzyga to lekarz, a do tego potrzebuje zapisanego objawu.'],['Zapisuję samo „uczulenie na penicylinę”',0,'To za mało.','Niepotrzebny wpis też może szkodzić: pacjentka może dostawać inne, gorzej działające antybiotyki.'],['Nic nie zapisuję, bo to nie jest uczulenie',0,'Nie.','Tego nie rozstrzyga się przy przyjęciu. Zapisz, co powiedziała, i przekaż lekarzowi.']]}];
+const IT='osoba odpowiedzialna za system informatyczny',KO='kierownictwo oddziału',AP='apteka szpitalna';
+const CH=[['Czy po wpisaniu „penicyl” i „penicil” nasz program pokazuje także penicyliny, a nie tylko penicylaminę?',IT],['Czy program pyta o potwierdzenie, gdy ktoś wybiera uczulenie na penicylaminę?',IT],['Czy ktoś sprawdził, którzy pacjenci mają u nas wpisane uczulenie na penicylaminę?',AP],['Czy przy przyjęciu i przy wypisie czytamy z pacjentem wpis o uczuleniu?',KO],['Czy zapisujemy, co się stało po leku, a nie tylko jego nazwę?',KO],['Czy wiadomo, kto poprawia błędny wpis i kto zawiadamia o tym lekarza rodzinnego?',KO]];
+
+// Ćwiczenie. f = etap (0 wpis, 1 zlecenie, 2 zabezpieczenia), t = wpisany tekst, g = szukanie w grupach, w = wybrany wpis, pyt = pytanie kontrolne, z = włączone zabezpieczenia
+const LEKI=['Amoksycylina','Ampicylina','Diklofenak','Ibuprofen','Metamizol','Morfina','Paracetamol','Penicylamina','Pentoksyfilina','Perindopryl','Tramadol'],GRUPY=['Cefalosporyny','Makrolidy','Niesteroidowe leki przeciwzapalne','Opioidy','Penicyliny','Sulfonamidy'];
+const PCN=['Penicyliny'],JEDEN=['Amoksycylina','Ampicylina'],ZAB={lista:['Wyszukiwarka pokazuje też grupy leków, na górze listy'],pytanie:['Pytanie kontrolne przy wyborze penicylaminy'],odczyt:['Czytanie wpisu z pacjentką przy przyjęciu']};
+const sim={start:()=>({f:0,t:'',g:0,w:null,pyt:0,zl:0,z:{lista:0,pytanie:0,odczyt:0},byl:0}),
+act(s,t){
+ if(t==='wpisz')s.t='penicyl';
+ else if(t==='grupy')s.g=s.g?0:1;
+ else if(t.startsWith('w:')){const n=t.slice(2);if(n==='Penicylamina'&&s.z.pytanie&&!s.pyt)s.pyt=1;else{s.w=n;s.pyt=0;s.f=1;s.zl=0}}
+ else if(t==='cofnij')s.pyt=0;
+ else if(t==='zlec'){s.zl=1;s.byl=1}
+ else if(t==='zab')s.f=2;
+ else if(t==='znow'){s.f=0;s.t='';s.g=0;s.w=null;s.zl=0;s.pyt=0}
+ else if(s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ const zle=s.w==='Penicylamina',dobrze=PCN.includes(s.w),ile=Object.values(s.z).filter(Boolean).length;
+ $('tyt').textContent=['Pacjentka mówi: „Jestem uczulona na penicylinę”','Kilka tygodni później, inny oddział','Co zatrzyma tę pomyłkę następnym razem?'][s.f];
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=s.f);i===s.f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('pas').textContent=['Nowy wpis: uczulenia','Zlecenie leku','Ustawienia i zwyczaje'][s.f];
+ [0,1,2].forEach(i=>$('p'+i).hidden=i!==s.f);
+ $('opis').textContent=['Dodaj ten wpis do jej dokumentacji. Wpisz początek nazwy albo użyj przycisku pod polem.',
+  'Pacjentka wraca do szpitala z zakażeniem. Ktoś, kto jej nie zna, zleca antybiotyk z grupy penicylin. Patrzy tylko na to, co mówi program.',
+  'Włącz jedno lub kilka zabezpieczeń, a potem spróbuj jeszcze raz popełnić ten sam błąd.'][s.f];
+ // Etap 1: wyszukiwarka
+ if($('szuk').value!==s.t)$('szuk').value=s.t;
+ $('bg').setAttribute('aria-pressed',!!s.g);$('bg').hidden=!!s.z.lista;
+ const q=s.t.trim().toLowerCase(),pas=l=>l.filter(x=>x.toLowerCase().startsWith(q)||(q.length>6&&x==='Penicyliny'&&'penicylina'.startsWith(q))),W=!q?[]:s.z.lista?[...pas(GRUPY).map(x=>[x,'grupa leków']),...pas(LEKI).map(x=>[x,'lek'])]:s.g?pas(GRUPY).map(x=>[x,'grupa leków']):pas(LEKI).map(x=>[x,'lek']);
+ $('wyn').innerHTML=s.pyt?`<div class="stan stop"><b>Penicylamina nie jest penicyliną</b>To lek stosowany między innymi w chorobie Wilsona, a nie antybiotyk. Czy pacjentka jest uczulona właśnie na niego?</div><button data-t="cofnij">Nie, wracam do listy</button><button data-t="w:Penicylamina">Tak, zapisz penicylaminę</button>`
+  :!q?`<p style="margin:4px 0 0">${s.g?'Szukasz w grupach leków.':s.z.lista?'Szukasz w grupach i w nazwach leków.':'Szukasz w nazwach leków.'}</p>`:W.length?W.map(([n,r])=>`<button data-t="w:${n}">${n}<small>${r}</small></button>`).join(''):`<div class="stan"><b>Brak wyników</b>${s.g?'W grupach leków nie ma takiej nazwy.':'Wśród nazw leków nie ma takiej pozycji.'}</div>`;
+ // Etap 2: zlecenie
+ const odcz=s.z.odczyt&&!dobrze;
+ $('rek').innerHTML=`<label>Uczulenia w dokumentacji</label><div class="stan" style="margin-top:6px"><b>${s.w||''}</b></div>`+(odcz?`<div class="stan"><b>Pomyłka wychwycona</b>Przy przyjęciu ktoś przeczytał pacjentce wpis. „Nie, ja jestem uczulona na penicylinę!” Lekarz wyjaśnia i poprawia dokumentację, zanim zleci antybiotyk.</div>`
+  :!s.zl?`<div class="wyn"><button data-t="zlec">Zleć antybiotyk z grupy penicylin</button></div>`:dobrze?`<div class="stan stop"><b>STOP: uczulenie na penicyliny</b>Program zatrzymał zlecenie. Lekarz wybiera inne leczenie.</div>`:`<div class="stan"><b>Zlecenie przyjęte</b>Brak ostrzeżeń.</div>`);
+ // Etap 3: zabezpieczenia
+ $('p2').innerHTML=Object.entries(ZAB).map(([k,[n]])=>`<button data-t="${k}" aria-pressed="${!!s.z[k]}">${n}<span>${s.z[k]?'włączone':'włącz'}</span></button>`).join('');
+ $('kom').textContent=s.f===0?(s.pyt?'Program zadał jedno pytanie. Tyle wystarczy, żeby się zatrzymać.':!q?(s.byl&&ile?'Zabezpieczenia działają. Spróbuj znów wybrać penicylaminę.':'Wystarczy kilka pierwszych liter, jak w prawdziwym programie.'):s.z.lista&&W.some(x=>x[0]==='Penicyliny')?'Teraz penicyliny widać od razu, nad penicylaminą.':s.z.lista?'Szukaj dalej: pacjentka mówiła o penicylinie.':s.g?(W.some(x=>x[0]==='Penicyliny')?'Jest. Penicyliny to grupa, więc trzeba ich szukać tutaj.':'Nie ma tu takiej grupy. Wpisz początek słowa „penicyliny”.'):W.length===1&&W[0][0]==='Penicylamina'?'Program znalazł tylko jedną pozycję. Czy to na pewno ta, o której mówiła pacjentka?':!W.length&&'penicylina'.startsWith(q)?'Penicyliny nie ma wśród nazw leków. Gdzie jeszcze można jej poszukać?':'Pacjentka mówiła o penicylinie. Szukaj dalej.')
+  :s.f===1?(odcz?'Zadziałał człowiek, który przeczytał wpis na głos, zamiast tylko go potwierdzić.':!s.zl?'Zleć lek i zobacz, co zrobi program.':zle?'Pole „uczulenia” było wypełnione, więc nikt niczego nie podejrzewał. Pacjentka zaraz dostanie lek, na który jest uczulona.':dobrze?'Dobry wpis zadziałał kilka tygodni później, u kogoś, kto nigdy nie rozmawiał z tą pacjentką. Teraz sprawdź, co by było po wyborze penicylaminy.':JEDEN.includes(s.w)?'To tylko jeden lek z grupy. Pacjentka mówiła o penicylinie, więc wpis powinien obejmować całą grupę. Ten program nie ostrzegł.':'Ten wpis nie ma nic wspólnego z tym, co powiedziała pacjentka. Program nie miał jak ostrzec.')
+  :ile===0?'Sama prośba „uważajcie” niczego tu nie zmieni. Wybierz coś, co działa także w pośpiechu.':ile===3?'Trzy zabezpieczenia naraz. Jeśli jedno zawiedzie, zostają jeszcze dwa.':'Dobrze. Alert zaleca łączyć zmiany w programie ze sprawdzaniem wpisów przez ludzi.';
+ $('dalej').innerHTML=s.f===1&&(s.zl||odcz)?`<button class="go" data-t="zab">${ile?'Zmień zabezpieczenia':'Pokaż zabezpieczenia'}</button><button class="link" data-t="znow">Wpisz jeszcze raz</button>`:s.f===2?`<button class="go" data-t="znow">Spróbuj jeszcze raz</button>`:''}};
+document.addEventListener('input',e=>{if(e.target.id==='szuk'){S.s.t=e.target.value;S.s.pyt=0;draw()}});
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

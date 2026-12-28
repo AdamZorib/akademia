@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o czujniku pulsoksymetru na złym miejscu</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o czujniku pulsoksymetru założonym w złym miejscu. Uczestnik mierzy saturację na palcu i uchu, dobiera czujniki dla dorosłego i niemowlęcia i poprawia wyposażenie oddziału. Krótki test i pytania o własny oddział. Oliwkowożółte tło, rysunki pacjenta, dłoni i monitora, pięć kroków u góry. Szkolenie, e-learning, saturacja, pielęgniarstwo, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#e4e06f}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .trzy{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}#wyb .trzy button{text-align:center;padding:11px 4px}
+#wyb b{display:block;font-weight:600;margin-top:4px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#45430c;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#45430c;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='21',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Na ekranie 96%. Czujnik jest na złym miejscu</h1>
+      <p>Pacjent ma zimne palce i&nbsp;pulsoksymetr nic nie pokazuje. Ktoś przekłada czujnik z&nbsp;palca na ucho. Pojawia się liczba: 96%.</p>
+      <p>Wszyscy oddychają z&nbsp;ulgą. Tylko pacjent oddycha coraz szybciej. Potrzebuje pomocy od razu, bez względu na liczbę.</p>
+      <p><strong>Czujnik na palec, założony na ucho, może pokazać wynik dużo wyższy albo dużo niższy od prawdziwego.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Inny pacjent rozmawia i&nbsp;oddycha spokojnie, ale żaden palec nie daje odczytu. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Zmierz saturację</button></div>
+    <p class="note">Przed tym ostrzega alert NHS z&nbsp;grudnia 2018 roku. Nie opisuje jednego pacjenta, więc scenę i&nbsp;wyniki ułożyliśmy sami. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz, najlepiej anestezjolog lub specjalista medycyny ratunkowej.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Zmierz</li><li>Dobierz czujnik</li><li>Zmień zasady</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunki są uproszczone, a&nbsp;wyniki przykładowe. Prawdziwe czujniki wyglądają różnie. O&nbsp;tym, gdzie wolno założyć dany czujnik, mówi jego instrukcja.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Zły czujnik nie milczy. Pokazuje liczbę</h2>
+    <div class="cmp">
+      <div><b>Tak się dobiera czujnik</b><div><i>palec: czujnik na palec</i><i>ucho: czujnik na ucho</i><i>dziecko: według masy ciała</i></div></div>
+      <div><b>Tak powstaje błąd</b><div><i class="x">z palca na ucho</i><i class="x">z ucha na palec</i><i class="x">dorosły na dziecko</i><i class="x">dziecięcy na dorosłego</i></div></div>
+    </div>
+    <p>Według alertu odczyt może być wtedy nawet o&nbsp;50% niższy albo o&nbsp;30% wyższy od prawdziwego. Nie da się go przeliczyć, bo nie wiadomo, w&nbsp;którą stronę się myli.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Jest liczba, więc jest dobrze”</h3><p>Zawyżony wynik uspokaja, choć pacjent się pogarsza. Trafia też do punktacji, która ma to pogorszenie wykryć.</p></div>
+      <div><h3>„Z&nbsp;palca nie idzie, to na ucho”</h3><p>Większość ankietowanych przełożyłaby czujnik na ucho lub inną kończynę. To odruch, a&nbsp;nie niedbalstwo: przecież na uchu też się mierzy. Tyle że innym czujnikiem.</p></div>
+      <div><h3>Czujnik nic nie podpowiada</h3><p>Po wyjęciu z&nbsp;opakowania nie ma na nim łatwo widocznej podpowiedzi, gdzie go założyć.</p></div>
+      <div><h3>„Niski? Pewnie źle leży”</h3><p>Zaniżony wynik może skłonić do niepotrzebnych działań. Prawdziwy niski wynik łatwo jednak zlekceważyć. Dlatego niski wynik traktuj poważnie, także gdy pacjent wygląda dobrze.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>80%</b>ankietowanych założyłoby czujnik z&nbsp;palca gdzie indziej, na ucho lub inną kończynę, gdyby palec nie dawał odczytu. Pytano 81 osób z&nbsp;12 brytyjskich placówek, więc to mała grupa.</div>
+    <div><b>0</b>zgłoszeń znaleziono w&nbsp;rejestrze zdarzeń NHS. To nie dowód, że problemu nie ma. Kto nie wie, że czujnik może się mylić, ten nie zgłosi błędu.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Gdy palec nie daje odczytu</h2>
+    <ul class="lista"><li><strong>Najpierw spójrz na pacjenta.</strong> Ciężko oddycha, sinieje, jest splątany albo trudno go dobudzić? Od razu wzywaj pomoc. Czujnika szuka ktoś inny.</li><li>Spróbuj tego samego czujnika na innym palcu. Zimny palec, lakier i&nbsp;grzybica paznokcia też mogą zakłócać pomiar.</li><li>Na ucho zakładaj tylko czujnik przeznaczony na ucho.</li><li>Nie masz go? Od razu powiedz lekarzowi, w&nbsp;nocy dyżurnemu. On zdecyduje, co dalej. Zapisz: „nie udało się zmierzyć”. Nie wpisuj liczby z&nbsp;niewłaściwego miejsca.</li><li>Ktoś inny szuka czujnika na sąsiednim oddziale, a&nbsp;Ty obserwujesz pacjenta.</li><li>Dziecku nie zakładaj czujnika dla dorosłych, nawet na chwilę.</li></ul>
+    <p>Kolejność i&nbsp;to, co robić bez właściwego czujnika, to nasza rada, a&nbsp;nie treść alertu.</p></div>
+    <div><h2 class="m">Gdy wynik nie pasuje do pacjenta</h2>
+    <ul class="lista"><li>Pacjent wygląda źle, a&nbsp;wynik jest dobry? Zaufaj temu, co widzisz, i&nbsp;wołaj lekarza.</li><li>Wynik jest niski? Potraktuj go poważnie. Wołaj lekarza i&nbsp;równocześnie sprawdź czujnik.</li><li>Sprawdź dwie rzeczy: jaki to czujnik i&nbsp;gdzie jest założony. Powtórz pomiar właściwym.</li><li>Wpisano już wynik z&nbsp;niewłaściwego czujnika? Od razu powiedz lekarzowi i&nbsp;zmierz właściwym. Zaznacz błąd w&nbsp;dokumentacji i&nbsp;przekaż następnej zmianie.</li></ul>
+    <p>To nasza rada, a&nbsp;nie treść alertu.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Nie znaleźliśmy polskiego ostrzeżenia o&nbsp;zamienianiu czujników. Pulsoksymetry różnych firm mają różne czujniki. Sprawdź w&nbsp;instrukcji tego, który macie na oddziale, gdzie wolno go założyć.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Najpierw pacjent</b>wygląda źle? Od razu wzywaj pomoc, także przy dobrym wyniku</li><li><b>Palec to nie ucho</b>każde miejsce ma swój czujnik</li><li><b>Dziecko</b>czujnik według masy ciała</li><li><b>Brak odczytu</b>od razu powiedz lekarzowi i&nbsp;zapisz, nie zgaduj</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zagrożenie, wielkość błędu, ankieta i&nbsp;brak zgłoszeń: <a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAlert.aspx?AlertID=102821">alert NHS/PSA/W/2018/009 z&nbsp;18 grudnia 2018</a> (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=103129">PDF</a>).</p>
+    
+    <p>Zimny palec, lakier i&nbsp;grzybica paznokcia: <a href="https://www.mp.pl/pacjent/badania_zabiegi/315021,pulsoksymetria">Medycyna Praktyczna, F.&nbsp;Mejza i&nbsp;M.&nbsp;Bulanda, 26.02.2024</a>.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: scena z&nbsp;początku, przykładowe wyniki 96% i&nbsp;88%, wyjaśnienie, że odruch to nie niedbalstwo, rady z&nbsp;obu list „Gdy…” i&nbsp;przebieg ćwiczenia.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz, najlepiej anestezjolog lub specjalista medycyny ratunkowej. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="lekarz, najlepiej anestezjolog lub specjalista medycyny ratunkowej" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'21',lista:'Czujniki pulsoksymetru: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: poproście kogoś, żeby w minutę przyniósł czujnik na ucho.',
+odprawa:`Czujnik pulsoksymetru przeznaczony na palec nie nadaje się na ucho, a czujnik na ucho nie nadaje się na palec. Podobnie jest z czujnikami dla dorosłych i dla dzieci. Według brytyjskiego alertu z 2018 roku wynik może być wtedy nawet o 50% niższy albo o 30% wyższy od prawdziwego. Na ekranie wygląda zwyczajnie.
+
+Trzy prośby od nas, nie z alertu:
+1. Najpierw patrzymy na pacjenta, potem na liczbę. Gdy ciężko oddycha, sinieje albo jest splątany, od razu wzywamy pomoc, także przy dobrym wyniku. Przy niskim wyniku wołamy lekarza i równocześnie sprawdzamy czujnik.
+2. Palec nie daje odczytu? Próbujemy innego palca, a na ucho zakładamy tylko czujnik na ucho. U dziecka dobieramy czujnik do masy ciała.
+3. Nie da się zmierzyć? Zapisujemy to i od razu mówimy lekarzowi. Nie wpisujemy liczby z niewłaściwego miejsca.
+
+Sprawdzamy też, gdzie na oddziale leżą czujniki na ucho. Zawsze trzymamy się instrukcji czujnika, który mamy.`};
+const QS=[
+ {o:[['Zakładam ten sam czujnik na płatek ucha',0,'To właśnie ta pułapka.','Pojawi się liczba, ale nie wiadomo, czy prawdziwa. Czujnik na palec nie jest przeznaczony na ucho.'],
+     ['Wpisuję ostatni wynik z poprzedniej zmiany',0,'Nie.','To już nie jest pomiar. Następna osoba pomyśli, że saturację sprawdzono teraz.'],
+     ['Szukam czujnika przeznaczonego na ucho',1,'Tak.','Jeśli go nie ma, od razu powiedz lekarzowi i zapisz „nie udało się zmierzyć”. Pacjent zaczyna wyglądać gorzej? Nie szukaj, wzywaj pomoc.']]},
+ {q:'Czujnik na palec założono na ucho. Ekran pokazuje 96%. Co to znaczy?',
+  o:[['Nie wiadomo, wynik może być za wysoki lub za niski',1,'Tak.','Błąd może iść w obie strony, więc takiej liczby nie da się poprawić w głowie.'],['Pacjent ma dobrą saturację, bo liczba jest wysoka',0,'Tego nie wiadomo.','Zawyżony odczyt uspokaja właśnie wtedy, gdy pacjent może się pogarszać.'],['Prawdziwy wynik jest trochę niższy, na przykład 94%',0,'Nie da się tego policzyć.','Według alertu różnica może być dużo większa i iść w obie strony.']]},
+ {q:'Trzeba zmierzyć saturację u niemowlęcia. Pod ręką jest tylko czujnik dla dorosłych. Co robisz?',
+  o:[['Zakładam go na stopę, bo jest większa niż palec',0,'Nie.','Czujnik dla dorosłych u dziecka też może dać mylny wynik.'],['Proszę o czujnik dobrany do masy ciała dziecka',1,'Tak.','A dopóki go nie ma, oceniasz dziecko i mówisz lekarzowi, że nie ma pomiaru. Dziecko źle wygląda? Od razu wzywasz pomoc.'],['Zakładam go i odejmuję od wyniku kilka procent',0,'Nie.','Nie wiadomo, w którą stronę i o ile wynik się myli.']]},
+ {q:'Wynik jest bardzo niski. Zauważasz, że czujnik jest na złym miejscu. Co teraz?',
+  o:[['Uznaję wynik za pomyłkę i wracam do niego później',0,'To ryzykowne.','Zły czujnik nie oznacza, że pacjent ma się dobrze. Prawdziwego wyniku nadal nie znasz.'],['Zapisuję niski wynik i czekam na wizytę lekarza',0,'Nie czekaj.','Niski wynik traktuje się poważnie od razu, a jego przyczynę sprawdza się równocześnie.'],['Oceniam pacjenta, wołam lekarza, zmieniam czujnik',1,'Tak.','Wszystko to dzieje się od razu, a nie po kolei. Nikt nie czeka na czujnik, gdy pacjent źle wygląda.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',ZA='dział zaopatrzenia lub aparatura medyczna',LE='lekarz kierujący oddziałem';
+const CH=[['Czy wszędzie, gdzie mierzymy saturację, także w nocy, są osobne czujniki na palec i na ucho?',ZA],['Czy na czujniku lub przy aparacie widać, gdzie wolno go założyć?',OD],['Czy mamy czujniki dla dzieci o różnej masie ciała, jeśli leczymy dzieci?',ZA],['Czy nowe osoby uczą się, że czujników na palec i na ucho nie wolno zamieniać?',OD],['Czy wiadomo, co wpisać i komu powiedzieć, gdy nie da się zmierzyć saturacji?',LE],['Czy mamy pod ręką instrukcję i wiemy, co jeszcze zakłóca odczyt?',ZA]];
+
+// Ćwiczenie. f: 0 pomiar, 1 dobór, 2 oddział. m = ostatni pomiar, by = wypróbowane, dec = który wynik; gdz = pal|ucho|niem, cz = p|u|d, ok = znalezione pary; z = zmiany
+const k='#08212b',PO='#ffd34d',TE='#00606e',CZ='#b3270a',CP='#4f9fd0',CU='#f2903a',CD='#5fae6e',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+// czujniki: p na palec (niebieski), u na ucho (pomarańczowy), d dziecięcy (zielony)
+const czuj=(t,x,y,r=0,s=1)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${t==='p'?`<path d="M30 0q26 0 34 22" fill="none" stroke="${k}" stroke-width="5"/><rect x="-32" y="-22" width="62" height="20" rx="8" fill="${CP}" stroke="${k}" stroke-width="4"/><rect x="-32" y="2" width="62" height="20" rx="8" fill="${CP}" stroke="${k}" stroke-width="4"/><circle cx="20" cy="0" r="6" fill="#fff" stroke="${k}" stroke-width="3"/>`
+:t==='u'?`<path d="M0 24q2 22 26 24" fill="none" stroke="${k}" stroke-width="5"/><path d="M-16 -24H-4V14H4V-24H16V18Q16 28 6 28H-6Q-16 28 -16 18Z" fill="${CU}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>`
+:`<path d="M28 0q24 0 30 18" fill="none" stroke="${k}" stroke-width="5"/><rect x="-34" y="-12" width="64" height="24" rx="12" fill="${CD}" stroke="${k}" stroke-width="4"/><rect x="-14" y="-7" width="16" height="14" rx="3" fill="#fff" stroke="${k}" stroke-width="3"/>`}</g>`;
+const glowa=(x,y,zle)=>`<g transform="translate(${x} ${y})"><path d="M-30 52V84Q-86 88 -92 130H92Q86 88 30 84V52Z" fill="#a9c9dc" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-22 50V78q22 14 44 0V50Z" fill="${SK}" stroke="${k}" stroke-width="4"/><path d="M-58 -6q-16 -4 -14 14 2 18 18 16M58 -6q16 -4 14 14 -2 22 -18 18" fill="${SK}" stroke="${k}" stroke-width="4"/><path d="M-58 0Q-58 -62 0 -62T58 0Q58 62 0 64 -58 62 -58 0Z" fill="${zle?'#e6cdbf':SK}" stroke="${k}" stroke-width="4"/><path d="M-60 -8Q-62 -70 0 -72T60 -8Q44 -40 0 -40T-60 -8Z" fill="#8a8f94" stroke="${k}" stroke-width="4"/><path d="M-30 ${zle?'2h16M14 2h16':'0h0.1M22 0h0.1'}" stroke="${k}" stroke-width="${zle?4:9}" stroke-linecap="round"/><path d="${zle?'M-10 34q10 -10 20 0 -10 8 -20 0Z':'M-12 32q12 8 24 0'}" fill="${zle?'#b9606a':'none'}" stroke="${k}" stroke-width="3.5" stroke-linecap="round"/></g>`;
+const dlon=(x,y)=>`<g transform="translate(${x} ${y})">${[0,22,44,66].map((d,i)=>`<rect x="70" y="${d}" width="${[104,116,108,86][i]}" height="22" rx="11" fill="#d9c5d6" stroke="${k}" stroke-width="4"/>`).join('')}<path d="M-14 18H64Q92 2 92 22V72Q92 90 66 90H-14Z" fill="${SK}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M30 18Q40 -20 74 -22 90 -20 84 -6 66 0 62 18" fill="#d9c5d6" stroke="${k}" stroke-width="4"/><path d="M80 18v56" stroke="${SK}" stroke-width="8"/></g>`;
+const ekran=(x,y,w,t,c)=>`<g transform="translate(${x} ${y})"><rect width="${w}" height="104" rx="12" fill="#10252f" stroke="${k}" stroke-width="4"/><text x="14" y="26" fill="#cfe7f2" style="font-size:15px">SpO₂</text><text x="${w/2}" y="74" text-anchor="middle" fill="${c}" style="font-size:${t.length>3?26:44}px">${t}</text><path d="${t==='brak'?`M14 90H${w-14}`:`M14 90h${w*.15}l8 -12 8 18 7 -6h${w*.15}l8 -12 8 18 7 -6h${w*.12}`}" fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round"/></g>`;
+const WY={'':['brak','#ffd34d'],pal:['brak','#ffd34d'],ucho:['96%','#7fe08a'],usz:['88%','#ff9a86'],nic:['brak','#ffd34d']};
+const pomiar=s=>{const w=WY[s.m];return rama(390,`Pacjent, dłoń i ekran pulsoksymetru. ${{'':'Czujnik na palcu, brak odczytu.',pal:'Czujnik na innym palcu, nadal brak odczytu.',ucho:'Czujnik przeznaczony na palec wisi na uchu. Ekran pokazuje 96%.',usz:'Czujnik przeznaczony na ucho jest na uchu. Ekran pokazuje 88%.',nic:'Czujnik odłożony, brak odczytu.'}[s.m]}`,`${glowa(116,100,1)}${ekran(226,22,164,w[0],w[1])}
+${s.m==='ucho'?czuj('p',196,118,90,.72):s.m==='usz'?czuj('u',186,136,0,.9):''}
+${dlon(66,262)}${s.m===''?czuj('p',236,273,0,.85):s.m==='pal'?czuj('p',250,295,0,.85):''}
+<g transform="translate(282 ${s.m===''||s.m==='pal'?330:272})">${s.m==='ucho'||s.m==='usz'?`<rect width="110" height="62" rx="10" fill="#fff" stroke="${s.m==='ucho'?CZ:TE}" stroke-width="4"/><text x="55" y="26" text-anchor="middle" fill="${k}" style="font-size:15px">czujnik na</text><text x="55" y="48" text-anchor="middle" fill="${s.m==='ucho'?CZ:TE}">${s.m==='ucho'?'palec':'ucho'}</text>`:''}</g>`)};
+const MJ={pal:'palec dorosłego',ucho:'ucho dorosłego',niem:'niemowlę'},CN={p:'na palec',u:'na ucho',d:'dziecięcy'},PARA={pal:'p',ucho:'u',niem:'d'};
+const dobor=s=>{const ok=PARA[s.gdz]===s.cz;return rama(350,`Miejsce: ${MJ[s.gdz]}. Czujnik: ${CN[s.cz]}. ${ok?'Pasuje.':'Nie pasuje.'}`,`
+<text x="205" y="40" text-anchor="middle" fill="${k}" style="font-size:20px">${MJ[s.gdz]} + czujnik ${CN[s.cz]}</text>
+${s.gdz==='pal'?`<path d="M6 146H219a37 37 0 0 1 0 74H6" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M212 160q26 6 28 22 -2 16 -28 22" fill="#fbe6d6" stroke="${k}" stroke-width="3.5"/><path d="M96 152q-8 30 0 62M106 152q-8 30 0 62" stroke="${k}" stroke-width="2.5" fill="none" opacity=".5"/>${czuj(s.cz,206,s.cz==='u'?170:183,0,1.75)}`
+:s.gdz==='ucho'?`<path d="M150 70Q92 60 84 122 78 168 104 196 112 252 146 254 180 250 172 214 206 188 214 140 210 76 150 70Z" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M110 132Q112 92 150 94 188 100 184 140 180 172 152 178 134 186 142 204M128 142q8 -26 28 -18 14 14 -6 34" fill="none" stroke="${k}" stroke-width="4" stroke-linecap="round"/>${czuj(s.cz,s.cz==='u'?142:146,s.cz==='u'?238:240,s.cz==='u'?0:90,s.cz==='u'?1.5:1.35)}`
+:`<path d="M10 168H120Q148 166 168 150 206 128 222 146 236 164 226 200 218 230 186 232H10Z" fill="${SK}" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>${[[204,134,13],[222,140,9],[232,154,8],[236,168,7],[236,182,6]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${SK}" stroke="${k}" stroke-width="4"/>`).join('')}<text x="22" y="268" fill="${k}" style="font-size:16px">stopa niemowlęcia</text>${czuj(s.cz,s.cz==='d'?178:180,s.cz==='d'?196:190,s.cz==='d'?78:s.cz==='p'?90:0,s.cz==='d'?1.35:s.cz==='p'?1.8:1.5)}`}
+<g transform="translate(268 252)"><rect width="122" height="74" rx="12" fill="${ok?TE:CZ}" stroke="${k}" stroke-width="4"/><text x="61" y="32" text-anchor="middle" fill="#fff">${ok?'pasuje':'nie pasuje'}</text><text x="61" y="56" text-anchor="middle" fill="#fff" style="font-size:15px">${ok?'mierz':'może zmylić'}</text></g>`)};
+const oddz=z=>{const hak=(i,t,jest,x)=>`<g transform="translate(${20+i*126} 24)"><rect width="118" height="164" rx="12" fill="${jest?'#fff':'#eef0ee'}" stroke="${k}" stroke-width="3.5" ${jest?'':'stroke-dasharray="8 7"'}/><circle cx="59" cy="20" r="7" fill="${k}"/>${jest?czuj(t,t==='u'?56:48,80,0,t==='u'?1.15:.95):`<text x="59" y="92" text-anchor="middle" fill="${CZ}">brak</text>`}${jest&&z.nap?`<rect x="8" y="124" width="102" height="30" rx="6" fill="${PO}" stroke="${k}" stroke-width="3"/><text x="59" y="145" text-anchor="middle" fill="${k}" style="font-size:15px">${x}</text>`:jest?`<path d="M34 140h50" stroke="#c4ced4" stroke-width="7" stroke-linecap="round"/>`:''}</g>`;
+return rama(376,`Tablica z czujnikami. ${z.usz?'Są czujniki na ucho.':'Brakuje czujników na ucho.'} ${z.dzi?'Są czujniki dziecięce.':'Brakuje czujników dziecięcych.'} ${z.nap?'Czujniki są podpisane.':'Czujniki nie są podpisane.'} ${z.wie?'Zespół wie, że nie wolno ich zamieniać.':'Zespół tego nie wie.'}`,`${hak(0,'p',1,'na palec')}${hak(1,'u',z.usz,'na ucho')}${hak(2,'d',z.dzi,'dziecko: kg')}
+<g transform="translate(20 206)"><rect width="370" height="148" rx="12" fill="#fff" stroke="${z.wie?TE:k}" stroke-width="${z.wie?5:3.5}"/>${[62,132,202].map((x,i)=>`<circle cx="${x}" cy="74" r="19" fill="${['#f2c9a6','#c98d63','#e2a77f'][i]}" stroke="${k}" stroke-width="4"/><path d="M${x-33} 144q0-44 33-44t33 44Z" fill="${z.wie?[CP,'#3f9c74',CU][i]:'#dfe6e9'}" stroke="${k}" stroke-width="4"/>`).join('')}<path d="M246 22H352Q362 22 362 32V88Q362 98 352 98H262L240 110 246 92Q240 92 240 82V32Q240 22 250 22Z" fill="${z.wie?'#e3f2f1':'#f3f3ee'}" stroke="${k}" stroke-width="3.5" stroke-linejoin="round"/><text x="301" y="54" text-anchor="middle" fill="${k}" style="font-size:16px">${z.wie?'Palec':'Z palca'}</text><text x="301" y="78" text-anchor="middle" fill="${k}" style="font-size:16px">${z.wie?'to nie ucho':'na ucho?'}</text></g>`)};
+const ZAB={usz:['Czujniki na ucho','brak na oddziale','w stałym miejscu'],nap:['Napis na czujniku','nie ma','gdzie wolno założyć'],dzi:['Czujniki dla dzieci','brak','według masy ciała'],wie:['Zespół','nie wie o pułapce','wie, że nie zamieniać']};
+const M={pal:'Na tym palcu też nie ma odczytu. Próba była dobra: czujnik nadal jest tam, gdzie powinien. Co dalej?',ucho:'Jest liczba i wygląda dobrze. Ale to czujnik na palec, więc wynik może być nawet o 50% niższy albo o 30% wyższy od prawdziwego. A pacjent szybko oddycha.',usz:'Ten czujnik jest przeznaczony na ucho. Pokazuje 88%. Pacjent szybko oddycha, więc wynik pasuje do tego, co widzisz. Od razu powiedz lekarzowi.',nic:'Sam zapis to za mało. Pacjent szybko oddycha. Lekarz musi od razu wiedzieć, że nie ma pomiaru. Poszukajcie właściwego czujnika.'};
+const D={dw:'96% uspokoi następną osobę, a pacjent może się pogarszać. Tej liczby nie wolno wpisać, bo nie wiadomo, czy jest prawdziwa.',dn:'Tak. Pacjent wygląda źle, więc lekarz musi wiedzieć od razu. Do dokumentacji trafia wynik z właściwego czujnika. 96% z niewłaściwego do niej nie trafia.',ds:'Średnia z dobrego i złego pomiaru też jest zła. Liczy się tylko wynik z właściwego czujnika.'};
+const sim={start:()=>({f:0,m:'',by:[],dec:'',gdz:'pal',cz:'u',ok:[],z:{usz:0,nap:0,dzi:0,wie:0}}),
+act(s,t){
+ if(s.f===0&&['pal','ucho','usz','nic'].includes(t)&&s.dec!=='dn'){s.m=t;s.dec='';if(!s.by.includes(t))s.by.push(t)}
+ else if(s.f===0&&D[t]&&s.dec!=='dn'){s.dec=t;if(t==='dn')s.m='usz'}
+ else if(t==='dob'&&s.f===0&&s.dec==='dn')s.f=1;
+ else if(s.f===1&&/^g-/.test(t))s.gdz=t.slice(2);
+ else if(s.f===1&&/^c-/.test(t))s.cz=t.slice(2);
+ else if(t==='odd'&&s.f===1&&s.ok.length===3)s.f=2;
+ else if(s.f===2&&s.z[t]!==undefined)s.z[t]=s.z[t]?0:1;
+ if(s.f===1&&t!=='dob'&&PARA[s.gdz]===s.cz&&!s.ok.includes(s.gdz))s.ok.push(s.gdz)},
+draw(s){
+ $('pic0').innerHTML=rama(260,'Pacjent szybko oddycha. Na uchu wisi czujnik przeznaczony na palec, a ekran pokazuje 96%.',`${glowa(116,104,1)}${czuj('p',196,122,90,.72)}${ekran(226,60,164,'96%','#7fe08a')}`);
+ const f=s.f,z=s.z,ile=Object.values(z).filter(x=>!x).length,ok=PARA[s.gdz]===s.cz,oba=s.by.includes('ucho')&&s.by.includes('usz');
+ $('pic1').innerHTML=f===0?pomiar(s):f===1?dobor(s):oddz(z);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=f===0?'Palec nie daje odczytu. Co teraz?':f===1?'Znajdź trzy dobre pary':'Ułatw dobry wybór';
+ $('opis').textContent=f===0?(s.dec==='dn'?'Lekarz jest w drodze.':'Pacjent ma zimne palce i szybko oddycha. Zawołaliście już lekarza. Wypróbuj różne sposoby.'):f===1?'Wybierz miejsce i czujnik. Zobacz, co do czego pasuje.':'Włączaj zmiany i patrz, kiedy ręka trafia na właściwy czujnik.';
+ const w=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f===0){const v=WY[s.m][0];w(1,'Ekran',v==='brak'?'brak odczytu':v,'');w(2,'Można ufać?',v==='brak'?'nie ma czemu':s.m==='usz'?'dobry czujnik':'nie wiadomo',v==='brak'?'':s.m==='usz'?'g':'b')}
+ else if(f===1){w(1,'Dobór',ok?'właściwy':'zły',ok?'g':'b');w(2,'Znalezione pary',s.ok.length+' z 3',s.ok.length===3?'g':'')}
+ else{w(1,'Gotowe',4-ile+' z 4',ile?'':'g');w(2,'Do ręki trafia',ile===0?'właściwy':z.usz&&z.nap?'często dobry':'przypadkowy',ile===0?'g':z.usz&&z.nap?'':'b')}
+ $('kom').textContent=f===0?(s.dec?D[s.dec]:s.m?M[s.m]+(oba&&(s.m==='usz'||s.m==='ucho')?' Dwa czujniki, dwa różne wyniki. Który wpisujesz?':''):'Czujnik jest na palcu, ale ekran nic nie pokazuje.')
+  :f===1?(ok?{pal:'Dobrze. Czujnik na palec obejmuje palec.',ucho:'Dobrze. Czujnik na ucho jest mały i trzyma płatek.',niem:'Dobrze. U dzieci czujnik dobiera się do masy ciała, więc sprawdź na opakowaniu, dla jakiej masy jest przeznaczony.'}[s.gdz]+(s.ok.length===3?' Masz wszystkie trzy pary.':' Szukaj dalej.')
+   :s.gdz==='niem'?'Czujnik dla dorosłych u dziecka może mocno zmylić wynik.':s.cz==='d'?'Czujnik dziecięcy u dorosłego też może dać mylny wynik.':s.gdz==='ucho'?'Da się go założyć i pokaże liczbę. Ta liczba może być daleka od prawdy.':'Czujnik na ucho nie jest przeznaczony na palec.')
+  :ile===4?'Na tablicy wisi jeden rodzaj czujnika. Nic dziwnego, że trafia wszędzie.'
+  :ile===0?'Właściwy czujnik jest pod ręką, ma napis, a zespół wie, dlaczego to ważne.'
+  :!z.usz&&z.wie?'Zespół zna pułapkę, ale na uchu nadal nie ma czym mierzyć.'
+  :!z.usz?'Czujników na ucho nadal nie ma. Gdy palec zawiedzie, ktoś znów sięgnie po ten z palca.'
+  :!z.nap?'Czujniki są, ale po wyjęciu z opakowania nikt nie widzi, który jest do czego.'
+  :!z.wie?'Napis pomaga. Bez wiedzy, dlaczego to ważne, łatwo go w pośpiechu pominąć.'
+  :'Dorosłych mierzycie dobrze. Dla dziecka nadal nie ma właściwego czujnika.';
+ const b=(t,x,p)=>`<button data-t="${t}"${p===undefined?'':` aria-pressed="${p}"`}>${x}</button>`;
+ const v=f===0?(s.dec==='dn'?'':[['ucho',s.m==='usz'?'Dla porównania załóż na ucho czujnik na palec':'Załóż ten sam czujnik na ucho'],['pal','Spróbuj na innym palcu'],['usz','Weź czujnik przeznaczony na ucho'],['nic','Zapisz „brak odczytu” i idź dalej']].filter(([t])=>oba?false:s.m==='usz'?t==='ucho':!s.by.includes(t)).map(([t,x])=>b(t,x)).join('')+(oba?b('dw','Wpisuję 96%, bo to lepszy wynik')+b('ds','Wpisuję średnią z obu wyników')+b('dn','Wpisuję 88% i od razu mówię lekarzowi'):''))
+  :f===1?'<b>Miejsce</b><div class="trzy">'+b('g-pal','Palec',s.gdz==='pal')+b('g-ucho','Ucho',s.gdz==='ucho')+b('g-niem','Niemowlę',s.gdz==='niem')+'</div><b>Czujnik</b><div class="trzy">'+b('c-p','Na palec',s.cz==='p')+b('c-u','Na ucho',s.cz==='u')+b('c-d','Dziecięcy',s.cz==='d')+'</div>':'';
+ $('wyb').innerHTML=v;$('wyb').hidden=!v;
+ $('ctl').innerHTML=f<2?'':Object.entries(ZAB).map(([n,[a,x,c]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?c:x}</span></button>`).join('');$('ctl').hidden=f<2;
+ $('dalej').innerHTML=f===0&&s.dec==='dn'?'<button class="go" data-t="dob">Dobierz czujniki</button>':f===1&&s.ok.length===3?'<button class="go" data-t="odd">Zmień zasady na oddziale</button>':'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!s.m}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

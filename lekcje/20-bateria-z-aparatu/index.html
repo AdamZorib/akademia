@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o baterii guzikowej z aparatu słuchowego</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o połknięciu baterii guzikowej przez małe dziecko. Uczestnik rozmawia z rodzicem, pilnuje upływu czasu, odróżnia monetę od baterii na rysunku RTG i zabezpiecza baterie w pokoju. Krótki test i pytania o własny oddział. Piaskowe tło, rysunki dziecka i aparatu słuchowego, pięć kroków u góry. Szkolenie, e-learning, pediatria, SOR, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#d9cdb8}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb b{display:block;font-weight:600;margin-top:4px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#463b2a;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#463b2a;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='20',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Aparat się znalazł. Baterii nie ma</h1>
+      <p>Roczne dziecko nosi aparat słuchowy. Komora na baterię otwiera się lekko, bez żadnego zabezpieczenia.</p>
+      <p>Dziecko połyka baterię.</p>
+      <p><strong>Bateria, która utknie w&nbsp;przełyku, szybko niszczy jego ścianę. Dziecko może przy tym wyglądać zupełnie dobrze.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Dzwoni rodzic: „Aparat córki leży na dywanie, bez baterii. Mała się bawi, nic jej nie jest”. Co mówisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Zbadaj podobne zgłoszenie</button></div>
+    <p class="note">To, że roczne dziecko połknęło baterię ze swojego aparatu, opisuje alert NHS z&nbsp;grudnia 2019 roku. Szczegółów nie podaje, więc rozmowę z&nbsp;rodzicem ułożyliśmy sami. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić chirurg dziecięcy lub lekarz medycyny ratunkowej.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Zapytaj</li><li>Obejrzyj zdjęcie</li><li>Zabezpiecz</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunki i&nbsp;czasy w&nbsp;scenie są uproszczone. Uszkodzenie może postępować szybciej lub wolniej. Zdjęcie ocenia lekarz.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Bateria nie musi się rozlać, żeby zranić</h2>
+    <div class="cmp">
+      <div><b>Moneta w&nbsp;przełyku</b><div><i>uciska</i></div></div>
+      <div><b>Bateria w&nbsp;przełyku</b><div><i>uciska</i><i class="x">płynie prąd</i><i class="x">powstaje żrąca substancja</i></div></div>
+    </div>
+    <p>Ściany przełyku dotykają obu biegunów i&nbsp;zamykają obwód. Według polskiego przeglądu z&nbsp;2025 roku uszkodzenie widać już po 15&nbsp;minutach. Duże baterie litowe mogą zaszkodzić najbardziej. Małe, z&nbsp;aparatów słuchowych, też stanowią poważne zagrożenie.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Nikt nie widział, żeby coś połknęło”</h3><p>Ponad połowa najcięższych przypadków zaczyna się od połknięcia bez świadków. Wtedy trudniej o&nbsp;szybkie rozpoznanie.</p></div>
+      <div><h3>„To wygląda na infekcję”</h3><p>Ślinienie, kaszel, ból gardła, gorączka, niechęć do jedzenia. Raport brytyjski opisuje trzylatkę leczoną na zapalenie migdałków. Baterię znaleziono dopiero po jej śmierci.</p></div>
+      <div><h3>„Przecież dobrze wygląda”</h3><p>W&nbsp;polskim przeglądzie badań 42% z&nbsp;1057 dzieci po połknięciu baterii nie miało objawów. U&nbsp;większości bateria była już poza przełykiem.</p></div>
+      <div><h3>„Aparat dziecka jest zabezpieczony”</h3><p>A&nbsp;aparat babci? Zagrożone są też osoby z&nbsp;demencją lub niepełnosprawnością intelektualną, także dorosłe.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>3 z&nbsp;13</b>zgłoszeń NHS z&nbsp;lat 2016–2019 dotyczyło dzieci, które wymagały intensywnej terapii. Wszystkie opisywały pewne lub możliwe połknięcie baterii przed ukończeniem 5&nbsp;lat. Zwykle nie było wiadomo, skąd wzięła się bateria. Jedno dodatkowe zgłoszenie dotyczyło możliwego połknięcia baterii z&nbsp;aparatu słuchowego. Prawdziwej liczby wypadków nie znamy.</div>
+    <div><b>około 2</b>dzieci rocznie umiera w&nbsp;Wielkiej Brytanii po połknięciu baterii guzikowej. To szacunek organizacji, która zajmuje się zapobieganiem wypadkom.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Gdy podejrzewasz baterię</h2>
+    <ul class="lista"><li><strong>Działaj jak przy stanie zagrożenia życia.</strong> W&nbsp;szpitalu od razu wołaj lekarza. Przez telefon kieruj na najbliższy SOR albo pod 112.</li><li>Nie czekaj na objawy ani na to, aż ktoś znajdzie baterię.</li><li>Rodzic mówi „nic nie brakuje” albo „nie wiem”? To nie wyklucza baterii. Powiedz lekarzowi o&nbsp;objawach i&nbsp;o&nbsp;tej niepewności.</li><li>Nie wywołuj wymiotów.</li><li>RTG potrzebne jest natychmiast: szyja, klatka piersiowa i&nbsp;brzuch, nie sama klatka. Powiedz wprost: „podejrzenie baterii guzikowej”.</li><li>Podwójny pierścień na zdjęciu wskazuje na baterię. Jego brak jej nie wyklucza.</li><li>Bateria w&nbsp;nosie lub uchu też jest pilna.</li><li>Pacjent krwawi z&nbsp;ust, wymiotuje krwią albo ma trudności z&nbsp;oddychaniem? Wezwij zespół reanimacyjny, poza szpitalem 112. Zostań przy pacjencie. Nie reaguje i&nbsp;nie oddycha prawidłowo? Zacznij resuscytację, a&nbsp;ktoś inny wzywa pomoc. Nie ma nikogo obok? Najpierw zadzwoń, włącz głośnik i&nbsp;od razu zacznij.</li></ul>
+    <p>Uszkodzenie może się pogłębiać nawet tygodnie po wyjęciu baterii. Krwawienie u&nbsp;takiego dziecka to stan zagrożenia życia: w&nbsp;szpitalu zespół reanimacyjny, poza nim 112.</p></div>
+    <div><h2 class="m">Co zmienić przy aparatach</h2>
+    <p>Alert wymaga od placówek, które wydają aparaty:</p>
+    <ul class="lista"><li>zabezpieczonej komory baterii u&nbsp;każdego dziecka poniżej 5&nbsp;lat, także w&nbsp;aparacie zastępczym i&nbsp;wydanym wcześniej</li><li>rozważenia takiej komory u&nbsp;starszych dzieci i&nbsp;dorosłych z&nbsp;grupy ryzyka oraz u&nbsp;tych, którzy z&nbsp;nimi lub z&nbsp;małym dzieckiem mieszkają</li><li>informacji dla rodziny: jak przechowywać baterie nowe i&nbsp;zużyte i&nbsp;że przy podejrzeniu połknięcia działa się od razu</li></ul></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>U&nbsp;nas nie ma kto wyjąć baterii. Co teraz?</h3><p>Lekarz od razu dzwoni do ośrodka, który to robi, i&nbsp;organizuje pilny transport. Nikt nie czeka na objawy ani do rana. Nie odbierają? Dzwońcie do następnego. Do wyjazdu ktoś stale jest przy dziecku. Najlepiej ustalcie te numery dzisiaj. To nasza rada.</p></div>
+    <div class="pl"><h3>Czy coś podać dziecku po drodze?</h3><p>Są wytyczne, które to opisują. Zależy to od wieku dziecka i&nbsp;czasu od połknięcia, więc nie podajemy tu szczegółów. Zapytaj lekarza lub dyspozytora, ale nie opóźniaj przez to wyjazdu. Bez zalecenia nic nie podawaj na własną rękę.</p></div>
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Takie wypadki zdarzają się i&nbsp;u&nbsp;nas. Polskie czasopismo pielęgniarskie opisało chłopca w&nbsp;wieku 22&nbsp;miesięcy, któremu wyjęto z&nbsp;przełyku skorodowaną baterię. Nie znaleźliśmy polskiego wymogu zabezpieczonych komór w&nbsp;aparatach słuchowych. To nie znaczy, że go nie ma. Zapytaj poradnię audiologiczną.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Pytaj o&nbsp;baterie</b>gdy małe dziecko ślini się, kaszle lub nie chce jeść</li><li><b>Podejrzenie wystarczy</b>nie czekaj na objawy ani na dowód</li><li><b>Od razu lekarz i&nbsp;RTG</b>poza szpitalem SOR albo 112</li><li><b>Zamknij baterie</b>w&nbsp;aparacie dziecka i&nbsp;domowników, zapasowe i&nbsp;zużyte</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenie, liczby i&nbsp;wymagania dotyczące aparatów: <a href="https://www.england.nhs.uk/2019/12/risk-of-harm-to-babies-and-children-from-coin-button-batteries-in-hearing-aids/">alert NatPSA/2019/003/NHSPS z&nbsp;13 grudnia 2019</a> (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=103373">PDF</a>). Szacunek „około 2 dzieci rocznie” alert podaje za organizacją <span lang="en">Child Accident Prevention Trust</span>.</p>
+    <p>Objawy, 15&nbsp;minut, 12&nbsp;godzin, uszkodzenie narastające tygodniami, 42% dzieci bez objawów, wygląd na zdjęciu i&nbsp;rada, żeby nie wywoływać wymiotów: powołujemy się na <a href="https://doi.org/10.15557/PiMR.2025.0003">przegląd A.&nbsp;Gierlotki i&nbsp;I.&nbsp;Bieleckiego</a>, „Pediatria i&nbsp;Medycyna Rodzinna” 2025. Połknięcia bez świadków, 2&nbsp;godziny i&nbsp;historia trzylatki: <a href="https://www.hssib.org.uk/patient-safety-investigations/undetected-button-coin-cell-battery-ingestion-in-children/investigation-report/">raport brytyjskiego urzędu badającego zdarzenia medyczne</a>. Zakres RTG i&nbsp;to, że podwójny pierścień nie zawsze widać: <a href="https://www.kindergesundheit.de/Info/_docs/Presentation_BBI_HCP_PL.pdf">prezentacja Europejskiej Akademii Pediatrii, po polsku</a>. Chłopiec w&nbsp;wieku 22&nbsp;miesięcy: <a href="https://www.termedia.pl/Zagrozenia-dla-zdrowia-wynikajace-z-polkniecia-okraglej-baterii-na-przykladzie-22-miesiecznego-dziecka,50,36083,0,0.html">„Pielęgniarstwo Chirurgiczne i&nbsp;Angiologiczne” 2018</a>.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: rozmowy z&nbsp;rodzicem i&nbsp;czasy w&nbsp;ćwiczeniu, zasada „nie masz pewności, traktuj jak baterię”, kiedy SOR, a&nbsp;kiedy 112 lub zespół reanimacyjny, postępowanie przy krwawieniu i&nbsp;co zrobić, gdy na miejscu nie ma kto wyjąć baterii.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić chirurg dziecięcy lub lekarz medycyny ratunkowej. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="chirurg dziecięcy lub lekarz medycyny ratunkowej" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'20',lista:'Baterie guzikowe: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: zapytajcie trzy osoby z zespołu, dokąd dzwonią w nocy, gdy dziecko połknie baterię.',
+odprawa:`Bateria guzikowa w przełyku dziecka to stan zagrożenia życia, nawet gdy dziecko wygląda dobrze. Brytyjski alert z 2019 roku opisuje roczne dziecko, które połknęło baterię ze swojego aparatu słuchowego. Komora baterii nie była zabezpieczona.
+
+Dlatego dziś trzy prośby:
+1. Małe dziecko ślini się, kaszle, gorączkuje albo nie chce jeść? Pytamy, czy brakuje jakiejś baterii: w aparacie słuchowym, pilocie, zabawce, wadze. Odpowiedź „nie” albo „nie wiem” baterii nie wyklucza.
+2. Samo podejrzenie wystarczy. Od razu wołamy lekarza i prosimy o pilne RTG. Nie czekamy na objawy i nie wywołujemy wymiotów. Przez telefon kierujemy od razu na SOR. Gdy dziecko krwawi, wymiotuje krwią albo ma trudności z oddychaniem: 112.
+3. Baterie zapasowe i zużyte trzymamy zamknięte, poza zasięgiem dzieci i pacjentów z demencją.
+
+Sprawdzamy też, kto o każdej porze może wyjąć baterię z przełyku i jaki jest numer do najbliższego takiego ośrodka.`};
+const QS=[
+ {o:[['„Proszę poszukać baterii w domu i oddzwonić”',0,'Szkoda czasu.','Szukanie może trwać długo, a bateria w przełyku działa od pierwszych minut. Samo podejrzenie wystarczy.'],
+     ['„Proszę od razu jechać na SOR albo dzwonić pod 112”',1,'Tak.','Dziecko może nie mieć żadnych objawów, a podejrzenie wystarczy. Krwawi, wymiotuje krwią albo ma trudności z oddychaniem? Wtedy 112.'],
+     ['„Skoro się bawi, proszę obserwować ją do jutra”',0,'To niebezpieczne.','Brak objawów niczego nie wyklucza. W polskim przeglądzie nie miało ich 42% dzieci.']]},
+ {q:'Dziecko ślini się i nie chce jeść. Rodzice nie widzieli, żeby coś połknęło. Co z tego wynika?',
+  o:[['Baterię można wykluczyć, bo ktoś by zauważył',0,'Nie.','Ponad połowa najcięższych przypadków to połknięcia, których nikt nie widział.'],['Najpewniej to infekcja, więc baterie nie mają znaczenia',0,'Za wcześnie na to.','Objawy bywają bardzo podobne do infekcji. Zapytaj o baterie, a gdy rodzic nie wie, powiedz lekarzowi o tej niepewności.'],['Nic pewnego, więc pytam, czy brakuje baterii',1,'Tak.','Zapytaj też o aparaty słuchowe domowników, piloty i zabawki. Odpowiedź „nic nie brakuje” też nie wyklucza baterii.']]},
+ {q:'Na zdjęciu w przełyku widać okrągły cień. Nie wiesz, czy to moneta, czy bateria. Co robisz?',
+  o:[['Traktuję to jak baterię i od razu wołam lekarza',1,'Tak.','Podwójny pierścień nie zawsze widać. Pomyłka w drugą stronę kosztowałaby zbyt wiele. To nasza rada.'],['Czekam, bo moneta zwykle sama przechodzi dalej',0,'Nie.','Nie wiesz, że to moneta. Jeśli to bateria, uszkodzenie szybko narasta. Cień w przełyku pilnie ocenia lekarz.'],['Zapisuję „moneta” i umawiam zdjęcie na jutro',0,'Nie.','Zapis „moneta” uspokoi następną osobę. Napisz: „nie wykluczono baterii”.']]},
+ {q:'Pacjent z demencją ma aparat słuchowy na małe baterie. O czym pamiętasz?',
+  o:[['O niczym, bo problem dotyczy tylko małych dzieci',0,'Nie tylko.','Alert wymienia też starsze dzieci i dorosłych, między innymi z demencją.'],['Pytam poradnię o aparat z zabezpieczoną komorą',1,'Tak.','Alert każe rozważyć taką komorę u osób z grupy ryzyka. Zapasowe baterie trzymaj poza zasięgiem pacjenta.'],['Odbieram mu aparat na czas pobytu w szpitalu',0,'Nie.','Bez aparatu pacjent nie słyszy, co do niego mówisz. Zabezpiecz baterie, a nie zabieraj słuch.']]}];
+const LE='lekarz kierujący SOR-em lub oddziałem',AU='poradnia audiologiczna lub punkt, który wydaje aparaty',OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy';
+const CH=[['Czy pytamy o baterie, gdy małe dziecko ślini się, kaszle albo nie chce jeść?',LE],['Czy przy podejrzeniu połknięcia baterii RTG robimy natychmiast, poza kolejką?',LE],['Czy wiemy, kto o każdej porze może wyjąć baterię z przełyku i dokąd dzwonić, gdy u nas nie ma takiej osoby?',LE],['Czy aparaty słuchowe dzieci poniżej 5 lat mają zabezpieczoną komorę baterii?',AU],['Czy przy wydawaniu aparatu dorosłym pytamy, czy mieszkają z małym dzieckiem lub osobą z demencją?',AU],['Czy zapasowe i zużyte baterie na oddziale są zamknięte i poza zasięgiem pacjentów?',OD]];
+
+// Ćwiczenie. f: 0 rozmowa, 1 zdjęcie, 2 pokój. py = zadane pytania, o = ostatni ruch, dec = decyzja; ob = A|B, wi = p|b, wid = obejrzane, roz = rozpoznanie; z = zabezpieczenia
+const k='#08212b',PO='#ffd34d',TE='#00606e',CZ='#b3270a',SR='#c3cdd3';
+const rama=(h,o,x,t='#fffdf8')=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="${t}" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const bat=(x,y,r=11)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${SR}" stroke="${k}" stroke-width="3"/><circle cx="${x}" cy="${y}" r="${r*.55}" fill="none" stroke="${k}" stroke-width="2"/>`;
+// aparat słuchowy zauszny; pusta = otwarta komora bez baterii
+const aparat=(x,y,s,pusta)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M10 -58Q58 -92 74 -40" fill="none" stroke="${k}" stroke-width="7" stroke-linecap="round"/><path d="M58 -40h34l6 26-24 14-22-14Z" fill="#f0b9a0" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-6 -62Q26 -62 26 -20 26 22 6 44L-26 26Q-8 4 -10 -22 -12 -46 -6 -62Z" fill="#7fa7c9" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cx="8" cy="-34" r="6" fill="#fff" stroke="${k}" stroke-width="3"/>${pusta?`<path d="M-26 26L-66 36Q-70 62 -44 66L-22 54" fill="#7fa7c9" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cx="-46" cy="50" r="11" fill="#fff" stroke="${CZ}" stroke-width="3" stroke-dasharray="5 4"/>`:`<path d="M-26 26L6 44 -4 58Q-30 56 -36 40Z" fill="#5f8fb5" stroke="${k}" stroke-width="4.5" stroke-linejoin="round"/>`}</g>`;
+// siedzące dziecko
+const dziecko=(x,y,s,ap=0,zle=0)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-46 66Q-44 24 0 24T46 66V104H-46Z" fill="#f2b233" stroke="${k}" stroke-width="4"/><path d="M-46 104Q-84 104 -80 122 -40 132 0 118 40 132 80 122 84 104 46 104Z" fill="#4f7fae" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><circle cy="-14" r="42" fill="#f2c9a6" stroke="${k}" stroke-width="4"/><path d="M-20 -52Q0 -72 14 -54 2 -52 -2 -44" fill="none" stroke="#5a4636" stroke-width="6" stroke-linecap="round"/>${zle>1?`<path d="M-20 -14h12M8 -14h12" stroke="${k}" stroke-width="3.5" stroke-linecap="round"/>`:`<circle cx="-14" cy="-14" r="4" fill="${k}"/><circle cx="14" cy="-14" r="4" fill="${k}"/>`}<path d="${zle?'M-8 10q8 -7 16 0':'M-8 6q8 7 16 0'}" fill="none" stroke="${k}" stroke-width="3.5" stroke-linecap="round"/>${zle?`<path d="M8 12q6 9 0 13-6-4 0-13Z" fill="#7cc4e8" stroke="${k}" stroke-width="2"/>`:''}${ap?`<path d="M42 -30q12 6 6 26" fill="none" stroke="#3d6d96" stroke-width="8" stroke-linecap="round"/>`:''}</g>`;
+const OS={15:98,120:212,720:330},poz=m=>m<=15?30+m/15*68:m<=120?98+(m-15)/105*114:212+Math.min(1,(m-120)/600)*118;
+const czas=m=>`<g transform="translate(14 262)"><text x="191" y="8" text-anchor="middle" fill="${k}" style="font-size:16px">jeśli to bateria w przełyku</text><path d="M30 34H362" stroke="${SR}" stroke-width="12" stroke-linecap="round"/><path d="M30 34H${poz(m)}" stroke="${CZ}" stroke-width="12" stroke-linecap="round"/>${[[98,'15 min','widać','uszkodzenie'],[212,'2 godz.','może się','przebić'],[330,'12 godz.','zwykle','martwica']].map(([x,a,b,c])=>`<path d="M${x} 24v20" stroke="${k}" stroke-width="3.5"/><text x="${x}" y="64" text-anchor="middle" fill="${k}" style="font-size:16px">${a}</text><text x="${x}" y="82" text-anchor="middle" fill="${k}" style="font-size:14px">${b}</text><text x="${x}" y="98" text-anchor="middle" fill="${k}" style="font-size:14px">${c}</text>`).join('')}<circle cx="${poz(m)}" cy="34" r="12" fill="#fff" stroke="${CZ}" stroke-width="5"/></g>`;
+const DYM={'':['Kaszle i się ślini,','nie chce jeść.'],inf:['Brat ma katar','od wczoraj.'],wid:['Nie, nic takiego','nie widzieliśmy.'],bat:['Nosi aparat. Leży','w domu bez baterii!'],d1:['Wróciliśmy. Jest','dużo gorzej.'],d3:['Dalej się ślini.','Czekamy…'],d2:['Dobrze, idziemy','na zdjęcie.']};
+const MIN=s=>s.dec==='d1'?720:s.dec==='d3'?90:s.dec==='d2'?45:30;
+const rozm=s=>{const d=DYM[s.o]||DYM[''];return rama(376,`Dziecko z rodzicem. Rodzic mówi: ${d.join(' ')} Oś czasu: jeśli to bateria w przełyku, minęło ${MIN(s)} minut.`,`${dziecko(104,118,1,s.py.includes('bat'),s.dec==='d1'?2:1)}<g transform="translate(322 150)"><path d="M-54 100Q-54 34 0 34T54 100Z" fill="#8c6fb0" stroke="${k}" stroke-width="4"/><circle r="32" fill="#e2a77f" stroke="${k}" stroke-width="4"/><path d="M-34 2Q-36 -38 0 -38T34 2Q22 -18 0 -18T-34 2Z" fill="#3b2b22" stroke="${k}" stroke-width="3"/><path d="M-8 14q8 5 16 0" stroke="${k}" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="-10" cy="0" r="3" fill="${k}"/><circle cx="10" cy="0" r="3" fill="${k}"/></g>
+<path d="M176 20H384Q394 20 394 30V76Q394 86 384 86H330L318 102 306 86H176Q166 86 166 76V30Q166 20 176 20Z" fill="#fff" stroke="${k}" stroke-width="3.5" stroke-linejoin="round"/><text x="180" y="48" fill="${k}">${d[0]}</text><text x="180" y="72" fill="${k}">${d[1]}</text>${s.py.includes('bat')?aparat(218,196,.55,1):''}${czas(MIN(s))}`)};
+// zdjęcie: A moneta, B bateria; wi p = od przodu, b = z boku
+const cien=(ob,wi,x,y,r)=>wi==='p'?(ob==='A'?`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/>`:`<circle cx="${x}" cy="${y}" r="${r}" fill="#c9d4da"/><circle cx="${x}" cy="${y}" r="${r*.8}" fill="none" stroke="#51626b" stroke-width="${r*.09}"/><circle cx="${x}" cy="${y}" r="${r*.74}" fill="#fff"/>`):(ob==='A'?`<rect x="${x-r*.14}" y="${y-r}" width="${r*.28}" height="${r*2}" rx="${r*.06}" fill="#fff"/>`:`<path d="M${x-r*.3} ${y-r}h${r*.34}v${r*.26}h${r*.26}v${r*1.48}h-${r*.26}v${r*.26}h-${r*.34}Z" fill="#fff"/>`);
+const zdj=s=>rama(330,`Rysunek zdjęcia RTG dziecka, cień ${s.ob} ${s.wi==='p'?'od przodu':'z boku'}. ${s.ob==='A'?(s.wi==='p'?'Równy, jednolity krąg.':'Cienki, równy pasek.'):(s.wi==='p'?'Podwójny pierścień przy krawędzi.':'Schodek na krawędzi.')}`,`
+<rect x="16" y="16" width="176" height="298" rx="6" fill="#27343b"/><path d="M34 314V128Q36 96 74 88L88 82V44H120V82L134 88Q172 96 174 128V314Z" fill="#54666f"/><path d="M70 16H138Q142 58 104 62 66 58 70 16Z" fill="#54666f"/><path d="M92 104Q60 98 48 140 40 180 44 222 70 208 94 222Z" fill="#0c1317"/><path d="M114 104Q148 98 160 140 168 180 164 226 144 212 126 216 120 180 114 164Z" fill="#0c1317"/><path d="M98 40H110V314H98Z" fill="#83959d" opacity=".6"/>${[0,1,2].map(i=>`<path d="M90 ${116+i*30}Q62 ${108+i*30} 48 ${142+i*28}M118 ${116+i*30}Q146 ${108+i*30} 160 ${142+i*28}" fill="none" stroke="#a7b8c0" stroke-width="4" opacity=".3"/>`).join('')}${cien(s.ob,s.wi,104,112,13)}<circle cx="104" cy="112" r="22" fill="none" stroke="${PO}" stroke-width="3.5"/><path d="M124 104L216 76M124 122L218 226" stroke="${PO}" stroke-width="3"/>
+<circle cx="296" cy="146" r="92" fill="#1b262c" stroke="${PO}" stroke-width="5"/>${cien(s.ob,s.wi,296,146,62)}<text x="296" y="272" text-anchor="middle" fill="#fff" style="font-size:20px">cień ${s.ob}</text><text x="296" y="298" text-anchor="middle" fill="#fff" style="font-size:16px">${s.wi==='p'?'od przodu':'z boku'}</text>`,'#0c1317');
+const klodka=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="17" fill="${TE}" stroke="#fff" stroke-width="3"/><path d="M-5 -1v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#fff" stroke-width="3"/><rect x="-8" y="-1" width="16" height="10" rx="2" fill="#fff"/></g>`;
+const pokoj=z=>rama(376,`Pokój. ${[z.kom?'Aparat dziecka zabezpieczony':'Bateria wypadła z aparatu dziecka',z.zap?'zapasowe baterie zamknięte':'baterie leżą w otwartej szufladzie',z.bab?'aparat babci zabezpieczony':'bateria z aparatu babci leży na podłodze',z.rod?'rodzina wie, co robić':'rodzina nie wie, co robić'].join(', ')}.`,`
+<path d="M6 262H404V358Q404 370 392 370H18Q6 370 6 358Z" fill="#e3c9a0"/><path d="M6 262H404" stroke="${k}" stroke-width="3"/><ellipse cx="110" cy="322" rx="96" ry="30" fill="#a9c7b5" stroke="${k}" stroke-width="3"/>
+<g transform="translate(22 22)"><rect width="190" height="74" rx="8" fill="${z.rod?'#fff':'#eef1f2'}" stroke="${z.rod?TE:k}" stroke-width="${z.rod?5:3}" ${z.rod?'':'stroke-dasharray="8 7"'}/><text x="95" y="32" text-anchor="middle" fill="${k}">${z.rod?'Zniknęła bateria?':'Co robić?'}</text><text x="95" y="56" text-anchor="middle" fill="${z.rod?TE:k}">${z.rod?'Od razu SOR lub 112':'Nikt nie powiedział'}</text></g>
+<g transform="translate(180 176)"><rect width="100" height="120" rx="6" fill="#c08a55" stroke="${k}" stroke-width="4"/>${z.zap?`<path d="M0 40H100M0 80H100" stroke="${k}" stroke-width="3"/><circle cx="50" cy="60" r="4" fill="${k}"/><circle cx="50" cy="100" r="4" fill="${k}"/>${klodka(50,20)}`:`<path d="M-10 40H110V66H-10Z" fill="#a87443" stroke="${k}" stroke-width="4"/><path d="M0 80H100" stroke="${k}" stroke-width="3"/><circle cx="50" cy="100" r="4" fill="${k}"/>${bat(18,34)}${bat(46,32)}${bat(76,35)}`}</g>
+<g transform="translate(338 160)"><path d="M-50 156V92Q-50 38 0 38T50 92V156Z" fill="#6f9a86" stroke="${k}" stroke-width="4"/><circle r="36" fill="#f2c9a6" stroke="${k}" stroke-width="4"/><path d="M-38 2Q-42 -42 0 -44T38 2Q24 -20 0 -20T-38 2Z" fill="#dfe3e6" stroke="${k}" stroke-width="3.5"/><circle cy="-46" r="13" fill="#dfe3e6" stroke="${k}" stroke-width="3.5"/><path d="M-20 4h12M8 4h12" stroke="${k}" stroke-width="3" stroke-linecap="round"/><path d="M-8 17q8 5 16 0" stroke="${k}" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M-38 -4q-10 8 -4 24" fill="none" stroke="#3d6d96" stroke-width="8" stroke-linecap="round"/>${z.bab?klodka(-46,34):''}</g>${z.bab?'':bat(262,334,12)}
+${dziecko(104,206,.92,1)}${z.kom?klodka(166,208):bat(182,334,12)}`);
+const ZAB={kom:['Aparat dziecka','otwiera się palcem','zabezpieczona komora'],zap:['Baterie zapasowe i zużyte','w zasięgu ręki','zamknięte, wysoko'],bab:['Aparat babci','zwykła komora','też zabezpieczony'],rod:['Rodzina','nie wie, co robić','od razu SOR lub 112']};
+const K={inf:'Katar brata niczego nie wyklucza. Ślinienie i kaszel mogą mieć inną przyczynę.',wid:'To nie wyklucza połknięcia. Ponad połowa najcięższych przypadków nie miała świadków.',bat:'To zmienia wszystko. Bateria zniknęła, a dziecko ma objawy. Co robisz?',
+ d1:'Dziecko wraca po 12 godzinach, dużo słabsze.',d3:'Minęła godzina. Jeśli to bateria, uszkodzenie cały czas się pogłębia. Spokojny oddech niczego nie wyklucza.',d2:'Tak. Lekarz już wie, a RTG jest natychmiast. Nikt nie czeka na pewność i nikt nie wywołuje wymiotów.'};
+const R={rA:'Cień A to raczej moneta: jednolity krąg, a z boku cienki, równy pasek. Obejrzyj jeszcze raz krawędź cienia B.',rB:'Tak, cień B. Od przodu ma podwójny pierścień, a z boku schodek. Uwaga: pierścień nie zawsze widać, jego brak nie wyklucza baterii. Od razu wołaj lekarza.',rN:'To też dobra odpowiedź. Podwójny pierścień nie zawsze widać. Nie masz pewności? Traktuj cień jak baterię i od razu wołaj lekarza.'};
+const sim={start:()=>({f:0,py:[],o:'',dec:'',ob:'A',wi:'p',wid:['Ap'],roz:'',z:{kom:0,zap:0,bab:0,rod:0}}),
+act(s,t){
+ if(s.f===0&&['inf','wid','bat'].includes(t)&&s.dec!=='d2'){s.o=t;s.dec='';if(!s.py.includes(t))s.py.push(t)}
+ else if(s.f===0&&/^d[123]$/.test(t)&&s.dec!=='d2'){s.o=s.dec=t}
+ else if(t==='rtg'&&s.f===0&&s.dec==='d2')s.f=1;
+ else if(s.f===1&&(t==='A'||t==='B')){s.ob=t;s.wid.push(s.ob+s.wi)}
+ else if(s.f===1&&(t==='p'||t==='b')){s.wi=t;s.wid.push(s.ob+s.wi)}
+ else if(s.f===1&&R[t])s.roz=t;
+ else if(t==='pok'&&s.f===1&&(s.roz==='rB'||s.roz==='rN'))s.f=2;
+ else if(s.f===2&&s.z[t]!==undefined)s.z[t]=s.z[t]?0:1;
+ s.wid=[...new Set(s.wid)]},
+draw(s){
+ $('pic0').innerHTML=rama(280,'Małe dziecko siedzi na podłodze. Obok leży aparat słuchowy z otwartą, pustą komorą baterii.',`<path d="M6 210H404V262Q404 274 392 274H18Q6 274 6 262Z" fill="#e3c9a0"/><path d="M6 210H404" stroke="${k}" stroke-width="3"/>${dziecko(116,118,1.12)}${aparat(292,168,1.02,1)}`);
+ const f=s.f,z=s.z,ile=['kom','zap','bab'].filter(n=>!z[n]).length,wsz=s.wid.includes('Ap')&&s.wid.includes('Bp'),kon=s.roz==='rB'||s.roz==='rN',m=MIN(s);
+ $('pic1').innerHTML=f===0?rozm(s):f===1?zdj(s):pokoj(z);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=f===0?'Dziecko kaszle i się ślini. O co pytasz?':f===1?'Moneta czy bateria?':'Zabezpiecz baterie w domu';
+ $('opis').textContent=f===0?(s.dec==='d2'?'Podejrzenie wystarczyło.':'Rodzice przyszli na SOR. Myślą, że to przeziębienie. Czas płynie.'):f===1?'Dwoje dzieci, dwa podobne cienie w przełyku. Obejrzyj każdy od przodu i z boku.':'Włączaj zabezpieczenia i patrz, które miejsca są już bezpieczne.';
+ const w=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f===0){w(1,'Minęło co najmniej',m===30?'30 minut':m===45?'45 minut':m===90?'1,5 godz.':'12 godzin',m>=90?'b':'');w(2,'Bateria',s.dec==='d2'?'podejrzana':s.py.includes('bat')?'brakuje jej':'nikt nie pytał',s.dec==='d2'?'g':'b')}
+ else if(f===1){w(1,'Oglądasz','cień '+s.ob,'');w(2,'Krawędź',s.wi==='p'?(s.ob==='A'?'pojedyncza':'podwójna'):(s.ob==='A'?'równa':'schodek'),'')}
+ else{w(1,'Miejsca z ryzykiem',ile+' z 3',ile?'b':'g');w(2,'Rodzina',z.rod?'wie, co robić':'nie wie',z.rod?'g':'b')}
+ $('kom').textContent=f===0?(s.o?K[s.o]+(s.dec==='d1'&&!s.py.includes('bat')?' Tyle może kosztować rozpoznanie bez jednego pytania. Cofnij czas i zapytaj o baterie.':s.dec==='d1'?' Brak baterii był sygnałem, żeby działać od razu. Cofnij czas i wybierz inaczej.':s.dec==='d3'?' Cofnij czas i wybierz inaczej.':s.o!=='bat'&&s.py.includes('bat')?' Brakuje baterii, więc od razu wołaj lekarza.':''):'Takie objawy ma wiele chorób. Zapytaj, zanim zdecydujesz.')
+  :f===1?(s.roz?R[s.roz]:wsz?'Widzisz różnicę? Zdecyduj, który cień to bateria.':s.ob==='A'?'Cień A wygląda jednolicie. Zobacz teraz cień B.':'Z boku widać schodek. Obejrzyj cień B także od przodu.')
+  :ile===3?(z.rod?'Rodzina wie, że trzeba działać od razu. Baterie nadal leżą w zasięgu dziecka.':'Baterie są w trzech miejscach, do których dziecko dosięgnie.')
+  :!z.kom?'Aparat dziecka nadal otwiera się palcem. Alert wymaga zabezpieczonej komory u każdego dziecka poniżej 5 lat.'
+  :!z.zap?'Aparat jest bezpieczny, ale w szufladzie leżą baterie. Zużyte też są groźne.'
+  :!z.bab?'O tym łatwo zapomnieć: babcia też nosi aparat i mieszka z dzieckiem.'
+  :!z.rod?'Baterie są zabezpieczone. Jeśli jednak jakaś zniknie, rodzina nie wie, że liczą się minuty.'
+  :'Baterie są zabezpieczone, a rodzina wie, co robić. Zostają jeszcze pilot, waga i zabawki: poproś, żeby je sprawdzili.';
+ const b=(t,x,p)=>`<button data-t="${t}"${p===undefined?'':` aria-pressed="${p}"`}>${x}</button>`;
+ const v=f===0?(s.dec==='d2'?'':[['wid','Czy ktoś widział, że coś połknęło?'],['bat','Czy brakuje jakiejś baterii? Aparat, pilot, zabawka?'],['inf','Czy ktoś w domu choruje?']].filter(([t])=>!s.py.includes(t)).map(([t,x])=>b(t,x)).join('')+(s.py.includes('bat')?b('d3','Obserwuję godzinę, bo dobrze oddycha')+b('d2','Wołam lekarza i mówię: podejrzenie baterii')+b('d1','Traktuję to jak infekcję, dziecko idzie do domu'):b('d1','Traktuję to jak infekcję, dziecko idzie do domu')))
+  :f===1?'<div class="para">'+b('A','Cień A',s.ob==='A')+b('B','Cień B',s.ob==='B')+b('p','Od przodu',s.wi==='p')+b('b','Z boku',s.wi==='b')+'</div>'+(wsz&&!kon?'<b>Co to jest?</b>'+b('rA','Bateria to cień A')+b('rB','Bateria to cień B')+b('rN','Nie mam pewności'):''):'';
+ $('wyb').innerHTML=v;$('wyb').hidden=!v;
+ $('ctl').innerHTML=f<2?'':Object.entries(ZAB).map(([n,[a,x,c]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?c:x}</span></button>`).join('');$('ctl').hidden=f<2;
+ $('dalej').innerHTML=f===0&&s.dec==='d2'?'<button class="go" data-t="rtg">Obejrzyj zdjęcie</button>':f===1&&kon?'<button class="go" data-t="pok">Zapobiegnij następnemu razowi</button>':'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!s.o}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

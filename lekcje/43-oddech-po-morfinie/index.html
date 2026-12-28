@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o oddechu po morfinie</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o przedawkowaniu morfiny, które wygląda jak sen. Uczestnik szuka brakującej liczby na monitorze, liczy oddechy na ruchomym rysunku i reaguje. Krótki test i pytania o własny oddział. Niebieskoszare tło, pięć kroków u góry. Szkolenie, e-learning, opioidy, nalokson, obserwacja po operacji, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#cfd8f0}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+.od4{animation:od4 3.75s ease-in-out 4}.od2{animation:od2 7.5s ease-in-out 2}@keyframes od4{0%,75%,100%{transform:scaleY(1)}35%{transform:scaleY(1.24)}}@keyframes od2{0%,38%,100%{transform:scaleY(1)}17%{transform:scaleY(1.24)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.zeg15{animation:zeg15 15s linear forwards}@keyframes zeg15{from{stroke-dashoffset:151}to{stroke-dashoffset:0}}.po15{animation:po15 .1s 15s both}@keyframes po15{from{opacity:0}to{opacity:1}}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#2c3860;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#2c3860;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='43',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Monitor był podłączony. Oddechów nie liczył</h1>
+      <p>Francja. Planowe cięcie cesarskie. Pacjentka dostaje znieczulenie do kręgosłupa, a&nbsp;z&nbsp;nim morfinę. Ktoś pomylił ampułki: na tacy leżała ta, w&nbsp;której jest dziesięć razy więcej leku.</p>
+      <p>Na sali wybudzeń podłączono monitor. Kabel był niewłaściwy i&nbsp;monitor nie śledził oddechów.</p>
+      <p><strong>Dwanaście godzin po operacji pielęgniarka znalazła pacjentkę z&nbsp;zaburzeniami świadomości. Trafiła na intensywną terapię. Przez dobę w&nbsp;oddychaniu pomagał jej aparat z&nbsp;maską.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Pacjentka dostała morfinę. Śpi, saturacja jest dobra. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Spójrz na monitor</button></div>
+    <p class="note">Zdarzenie opisał w&nbsp;2024 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. HAS opisał zdarzenia w&nbsp;skrócie. Pisze, że podano ampułkę 100&nbsp;mg w&nbsp;10&nbsp;ml zamiast 10&nbsp;mg w&nbsp;1&nbsp;ml. Nie podaje, ile miligramów dostała pacjentka. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog i&nbsp;farmaceuta szpitalny.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Znajdź brak</li><li>Policz oddechy</li><li>Zareaguj</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Pacjentki i&nbsp;liczby są wymyślone. W&nbsp;ćwiczeniu liczysz 15&nbsp;sekund. Przy pacjencie licz całą minutę.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Sen i&nbsp;przedawkowanie z&nbsp;daleka wyglądają tak samo</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i>zła ampułka</i><i>monitor bez oddechów</i><i class="x">odkryto po 12 godzinach</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>policz oddechy</i><i>sprawdź, czy się budzi</i><i>wróć i&nbsp;sprawdź znowu</i></div></div>
+    </div>
+    <p>HAS radzi sprawdzać u&nbsp;pacjenta po morfinie trzy rzeczy: ból, oddech i&nbsp;przytomność.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Niech śpi, wreszcie nie boli”</h3><p>W&nbsp;innym zdarzeniu pacjentka w&nbsp;opiece paliatywnej miała po morfinie duszność i&nbsp;nie budziła się. Zespół tłumaczył brak wybudzenia ciężkim stanem i&nbsp;chciał jej ulżyć. Zmarła w&nbsp;nocy. Pomyłkę odkryto po dwóch dniach, przy uzupełnianiu zapasu.</p></div>
+      <div><h3>„Jest pod monitorem”</h3><p>Monitor pokazuje tylko to, do czego ma właściwy kabel i&nbsp;czujnik. Puste miejsce na ekranie łatwo przeoczyć. Oddział nie miał też schematu obserwacji po operacji.</p></div>
+      <div><h3>„Stężenie się zgadza”</h3><p>Po cięciu cesarskim i&nbsp;w&nbsp;opiece paliatywnej pomylono ampułki 10&nbsp;mg w&nbsp;1&nbsp;ml i&nbsp;100&nbsp;mg w&nbsp;10&nbsp;ml. Stężenie jest takie samo, ale w&nbsp;większej jest dziesięć razy więcej leku. Kto myśli „jedna ampułka”, może podać dziesięć razy za dużo. To nasz wniosek.</p></div>
+      <div><h3>„Pusta ampułka? Do kosza”</h3><p>Po cięciu cesarskim ampułkę wyrzucono od razu, zanim wpisano lek do dokumentacji. Dlatego pomyłki nie zauważono wcześniej.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>80%</b>zgonów z&nbsp;przedawkowania leków we Francji wiąże się z&nbsp;opioidami. Tak podaje HAS.</div>
+    <div><b>10 razy</b>więcej leku było w&nbsp;większej ampułce. W&nbsp;jeszcze innym zdarzeniu przyczyna była inna: nie rozcieńczono syropu z&nbsp;morfiną i&nbsp;wcześniak sześć razy dostał dziesięciokrotną dawkę.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Gdy pacjent dostał opioid</h2>
+    <ul class="lista"><li><strong>Najpierw policz oddechy przez całą minutę, zanim go obudzisz.</strong> Obudzony oddycha szybciej. Patrz na klatkę piersiową, nie na ekran. Widzisz długie przerwy, chrapliwy oddech albo sine usta? Nie licz do końca, działaj.</li><li><strong>Potem sprawdź, czy się budzi.</strong> Najpierw głosem, potem dotykiem. Ma otworzyć oczy i&nbsp;odpowiedzieć, a&nbsp;nie tylko mruknąć.</li><li><strong>Nie ufaj samej saturacji.</strong> Gdy pacjent dostaje tlen, może długo być dobra mimo zbyt wolnego oddechu.</li><li><strong>Sprawdź monitor:</strong> czy pokazuje oddechy? Puste miejsce to sygnał, że trzeba liczyć samemu i&nbsp;poszukać właściwego kabla.</li><li><strong>Zapisz wynik i&nbsp;godzinę.</strong> Wracaj tak często i&nbsp;tak długo, jak każe procedura.</li><li><strong>Morfina podana do kręgosłupa?</strong> Kłopoty z&nbsp;oddechem mogą przyjść późno. W&nbsp;zdarzeniu odkryto je po 12 godzinach, ale to nie jest granica. Jak długo obserwować, ustala lekarz.</li></ul>
+    <p>HAS zaleca pilnować bólu, oddechu i&nbsp;przytomności. Jak to robić krok po kroku, to nasza rada.</p>
+    <h2 class="m" data-zwin style="margin-top:28px">Co przygotować wcześniej</h2>
+    <ul class="lista"><li>Podwójna kontrola przy każdym przygotowaniu opioidu.</li><li>Ampułki z&nbsp;różną ilością morfiny osobno, w&nbsp;opisanych miejscach. Najlepiej jeden rodzaj.</li><li>Odtrutka w&nbsp;miejscu, które znają wszyscy.</li><li>Osobny schemat dla każdej drogi podania.</li><li>Wpis do dokumentacji od razu po podaniu.</li></ul>
+    <p>Tak zaleca HAS.</p></div>
+    <div><h2 class="m">Gdy oddycha za wolno lub trudno go obudzić</h2>
+    <p>Wystarczy jedno z&nbsp;dwojga.</p>
+    <ul class="lista"><li><strong>Zostań i&nbsp;wołaj pomoc.</strong> Mów głośno, potrząśnij za ramię.</li><li><strong>Reaguje?</strong> Budź go i&nbsp;każ mu oddychać. Zadbaj o&nbsp;drożne drogi oddechowe. Tlen według procedury, worek z&nbsp;maską pod ręką.</li><li><strong>Nie reaguje, ale oddycha? Albo oddycha bardzo wolno lub płytko?</strong> Wezwij zespół resuscytacyjny. Udrożnij drogi oddechowe. Osoba przeszkolona wspomaga oddech workiem z&nbsp;maską i&nbsp;tlenem. Cały czas sprawdzajcie oddech i&nbsp;tętno.</li><li><strong>Nie reaguje i&nbsp;nie oddycha prawidłowo albo masz wątpliwości?</strong> Wezwij zespół i&nbsp;zacznij resuscytację. Osoba przeszkolona, która wyraźnie czuje tętno, wentyluje workiem z&nbsp;maską i&nbsp;co minutę sprawdza tętno.</li><li><strong>Opioid nadal płynie?</strong> Niech ktoś od razu zatrzyma pompę. Nie opóźniajcie przez to wentylacji. Przewód dożylny odłączcie od wkłucia i&nbsp;nie przepłukujcie. Wkłucia nie usuwajcie. Przy cewniku zewnątrzoponowym tylko zatrzymajcie pompę.</li><li><strong>Niech ktoś przyniesie nalokson.</strong> To odtrutka na opioidy. O&nbsp;podaniu decyduje lekarz. Nie czekajcie na nią z&nbsp;wentylacją.</li><li><strong>Ma plaster z&nbsp;opioidem?</strong> Od razu powiedz o&nbsp;tym lekarzowi.</li><li><strong>Pacjent w&nbsp;opiece paliatywnej?</strong> Też od razu wołaj lekarza, bo to może być pomyłka w&nbsp;dawce. Sprawdź, czy jest decyzja o&nbsp;niepodejmowaniu resuscytacji. Mogła nie przewidywać pomyłki w&nbsp;leku, więc powiedz lekarzowi: „możliwa pomyłka w&nbsp;dawce”. Do jego przyjścia osoba przeszkolona wspomaga oddech. Nie wiesz, czy taka decyzja jest? Zacznij resuscytację. Odtrutka może nagle przywrócić silny ból, dlatego decyduje lekarz.</li><li><strong>Obudził się po odtrutce? Obserwuj dalej.</strong> Nalokson działa krócej niż niektóre opioidy. Oddech może znowu zwolnić.</li><li>Zachowaj ampułki, strzykawkę i&nbsp;zapisy. Potem zgłoście zdarzenie w&nbsp;szpitalu.</li></ul>
+    <p>To nasza rada, a&nbsp;nie treść HAS. O&nbsp;leczeniu decyduje lekarz, a&nbsp;pierwszeństwo ma procedura szpitala. Także to, przy ilu oddechach trzeba wołać lekarza.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>W&nbsp;Polsce: jedna nazwa, trzy ampułki</h3><p>„Morphini sulfas WZF” to u&nbsp;nas kilka różnych ampułek:</p><ul class="lista"><li><strong>0,1% Spinal,</strong> 2&nbsp;ml: razem 2&nbsp;mg,</li><li><strong>10&nbsp;mg/ml,</strong> 1&nbsp;ml: razem 10&nbsp;mg,</li><li><strong>20&nbsp;mg/ml,</strong> 1&nbsp;ml: razem 20&nbsp;mg.</li></ul><p>W&nbsp;całej ostatniej ampułce jest dziesięć razy więcej leku niż w&nbsp;pierwszej, a&nbsp;w&nbsp;1&nbsp;ml aż dwadzieścia razy więcej. Inaczej niż w&nbsp;opisanym zdarzeniu, tu różni się też stężenie. Czytaj jedno i&nbsp;drugie: ile miligramów jest w&nbsp;1&nbsp;ml i&nbsp;ile w&nbsp;całej ampułce. 0,1% to 1&nbsp;mg w&nbsp;1&nbsp;ml.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Śpi po opioidzie?</b>policz oddechy i&nbsp;sprawdź, czy się budzi</li><li><b>Saturacja to nie oddech</b>zwłaszcza gdy płynie tlen</li><li><b>Puste miejsce na monitorze</b>też jest ważną informacją</li><li><b>Po naloksonie patrz dalej</b>może przestać działać przed opioidem</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenia, przyczyny i&nbsp;zalecenia: HAS, Flash sécurité patient: <a href="https://www.has-sante.fr/jcms/p_3556973/fr/flash-securite-patient-utilisation-des-morphiniques-opiace-mal-utilise-surdosage-assure">„Utilisation des morphiniques. Opiacé mal utilisé, surdosage assuré”</a>, 14 listopada 2024.</p>
+    <p>Polskie ampułki: Medycyna Praktyczna, <a href="https://www.mp.pl/pacjent/leki/lek/48739,Morphini-Sulfas-WZF-roztwor-do-wstrzykiwan">Morphini sulfas WZF</a> i&nbsp;<a href="https://www.mp.pl/pacjent/leki/lek/57712,Morphini-Sulfas-WZF-0.1-Spinal-roztwor-do-wstrzykiwan">0,1% Spinal</a>. Czas działania odtrutki: <a href="https://www.mp.pl/pacjent/leki/subst.html?id=4903">nalokson</a>. Odczyt 28 grudnia 2026.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść HAS: słowa w&nbsp;cudzysłowach przy pułapkach, całe ćwiczenie, test, listy „Gdy pacjent dostał opioid” i&nbsp;„Gdy oddycha za wolno lub trudno go obudzić” oraz rady w&nbsp;ramce o&nbsp;Polsce i&nbsp;w&nbsp;„Zapamiętaj”.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog i farmaceuta szpitalny. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="anestezjolog i farmaceuta szpitalny" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'43',lista:'Obserwacja po opioidach: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: przejrzyjcie trzy ostatnie karty pacjentów po opioidach. Czy jest w nich zapisana liczba oddechów?',
+odprawa:`We Francji pacjentka po cięciu cesarskim dostała morfinę z ampułki, w której było dziesięć razy więcej leku. Nie wiadomo, ile miligramów jej podano. Na sali wybudzeń monitor miał niewłaściwy kabel i nie śledził oddechów. Dwanaście godzin po operacji znaleziono ją z zaburzeniami świadomości. Trafiła na intensywną terapię.
+
+Prosimy o pięć rzeczy:
+1. Pacjent po opioidzie śpi? Najpierw liczymy oddechy przez minutę, potem sprawdzamy, czy się budzi.
+2. Nie ufamy samej saturacji, zwłaszcza gdy płynie tlen.
+3. Sprawdzamy, czy monitor naprawdę pokazuje oddechy.
+4. Przed podaniem czytamy, ile miligramów jest w 1 ml i ile w całej ampułce. Opioid sprawdzają dwie osoby.
+5. Oddycha za wolno albo trudno go obudzić? Wystarczy jedno z dwojga. Zostajemy i wołamy pomoc. Ktoś zatrzymuje pompę z opioidem, ktoś przynosi worek z maską i nalokson. Nie reaguje i nie oddycha prawidłowo? Od razu resuscytacja. Jest decyzja o jej niepodejmowaniu? Natychmiast lekarz: „możliwa pomyłka w dawce”, a do tego czasu worek z maską. Nie wiadomo, czy jest taka decyzja? Zaczynamy.
+
+Przy ilu oddechach na minutę wołamy u nas lekarza?`};
+const QS=[
+ {o:[['Nie budzę jej. Po operacji sen jest potrzebny',0,'Z daleka sen i przedawkowanie wyglądają tak samo.','Krótkie sprawdzenie może uratować życie.'],
+     ['Zapisuję saturację i wracam na obchodzie',0,'Saturacja to za mało.','Gdy płynie tlen, może długo być dobra mimo zbyt wolnego oddechu.'],
+     ['Liczę oddechy i sprawdzam, czy się budzi',1,'Tak.','To dwie rzeczy, które odróżniają sen od przedawkowania.']]},
+ {q:'Pacjent po morfinie dostaje tlen. Saturacja 98%, siedem oddechów na minutę, trudno go obudzić. Co robisz?',
+  o:[['Zostaję, budzę go i wołam pomoc',1,'Tak.','Wolny oddech i trudne budzenie to sygnał alarmowy, mimo dobrej saturacji.'],['Saturacja jest dobra. Sprawdzę za godzinę',0,'Za godzinę może być za późno.','Tlen podtrzymuje saturację, ale nie przyspiesza oddechu.'],['Zwiększam tlen i idę do następnego',0,'To poprawi liczbę na ekranie, a nie oddech.','Pacjent nadal będzie oddychał za wolno.']]},
+ {q:'Dwie ampułki morfiny: 10 mg w 1 ml i 100 mg w 10 ml. Czym się różnią?',
+  o:[['Niczym, bo stężenie jest to samo',0,'Stężenie tak, ale nie ilość leku.','W całej większej ampułce jest dziesięć razy więcej morfiny.'],['Większa ma dziesięć razy więcej leku',1,'Tak.','Dlatego czytaj nie tylko stężenie, ale też zawartość całej ampułki.'],['Większa jest słabsza, ma więcej płynu',0,'Nie. W 1 ml jest tyle samo leku.','A całej morfiny jest dziesięć razy więcej.']]},
+ {q:'Po naloksonie pacjentka się budzi, rozmawia i dobrze oddycha. Co dalej?',
+  o:[['Wracamy do zwykłej obserwacji',0,'Jeszcze nie.','Odtrutka może przestać działać przed opioidem.'],['Może iść na zwykłą salę, jeśli czuje się dobrze',0,'Za wcześnie na taką decyzję.','Oddech może znowu zwolnić, gdy odtrutka przestanie działać.'],['Obserwujemy ją ściśle, oddech może zwolnić',1,'Tak.','Jak długo i jak często, ustala lekarz.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',AN='anestezjolog odpowiedzialny za leczenie bólu',AP='farmaceuta szpitalny',TE2='osoba odpowiedzialna za sprzęt medyczny';
+const CH=[['Czy po opioidzie zapisujemy oddechy i przytomność, a nie tylko saturację?',OD],['Czy wiadomo, jak często i przez ile godzin obserwujemy pacjenta po opioidzie?',AN],['Czy wiadomo, przy ilu oddechach na minutę wołamy lekarza?',AN],['Czy każdy wie, gdzie leżą nalokson i worek z maską?',OD],['Czy ampułki z różną ilością morfiny leżą osobno i są opisane?',AP],['Czy mamy właściwe kable, żeby monitor pokazywał oddechy?',TE2]];
+
+// Ćwiczenie. f: 0 monitor, 1 liczenie, 2 reakcja. z = znaleziono brak, x = ostatni zły wybór; b = łóżko (0/1), li = policzone, bu = budzone, pa = trwa liczenie, zl = zła liczba; n = krok, o = odpowiedź
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y=36)=>`<rect x="45" y="${y-22}" width="320" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(n,ile,o,y=312)=>Array.from({length:ile},(_,i)=>`<circle cx="${205-(ile-1)*16+i*32}" cy="${y}" r="9" fill="${i<n||(i===n&&o)?k:'#fff'}" stroke="${k}" stroke-width="3.5"/>`).join('');
+const karty=(l,z)=>l.map(([n,a,b,c],i)=>`<g transform="translate(208 ${22+i*76})"><rect width="182" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(91,26,a,15)}${T(91,51,z[n]?c:b,19,z[n]?TE:CZ)}</g>`).join('');
+const osoba=(x,y,n,{bl=0,w=0,wl='#5a3b24',s=1}={})=>`<g transform="translate(${x} ${y}) scale(${s})" ${bl?'opacity=".38"':''}><path d="M-56 76V52Q-56 22 -24 20H24Q56 22 56 52V76Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-8" r="28" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M-28 -12Q-24 -38 0 -38T28 -12Q14 -24 0 -24T-28 -12Z" fill="${wl}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -8h0.1M9 -8h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 6H7" stroke="${k}" stroke-width="3" stroke-linecap="round"/>${T(0,58,n,24)}${w?wir(-38,56,.9)+wir(36,46,.75)+wir(38,66,.6):''}</g>`;
+const wir=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -11V11M-11 0H11M-8 -8L8 8M8 -8L-8 8" stroke="${CZ}" stroke-width="3" stroke-linecap="round"/><circle r="6.5" fill="${CZ}"/></g>`;
+const NO='#0b2a35',OK=['16','8'],ILE=[4,2];
+const kom4=[['tet','Tętno','78','#7be08a'],['sat','Saturacja','97%','#7fd6ff'],['cis','Ciśnienie','118/72','#ffd34d'],['odd','Oddechy','– –','#e8eef0']];
+const monit=z=>`<rect x="24" y="22" width="362" height="214" rx="14" fill="#dfe6ea" stroke="${k}" stroke-width="5"/><rect x="40" y="38" width="330" height="182" rx="6" fill="${NO}"/>${kom4.map(([i,a,v,c],n)=>{const x=40+(n%2)*165,y=38+(n>1?91:0);return `<rect x="${x+5}" y="${y+5}" width="155" height="81" rx="5" fill="none" stroke="${i==='odd'&&z?'#ff6a4d':'#29505e'}" stroke-width="${i==='odd'&&z?5:2}"/>${T(x+16,y+27,a,14.5,c,'start')}${T(x+16,y+66,v,31,c,'start')}`}).join('')}<path d="M205 236V262Q205 284 230 284H262" stroke="${k}" stroke-width="6" fill="none"/><rect x="262" y="270" width="52" height="28" rx="6" fill="${z?CZ:'#8a969c'}" stroke="${k}" stroke-width="4"/>${z?T(120,290,'niewłaściwy kabel',15,CZ):''}`;
+const lezy=({kl='',oczy=0,tlen=1}={})=>`<path d="M30 262H380V276H30ZM56 276V304M352 276V304" fill="#c6d3d9" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M290 262Q286 236 312 236H366Q380 240 376 262Z" fill="#fff" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>
+<g class="${kl}" style="transform-origin:170px 262px"><path d="M46 262V226Q48 200 88 196H232Q284 198 292 230V262Z" fill="#8fb9d6" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M200 197Q232 212 236 262" stroke="${k}" stroke-width="3.5" fill="none"/></g>
+<circle cx="326" cy="214" r="31" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M332 184Q362 188 358 222Q352 244 330 245Q346 230 342 212Q340 194 332 184Z" fill="#5a3b24" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>${oczy?`<circle cx="318" cy="210" r="4.5" fill="${k}"/><path d="M302 222q4 5 9 4" stroke="${k}" stroke-width="3" fill="none"/>`:`<path d="M313 211q5 4 10 0" stroke="${k}" stroke-width="3" fill="none"/>`}${tlen?`<path d="M298 216Q306 224 322 226L356 232" stroke="#2f8fd0" stroke-width="3.5" fill="none"/>`:''}`;
+const worek=`<path d="M290 206Q292 188 314 188L318 214Q304 226 290 218Z" fill="#cdeee6" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M296 190L280 164" stroke="${k}" stroke-width="5"/><path d="M286 168Q262 172 250 150Q246 124 268 118Q296 114 302 138Q304 158 286 168Z" fill="#7fb7d6" stroke="${k}" stroke-width="4"/>`;
+const dym=(t,x=60,y=60,w=290,ty=0)=>`<path d="M${x} ${y}H${x+w}V${y+44}${ty?`H${x+42}L${x-22} ${y+70}L${x+14} ${y+44}`:`H${x+w-40}L${x+w-34} ${y+62}L${x+w-66} ${y+44}`}H${x}Z" fill="#fff" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>${T(x+w/2,y+28,t,16)}`;
+const ruch=()=>!matchMedia('(prefers-reduced-motion:reduce)').matches;
+const lozko=s=>{const b=s.b,p=s.pa,l=s.li[b],u=s.bu[b];return rama(322,`Łóżko ${b+1}. ${p?`Trwa liczenie. W ciągu 15 sekund klatka piersiowa unosi się ${ILE[b]} razy.`:l?`${OK[b]} oddechów na minutę.`:'Pacjentka śpi.'} ${u?(b?'Mruczy i znowu zasypia.':'Budzi się i odpowiada.'):''}`,lezy({kl:p?'od'+ILE[b]:'',oczy:u&&!b})+`<rect x="24" y="22" width="108" height="34" rx="8" fill="${k}"/>${T(78,45,'łóżko '+(b+1),17,'#fff')}`+(p?`<circle cx="356" cy="50" r="24" fill="#fff" stroke="#c6d3d9" stroke-width="8"/><circle class="zeg15" cx="356" cy="50" r="24" fill="none" stroke="${TE}" stroke-width="8" stroke-dasharray="151" transform="rotate(-90 356 50)"/>${T(356,56,'15 s',14)}${ruch()?`<g class="po15">${T(220,130,'Koniec. Ile było?',20,TE)}</g>`:T(205,130,`klatka uniosła się ${ILE[b]} razy`,18,TE)}`:u?(b?dym('„Mmm…” i znowu śpi',60,78,250):dym('„Tak? Już nie śpię”',60,78,250)):l?`<rect x="238" y="22" width="150" height="34" rx="17" fill="${b?CZ:TE}"/>${T(313,45,OK[b]+' na minutę',16,'#fff')}`:''))};
+// reakcja: opis, odpowiedzi, trafna, wyjaśnienia
+const RE=[
+ ['Łóżko 2: osiem oddechów na minutę. Na głos nie odpowiada.',['Daję jej spać, jest po operacji','Potrząsam za ramię i wołam pomoc'],1,['Łatwo tak pomyśleć. W innym zdarzeniu brak wybudzenia tłumaczono ciężką chorobą, a była to pomyłka w dawce. Gdy ktoś nie odpowiada na głos, sprawdź to od razu.','Dobrze. Nie odchodzisz od łóżka, a pomoc już idzie.']],
+ ['Otwiera oczy i od razu zasypia. Dostaje tlen, saturacja 97%.',['Zostaję, budzę ją i każę jej oddychać','Saturacja jest dobra, sprawdzę za godzinę'],0,['Dobrze. Zespół przynosi worek z maską i nalokson. O podaniu odtrutki decyduje lekarz.','Tlen podtrzymuje saturację, ale oddech nadal jest za wolny. Za godzinę może go nie być.']],
+ ['Po naloksonie rozmawia i oddycha 14 razy na minutę.',['Udało się. Wracam do innych pacjentów','Obserwujemy ją dalej, tak jak ustali lekarz'],1,['Nalokson działa krócej niż niektóre opioidy. Oddech może znowu zwolnić, gdy nikogo nie będzie.','Dobrze. Odtrutka może przestać działać przed opioidem.']]];
+const reak=s=>{const R=RE[s.n],o=s.o,ok=o===R[2];return rama(322,`Łóżko 2, krok ${s.n+1} z 3. ${R[0]}`,lezy({oczy:s.n===2||(s.n===1&&ok),tlen:s.n<2})+`<rect x="24" y="22" width="108" height="34" rx="8" fill="${k}"/>${T(78,45,'łóżko 2',17,'#fff')}<rect x="${s.n===2?222:238}" y="22" width="${s.n===2?166:150}" height="34" rx="17" fill="${s.n===2?TE:CZ}"/>${T(s.n===2?305:313,45,(s.n===2?'14':'8')+' na minutę',16,'#fff')}`+(s.n===1&&ok?'':s.n===2?dym(ok?'„Lepiej mi. Zostaniecie?”':'„Już mi lepiej”',60,82,250):s.n===1?dym('„Mmm…”',150,82,160):ok?dym('Ty: „Halo! Proszę otworzyć oczy!”',38,78,300,1):'')+(s.n===1&&ok?`<rect x="30" y="98" width="142" height="66" rx="8" fill="#fff" stroke="${k}" stroke-width="4"/>${T(101,126,'nalokson',17,TE)}${T(101,149,'decyduje lekarz',13)}<rect x="186" y="98" width="196" height="66" rx="8" fill="#fff" stroke="${k}" stroke-width="4"/><g transform="translate(76 47) scale(.5)">${worek}</g>${T(312,126,'worek z maską',15.5,TE)}${T(312,149,'pod ręką',13)}`:''))};
+const sim={start:()=>({f:0,z:0,x:'',b:0,li:[0,0],bu:[0,0],pa:0,zl:0,n:0,o:null}),
+act(s,t){
+ if(s.f===0){if(t==='odd')s.z=1,s.x='';else if(t==='licz'&&s.z)s.f=1;else if(!s.z&&kom4.some(c=>c[0]===t))s.x=t}
+ else if(s.f===1){if(t==='b0'||t==='b1'){s.b=+t[1];s.pa=0;s.zl=0}else if(t==='pat'&&!s.li[s.b]){s.pa=1;s.zl=0}
+  else if(/^i\d$/.test(t)&&s.pa){if(+t[1]===ILE[s.b]){s.li=s.li.map((v,i)=>i===s.b?1:v);s.pa=0;s.zl=0}else s.zl=+t[1]}
+  else if(t==='bud'&&s.li[s.b])s.bu=s.bu.map((v,i)=>i===s.b?1:v);else if(t==='rea'&&s.bu[1])s.f=2}
+ else{const ok=s.o===RE[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=rama(310,'Monitor pacjenta. Tętno 78, saturacja 97 procent, ciśnienie 118 na 72. W miejscu na oddechy są dwie kreski.',monit(0));
+ const f=s.f,b=s.b,R=RE[s.n],ok=s.o===R[2];
+ $('pic1').innerHTML=f===0?rama(310,`Monitor pacjenta. Tętno 78, saturacja 97 procent, ciśnienie 118 na 72, oddechy: dwie kreski. ${s.z?'Niewłaściwy kabel.':''}`,monit(s.z)):f===1?lozko(s):reak(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?'Czego brakuje na ekranie?':f===1?'Śpi czy jest w niebezpieczeństwie?':'Co teraz robisz?';
+ $('opis').textContent=f===0?'Pacjentka po operacji śpi. Nic nie miga na czerwono. Jednej rzeczy monitor nie mierzy. Której?':f===1?'Dwie pacjentki dostały morfinę. Obie śpią. Policz oddechy u każdej i sprawdź, czy się budzi.':R[0];
+ if(f===0){w(1,'Na ekranie','3 z 4');w(2,'Brakuje',s.z?'oddechów':'?',s.z?'b':'')}
+ else if(f===1){w(1,'Łóżko 1',s.li[0]?'16/min':'nie wiadomo',s.li[0]?'g':'');w(2,'Łóżko 2',s.li[1]?'8/min':'nie wiadomo',s.li[1]?'b':'')}
+ else{w(1,'Krok',s.n+1+' z 3');w(2,'Oddechy',s.n===2?'14/min':'8/min',s.n===2?'g':'b')}
+ $('kom').textContent=f===0?(s.z?'Tak. Zamiast liczby są dwie kreski. W opisanym zdarzeniu niewłaściwy kabel też nie pozwalał śledzić oddechów. Zanim znajdziesz dobry, policz oddechy przy łóżku.'
+   :s.x?`${kom4.find(c=>c[0]===s.x)[1]} jest na ekranie: ${kom4.find(c=>c[0]===s.x)[2]}. Szukaj dalej.`:'Na pierwszy rzut oka wszystko jest w porządku.')
+  :f===1?(s.pa?(s.zl?`Nie ${s.zl}. ${ruch()?'Zegar ruszył od nowa, policz jeszcze raz.':'Sprawdź jeszcze raz.'}`:ruch()?'Patrz na kołdrę. Ile razy się unosi, zanim zegar się zamknie?':'Przeczytaj na rysunku, ile razy uniosła się klatka piersiowa.')
+   :s.bu[b]?(b?'Mruczy i zasypia. Osiem oddechów na minutę i trudno ją obudzić: to nie jest zwykły sen. Nie odchodź od niej.':'Budzi się od razu i oddycha 16 razy na minutę. To zwykły sen.'+(s.bu[1]?' Łóżko 2 czeka na pomoc.':''))
+   :s.li[b]?(b?'2 oddechy w 15 sekund to 8 na minutę. Wolno. Sprawdź, czy się budzi. Przy prawdziwym pacjencie licz całą minutę: pomyłka o jeden oddech w 15 sekund zmienia wynik o cztery.':'4 oddechy w 15 sekund to 16 na minutę. Teraz sprawdź, czy się budzi.')
+   :'Na oko obie śpią tak samo.')
+  :s.o===null?'Co robisz?':R[3][s.o]+(ok&&!s.n&&!s.bu[0]?' Poproś, żeby ktoś zajrzał do łóżka 1.':'')+(ok&&s.n===2?' To koniec ćwiczenia.':'');
+ if(f===1&&s.pa)$('kom').insertAdjacentHTML('beforeend',`<span class="sr"> Opis: klatka piersiowa unosi się ${ILE[b]} razy w 15 sekund.</span>`);
+ pokaz('wyb',f===0&&!s.z?`<div class="para">${kom4.map(c=>B(c[0],c[1])).join('')}</div>`
+  :f===1?`<div class="para">${B('b0','Łóżko 1',!b)}${B('b1','Łóżko 2',b)}</div>${s.pa?`<p class="gr">Ile oddechów w 15 sekund?</p><div class="para">${[2,3,4,5].map(n=>B('i'+n,n+'')).join('').replace('<button','<button data-f')}</div>`:''}`
+  :f===2&&s.o===null?R[1].map((x,i)=>B('o'+i,x)).join(''):'');
+ pokaz('ctl','');
+ pokaz('dalej',f===0?(s.z?'<button class="go" data-t="licz">Policz oddechy przy łóżku</button>':'')
+  :f===1?(s.pa?'':!s.li[b]?'<button class="go" data-t="pat">Zacznij liczyć</button>':!s.bu[b]?'<button class="go" data-t="bud">Spróbuj obudzić</button>':s.bu[1]?'<button class="go" data-t="rea">Pomóż pacjentce z łóżka 2</button>':'<button class="go" data-t="b1">Przejdź do łóżka 2</button>')
+  :s.o===null?'':!ok?'<button class="go" data-t="cof">Zrób to inaczej</button>':s.n<2?'<button class="go" data-t="nast">Dalej</button>':'');
+ $('reset').hidden=!f&&!s.z&&!s.x}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

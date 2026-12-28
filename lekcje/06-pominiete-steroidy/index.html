@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o pominiętych steroidach</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o pominiętych steroidach i przełomie nadnerczowym. Uczestnik prowadzi pacjenta ze złamaniem przez dwa dni pobytu, podejmuje cztery decyzje i widzi, jak zapełnia się karta podań, potem rozwiązuje krótki test i sprawdza własny oddział. Pomarańczowe tło, karta leków i pięć kroków u góry. Szkolenie, e-learning, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja: karta podań */
+:root{--air:#ffb884}
+.karta{background:var(--card);border:3px solid var(--line);border-radius:14px;overflow:hidden}
+.karta header{background:var(--btn);color:var(--btnt);padding:10px 16px;font-weight:600}
+.karta table{width:100%;table-layout:fixed;border-collapse:collapse}.karta th,.karta td{border:1.5px solid var(--ld3);text-align:center;padding:6px 4px;font-weight:600;font-size:15px;line-height:1.2}
+.karta thead th{border-top:0}.karta tr>*:first-child{border-left:0}.karta tr>*:last-child{border-right:0}
+.karta td{height:84px;font-size:15px}.karta td svg{display:block;width:38px;height:38px;margin:0 auto 3px}
+.karta td.brak{background:repeating-linear-gradient(135deg,var(--ld4) 0 9px,var(--ld5) 9px 18px);color:var(--bad)}
+.karta td.teraz{outline:4px solid var(--ink);outline-offset:-4px}
+.karta .p{padding:12px 16px;margin:0;border-top:1.5px solid var(--ld6);max-width:none}.karta .p b{font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif;display:block}.karta .zle b{color:var(--bad)}
+#wyb{display:grid;gap:10px;margin-top:14px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff;--ld3:#b9c9d0;--ld4:#ffe0d8;--ld5:#fff;--ld6:#b9c9d0}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#5e2e0f;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20;--ld3:#3b5965;--ld4:#4a1a10;--ld5:#0f2129;--ld6:#3b5965}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#5e2e0f;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20;--ld3:#3b5965;--ld4:#4a1a10;--ld5:#0f2129;--ld6:#3b5965}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='06',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Dwa dni bez steroidu</h1>
+      <p>Pacjent przewrócił się w&nbsp;domu i&nbsp;złamał kość udową. Czterdzieści lat wcześniej usunięto mu guz przysadki i&nbsp;od tamtej pory na stałe przyjmuje steroidy.</p>
+      <p>W&nbsp;szpitalu przez dwa dni ich nie dostał. Potem zwymiotował i&nbsp;zachłysnął się. Doszło do zatrzymania krążenia. Pacjent zmarł.</p>
+    </div>
+    <div class="karta" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Przyjmujesz tego pacjenta. Co robisz w&nbsp;sprawie steroidów?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Poprowadź go przez dwa dni</button></div>
+    <p class="note">To prawdziwe zdarzenie z&nbsp;alertu NHS z&nbsp;2020 roku. Karta na rysunku jest uproszczona, a&nbsp;alert nie podaje płci pacjenta. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz, najlepiej endokrynolog.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <div class="two top" style="margin-top:16px">
+      <div class="karta" id="pic1" aria-live="polite"></div>
+      <div>
+        <h3 id="gdzie"></h3>
+        <p id="opis" style="margin-top:.3em"></p>
+        <div id="wyb"></div>
+        <div class="fb" id="kom" aria-live="polite"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Pacjent w&nbsp;ćwiczeniu jest wymyślony, a&nbsp;przebieg uproszczony i&nbsp;przyspieszony: w&nbsp;opisanym zdarzeniu steroidów nie było przez dwa dni. Trzy przeszkody pochodzą z&nbsp;prawdziwych zgłoszeń, a&nbsp;przekazanie zmiany dodaliśmy sami. O&nbsp;leku, dawce i&nbsp;drodze podania zawsze decyduje lekarz.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>W&nbsp;chorobie potrzeba więcej steroidu, a&nbsp;nie mniej</h2>
+    <div class="cmp">
+      <div><b>Zwykły dzień w&nbsp;domu</b><div><i>stała dawka</i></div></div>
+      <div><b>Uraz, operacja, ciężka choroba</b><div><i>większa potrzeba</i><i class="x">a dawka znika</i></div></div>
+    </div>
+    <p>Niektórzy pacjenci są zależni od steroidów, bo ich nadnercza nie pracują tak, jak powinny. Gdy zabraknie leku, może dojść do przełomu nadnerczowego. To stan nagły, który bez leczenia bywa śmiertelny.</p><p>Czasem dawka wcale nie znika, tylko jest zbyt mała. Według polskich dobrych praktyk to właśnie najczęstsza przyczyna przełomu: organizm potrzebuje więcej, a&nbsp;dostaje tyle co zwykle.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>Niepełna lista leków</h3><p>Przy przyjęciu wszyscy zajmują się złamaniem. Stały lek nie trafia do zleceń albo gubi się przy wypisie.</p></div>
+      <div><h3>„Nic doustnie”</h3><p>Pacjent ma być na czczo, więc razem z&nbsp;innymi tabletkami znika steroid. Nikt nie pyta o&nbsp;inną drogę podania.</p></div>
+      <div><h3>Brak leku w&nbsp;szafce</h3><p>Preparatu nie ma na oddziale. W&nbsp;karcie zostaje puste miejsce, a&nbsp;dawka się opóźnia lub przepada.</p></div>
+      <div><h3>Objawy jak u&nbsp;wielu innych</h3><p>Osłabienie, wymioty i&nbsp;splątanie łatwo wytłumaczyć czym innym. Przełom bywa rozpoznany późno albo wcale.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>4 + 4</b>Cztery osoby zmarły, a&nbsp;cztery trafiły na intensywną terapię. Tyle znaleziono w&nbsp;brytyjskich zgłoszeniach o&nbsp;problemach ze steroidami lub z&nbsp;leczeniem przełomu, z&nbsp;około dwóch lat: od lipca 2018 do lipca 2020.</div>
+    <div><b>około 320</b>innych zdarzeń dotyczyło steroidów u&nbsp;pacjentów z&nbsp;niewydolnością nadnerczy. To szacunek: przejrzano tylko próbkę lżejszych zgłoszeń.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Kto jest zależny od steroidów</h2>
+    <ul class="lista"><li>osoby z&nbsp;chorobą Addisona</li><li>osoby z&nbsp;wrodzonym przerostem nadnerczy</li><li>osoby po uszkodzeniu przysadki lub podwzgórza przez guz albo operację</li><li>część osób, które z&nbsp;innych powodów biorą steroidy doustne, wziewne lub na skórę</li></ul><p style="margin-top:.9em">Pacjent może nie użyć słowa „steroid”. Pytaj też o&nbsp;nazwy, na przykład hydrokortyzon, prednizolon, metyloprednizolon lub deksametazon.</p></div>
+    <div><h2 class="m">Co powinno Cię zaniepokoić</h2>
+    <ul class="lista"><li>osłabienie, bóle mięśni, zimne poty</li><li>ból brzucha, nudności, wymioty, biegunka</li><li>niskie ciśnienie i&nbsp;szybkie tętno</li><li>splątanie, zaburzenia świadomości lub mowy</li><li>gorączka albo obniżona temperatura</li></ul><p style="margin-top:.9em"><strong>Widzisz to u&nbsp;osoby zależnej od steroidów?</strong> Od razu wezwij lekarza i&nbsp;powiedz: „podejrzewam przełom nadnerczowy”. Pacjent traci przytomność? Wezwij zespół reanimacyjny, poza szpitalem 112. Zostań przy nim. Nie reaguje i&nbsp;nie oddycha prawidłowo? Zacznij resuscytację, a&nbsp;ktoś inny wzywa pomoc. Nie ma nikogo obok? Najpierw zadzwoń, włącz głośnik i&nbsp;od razu zacznij. To nasza rada, a&nbsp;nie treść alertu.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Ministerstwo Zdrowia opublikowało dobre praktyki postępowania w&nbsp;przełomie nadnerczowym dla dyspozytorów, ratowników, SOR i&nbsp;izb przyjęć. Wśród sytuacji wysokiego ryzyka wymieniają one złamanie kości, wymioty, wysoką gorączkę i&nbsp;pilną operację. Gdy ktoś podejrzewa przełom, leczenie ma się zacząć od razu, bez czekania na wyniki krwi.</p><p>Alert NHS wprowadzał kartę, którą pacjent nosi przy sobie. Mówi ona personelowi o&nbsp;zależności od steroidów i&nbsp;o&nbsp;leczeniu w&nbsp;nagłej sytuacji. W&nbsp;Polsce <a href="https://chorobaaddisona.org.pl/dla-zespolow-ratownictwa-medycznego/">podobną kartę wydaje stowarzyszenie pacjentów</a>. Zapytaj pacjenta o&nbsp;tę kartę, bransoletkę lub kartę wypisową.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Zapytaj</b>każdego przyjmowanego o&nbsp;steroidy</li><li><b>Zadzwoń</b>pacjent na czczo albo brak leku to telefon, a&nbsp;nie pusta kratka</li><li><b>Dawka</b>przy urazie, operacji i&nbsp;ciężkiej chorobie zapytaj, czy ma być większa</li><li><b>Nazwij</b>wezwij lekarza i&nbsp;powiedz: „przełom nadnerczowy?”</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Przypadek, liczby, przeszkody i&nbsp;grupy pacjentów: <a href="https://www.england.nhs.uk/2020/08/steroid-emergency-card-to-support-early-recognition-and-treatment-of-adrenal-crisis-in-adults/">alert NatPSA/2020/005/NHSPS z&nbsp;13 sierpnia 2020</a> (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=103650">PDF</a>). Objawy, sytuacje ryzyka, nazwy leków, najczęstsza przyczyna przełomu i&nbsp;zasada nieczekania na wyniki: <a href="https://www.gov.pl/attachment/85eab74b-311f-4183-a249-06be7ce5b07f">dobre praktyki postępowania z&nbsp;pacjentem w&nbsp;przełomie nadnerczowym</a>, Ministerstwo Zdrowia. Karta i&nbsp;bransoletka: <a href="https://chorobaaddisona.org.pl/dla-zespolow-ratownictwa-medycznego/">Stowarzyszenie na rzecz osób z&nbsp;chorobą Addisona i&nbsp;niedoczynnością nadnerczy</a> oraz <a href="https://www.mp.pl/pacjent/endokrynologia/choroby/79807,niedoczynnosc-kory-nadnerczy">Medycyna Praktyczna, artykuł dla pacjentów z&nbsp;2017 roku</a>.</p>
+    <p>Alert mówi o&nbsp;brakach w&nbsp;spisywaniu leków przy przyjęciu. To, że uwagę przyciąga samo złamanie, jest naszym wyjaśnieniem. Naszą radą jest też szukanie leku w&nbsp;nocy przez lekarza dyżurnego lub inny oddział.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz, najlepiej endokrynolog. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="lekarz, najlepiej endokrynolog" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'06',lista:'Pacjenci zależni od steroidów: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: przejrzyjcie zlecenia jednego pacjenta, który na stałe bierze steroidy.',
+odprawa:`W Wielkiej Brytanii zmarł pacjent przyjęty ze złamaniem kości udowej. Na stałe brał steroidy, a w szpitalu przez dwa dni ich nie dostał.
+
+Dlatego dziś cztery prośby:
+1. Każdego przyjmowanego pytamy o steroidy: tabletki, wziewne i na skórę.
+2. Pacjent jest na czczo albo leku nie ma w szafce? Nie zostawiamy pustej kratki. Od razu dzwonimy do lekarza i apteki.
+3. Przy urazie, operacji i ciężkiej chorobie pytamy lekarza, czy dawka ma być większa.
+4. Gdy taki pacjent słabnie, wymiotuje lub jest splątany, od razu wzywamy lekarza i mówimy głośno: „Czy to przełom nadnerczowy?” Gdy traci przytomność, wzywamy zespół reanimacyjny, poza szpitalem 112.
+
+O dawce decyduje lekarz.`};
+const QS=[
+ {o:[['Od razu zgłaszam lekarzowi, że jest od nich zależny',1,'Tak.','Po usunięciu guza przysadki steroidy zastępują to, czego organizm nie wytwarza. Przerwa grozi przełomem nadnerczowym.'],
+     ['Najpierw złamanie, a leki stałe sprawdzę jutro',0,'To ryzykowne.','Uraz zwiększa zapotrzebowanie na steroidy. Jutro może być za późno.'],
+     ['Wstrzymuję je, bo szkodzą kościom',0,'To niebezpieczne.','Ten pacjent bez steroidów może umrzeć. O każdej zmianie decyduje lekarz.']]},
+ {q:'Pacjentka z chorobą Addisona ma być na czczo przed operacją. Co z jej poranną dawką steroidu?',
+  o:[['Pomijam ją razem z innymi tabletkami',0,'Nie.','Przed operacją potrzeba więcej steroidu, a nie mniej.'],['Podam ją po operacji, gdy pacjentka już się obudzi i zacznie pić',0,'To za późno.','Operacja bez osłony steroidowej to jedna z sytuacji, które wywołują przełom.'],['Pytam lekarza, jak ją podać i czy dawka ma być większa',1,'Tak.','Bycie na czczo nie znaczy, że steroid można pominąć. Lekarz decyduje o drodze podania i o dawce na czas operacji.']]},
+ {q:'W szafce oddziałowej nie ma steroidu, który bierze pacjent. Co robisz?',
+  o:[['Wpisuję „brak leku” i czekam na dostawę',0,'Nie.','Puste miejsce w karcie nie woła o pomoc. Dawka przepadnie, a nikt się nie dowie.'],['Od razu dzwonię do apteki i do lekarza',1,'Tak.','Brak leku na oddziale to jedna z przyczyn opóźnień opisanych w zgłoszeniach. W nocy zapytaj lekarza dyżurnego i inny oddział.'],['Proszę rodzinę, żeby jutro przywiozła lek z domu',0,'To za długo.','Pacjent potrzebuje dawki teraz. Najpierw apteka i lekarz.']]},
+ {q:'Pacjent zależny od steroidów wymiotuje, jest splątany i ma niskie ciśnienie. Wyników krwi jeszcze nie ma. Co mówisz lekarzowi?',
+  o:[['„Poczekajmy na wyniki, wtedy będzie wiadomo”',0,'Nie.','Według polskich dobrych praktyk leczenia nie wolno odkładać do czasu wyników.'],['„Podejrzewam przełom nadnerczowy”',1,'Tak.','Nazwanie podejrzenia przyspiesza decyzję. Leczenie zaczyna się od razu, także przy wątpliwościach.'],['„Chyba coś mu zaszkodziło na żołądek”',0,'To myląca wskazówka.','Wymioty mogą być objawem przełomu, a u takiego pacjenta same też zwiększają jego ryzyko.']]}];
+const KO='kierownictwo oddziału',AP='apteka szpitalna',LE='lekarze oddziału',AN='zespół anestezjologiczny';
+const CH=[['Czy w formularzu przyjęcia jest pytanie o steroidy, także wziewne i na skórę?',KO],['Czy każdy na oddziale umie wymienić objawy przełomu nadnerczowego?',KO],['Czy wiadomo, gdzie w nocy i w weekend zdobyć brakujący steroid?',AP],['Czy wiemy, jak zapewnić steroid pacjentowi, który nic nie może przyjmować doustnie?',LE],['Czy przy wypisie sprawdzamy, że steroid jest na liście leków?',LE],['Czy przed operacją ktoś zapisuje plan podawania steroidów?',AN]];
+
+// Ćwiczenie. n = numer sytuacji (0-3, 4 = koniec), w = decyzje (1 dobra, 0 zła), od = czy pokazujemy skutek decyzji
+const pusto=s=>s.w.slice(0,3).filter(x=>x===0).length;
+const SYT=[
+ {g:'Dzień 1, przyjęcie',o:'Pacjent ma złamaną kość udową i silny ból. Zespół szykuje go do prześwietlenia. Córka podaje Ci kartkę z lekami. Na dole jest dopisane: „steroidy, codziennie, od operacji przysadki”.',z:['Odkładam kartkę do dokumentacji, przepiszę leki później','Mówię lekarzowi teraz: „On jest zależny od steroidów”'],
+  k:['Kartka została w dokumentacji, a w zleceniach nie ma steroidu. Nikt jeszcze o tym nie wie.','Steroid jest w zleceniach od pierwszej godziny. Lekarz ustalił też dawkę na czas urazu.']},
+ {g:'Dzień 1, wieczór',o:'Jutro operacja, więc pacjent ma już nic nie jeść ani nie pić. Rozdajesz wieczorne leki.',oz:'Jutro operacja, więc pacjent ma już nic nie jeść ani nie pić. Rozdajesz wieczorne leki. Córka pyta: „A steroidy z kartki?”',z:['Dzwonię do lekarza: „Jak podać steroid i jaką dawkę?”','Pomijam wszystkie tabletki, bo jest na czczo'],odw:1,
+  k:['W karcie jest puste miejsce z dopiskiem „na czczo”. Wygląda to zupełnie prawidłowo.','Lekarz zdecydował o dawce i drodze podania. Ta dawka nie przepadła.']},
+ {g:'Dzień 2, rano',o:'Operacja się opóźnia. Zaglądasz do szafki: steroidu dla tego pacjenta nie ma na oddziale.',oz:'Operacja się opóźnia. Córka znów pyta o steroidy z kartki. Zaglądasz do szafki: tego leku nie ma na oddziale.',z:['Wpisuję „brak leku” i zamawiam na jutro','Dzwonię od razu do apteki i mówię o tym lekarzowi'],
+  k:['Kolejna dawka przepadła. Każda z tych decyzji osobno wydawała się drobna.','Apteka przysłała lek, zanim minęła pora podania.']}];
+const OST={zle:{g:'Dzień 2, wieczór',o:'Pacjent jest blady i osłabiony. Boli go brzuch, właśnie zwymiotował. Ciśnienie jest niższe niż rano.',z:['Wzywam lekarza: „Podejrzewam przełom nadnerczowy”','Podaję coś na wymioty, to pewnie po lekach przeciwbólowych'],odw:1,
+  k:['Objawy pasowały do wielu przyczyn. W prawdziwym zdarzeniu po wymiotach doszło do zachłyśnięcia i zatrzymania krążenia.','Lekarz przyszedł od razu. Leczenie zaczęło się bez czekania na wyniki krwi.']},
+ dobre:{g:'Dzień 2, wieczór',o:'Pacjent czuje się dobrze. Kończysz dyżur i przekazujesz go następnej zmianie.',z:['„Złamanie uda, czeka na operację, reszta jest w dokumentacji”','„Zależny od steroidów. Nie pomijać, także na czczo”'],
+  k:['Następna zmiana nie wie o steroidach. Twoja praca z dwóch dni może przepaść w jedną noc.','Następna zmiana wie, czego nie wolno pominąć. Pacjent jest bezpieczny także w nocy.']}};
+const co=s=>s.n<3?SYT[s.n]:pusto(s)?OST.zle:OST.dobre;
+const OK='<svg viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="17" fill="var(--ok)"/><path d="M10 20l6 6 12-14" fill="none" stroke="var(--card)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>podany',NIE='<svg viewBox="0 0 38 38" aria-hidden="true"><path d="M9 9l20 20M29 9L9 29" stroke="var(--bad)" stroke-width="5" stroke-linecap="round"/></svg>brak';
+const karta=(w,teraz,stan,opis,zle)=>`<header>Karta podań: steroid</header><table><thead><tr><th scope="col">1. dzień<br>przyjęcie</th><th scope="col">1. dzień<br>wieczór</th><th scope="col">2. dzień<br>rano</th></tr></thead><tbody><tr>${[0,1,2].map(i=>`<td class="${w[i]===0?'brak':''}${teraz===i?' teraz':''}">${w[i]===1?OK:w[i]===0?NIE:teraz===i?'teraz':''}</td>`).join('')}</tr></tbody></table><p class="p${zle?' zle':''}"><b>${stan}</b>${opis}</p>`;
+const sim={start:()=>({n:0,w:[],od:0}),
+act(s,t){
+ if((t==='a'||t==='b')&&!s.od&&s.n<4){const i=t==='a'?0:1,x=co(s);s.w[s.n]=x.odw?1-i:i;s.od=1}
+ else if(t==='dal'&&s.od){s.n++;s.od=0}
+ else if(t==='znow')Object.assign(s,sim.start())},
+draw(s){
+ $('pic0').innerHTML=karta([0,0,0],-1,'Dwa dni bez steroidu','Tak było w opisanym zdarzeniu.',1);
+ const kon=s.n===4,x=kon?null:co(s),w=s.w[s.n],b=pusto(s),d=s.w[3];
+ $('tyt').textContent=kon?(b===0&&d?'Dwa dni i ani jednej luki':b===0?'Został jeden słaby punkt: przekazanie zmiany':'Tak powstaje przełom nadnerczowy'):'Pilnuj jednego leku przez dwa dni';
+ const stan=kon?(b&&!d?['Zagrożenie życia','Przełom nadnerczowy nie został rozpoznany.',1]:b?['Leczenie rozpoczęte','Rozpoznanie przyszło na czas.',0]:['Stan stabilny','Pacjent czeka na operację.',0]):s.n===3?(b?(s.od?(d?['Leczenie rozpoczęte','Lekarz jest przy pacjencie.',0]:['Zagrożenie życia','Objawy przełomu narastają.',1]):['Pogorszenie','Osłabienie, ból brzucha, wymioty, spadek ciśnienia.',1]):['Stan stabilny','Pacjent dostał każdą dawkę.',0]):b?['Stan jeszcze stabilny','Pominięte dawki: '+b+'. Na razie nic nie widać.',0]:['Stan stabilny','Pacjent czeka na operację uda.',0];
+ $('pic1').innerHTML=karta(s.w,s.n<3&&!s.od?s.n:-1,...stan);
+ $('gdzie').textContent=kon?'Co się stało':x.g;
+ $('opis').textContent=kon?(b===0&&d?'Cztery razy coś mogło przerwać leczenie: zapomniana kartka, bycie na czczo, brak leku i zmiana dyżuru. Za każdym razem ktoś zapytał albo zadzwonił, a o dawce decydował lekarz.':b===0?'Pacjent dostał wszystkie dawki, ale następna zmiana nie wie, dlaczego są tak ważne.':`Pominięte dawki: ${b}. ${b>1?'Żadna z tych decyzji nie wyglądała':'Ta decyzja nie wyglądała'} na błąd. ${d?'Pomogło szybkie rozpoznanie objawów.':'W opisanym zdarzeniu steroidów nie było przez dwa dni i pacjent zmarł.'}`):x.oz&&!s.w.slice(0,s.n).includes(1)?x.oz:x.o;
+ $('wyb').innerHTML=!kon&&!s.od?x.z.map((z,i)=>`<button data-t="${'ab'[i]}">${z}</button>`).join(''):'';$('wyb').hidden=kon||!!s.od;
+ $('kom').textContent=!kon&&s.od?(s.n===2&&!w&&b===1?'Dawka przepadła. Sama ta decyzja wydawała się drobna.':x.k[w]):kon?(b===0&&d?'Przejdź to jeszcze raz i sprawdź, co się stanie, gdy jedna dawka wypadnie.':'Spróbuj jeszcze raz i zamknij wszystkie luki.'):'';
+ $('dalej').innerHTML=kon?'<button class="go" data-t="znow">Przejdź jeszcze raz</button>':s.od?`<button class="go" data-t="dal">${s.n===3?'Zobacz podsumowanie':'Dalej'}</button>`:'';$('dalej').hidden=!kon&&!s.od;$('reset').hidden=kon||(!s.n&&!s.od)}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

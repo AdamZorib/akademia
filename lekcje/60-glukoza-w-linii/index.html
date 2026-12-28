@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o glukozie w linii tętniczej</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku dla intensywnej terapii, bloków operacyjnych i SOR o pomyłce, w której linię tętniczą płukano glukozą zamiast soli. Uczestnik podejmuje decyzję o insulinie, zagląda pod mankiet i dodaje jedną kroplę płynu do próbki krwi. Krótki test i pytania o własny oddział. Morskie tło, pięć kroków u góry. Szkolenie, e-learning, linia tętnicza, krwawy pomiar ciśnienia, glikemia, insulina, hipoglikemia, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#9ad3cf}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#17464a;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#17464a;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='60',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Cukier 445 z&nbsp;linii tętniczej był fałszywy. Insulina była prawdziwa</h1>
+      <p>Oddział intensywnej terapii. Pacjentka wraca do sił po niewydolności wielu narządów, do której doszło po operacji. Krew do badań pobiera się z&nbsp;linii tętniczej. Cukier wychodzi bardzo wysoki: 445&nbsp;mg/dl.</p>
+      <p>Insulina zaczyna płynąć dziesięć razy szybciej. Dwie godziny później pacjentka jest nieprzytomna. Najpierw zespół myśli o&nbsp;udarze. W&nbsp;krwi z&nbsp;palca cukier jest tak niski, że glukometr go nie mierzy. Z&nbsp;linii wychodzi 191.</p>
+      <p><strong>Linię płukano glukozą zamiast solą. To ona trafiała do próbek i&nbsp;udawała wysoki cukier. Pacjentka zmarła dziewięć dni później z&nbsp;powodu uszkodzenia mózgu.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">U&nbsp;Twojego pacjenta cukier z&nbsp;linii tętniczej nagle skoczył do 445. Co robisz najpierw?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Stań przy tym łóżku</button></div>
+    <p class="note">Zdarzenie opisali lekarze w&nbsp;brytyjskim piśmie „Anaesthesia” w&nbsp;2007 roku. Czytaliśmy jego streszczenie, a&nbsp;nie cały artykuł. Zalecenia pochodzą z&nbsp;brytyjskiej agencji MHRA. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog oraz pielęgniarka lub pielęgniarz intensywnej terapii.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Wysoki cukier</li><li>Jedna kropla</li><li>Trzy sytuacje</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Wyniki 445, 191 i&nbsp;„LO” pochodzą ze zdarzenia. Resztę ćwiczenia wymyśliliśmy. Kroplę policzyliśmy sami: próbka 1&nbsp;ml to 20 kropli, a&nbsp;glukoza 5% ma 5000&nbsp;mg/dl.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Przyrząd mierzył dobrze. Zła była próbka</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i>glukoza w&nbsp;worku do płukania</i><i>wysoki wynik z&nbsp;linii</i><i>więcej insuliny</i><i class="x">bardzo niski cukier</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>tylko sól, nazwa na wierzchu</i><i>wysoki wynik sprawdzony krwią z&nbsp;innego miejsca</i><i>dopiero potem insulina</i></div></div>
+    </div>
+    <p>Linię tętniczą stale płucze płyn z&nbsp;worka pod ciśnieniem. Gdy jest w&nbsp;nim glukoza, odrobina zostaje w&nbsp;przewodzie i&nbsp;miesza się z&nbsp;krwią. MHRA pisze, że wystarczy ułamek mililitra.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„To tylko płyn do płukania”</h3><p>Worek z&nbsp;glukozą i&nbsp;worek z&nbsp;solą wyglądają podobnie. Płyn do płukania wydaje się błahy, więc łatwo go nie sprawdzić.</p></div>
+      <div><h3>„Pod mankietem jest sól, jak zawsze”</h3><p>Mankiet ciśnieniowy może zasłaniać nazwę płynu. Dlatego MHRA zaleca mankiety z&nbsp;przezroczystym okienkiem.</p></div>
+      <div><h3>„Ciężko chory, to i&nbsp;cukier wysoki”</h3><p>U&nbsp;ciężko chorych wysoki cukier zdarza się często. Fałszywy wynik pasuje do obrazu i&nbsp;nie budzi zdziwienia. To nasz wniosek.</p></div>
+      <div><h3>„Odciągam więcej krwi, więc próbka jest czysta”</h3><p>To pomaga, ale nie daje pewności. W&nbsp;badaniu otwartego układu nie wystarczyło nawet pięć razy tyle, ile mieści przewód między kaniulą a&nbsp;miejscem pobrania.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>1 kropla</b>glukozy 5% w&nbsp;1&nbsp;ml krwi podnosi wynik z&nbsp;90 do około 336&nbsp;mg/dl. To nasze obliczenie.</div>
+    <div><b>2 godziny</b>minęły od przyspieszenia insuliny do chwili, gdy pacjentka była nieprzytomna.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Nagle wysoki cukier z&nbsp;linii tętniczej</h2>
+    <ol class="lista"><li><strong>Nie włączaj i&nbsp;nie zwiększaj insuliny,</strong> dopóki tego nie sprawdzisz i&nbsp;nie zdecyduje lekarz.</li><li><strong>Zmierz jeszcze raz z&nbsp;innego miejsca.</strong> Z&nbsp;palca albo z&nbsp;żyły. Nie z&nbsp;ręki ani z&nbsp;wkłucia centralnego, do którego płynie glukoza lub żywienie.</li><li><strong>Wstrząs, zimne lub obrzęknięte dłonie?</strong> Wynik z&nbsp;palca może być błędny. Pobierz też krew z&nbsp;żyły, najlepiej na gazometrię. Niski wynik z&nbsp;palca lecz od razu, nie czekaj na potwierdzenie.</li><li><strong>Przeczytaj nazwę płynu na worku.</strong> Obejrzyj go z&nbsp;obu stron. Jeśli trzeba, na chwilę spuść powietrze z&nbsp;mankietu na worku. Od razu znów go napompuj i&nbsp;sprawdź zapis ciśnienia.</li><li><strong>Wyniki się różnią?</strong> Od razu lekarz. Insulina już płynie? Może być jej za dużo.</li><li><strong>Wyniki są zgodne, a&nbsp;w&nbsp;worku jest sól?</strong> Cukier naprawdę jest wysoki. Leczcie go według zasad oddziału.</li></ol>
+    <p>To nasza rada. Pacjent uśpiony lub pod respiratorem nie powie, że ma niski cukier.</p>
+    <h2 class="m" style="margin-top:28px">Tylko sól do płukania</h2>
+    <ul class="lista"><li>Do płukania linii tętniczej używaj tylko soli 0,9%. Nie glukozy.</li><li>Używaj mankietu, przez który zawsze widać nazwę płynu.</li></ul>
+    <p>Tak zaleca MHRA.</p></div>
+    <div><h2 class="m">Pacjent nagle przestał reagować?</h2>
+    <p>Tak samo, gdy ma drgawki lub źle oddycha. Wołaj pomoc: na intensywnej terapii lekarza dyżurnego, gdzie indziej zespół resuscytacyjny. Sprawdź oddech. <strong>Zatrzymaj insulinę i&nbsp;od razu zmierz cukier z&nbsp;palca.</strong> Niski lecz natychmiast. To nasza rada.</p>
+    <h2 class="m" style="margin-top:28px">W&nbsp;worku jest glukoza. Co teraz?</h2>
+    <ol class="lista"><li><strong>Zmierz cukier z&nbsp;innego miejsca</strong> i&nbsp;od razu wołaj lekarza.</li><li><strong>Cukier jest niski, a&nbsp;płynie insulina?</strong> Zatrzymaj ją i&nbsp;od razu lecz niski cukier według zasad oddziału. O&nbsp;ponownym włączeniu szybko decyduje lekarz. W&nbsp;cukrzycy typu 1, kwasicy ketonowej i&nbsp;przy leczeniu wysokiego potasu długa przerwa też jest groźna.</li><li><strong>Nie wierz wcześniejszym wynikom z&nbsp;tej linii.</strong> Powiedz o&nbsp;tym lekarzowi i&nbsp;zapisz to w&nbsp;dokumentacji.</li><li><strong>Mierz cukier często.</strong> Insulina działa jeszcze po zatrzymaniu.</li><li><strong>Potem wymień worek, przewody i&nbsp;przetwornik.</strong> Sam nowy worek nie wystarczy. W&nbsp;tym czasie mierz ciśnienie na ramieniu. Pacjent dostaje leki podnoszące ciśnienie? Rób to z&nbsp;drugą osobą. Do czasu wymiany nie pobieraj krwi z&nbsp;tej linii. Pierwszy nowy wynik porównaj z&nbsp;innym miejscem.</li><li><strong>Zachowaj worek</strong> i&nbsp;zgłoś zdarzenie.</li></ol>
+    <p>To nasza rada.</p>
+    <h2 class="m" style="margin-top:28px">Kiedy czytać nazwę na worku</h2>
+    <ul class="lista"><li>Gdy go podwieszasz. Na głos, z&nbsp;drugą osobą.</li><li>Gdy przejmujesz dyżur.</li><li>Gdy pacjent wraca z&nbsp;bloku lub z&nbsp;innego oddziału.</li><li>Zanim włączysz insulinę albo dasz jej więcej.</li></ul>
+    <p>To nasza rada.</p></div>
+  </div>
+  <div class="in two top" style="padding-top:0">
+    <div class="pl"><h3 data-zwin>To się powtarza</h3><p>MHRA ostrzegała w&nbsp;2012 i&nbsp;znów w&nbsp;2023 roku. Pisze o&nbsp;kilku opisanych przypadkach, z&nbsp;których część skończyła się śmiercią.</p><p>Podobne zdarzenie z&nbsp;2020 roku szczegółowo zbadał brytyjski urząd HSSIB. Link jest w&nbsp;źródłach.</p></div>
+    <div class="pl"><h3 data-zwin>W&nbsp;Polsce</h3><p>Lekcja podaje cukier w&nbsp;mg/dl. W&nbsp;opisie zdarzenia wynik podano w&nbsp;mmol/l: 24,7 to 445&nbsp;mg/dl.</p><p>Worki, mankiety i&nbsp;zestawy mogą u&nbsp;Was wyglądać inaczej. Polskich zaleceń w&nbsp;tej sprawie nie znaleźliśmy.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Do płukania tylko sól</b>nigdy glukoza</li><li><b>Nazwa płynu na wierzchu</b>mankiet na worku nie może jej zasłaniać</li><li><b>Nagły skok cukru</b>zmierz z&nbsp;innego miejsca, potem insulina</li><li><b>Glukoza w&nbsp;worku?</b>lekarz i&nbsp;wymiana całego zestawu</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zalecenia i&nbsp;mechanizm: MHRA, Drug Safety Update, <a href="https://www.gov.uk/drug-safety-update/glucose-solutions-recommendations-to-minimise-the-risks-associated-with-the-accidental-use-of-glucose-solutions-instead-of-saline-solutions-in-arterial-lines">25 maja 2023</a> i&nbsp;<a href="https://www.gov.uk/drug-safety-update/glucose-solutions-false-blood-glucose-readings-when-used-to-flush-arterial-lines">lipiec 2012</a>.</p>
+    <p>Zdarzenie, opisane własnymi słowami: S. Sinha i&nbsp;in., „Anaesthesia” 2007; 62: 615–620, na podstawie <a href="https://acutecaretesting.org/en/journal-scans/a-cautionary-case-history">streszczenia C. Higginsa</a>. Podobne zdarzenie z&nbsp;2020 roku: <a href="https://www.hssib.org.uk/patient-safety-investigations/the-use-of-an-appropriate-flush-fluid-with-arterial-lines/investigation-report/">raport HSSIB</a> po angielsku. Odczyt 28 grudnia 2026.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść źródeł: słowa w&nbsp;cudzysłowach przy pułapkach, obliczenie z&nbsp;kroplą, całe ćwiczenie, sytuacje w&nbsp;teście i&nbsp;listy oznaczone jako nasza rada.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. MHRA go nie zatwierdziła.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog oraz pielęgniarka lub pielęgniarz intensywnej terapii. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="anestezjolog oraz pielęgniarka lub pielęgniarz intensywnej terapii" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'60',lista:'Płyn do płukania linii tętniczej: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to teraz: na ilu workach da się przeczytać nazwę płynu bez spuszczania powietrza z mankietu?',
+odprawa:`Na intensywnej terapii linię tętniczą pacjentki płukano glukozą zamiast solą. Glukoza trafiała do próbek krwi i wynik pokazał cukier 445 mg/dl. Insulinę przyspieszono dziesięć razy. Dwie godziny później pacjentka była nieprzytomna. Z linii wychodziło 191, a z palca cukier poniżej skali. Zmarła.
+
+Prosimy o pięć rzeczy:
+1. Do płukania linii tętniczej wieszamy tylko sól 0,9%. Nazwę czytamy na głos z drugą osobą.
+2. Nazwa płynu jest zawsze widoczna. Czytamy ją także przy przejęciu dyżuru.
+3. Cukier z linii nagle wysoki? Zanim włączymy lub zwiększymy insulinę, mierzymy z innego miejsca, czytamy nazwę na worku i pytamy lekarza.
+4. W worku jest glukoza? Od razu lekarz i cukier z innego miejsca. Jeśli cukier jest niski, zatrzymujemy insulinę i leczymy go natychmiast. O ponownym włączeniu decyduje lekarz.
+5. Wymieniamy cały zestaw: worek, przewody i przetwornik. Do tego czasu nie pobieramy krwi z tej linii.
+
+Gdzie u nas leżą worki z solą, a gdzie z glukozą?`};
+const QS=[
+ {o:[['Zwiększam insulinę według schematu',0,'Najpierw trzeba wiedzieć, czy wynik jest prawdziwy.','Jeśli w linii jest glukoza, insulina może zabić.'],
+     ['Mierzę z innego miejsca i czytam nazwę na worku',1,'Tak.','To kilka minut. Jeśli wyniki się różnią, od razu wołaj lekarza.'],
+     ['Pobieram drugą próbkę z tej samej linii',0,'Druga próbka może skłamać tak samo.','Jeśli w linii jest glukoza, trafi też do niej. Potrzebna jest krew z innego miejsca.']]},
+ {q:'Cukier pacjenta to 90 mg/dl. Ile glukozy 5% wystarczy, żeby próbka 1 ml pokazała ponad 300?',
+  o:[['Jedna kropla',1,'Tak.','Glukoza 5% ma około 5000 mg/dl. Jedna kropla na mililitr krwi daje wynik około 336.'],['Pół strzykawki',0,'O wiele mniej.','Wystarczy kropla, a tyle łatwo zostaje w przewodzie.'],['Kilkaset mililitrów z worka',0,'Nie chodzi o to, ile wpłynie do pacjenta.','Fałszuje to, co zostaje w przewodzie i miesza się z próbką.']]},
+ {q:'Przed próbką zawsze odciągasz i odrzucasz trochę krwi. Czy to wystarczy, gdy w worku jest glukoza?',
+  o:[['Tak, odciągnięcie usuwa cały płyn',0,'Nie cały.','W badaniu nie wystarczyło nawet pięć razy tyle, ile mieści przewód.'],['Tak, jeśli odciągnę bardzo powoli',0,'Tempo nie daje pewności.','Pewność daje sól w worku i widoczna nazwa płynu.'],['Nie, wynik nadal może być fałszywy',1,'Tak.','Odciąganie jest potrzebne, ale nie naprawi złego płynu.']]},
+ {q:'Pod mankietem jest glukoza, a pacjent od dwóch godzin dostaje insulinę. Co robisz?',
+  o:[['Zmieniam worek na sól i pracuję dalej',0,'To za mało.','Insulina już działa, a cukier może być bardzo niski. W przewodach nadal jest glukoza.'],['Mierzę cukier z innego miejsca i wołam lekarza',1,'Tak.','Jeśli cukier jest niski, zatrzymaj insulinę i lecz go natychmiast. Potem wymień cały zestaw i często mierz cukier.'],['Czekam na następny planowy pomiar',0,'Nie ma na to czasu.','Mózg bez cukru uszkadza się szybko. Zmierz teraz.']]}];
+const OR='lekarz kierujący oddziałem',KO='pielęgniarka oddziałowa lub pielęgniarz oddziałowy';
+const CH=[['Czy przez mankiety ciśnieniowe na worki widać nazwę płynu?',KO],['Czy sól do płukania leży osobno, z dala od glukozy?',KO],['Czy nazwę płynu w linii tętniczej sprawdzamy przy każdym przejęciu dyżuru?',KO],['Czy przed włączeniem lub zwiększeniem insuliny potwierdzamy nagły skok cukru z innego miejsca?',OR],['Czy płyn do płukania linii jest wpisany do karty zleceń?',OR],['Czy wiemy, jak leczyć bardzo niski cukier i gdzie leżą potrzebne leki?',OR]];
+
+// Ćwiczenie. f: 0 wysoki cukier, 1 kropla, 2 sytuacje. e = etap (0 wynik, 1 insulina, 2 pomiar z palca, 3 worek odsłonięty, 4 wymienione); p = płyn, c = krople; n = sytuacja, o = odpowiedź
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y=36)=>`<rect x="45" y="${y-22}" width="320" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(n,ile,o,y=312)=>Array.from({length:ile},(_,i)=>`<circle cx="${205-(ile-1)*16+i*32}" cy="${y}" r="9" fill="${i<n||(i===n&&o)?k:'#fff'}" stroke="${k}" stroke-width="3.5"/>`).join('');
+const karty=(l,z)=>l.map(([n,a,b,c],i)=>`<g transform="translate(208 ${22+i*76})"><rect width="182" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(91,26,a,15)}${T(91,51,z[n]?c:b,19,z[n]?TE:CZ)}</g>`).join('');
+const osoba=(x,y,n,{bl=0,w=0,wl='#5a3b24',s=1}={})=>`<g transform="translate(${x} ${y}) scale(${s})" ${bl?'opacity=".38"':''}><path d="M-56 76V52Q-56 22 -24 20H24Q56 22 56 52V76Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-8" r="28" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M-28 -12Q-24 -38 0 -38T28 -12Q14 -24 0 -24T-28 -12Z" fill="${wl}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -8h0.1M9 -8h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 6H7" stroke="${k}" stroke-width="3" stroke-linecap="round"/>${T(0,58,n,24)}${w?wir(-38,56,.9)+wir(36,46,.75)+wir(38,66,.6):''}</g>`;
+const wir=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -11V11M-11 0H11M-8 -8L8 8M8 -8L-8 8" stroke="${CZ}" stroke-width="3" stroke-linecap="round"/><circle r="6.5" fill="${CZ}"/></g>`;
+const worek=(x,y,{sl=1,n=0}={})=>`<path d="M${x+38} ${y-12}V${y}" stroke="${k}" stroke-width="5"/>${sl?`<path d="M${x+8} ${y}H${x+68}L${x+76} ${y+14}V${y+112}L${x+66} ${y+124}H${x+10}L${x} ${y+112}V${y+14}Z" fill="#b9c6cd" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>${T(x+38,y+56,'mankiet',16)}${T(x+38,y+84,'?',26)}`:`<path d="M${x+12} ${y}H${x+64}L${x+76} ${y+14}V${y+108}Q${x+76} ${y+124} ${x+58} ${y+124}H${x+18}Q${x} ${y+124} ${x} ${y+108}V${y+14}Z" fill="#fff" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><rect x="${x+5}" y="${y+34}" width="66" height="54" fill="${n?'#e3f2f1':'#fbe3dd'}"/>${T(x+38,y+56,n?'sól':'glukoza',16.5,n?TE:CZ)}${T(x+38,y+78,n?'0,9%':'5%',16.5,n?TE:CZ)}`}`;
+const lz=(y,z)=>`<path d="M22 ${y+68}V${y-8}M22 ${y+42}H390V${y+68}" fill="none" stroke="${k}" stroke-width="7" stroke-linecap="round"/><rect x="28" y="${y+8}" width="360" height="32" rx="8" fill="#cfd8dd" stroke="${k}" stroke-width="5"/><rect x="32" y="${y-18}" width="66" height="28" rx="10" fill="#fff" stroke="${k}" stroke-width="4.5"/><circle cx="88" cy="${y-24}" r="25" fill="${z?'#d8dfe0':SK}" stroke="${k}" stroke-width="5"/><path d="M64 ${y-31}Q68 ${y-50} 90 ${y-49}T113 ${y-31}Q100 ${y-40} 88 ${y-39}T64 ${y-31}Z" fill="#8a6a4a" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>${z?`<path d="M75 ${y-22}h10M92 ${y-22}h10" stroke="${k}" stroke-width="4" stroke-linecap="round"/>`:`<path d="M80 ${y-23}h0.1M96 ${y-23}h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/>`}<path d="M82 ${y-10}H95" stroke="${k}" stroke-width="3.5" stroke-linecap="round"/><path d="M114 ${y+10}Q118 ${y-16} 146 ${y-16}H360Q378 ${y-14} 378 ${y+10}Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M200 ${y-8}H262" stroke="${k}" stroke-width="21" stroke-linecap="round"/><path d="M200 ${y-8}H262" stroke="${z?'#d8dfe0':SK}" stroke-width="12" stroke-linecap="round"/>`;
+const okno=(x,a,b,c,m)=>`<rect x="${x}" y="24" width="132" height="98" rx="10" fill="#fff" stroke="${c||k}" stroke-width="5"/>${T(x+66,50,a,16.5)}${T(x+66,90,b,34,c||k)}${T(x+66,111,m===undefined?'mg/dl':m,14.5)}`;
+const Z=[['445','?'],['191','LO'],['445','96'],['445','96'],['97','96']];
+const lin=(s)=>{const e=s.e,z=e===1;return rama(300,`Łóżko z pacjentką${z?', nieprzytomną':''}. Z linii tętniczej ${Z[e][0]}, z palca ${Z[e][1]}. ${e<3?'Nazwę płynu zasłania mankiet.':e===3?'Pod mankietem jest glukoza 5%.':'Wisi nowy worek z solą.'}`,
+`${okno(20,'z linii',Z[e][0],e===4?TE:e===1?'':CZ)}${okno(162,'z palca',Z[e][1],e===0?'':e===1?CZ:TE,e===0?'nie zmierzono':e===1?'za niski':undefined)}${worek(314,28,{sl:e<3,n:e===4})}
+<path d="M352 152V178Q352 198 326 198H262Q250 198 250 212V218" fill="none" stroke="${e===4?'#8fc7b8':'#d8a21c'}" stroke-width="6" stroke-linecap="round"/><rect x="300" y="186" width="30" height="22" rx="5" fill="#fff" stroke="${k}" stroke-width="4"/>${T(148,166,z?'nie reaguje':'',19,CZ)}${lz(232,z)}`)};
+const F={sol:0,glu:5000},wy=s=>Math.round(((20-s.c)*90+s.c*F[s.p])/20+1e-6);
+const pro=s=>{const g=s.p==='glu',h=130-s.c*14;return rama(280,`Strzykawka z 1 ml krwi. Dodano kropli: ${s.c}, płyn: ${g?'glukoza 5%':'sól'}. Wynik ${wy(s)} mg/dl.`,
+`<path d="M66 60H134V214Q134 224 124 224H108V246H92V224H76Q66 224 66 214Z" fill="#fff" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M69 ${214-h}H131V213Q131 221 123 221H77Q69 221 69 213Z" fill="#c43a2a"/>${s.c?`<path d="M69 ${214-h-s.c*14}H131V${214-h}H69Z" fill="${g?'#f2cf5c':'#bfe0ea'}"/>`:''}<path d="M100 60V26M78 24H122" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M66 84H134" stroke="${k}" stroke-width="5"/>${T(100,270,'próbka 1 ml',16)}
+<path d="M166 40Q182 64 166 72Q150 64 166 40Z" fill="${g?'#f2cf5c':'#bfe0ea'}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>${T(186,64,(g?'glukoza 5%':'sól 0,9%')+': '+s.c+' '+(s.c===1?'kropla':s.c>1?'krople':'kropli'),17,k,'start')}
+<rect x="170" y="96" width="220" height="68" rx="10" fill="#fff" stroke="${k}" stroke-width="4"/>${T(280,120,'naprawdę u pacjenta',16)}${T(280,150,'90',28,TE)}
+<rect x="170" y="180" width="220" height="80" rx="10" fill="${wy(s)>120?'#fbe3dd':'#fff'}" stroke="${wy(s)>120?CZ:k}" stroke-width="5"/>${T(280,206,'wynik z próbki',16)}${T(280,244,wy(s),34,wy(s)>120?CZ:TE)}`)};
+const RP=[
+ ['Zaczynasz dyżur na intensywnej terapii. Pacjent ma linię tętniczą. Mankiet na worku zasłania nazwę płynu.',['Ciśnienie mierzy się dobrze, więc nie ruszam','Odsłaniam worek i czytam nazwę płynu'],1,['Zapis ciśnienia nie powie, jaki to płyn. Przy glukozie wygląda tak samo.','Dobrze. Od razu znów napompuj mankiet na worku i sprawdź zapis ciśnienia. Poproś o mankiet z okienkiem.']],
+ ['Blok operacyjny. Worek z solą się kończy. Na wózku leży tylko glukoza 5%.',['Proszę kogoś o sól i pilnuję linii','Wieszam glukozę na kilka minut'],0,['Dobrze. Ktoś przynosi sól, a Ty zostajesz przy pacjencie. Nazwę czytacie na głos.','„Na kilka minut” często zmienia się w godziny. Potem mankiet zasłoni nazwę i nikt nie będzie pamiętał.']],
+ ['Pacjent dostaje insulinę. Z linii tętniczej 140. Jest blady, spocony i coraz trudniej go dobudzić.',['Cukier jest dobry, szukam innej przyczyny','Od razu mierzę cukier z palca i wołam lekarza'],1,['Wynik z linii może być fałszywy. U pacjenta na insulinie przy takich objawach najpierw sprawdź, czy cukier nie jest za niski.','Dobrze. Z palca wychodzi 38. Zatrzymujecie insulinę, od razu leczycie niski cukier, a potem sprawdzacie worek.']]];
+const syt=s=>s.n===0?rama(250,'Pacjent z linią tętniczą. Nazwę płynu zasłania mankiet.',`<rect x="24" y="30" width="250" height="92" rx="10" fill="#12313c" stroke="${k}" stroke-width="5"/><path d="M36 96L56 92L66 48L80 78L92 90L112 92L122 48L136 78L148 90L168 92L178 48L192 78L204 90L224 92L234 48L248 78L262 90" fill="none" stroke="#ff8a75" stroke-width="4.5" stroke-linejoin="round"/>${worek(314,28)}<path d="M352 152V164Q352 172 340 172H258Q250 172 250 178" fill="none" stroke="#d8a21c" stroke-width="6" stroke-linecap="round"/>${lz(186,0)}`)
+ :s.n===1?rama(250,'Prawie pusty worek z solą na stojaku. Na wózku worek z glukozą.',`${worek(60,40,{sl:0,n:1})}<path d="M98 164V214" stroke="#8fc7b8" stroke-width="6" stroke-linecap="round"/>${T(98,234,'kończy się',17,CZ)}<path d="M196 196H384M210 196V224M370 196V224" stroke="${k}" stroke-width="7" stroke-linecap="round"/><circle cx="210" cy="230" r="8" fill="${k}"/><circle cx="370" cy="230" r="8" fill="${k}"/>${worek(250,68,{sl:0,n:0})}`)
+ :rama(300,'Pacjent blady i spocony. Z linii 140, z palca '+(s.o===1?'38':'jeszcze nie zmierzono')+'.',`${okno(20,'z linii','140','')}${okno(162,'z palca',s.o===1?'38':'?',s.o===1?CZ:'',s.o===1?'za niski':'nie zmierzono')}${worek(314,28)}<path d="M352 152V178Q352 198 326 198H262Q250 198 250 212V218" fill="none" stroke="#d8a21c" stroke-width="6" stroke-linecap="round"/>${lz(232,1)}<path d="M66 186q-5 8 0 11q5 -3 0 -11M116 182q-5 8 0 11q5 -3 0 -11" fill="#8fc4e8" stroke="${k}" stroke-width="2.5"/>`);
+const sim={start:()=>({f:0,e:0,x:'',p:'sol',c:0,v:{},n:0,o:null}),
+act(s,t){
+ if(s.f===0){
+  if(s.e===0){if(t==='ins')s.e=1;else if(t==='pal')s.e=2}
+  else if(s.e===1){if(t==='cof'){s.e=0;s.x='cof'}}
+  else if(s.e===2){if(t==='man'){s.e=3;s.x=''}else if(t==='ins')s.e=1}
+  else if(s.e===3){if(t==='wor')s.x='wor';else if(t==='zes'){s.e=4;s.x=''}}
+  else if(t==='dal')s.f=1}
+ else if(s.f===1){if(t==='sol'||t==='glu'){s.p=t;s.c=0}else if(t==='kro'&&s.c<3){s.c++;s.v={...s.v,[s.p]:1}}else if(t==='nowa')s.c=0;else if(t==='dal'&&s.v.sol&&s.v.glu)s.f=2}
+ else{const ok=s.o===RP[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=lin({e:1});
+ const f=s.f,e=s.e,R=RP[s.n],ok=s.o===R[2],W=wy(s);
+ $('pic1').innerHTML=f===0?lin(s):f===1?pro(s):syt(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?['Cukier 445. Co robisz?','Dwie godziny później','Dwa różne wyniki','Pod mankietem jest glukoza','Teraz wyniki się zgadzają'][e]:f===1?'Ile trzeba, żeby wynik skłamał?':'Co robisz?';
+ $('opis').textContent=f===0?['Krew pobrano z linii tętniczej. Płyn do jej płukania wisi w mankiecie ciśnieniowym, który zasłania nazwę.','Insulina płynęła dziesięć razy szybciej.','Ten sam pacjent, ta sama chwila, dwa miejsca.','Tym płynem linia była płukana cały czas.','Nowy worek z solą, nowe przewody i przetwornik.'][e]:f===1?'Prawdziwy cukier to cały czas 90. Do próbki trafia odrobina płynu z przewodu. Wybierz płyn i dodaj kroplę.':R[0];
+ if(f===0){w(1,'Z linii',Z[e][0]+' mg/dl',e===4?'g':e===1?'':'b');w(2,'Z palca',e===0?'?':e===1?'za niski':Z[e][1]+' mg/dl',e===0?'':e===1?'b':'g')}
+ else if(f===1){w(1,'Naprawdę','90 mg/dl','g');w(2,'Wynik',W+' mg/dl',W>120?'b':'g')}
+ else{w(1,'Sytuacja',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':ok?'dobra':'do zmiany',s.o===null?'':ok?'g':'b')}
+ $('kom').textContent=f===0?[s.x==='cof'?'Wracasz do tej samej chwili. Skąd wiesz, że wynik jest prawdziwy?':'Schemat mówi: więcej insuliny. Skąd wiesz, że wynik jest prawdziwy?','Pacjentka nie reaguje. Glukometr pokazuje „LO”, czyli cukier poniżej skali. Z linii nadal wychodzi 191. Wołasz lekarza. Zatrzymujecie insulinę i od razu leczycie niski cukier.','Z palca 96, z linii 445. Któryś wynik kłamie. Nie zwiększasz insuliny i od razu wołasz lekarza. To, co już płynie, może być za dużo.',s.x==='wor'?'To za mało. W starych przewodach i przetworniku dalej jest glukoza.':'Lekarz już idzie. Co wymieniasz?','Lekarz wie, że wcześniejsze wyniki z linii były fałszywe. Zapisujesz to i zgłaszasz zdarzenie.'][e]
+  :f===1?(!s.c?(s.v.sol&&s.v.glu?'Porównanie gotowe.':s.p==='glu'?'Teraz glukoza 5%. Dodaj jedną kroplę.':'Najpierw sól. Dodaj jedną kroplę.'):s.p==='glu'?(s.c===1?'Jedna kropla i wynik skacze z 90 do 336. Pacjent dostałby insulinę, której nie potrzebuje.':'Każda kropla podnosi wynik o prawie 250.'):'Sól rozcieńcza krew, więc wynik trochę spada. Nie rośnie.')
+  :s.o===null?'Co robisz?':R[3][s.o]+(ok&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?[B('ins','Zwiększam insulinę')+B('pal','Mierzę też z palca'),'',B('ins','Ufam linii i zwiększam insulinę')+B('man','Odsłaniam worek i czytam nazwę'),B('wor','Tylko worek')+B('zes','Worek, przewody i przetwornik'),''][e]:f===1?`<div class="para">${B('sol','Sól 0,9%',s.p==='sol')}${B('glu','Glukoza 5%',s.p==='glu')}</div>${s.c<3?B('kro','Dodaj kroplę'):B('nowa','Nowa próbka')}`:s.o===null?R[1].map((x,i)=>B('o'+i,x)).join(''):'');
+ pokaz('ctl','');
+ pokaz('dalej',f===0?(e===1?'<button class="go" data-t="cof">Cofnij czas</button>':e===4?'<button class="go" data-t="dal">Dlaczego wynik kłamał?</button>':''):f===1?(s.v.sol&&s.v.glu?'<button class="go" data-t="dal">Trzy sytuacje</button>':''):s.o===null?'':!ok?'<button class="go" data-t="cof">Zrób to inaczej</button>':s.n<2?'<button class="go" data-t="nast">Dalej</button>':'');
+ $('reset').hidden=!f&&!e&&!s.x}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

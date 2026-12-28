@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o zestawie do wkłuć doszpikowych</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o rozładowanej baterii w zestawie do wkłuć doszpikowych na wózku reanimacyjnym. Uczestnik odhacza listę kontrolną, przeżywa nagłe wezwanie, potem otwiera zestawy i ocenia lampki, a na końcu poprawia samą kontrolę. Krótki test i pytania o własny oddział. Miedziane tło, rysunek wózka i pięć kroków u góry. Szkolenie, e-learning, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#e9bfa6}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+@media (prefers-reduced-motion:no-preference){.mruga{animation:mr 1.1s steps(2,jump-none) infinite}@keyframes mr{0%{opacity:1}100%{opacity:.25}}}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#55311f;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#55311f;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='13',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Torba była na miejscu. Bateria nie działała</h1>
+      <p>Trwa reanimacja. Nie udaje się założyć wkłucia do żyły. Zespół sięga po zestaw do wkłuć doszpikowych, czyli do podania leków przez kość.</p>
+      <p>Torba leży tam, gdzie zawsze. Ktoś przykłada urządzenie i&nbsp;naciska spust. Nic się nie dzieje.</p>
+      <p><strong>W&nbsp;ciągu trzech lat brytyjska NHS dostała 42 zgłoszenia o&nbsp;takim opóźnieniu.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Rano sprawdzasz wózek reanimacyjny. Zestaw jest w&nbsp;nieprzezroczystej torbie. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Sprawdź ten wózek</button></div>
+    <p class="note">Liczby i&nbsp;przyczyny pochodzą z&nbsp;alertu NHS z&nbsp;2019 roku. Alert nie opisuje jednego pacjenta, więc tę scenę ułożyliśmy z&nbsp;tego, co podaje. Większość zdarzeń dotyczyła zespołów ratownictwa medycznego, ale takie zestawy mają też szpitale. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista medycyny ratunkowej lub anestezjolog.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Odhacz</li><li>Zajrzyj</li><li>Popraw kontrolę</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunki są uproszczone. To pokaz na urządzeniach do ćwiczeń. Prawdziwego, zaplombowanego zestawu nie rozrywaj sam. Kolory lampek opisujemy według zaleceń jednego dużego producenta. Twoje urządzenie może działać inaczej, dlatego sprawdź jego instrukcję.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta awaria</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>„Jest” to nie to samo co „działa”</h2>
+    <div class="cmp">
+      <div><b>Co sprawdza lista</b><div><i>torba leży na miejscu</i></div></div>
+      <div><b>Co decyduje przy pacjencie</b><div><i class="x">bateria</i><i class="x">lampka</i><i class="x">zapasowe urządzenie</i></div></div>
+    </div>
+    <p>W&nbsp;urządzeniach, o&nbsp;których pisze alert, bateria jest zamknięta w&nbsp;środku. Nie da się jej naładować ani wymienić. Gdy się kończy, trzeba wymienić całe urządzenie. Inne modele mogą mieć ładowaną baterię, więc sprawdź instrukcję swojego.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>Torba zasłania lampkę</h3><p>Zestawy bywają zamknięte w&nbsp;nieprzezroczystych torbach. Lampek nie wszędzie też sprawdza się rutynowo.</p></div>
+      <div><h3>Nie wszędzie jest co sprawdzać</h3><p>W&nbsp;użyciu są też urządzenia bez lampki. Pierwszym sygnałem jest wtedy to, że nie działają.</p></div>
+      <div><h3>Lampka miga, ale co to znaczy?</h3><p>Personel może nie wiedzieć, że zmiana światła oznacza: wymień urządzenie.</p></div>
+      <div><h3>Zatrzymanie to nie zawsze bateria</h3><p>Urządzenie może się zatrzymać, choć bateria jest dobra. Producent podaje, że zdarza się to przy zbyt mocnym docisku. Nie każdy też wie, jak dokończyć wkłucie ręcznie.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>42</b>zgłoszenia o&nbsp;opóźnionym wkłuciu z&nbsp;powodu rozładowanej baterii w&nbsp;ciągu trzech lat. Pacjenci byli w&nbsp;różnym wieku: od noworodka do ponad 80 lat.</div>
+    <div><b>32</b>z&nbsp;nich dotyczyły zatrzymania krążenia, a&nbsp;reszta innych stanów nagłych, na przykład wychłodzenia lub wstrząsu. Wpływ opóźnienia trudno ocenić, bo pacjenci byli już w&nbsp;stanie krytycznym. Kilka zgłoszeń podaje, że mogło osłabić skuteczność reanimacji.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Co znaczy lampka</h2>
+    <p>W&nbsp;urządzeniach jednego dużego producenta lampka świeci <strong>dopiero po naciśnięciu spustu</strong>. Zgaszona w&nbsp;spoczynku nic nie mówi o&nbsp;baterii.</p><ul class="lista"><li><strong>Zielona:</strong> bateria wystarczy.</li><li><strong>Czerwona, mrugająca:</strong> zostało tylko około 10% baterii. Zamów nowe urządzenie.</li><li><strong>Nie świeci albo tylko mignie:</strong> bateria jest wyczerpana. Zamów nowe urządzenie.</li><li><strong>Nie ma lampki:</strong> alert każe wymienić takie urządzenie.</li></ul><p>Każde uruchomienie zużywa baterię. Sprawdzaj tak często, jak każe instrukcja i&nbsp;procedura, nie częściej.</p></div>
+    <div><h2 class="m">Czego wymaga alert</h2>
+    <ul class="lista"><li>wymiany urządzeń bez lampki</li><li>punktu „jak sprawdzić lampkę” na liście kontrolnej i&nbsp;miejsca na wynik</li><li>przypomnienia na liście: mruga na czerwono, więc trzeba wymienić, i&nbsp;skąd wziąć nowe</li><li>szkolenia, jak uniknąć zatrzymania urządzenia i&nbsp;co robić, gdy się zatrzyma</li></ul><p>Zanim przyjdzie nowe urządzenie, stare zostaje na wózku z&nbsp;kartką „słaba bateria”, a&nbsp;zespół o&nbsp;tym wie. To już nasza rada.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Polski artykuł dla pielęgniarek z&nbsp;2012 roku opisuje trzy rodzaje urządzeń: z&nbsp;wbudowanym akumulatorem, ze sprężyną i&nbsp;ręczne. O&nbsp;sprawdzaniu baterii nie wspomina. Ta lekcja dotyczy tylko urządzeń z&nbsp;baterią. Sprawdź, jakie leży na Waszym wózku.</p></div>
+    <div class="pl"><h3>Ta sama zasada, inny sprzęt</h3><p>Pomyśl o&nbsp;laryngoskopie, ssaku, defibrylatorze i&nbsp;latarce na Waszym wózku. Czy lista pyta, czy <em>są</em>, czy też, czy <em>działają</em>? To nasz wniosek, a&nbsp;nie treść alertu.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Działa?</b>nie wystarczy, że torba leży na miejscu</li><li><b>Lampka</b>sprawdzana tak, jak każe instrukcja</li><li><b>Zapas</b>wiesz, skąd wziąć nowe urządzenie, także w&nbsp;nocy</li><li><b>Plan B</b>wiesz, co zrobić, gdy urządzenie się zatrzyma</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Liczby, przyczyny i&nbsp;zalecenia: <a href="https://www.england.nhs.uk/2019/11/depleted-batteries-in-intraosseous-injectors/">alert NatPSA/2019/001/NHSPS z&nbsp;5 listopada 2019</a> (<a href="https://www.cas.mhra.gov.uk/ViewandAcknowledgment/ViewAttachment.aspx?Attachment_id=103323">PDF</a>). Techniki dokończenia wkłucia ręcznie tu nie opisujemy. Alert odsyła do materiałów producenta.</p>
+    <p>Lampka po naciśnięciu spustu, zużycie baterii przy sprawdzaniu i&nbsp;zatrzymanie przy zbyt mocnym docisku: materiały Teleflex, <a href="https://www.teleflex.com/la/product-areas/emergency-medicine/intraosseous-access/arrow-ez-io-system/literature/EZ-IO_Pocket_Guide_EN.pdf">przewodnik kieszonkowy</a> i&nbsp;<a href="https://www.teleflex.com/usa/en/clinical-resources/ez-io/documents/EM_IOS_EZIO%20Procedure-Competency-Template_MC-000270_rev2c.pdf">karta oceny umiejętności</a>. Nie zastępują instrukcji Twojego urządzenia.</p>
+    <p>Polski kontekst: M. Jędrzejczyk i&nbsp;in., <a href="https://termedia.pl/Dostep-doszpikowy-w-stanach-zagrozenia-zycia,50,18596,0,0.html">„Dostęp doszpikowy w&nbsp;stanach zagrożenia życia”</a>, Pielęgniarstwo Chirurgiczne i&nbsp;Angiologiczne, 2012.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: poranna kontrola, przykład z&nbsp;czterema urządzeniami, zostawienie słabego urządzenia do czasu wymiany, rada, żeby nie rozrywać zaplombowanego zestawu, zapasowe urządzenie w&nbsp;nocy oraz pytanie o&nbsp;inny sprzęt na wózku.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista medycyny ratunkowej lub anestezjolog. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="specjalista medycyny ratunkowej lub anestezjolog" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'13',lista:'Zestaw do wkłuć doszpikowych: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: podejdźcie do wózka i sprawdźcie lampkę tak, jak każe instrukcja.',
+odprawa:`W ciągu trzech lat brytyjska NHS dostała 42 zgłoszenia o opóźnieniu, bo bateria w urządzeniu do wkłuć doszpikowych była rozładowana. W 32 przypadkach pacjent miał zatrzymanie krążenia. Zestawy bywały zamknięte w nieprzezroczystych torbach, więc przy kontroli nikt nie widział lampki.
+
+Dlatego dziś trzy prośby:
+1. Przy kontroli wózka sprawdzamy, czy urządzenie działa, a nie tylko, czy torba leży na miejscu. Robimy to według instrukcji i procedury, nie częściej, bo każde uruchomienie zużywa baterię. Zaplombowanego zestawu nie rozrywamy sami, tylko pytamy osobę odpowiedzialną za wózek.
+2. Po naciśnięciu spustu lampka mruga na czerwono albo nie świeci? Albo urządzenie w ogóle nie ma lampki? Od razu zgłaszamy to osobie odpowiedzialnej za wózek. Starego urządzenia nie zabieramy, dopóki nie ma nowego, i oznaczamy je „słaba bateria”.
+3. Każdy ma wiedzieć, skąd wziąć zapasowe urządzenie i co zrobić, gdy to pierwsze się zatrzyma. Mocniejszy docisk nie pomaga.`};
+const QS=[
+ {o:[['Odhaczam, bo torba jest cała i leży na miejscu',0,'To właśnie ta pułapka.','Z zewnątrz nie widać lampki. Rozładowana bateria wyjdzie na jaw dopiero przy pacjencie.'],
+     ['Sprawdzam lampkę zgodnie z instrukcją',1,'Tak.','Wynik wpisz na listę. Jeśli zestaw jest zaplombowany, nie rozrywaj go sam. Zapytaj osobę odpowiedzialną za wózek, jak go sprawdzić i czym potem zabezpieczyć.'],
+     ['Sprawdzam datę ważności wydrukowaną na torbie',0,'To za mało.','Data mówi o ważności zestawu, a nie o stanie baterii.']]},
+ {q:'Po naciśnięciu spustu lampka mruga na czerwono. Zapasowego urządzenia nie ma na oddziale. Co robisz?',
+  o:[['Zostawiam je i od razu organizuję nowe',1,'Tak.','Zanim przyjdzie nowe, słabe urządzenie jest lepsze niż żadne. Oznacz je, powiedz zespołowi i wpisz na listę.'],['Odnoszę je do magazynu i zostawiam puste miejsce',0,'To ryzykowne.','Do czasu wymiany wózek nie miałby żadnego urządzenia.'],['Zostawiam kartkę „naładować” dla kolejnej zmiany',0,'To może nic nie dać.','Alert opisuje urządzenia, których baterii nie da się naładować ani wymienić. Trzeba zamówić nowe.']]},
+ {q:'W trakcie wkłucia urządzenie nagle się zatrzymuje. Co to może znaczyć?',
+  o:[['Na pewno rozładowała się bateria',0,'Niekoniecznie.','Urządzenie może się zatrzymać, choć bateria jest dobra. Alert ostrzega, że można to pomylić z rozładowaniem.'],['Kość jest za twarda i trzeba mocniej docisnąć',0,'Nie dociskaj mocniej.','Producent podaje, że właśnie zbyt mocny docisk może zwolnić lub zatrzymać urządzenie.'],['Albo skończyła się bateria, albo docisk był za mocny',1,'Tak.','Jeśli bateria jest dobra, wznów pracę tak, jak uczy szkolenie. Jeśli się nie da, zostaje plan B: ręczne dokończenie albo drugie urządzenie. Decyduje osoba kierująca reanimacją.']]},
+ {q:'Na liście kontrolnej wózka jest punkt „zestaw doszpikowy: jest / brak”. Jak go poprawić?',
+  o:[['Dodać podpis drugiej osoby, która potwierdzi, że torba jest',0,'To nie pomoże.','Dwie osoby zobaczą tę samą zamkniętą torbę.'],['Wpisać: „lampka zielona po naciśnięciu: tak / nie”',1,'Tak.','Punkt pyta wtedy o to, od czego zależy działanie. Dopiszcie też, jak sprawdzić lampkę i skąd wziąć nowe urządzenie.'],['Sprawdzać ten punkt dwa razy dziennie zamiast raz',0,'To nie pomoże.','Częstsze patrzenie na torbę nie pokaże, co jest w środku. A częstsze uruchamianie szybciej zużyje baterię.']]}];
+const WO='osoba odpowiedzialna za wózek reanimacyjny',OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',LE='lekarz odpowiedzialny za szkolenia z reanimacji';
+const CH=[['Czy wiemy, jaki rodzaj urządzenia mamy: na baterię, ze sprężyną czy ręczne?',WO],['Czy lampkę da się sprawdzić według instrukcji bez niszczenia zestawu?',WO],['Czy na liście jest punkt o lampce i miejsce na wpisanie wyniku?',WO],['Czy każdy, kto sprawdza wózek, wie, co znaczą kolory lampki?',OD],['Czy wiemy, skąd wziąć nowe urządzenie w nocy i w weekend?',OD],['Czy ćwiczyliśmy, co zrobić, gdy urządzenie zatrzyma się w trakcie wkłucia?',LE]];
+
+// Ćwiczenie. f: 0 odhacz, 1 zajrzyj, 2 popraw. li = odhaczone pozycje, nag = nagły przypadek, ot = otwarte zestawy, pr = naciśnięty spust, oc = oceny, z = zabezpieczenia
+const k='#08212b';
+const lampka=(x,y,l,r=7)=>l==='brak'?'':`<circle cx="${x}" cy="${y}" r="${r}" fill="${{z:'#1fae5f',c:'#e5341a',n:'#7d8b92'}[l]}" stroke="${k}" stroke-width="2.5"${l==='c'?' class="mruga"':''}/>`;
+const wiert=(x,y,l,s=1,igla=0)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-34 -20H26q8 0 8 8V0q0 8-8 8H-34q-8 0-8-8V-12q0-8 8-8Z" fill="#f2b233" stroke="${k}" stroke-width="3.5"/><path d="M-30 8H-4L-10 44q-1 6-7 6h-16q-7 0-6-7Z" fill="#f2b233" stroke="${k}" stroke-width="3.5" stroke-linejoin="round"/><path d="M34 -11h9v10h-9Z" fill="#aab8bf" stroke="${k}" stroke-width="3"/>${igla?`<path d="M43 -6h28" stroke="${k}" stroke-width="4" stroke-linecap="round"/>`:''}<path d="M-3 10q9 3 7 13" fill="none" stroke="${k}" stroke-width="4" stroke-linecap="round"/>${lampka(-24,-6,l)}</g>`;
+const torba=(x,y,w,h,t)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#33566b" stroke="${k}" stroke-width="4"/><path d="M${x+8} ${y+18}H${x+w-8}" stroke="#9fc0d0" stroke-width="4" stroke-dasharray="7 5"/>${t?`<rect x="${x+w/2-42}" y="${y+h/2-9}" width="84" height="32" rx="5" fill="#fff" stroke="${k}" stroke-width="3"/><text x="${x+w/2}" y="${y+h/2+13}" text-anchor="middle" fill="${k}" style="font-size:16px">${t}</text>`:''}`;
+const wozek=(li,ok)=>`<svg viewBox="0 0 410 380" role="img" aria-label="Wózek reanimacyjny z defibrylatorem, workiem do wentylacji i nieprzezroczystą torbą z zestawem doszpikowym. Obok lista kontrolna, odhaczono ${li.length} z 3 punktów.">
+<rect x="4" y="4" width="402" height="372" rx="14" fill="#fff8f3" stroke="${k}" stroke-width="4"/><path d="M6 336h398v26a12 12 0 0 1-12 12H18a12 12 0 0 1-12-12Z" fill="#e7cdbd"/>
+<rect x="24" y="150" width="236" height="172" rx="8" fill="#c8402a" stroke="${k}" stroke-width="4"/><path d="M24 206h236M24 262h236" stroke="${k}" stroke-width="4"/><path d="M118 180h48M118 236h48M118 294h48" stroke="${k}" stroke-width="6" stroke-linecap="round"/><circle cx="54" cy="332" r="10" fill="${k}"/><circle cx="230" cy="332" r="10" fill="${k}"/><rect x="16" y="140" width="252" height="14" rx="5" fill="#fff" stroke="${k}" stroke-width="4"/>
+<rect x="28" y="78" width="78" height="62" rx="8" fill="#e8eef0" stroke="${k}" stroke-width="4"/><rect x="37" y="87" width="46" height="28" rx="4" fill="#04151b"/><path d="M41 102h10l4-9 5 16 4-7h12" fill="none" stroke="#7fe3f7" stroke-width="2.5"/><circle cx="95" cy="98" r="5" fill="#1fae5f" stroke="${k}" stroke-width="2"/>
+<ellipse cx="146" cy="116" rx="30" ry="21" fill="#9fd4e0" stroke="${k}" stroke-width="4"/><path d="M117 116h-9" stroke="${k}" stroke-width="7"/>
+${torba(180,64,80,76,'')}<rect x="190" y="98" width="60" height="26" rx="4" fill="#fff" stroke="${k}" stroke-width="2.5"/><text x="220" y="116" text-anchor="middle" fill="${k}" style="font-size:13px">szpik</text>
+<g transform="translate(282 92)"><rect width="110" height="208" rx="8" fill="#fff" stroke="${k}" stroke-width="4"/><rect x="34" y="-9" width="42" height="18" rx="5" fill="#8a979c" stroke="${k}" stroke-width="3"/><text x="55" y="34" text-anchor="middle" fill="${k}">lista</text>${[['df','defibr.',62],['wo','worek',108],['to','torba',154]].map(([i,n,y])=>`<rect x="12" y="${y}" width="24" height="24" rx="4" fill="${li.includes(i)?'#00606e':'#fff'}" stroke="${k}" stroke-width="3"/>${li.includes(i)?`<path d="M17 ${y+12}l6 6 9-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`:''}<text x="44" y="${y+18}" fill="${k}" style="font-size:15px">${n}</text>`).join('')}</g></svg>`;
+const akcja=()=>`<svg viewBox="0 0 410 380" role="img" aria-label="Reanimacja. Jedna osoba uciska klatkę piersiową. Druga trzyma urządzenie do wkłuć, którego lampka nie świeci.">
+<rect x="4" y="4" width="402" height="372" rx="14" fill="#fff8f3" stroke="${k}" stroke-width="4"/><path d="M6 336h398v26a12 12 0 0 1-12 12H18a12 12 0 0 1-12-12Z" fill="#e7cdbd"/>
+<rect x="22" y="22" width="136" height="58" rx="10" fill="#04151b"/><path d="M34 52h112" stroke="#ff9a80" stroke-width="3.5"/>
+<g transform="translate(338 158)"><path d="M-28 62V28Q-28 4 0 4T28 28V62" fill="#3f9c74" stroke="${k}" stroke-width="4"/><circle cy="-12" r="18" fill="#e2a77f" stroke="${k}" stroke-width="3.5"/><path d="M-17 -15Q-17 -33 0 -33T17 -15Q0 -22 -17 -15Z" fill="#40291c"/></g>
+<rect x="24" y="250" width="362" height="26" rx="8" fill="#fff" stroke="${k}" stroke-width="4"/><path d="M50 276v66M360 276v66" stroke="${k}" stroke-width="8" stroke-linecap="round"/><circle cx="68" cy="222" r="25" fill="#dfe0e4" stroke="${k}" stroke-width="4"/><path d="M45 214Q48 194 70 196 92 198 92 216 78 208 62 210Z" fill="#6b3b20"/><path d="M92 250V226q0-18 18-18h84q22 0 28 18l6 24Z" fill="#a9c7d8" stroke="${k}" stroke-width="4"/><path d="M220 226H372q10 0 10 12t-10 12H222Z" fill="#dfe0e4" stroke="${k}" stroke-width="4"/>
+<g transform="translate(268 178) rotate(90)">${wiert(0,0,'n',1,1)}</g><path d="M314 186L250 160" stroke="#3f9c74" stroke-width="13" stroke-linecap="round"/><circle cx="246" cy="158" r="9" fill="#e2a77f" stroke="${k}" stroke-width="3"/>
+<text x="316" y="70" text-anchor="middle" fill="${k}" style="font-size:22px">„Nie działa!”</text><path d="M326 80l6 24" stroke="${k}" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(142 126)"><path d="M-17 26L-3 80M17 26L3 80" stroke="#4f9fd0" stroke-width="13" stroke-linecap="round"/><circle cy="82" r="10" fill="#eebf99" stroke="${k}" stroke-width="3"/><path d="M-26 44V26Q-26 4 0 4T26 26V44Q0 32 -26 44Z" fill="#4f9fd0" stroke="${k}" stroke-width="4"/><circle cy="-10" r="17" fill="#eebf99" stroke="${k}" stroke-width="3.5"/><path d="M-16 -13Q-16 -30 0 -30T16 -13Q0 -20 -16 -13Z" fill="#2c2320"/></g></svg>`;
+const ZE={a:['Zestaw 1','z',1],b:['Zestaw 2','c',0],c:['Zestaw 3','brak',0],d:['Zestaw 4','n',0]},POZ={a:[104,96],b:[306,96],c:[104,278],d:[306,278]};
+const zestawy=(ot,oc,pr)=>`<svg viewBox="0 0 410 380" role="img" aria-label="Cztery zestawy. ${Object.keys(ZE).map(i=>ZE[i][0]+': '+(!ot.includes(i)?'zamknięta torba':ZE[i][1]!=='brak'&&!pr.includes(i)?'lampka zgaszona, spust jeszcze nie naciśnięty':{z:'zielona lampka',c:'czerwona mrugająca lampka',brak:'urządzenie bez lampki',n:'po naciśnięciu lampka nie świeci'}[ZE[i][1]])).join(', ')}.">
+<rect x="4" y="4" width="402" height="372" rx="14" fill="#fff8f3" stroke="${k}" stroke-width="4"/><path d="M205 18V362M18 188H392" stroke="#e0c6b6" stroke-width="4"/>
+${Object.entries(POZ).map(([i,[x,y]],n)=>!ot.includes(i)?`<g data-t="${i}">${torba(x-74,y-62,148,124,'nr '+(n+1))}</g>`:`${wiert(x-2,y-18,pr.includes(i)?ZE[i][1]:ZE[i][1]==='brak'?'brak':'n',1.15)}${pr.includes(i)&&!oc[i]?`<path d="M${x+24} ${y+4}h16M${x+22} ${y+15}l13 8" stroke="${k}" stroke-width="4" stroke-linecap="round"/>`:''}<text x="${x}" y="${y+72}" text-anchor="middle" fill="${k}">nr ${n+1}</text>${oc[i]?`<g transform="translate(${x+66} ${y-56})"><circle r="17" fill="${(oc[i]==='ok')===!!ZE[i][2]?'#00606e':'#b3270a'}" stroke="#fff" stroke-width="3"/>${(oc[i]==='ok')===!!ZE[i][2]?'<path d="M-7 0l5 6 10-12" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>':'<path d="M0 -8v9M0 7v1" stroke="#fff" stroke-width="5" stroke-linecap="round"/>'}</g>`:''}`).join('')}</svg>`;
+// Kiedy wychodzi na jaw, że bateria jest słaba
+const kiedy=z=>{const w=z.punkt&&z.okno&&z.wie,x=w?92:330;return `<svg viewBox="0 0 410 330" role="img" aria-label="Oś dnia: kontrola rano i nagły przypadek w nocy. Zespół reaguje na słabą baterię ${w?'rano przy kontroli':'dopiero przy pacjencie'}.">
+<rect x="4" y="4" width="402" height="322" rx="14" fill="#fff8f3" stroke="${k}" stroke-width="4"/><text x="205" y="42" text-anchor="middle" fill="${k}" style="font-size:20px">Kiedy ktoś zareaguje?</text>
+<path d="M50 216H366" stroke="#cdb3a3" stroke-width="12" stroke-linecap="round"/>${w?'':'<path d="M92 216H330" stroke="#b3270a" stroke-width="12" stroke-dasharray="14 10"/>'}
+<circle cx="92" cy="216" r="15" fill="#fff" stroke="${k}" stroke-width="4"/><circle cx="330" cy="216" r="15" fill="#fff" stroke="${k}" stroke-width="4"/>
+<text x="92" y="262" text-anchor="middle" fill="${k}">kontrola rano</text><text x="330" y="262" text-anchor="middle" fill="${k}">reanimacja</text><text x="330" y="284" text-anchor="middle" fill="${k}">w nocy</text>
+<g transform="translate(${x} 118)"><path d="M0 74L-14 52H14Z" fill="${w?'#00606e':'#b3270a'}"/><circle r="50" fill="#fff" stroke="${w?'#00606e':'#b3270a'}" stroke-width="6"/>${wiert(-4,-2,'c',.72)}</g>
+${w&&z.zapas?`<g transform="translate(212 126)">${wiert(-4,-6,'z',.8)}<text x="2" y="58" text-anchor="middle" fill="#00606e">nowe urządzenie</text></g>`:''}</svg>`};
+const ZAB={okno:['Lampka','zasłania ją torba','da się sprawdzić'],punkt:['Punkt na liście','„torba: jest”','„lampka zielona?”'],wie:['Znaczenie kolorów','wie kilka osób','opis na liście'],zapas:['Nowe urządzenie','nie wiadomo skąd','miejsce wpisane']};
+const TX={a:['Po naciśnięciu świeci na zielono.','Zielona lampka oznacza, że bateria wystarczy.'],b:['Po naciśnięciu mruga na czerwono.','Zostało tylko około 10% baterii. Trzeba wymienić całe urządzenie. Do tego czasu zostaje na wózku z kartką „słaba bateria”.'],c:['To urządzenie nie ma lampki. Nie wiadomo, ile zostało baterii.','Alert każe wymienić urządzenia bez lampki. Pierwszym sygnałem słabej baterii byłaby awaria przy pacjencie.'],d:['Po naciśnięciu lampka nie świeci.','Bateria jest wyczerpana. Powiedz o tym zespołowi i sprowadź nowe urządzenie jak najszybciej.']};
+const sim={start:()=>({f:0,li:[],nag:0,ot:[],pr:[],o:'',oc:{},z:{okno:0,punkt:0,wie:0,zapas:0}}),
+act(s,t){
+ if(s.f===0&&!s.nag&&['df','wo','to'].includes(t)){if(!s.li.includes(t))s.li.push(t)}
+ else if(t==='noc'&&s.li.length===3)s.nag=1;
+ else if(t==='otworz'&&s.nag)s.f=1;
+ else if(s.f===1&&ZE[t]&&(!s.o||s.oc[s.o])){if(!s.ot.includes(t))s.ot.push(t);s.o=t}
+ else if(s.f===1&&t==='dalszy'){const n=Object.keys(ZE).find(x=>!s.ot.includes(x));if(n&&(!s.o||s.oc[s.o])){s.ot.push(n);s.o=n}}
+ else if(s.f===1&&t==='spust'&&s.o&&!s.pr.includes(s.o))s.pr.push(s.o);
+ else if(s.f===1&&(t==='ok'||t==='wym')&&s.pr.includes(s.o)&&!s.oc[s.o])s.oc[s.o]=t;
+ else if(t==='popraw'&&Object.keys(s.oc).length===4)s.f=2;
+ else if(s.f===2&&s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ $('pic0').innerHTML=akcja();
+ const f=s.f,z=s.z,n=Object.keys(s.oc).length,dob=Object.keys(s.oc).filter(i=>(s.oc[i]==='ok')===!!ZE[i][2]).length,ile=Object.values(z).filter(x=>!x).length,wyk=z.okno&&z.punkt&&z.wie;
+ $('pic1').innerHTML=f===0?(s.nag?akcja():wozek(s.li)):f===1?zestawy(s.ot,s.oc,s.pr):kiedy(z);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=f===0?(s.nag?'Ta sama noc: reanimacja':'Odhacz listę kontrolną wózka'):f===1?'Zajrzyj do czterech zestawów':'Zmień kontrolę, a nie ludzi';
+ $('opis').textContent=f===0?(s.nag?'':'Lista pyta, czy sprzęt jest na miejscu. Odhacz trzy punkty.'):f===1?(s.o&&!s.oc[s.o]?(s.pr.includes(s.o)?'Oceń to urządzenie.':'Najpierw sprawdź lampkę.'):n===4?'':'To zestawy do ćwiczeń, więc można je otworzyć.'):'Włączaj zmiany i patrz, kiedy ktoś zareaguje na słabą baterię.';$('opis').hidden=!$('opis').textContent;
+ const r=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f===0){r(1,'Lista kontrolna',s.li.length+' z 3',s.li.length===3?'g':'');r(2,'Bateria w zestawie',s.nag?'pusta':'?',s.nag?'b':'')}
+ else if(f===1){r(1,'Ocenione',n+' z 4',n===4?'g':'');r(2,'Trafne oceny',String(dob),n&&dob===n?'g':'')}
+ else{r(1,'Reakcja na słabą baterię',wyk?'rano':'przy pacjencie',wyk?(z.zapas?'g':''):'b');r(2,'Do zmiany',ile?String(ile):'nic',ile?'':'g')}
+ const oc=s.oc[s.o],traf=oc&&(oc==='ok')===!!ZE[s.o]?.[2];
+ $('kom').textContent=f===0?(s.nag?'Lista była odhaczona, a mimo to urządzenie nie działa. Lista pytała, czy torba jest. Nikt nie pytał o baterię.':s.li.length===3?'Wszystko odhaczone. Wózek wygląda na gotowy.':s.li[s.li.length-1]==='to'?'Torba jest cała i leży na miejscu. Nie widać, co jest w środku.':s.li.length?'Jest na miejscu. Zostały kolejne punkty.':'To zwykła, codzienna kontrola.')
+  :f===1?(!s.o?'Wszystkie torby wyglądają tak samo.':oc?(traf?'Tak. ':'Niestety nie. ')+TX[s.o][1]+(n===4?' Bez zastrzeżeń było tylko jedno z czterech.':''):s.pr.includes(s.o)?TX[s.o][0]+' Co z nim robisz?':ZE[s.o][1]==='brak'?'Nie widać tu żadnej lampki.':'Lampka jest zgaszona. W spoczynku to nic nie znaczy.')
+  :wyk?(z.zapas?'Rano ktoś sprawdza lampkę, wie, co znaczy, i ma skąd wziąć nowe urządzenie. W nocy na wózku leży sprawne.':'Rano ktoś zauważy słabą baterię, ale nie wie, skąd wziąć nowe urządzenie. W nocy na wózku nadal może leżeć słabe.')
+  :z.punkt&&!z.okno?'Lista pyta o lampkę, ale torba nie pozwala jej sprawdzić. Punkt łatwo odhaczyć na pamięć.'
+  :z.okno&&!z.punkt?'Lampkę da się sprawdzić, ale lista o nią nie pyta. Łatwo to pominąć.'
+  :z.okno&&z.punkt?'Ktoś zobaczy mrugającą lampkę, ale może nie wiedzieć, że urządzenie trzeba wymienić.'
+  :'Kontrola nadal pyta tylko o torbę. O baterii dowiecie się przy pacjencie.';
+ const b=(t,x)=>`<button data-t="${t}">${x}</button>`;
+ const w=f===0&&!s.nag?[['df','Defibrylator jest'],['wo','Worek do wentylacji jest'],['to','Torba „kość” jest']].filter(([i])=>!s.li.includes(i)).map(x=>b(...x)).join(''):f===1&&s.o&&!oc?(s.pr.includes(s.o)?b('ok','Nadaje się, zostaje')+b('wym','Zamawiam nowe'):b('spust','Naciśnij spust i patrz na lampkę')):'';
+ $('wyb').innerHTML=w;$('wyb').hidden=!w;
+ $('ctl').innerHTML=f<2?'':Object.entries(ZAB).map(([n,[a,b,c]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?c:b}</span></button>`).join('');$('ctl').hidden=f<2;
+ $('dalej').innerHTML=f===0?(s.nag?'<button class="go" data-t="otworz">Zajrzyj do toreb</button>':s.li.length===3?'<button class="go" data-t="noc">Przyjdź na nocny dyżur</button>':''):f===1?(n===4?'<button class="go" data-t="popraw">Popraw kontrolę</button>':!s.o||oc?`<button class="go" data-t="dalszy">Otwórz ${s.o?'następną':'pierwszą'} torbę</button>`:''):'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!s.li.length}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o kremie, który zostaje w tkaninie</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o kremach na suchą skórę, które wsiąkają w ubranie, bandaże i pościel i zwiększają ryzyko groźnego pożaru. Uczestnik sprawdza koszulę po kremie i po praniu, szuka resztek kremu przy pacjencie i rozmawia z palaczem. Krótki test i pytania o własny oddział. Pomarańczowe tło, pięć kroków u góry. Szkolenie, e-learning, emolienty, oparzenia, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#ff9a6e}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#66260d;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#66260d;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='25',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Krem na suchą skórę i&nbsp;jeden płomień</h1>
+      <p>Pacjent ma skórę posmarowaną kremem natłuszczającym. Krem jest też w&nbsp;opatrunkach i&nbsp;w&nbsp;ubraniu, bo tam wsiąkł.</p>
+      <p>W&nbsp;pobliżu pojawia się otwarty ogień. Tkanina się zapala. Pacjent umiera.</p>
+      <p><strong>Krem pomaga skórze. Zaschnięty w&nbsp;tkaninie sprawia, że ogień rozwija się szybciej i&nbsp;mocniej.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Pacjent ma ręce w&nbsp;kremie i&nbsp;bandaż. Mówi: „Idę na papierosa”. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Sprawdź koszulę</button></div>
+    <p class="note">Śmiertelne zdarzenie zgłoszono do systemu NHS England. Opisała je w&nbsp;kwietniu 2016 roku MHRA, brytyjski urząd nadzorujący leki. Źródło nie mówi, skąd wziął się ogień. Papieros to nasz przykład. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić dermatolog lub farmaceuta oraz specjalista ochrony przeciwpożarowej.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Sprawdź koszulę</li><li>Znajdź krem</li><li>Zmień zasady</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rysunek pokazuje zasadę, a&nbsp;nie wynik pomiaru. Nie sprawdzaj tego z&nbsp;prawdziwym ogniem.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd to ryzyko</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Zagrożenia nie widać na tkaninie</h2>
+    <div class="cmp">
+      <div><b>Jak krem trafia do ognia</b><div><i>skóra</i><i>rękaw, bandaż, pościel</i><i>zasycha</i><i class="x">płomień</i></div></div>
+      <div><b>Gdzie można to przerwać</b><div><i>rozmowa</i><i>świeże ubranie</i><i>bez ognia</i></div></div>
+    </div>
+    <p>Sam krem nie jest łatwopalny. Groźna jest tkanina, w&nbsp;której zaschły jego resztki. Zapala się szybciej, a&nbsp;ogień jest silniejszy.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Wyprane, więc czyste”</h3><p>Pranie, nawet w&nbsp;wysokiej temperaturze, usuwa tylko część kremu. Reszta może zostać w&nbsp;tkaninie.</p></div>
+      <div><h3>„To dotyczy tylko parafiny”</h3><p>Dawniej ostrzegano przed kremami, w&nbsp;których parafiny jest ponad połowa. Dziś ostrzeżenie obejmuje każdą jej ilość. Przy kremach bez parafiny ryzyka nie da się wykluczyć.</p></div>
+      <div><h3>„Tylko posmarowałem ręce”</h3><p>Krem przechodzi ze skóry na rękawy, bandaże, pościel, koce i&nbsp;fotele.</p></div>
+      <div><h3>„U&nbsp;nas się nie pali”</h3><p>Pacjent wychodzi przed budynek w&nbsp;tej samej piżamie, a&nbsp;potem wraca do domu z&nbsp;tym samym kremem. To nasz wniosek.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>50</b>pożarów, w&nbsp;tym 49 śmiertelnych, zgłosiła straż pożarna w&nbsp;Anglii od 2010 roku do listopada 2018. Ofiara używała takiego kremu albo był on na miejscu.</div>
+    <div><b>11</b>przypadków śmiertelnych oparzeń w&nbsp;Wielkiej Brytanii, w&nbsp;których podejrzewano, że krem z&nbsp;parafiną wzmocnił ogień.</div>
+  </div></div>
+  <div class="in" style="padding-bottom:0"><p style="margin:0">W&nbsp;większości pożarów rola kremu jest niejasna, bo były też inne czynniki ryzyka. Prawdopodobnie zgłoszono tylko część zdarzeń. Eksperci uznali to ryzyko za bardzo rzadkie, a&nbsp;korzyści z&nbsp;kremu za większe. Ryzyko rośnie, gdy krem pokrywa dużą część ciała albo tkanina nim nasiąkła.</p></div>
+  <div class="in two top">
+    <div><h2 class="m">Gdy podajesz krem</h2>
+    <ul class="lista"><li><strong>Nie odstawiaj go</strong> z&nbsp;powodu ognia. To ważne i&nbsp;skuteczne leczenie.</li><li>Powiedz wprost: nie pal i&nbsp;nie zbliżaj się do ognia ani do osób, które palą, w&nbsp;ubraniu lub bandażu, które dotykały kremu.</li><li>Zmieniajcie ubranie i&nbsp;pościel często, najlepiej codziennie.</li><li>Pacjent pali? Zaproponuj pomoc w&nbsp;rzuceniu.</li><li>Powiedz to samo bliskim. Nie da się uniknąć kuchenki gazowej? Przed jej włączeniem trzeba zdjąć ubranie luźne lub z&nbsp;długim rękawem.</li></ul>
+    <p>To zalecenia MHRA.</p></div>
+    <div><h2 class="m">Gdy robi się groźnie</h2>
+    <ul class="lista"><li><strong>Ubranie się pali?</strong> Od razu połóż tę osobę i&nbsp;zduś płomień kocem gaśniczym. W&nbsp;tym samym czasie wołaj, żeby ktoś uruchomił alarm. Koc z&nbsp;łóżka może mieć w&nbsp;sobie krem.</li><li>Pacjent dostaje tlen? Zakręć go, jeśli możesz to zrobić bezpiecznie.</li><li><strong>Ogień zgaszony?</strong> Od razu wezwij lekarza. Chłodź oparzenie chłodną bieżącą wodą, nie smaruj go kremem i&nbsp;nie odrywaj przyklejonej tkaniny. Pacjent nie reaguje i&nbsp;nie oddycha prawidłowo? Zacznij resuscytację, a&nbsp;ktoś inny wzywa zespół reanimacyjny. Poza szpitalem dzwoń pod 112. Nie ma nikogo obok? Najpierw zadzwoń, włącz głośnik i&nbsp;od razu zacznij.</li><li>Pacjent mimo rozmowy chce zapalić? Nie zatrzymuj go siłą. Zawołaj lekarza lub osobę kierującą dyżurem. Świeże ubranie zmniejsza ryzyko, ale go nie usuwa.</li><li>Pacjent jest splątany? Ustal z&nbsp;zespołem i&nbsp;bliskimi, kto przechowa zapalniczkę.</li></ul>
+    <p>Chłodzenie i&nbsp;nieodrywanie tkaniny to zalecenia NHS. Reszta to nasza rada. Pierwszeństwo ma instrukcja przeciwpożarowa szpitala.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Nie znaleźliśmy polskiego ostrzeżenia ani ulotki na ten temat. To nie znaczy, że ich nie ma. MHRA wymienia między innymi wazelinę białą i&nbsp;parafinę ciekłą. O&nbsp;skład kremów i&nbsp;maści z&nbsp;waszego oddziału zapytajcie farmaceutę.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Ubranie się pali?</b>połóż, zduś kocem gaśniczym, wołaj pomoc</li><li><b>Krem zostaje w&nbsp;tkaninie</b>pranie nie usuwa go całkiem</li><li><b>Bez papierosów i&nbsp;ognia</b>w&nbsp;ubraniu, bandażu i&nbsp;pościeli z&nbsp;kremem</li><li><b>Nie odstawiaj kremu</b>powiedz pacjentowi o&nbsp;ogniu</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenie i&nbsp;codzienna zmiana ubrania: <a href="https://www.gov.uk/drug-safety-update/paraffin-based-skin-emollients-on-dressings-or-clothing-fire-risk">MHRA, Drug Safety Update z&nbsp;18 kwietnia 2016</a>.</p>
+    <p>Liczby, pranie i&nbsp;kremy bez parafiny: <a href="https://www.gov.uk/drug-safety-update/emollients-new-information-about-risk-of-severe-and-fatal-burns-with-paraffin-containing-and-paraffin-free-emollients">MHRA, Drug Safety Update z&nbsp;18 grudnia 2018</a>, z&nbsp;wyjaśnieniem z&nbsp;26 sierpnia 2020.</p>
+    <p>Rady dla pacjentów i&nbsp;bliskich: <a href="https://www.gov.uk/guidance/safe-use-of-emollient-skin-creams-to-treat-dry-skin-conditions">MHRA, bezpieczne używanie kremów na suchą skórę</a>, stan na 26 maja 2021. MHRA nie zatwierdziła tej lekcji.</p>
+    <p>Pierwsza pomoc przy oparzeniu: <a href="https://www.nhs.uk/conditions/burns-and-scalds/">strona NHS</a>, stan na 31 marca 2026. Nie opisuje ona gaszenia ubrania.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść ostrzeżeń: to, że kremu w&nbsp;tkaninie nie widać, papieros i&nbsp;rozmowa w&nbsp;ćwiczeniu, wielkość płomieni i&nbsp;„szybko i&nbsp;mocno” na rysunku, pułapka „U&nbsp;nas się nie pali” i&nbsp;lista „Gdy robi się groźnie”.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić dermatolog lub farmaceuta oraz specjalista ochrony przeciwpożarowej. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="dermatolog lub farmaceuta oraz specjalista ochrony przeciwpożarowej" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'25',lista:'Kremy na suchą skórę i ogień: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: zapytajcie jednego pacjenta z kremem, co wie o ogniu.',
+odprawa:`W Wielkiej Brytanii zmarł pacjent, u którego od otwartego ognia zapaliły się opatrunki i ubranie z kremem natłuszczającym. Sam krem nie jest łatwopalny. Zaschnięty w tkaninie sprawia jednak, że ogień rozwija się szybciej i mocniej.
+
+Prosimy o cztery rzeczy:
+1. Nie odstawiamy kremu. Mówimy pacjentowi i bliskim: bez papierosów i ognia w ubraniu, bandażu i pościeli, które dotykały kremu.
+2. Zmieniamy ubranie i pościel często, najlepiej codziennie. Pranie nie usuwa kremu całkowicie.
+3. Pytamy, czy pacjent pali, i proponujemy pomoc. Przy wypisie powtarzamy ostrzeżenie.
+4. Ubranie się pali? Od razu kładziemy tę osobę i dusimy płomień kocem gaśniczym. W tym samym czasie wołamy pomoc i ktoś uruchamia alarm. Koc z łóżka może mieć w sobie krem. Zakręcamy tlen, jeśli to bezpieczne. Ogień zgasł? Od razu lekarz i chłodna bieżąca woda na oparzenie.
+
+Gdzie u nas wisi najbliższy koc gaśniczy?`};
+const QS=[
+ {o:[['Proszę, by najpierw dobrze wytarł dłonie',0,'To nie wystarczy.','Krem jest też w bandażu i w rękawach. Z dłoni przechodzi na ręcznik, a z tkaniny nie znika.'],
+     ['Puszczam go, bo krem już się wchłonął',0,'Wsiąkł też w tkaninę.','Zaschniętych resztek nie widać, a tkanina z nimi zapala się szybciej.'],
+     ['Proszę, by został, i mówię o pożarze',1,'Tak.','Wyjaśnij, skąd jest zagrożenie, i zaproponuj pomoc w niepaleniu. Kremu nie trzeba odstawiać.']]},
+ {q:'Piżamę pacjenta wyprano w wysokiej temperaturze. Czy przy ogniu jest już bezpieczna?',
+  o:[['Tak, jeśli nie widać na niej tłustych plam',0,'Nie.','Zaschniętego kremu często nie widać.'],['Nie, część kremu mogła w niej zostać',1,'Tak.','Pranie zmniejsza ilość kremu, ale nie usuwa go całkowicie. Od ognia nadal trzeba trzymać się z daleka.'],['Tak, wysoka temperatura usuwa cały krem',0,'Nie.','MHRA podaje, że nawet takie pranie nie usuwa wszystkiego.']]},
+ {q:'Na opakowaniu jest napis „bez parafiny”. Co to zmienia w rozmowie z pacjentem?',
+  o:[['Nic, tak samo ostrzegam przed ogniem',1,'Tak.','Także przy takich kremach ryzyka nie da się wykluczyć.'],['Nie muszę wspominać o papierosach',0,'Trzeba.','W badaniach tkanina z resztkami takich kremów też paliła się szybciej.'],['Ostrzegam tylko osoby z bandażem',0,'To za mało.','Krem zostaje również w ubraniu i pościeli.']]},
+ {q:'Pacjent pali, a krem jest mu potrzebny codziennie. Co wybierasz?',
+  o:[['Proszę lekarza, żeby odstawił krem',0,'Nie z tego powodu.','Krem jest ważnym leczeniem. Trzeba usunąć ogień, a nie krem.'],['Podaję krem, a ostrzeżenie wpisuję do karty',0,'Sam wpis nie wystarczy.','To pacjent i jego bliscy muszą wiedzieć, czego unikać.'],['Zostawiam krem i rozmawiam o ogniu',1,'Tak.','Zaproponuj też pomoc w rzuceniu palenia i częstą zmianę ubrania.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',FA='farmaceuta',LE='lekarz prowadzący',PP='inspektor ochrony przeciwpożarowej';
+const CH=[['Czy przy każdym kremie na suchą skórę mówimy pacjentowi o ogniu?',OD],['Czy wiemy, które nasze kremy i maści mają ostrzeżenie o ogniu w ulotce?',FA],['Czy pacjent z kremem codziennie dostaje świeże ubranie i pościel?',OD],['Czy pytamy o palenie i mamy co zaproponować zamiast papierosa?',LE],['Czy ostrzeżenie dostają też bliscy przy wypisie?',LE],['Czy każdy na zmianie wie, gdzie wisi koc gaśniczy?',PP]];
+
+// Ćwiczenie. f: 0 koszula, 1 pokój, 2 oddział. d = dni z kremem (0-3), w = uprana, og = przy płomieniu, wo = sprawdzona po praniu; zn = znalezione; o = odpowiedź; z = zmiany
+const k='#08212b',TE='#00606e',CZ='#b3270a',KR='#f0a63c',OG='#e8541e',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k)=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const plom=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0C-26 -4 -30 -30 -14 -50C-12 -38 -4 -38 -4 -46C-6 -64 4 -76 10 -84C8 -62 30 -48 26 -22C24 -8 14 0 0 0Z" fill="${OG}" stroke="${k}" stroke-width="${4/Math.max(s,.6)}" stroke-linejoin="round"/><path d="M0 -4C-12 -8 -12 -20 -2 -32C2 -22 12 -22 10 -12C9 -7 5 -4 0 -4Z" fill="#ffd34d"/></g>`;
+const kosz=(x,y,c='#fff')=>`<g transform="translate(${x} ${y})"><path d="M-26 -58L-62 -38 -74 6 -50 14 -44 -8V62H44V-8L50 14 74 6 62 -38 26 -58Q0 -38 -26 -58Z" fill="${c}" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M0 -44V60" stroke="${k}" stroke-width="3"/><path d="M8 -20h0.1M8 6h0.1M8 32h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/></g>`;
+const swieca=x=>`<g transform="translate(${x} 292)"><rect x="-9" y="-30" width="18" height="34" fill="#e8eef0" stroke="${k}" stroke-width="4"/>${plom(0,-30,.24)}</g>`;
+const test=s=>rama(330,s.og?(s.d?'Dwie koszule przy płomieniu. Koszula bez kremu ma mały płomień, koszula pacjenta duży.':'Dwie koszule przy płomieniu. Obie mają mały płomień.'):`Dwie koszule obok siebie: bez kremu i pacjenta. Wyglądają tak samo.${s.d?' Dni z kremem: '+s.d+'.':''}${s.w?' Koszula pacjenta jest uprana.':''}`,`
+<path d="M24 60H386" stroke="${k}" stroke-width="5"/>${kosz(110,132)}${kosz(300,132)}<path d="M96 54v18M124 54v18M286 54v18M314 54v18" stroke="${TE}" stroke-width="8" stroke-linecap="round"/>
+${T(110,38,'bez kremu',18)}${T(300,38,s.w?'pacjenta, uprana':'pacjenta',18)}
+${s.og?`${plom(110,212,.42)}${plom(300,s.d?216:212,s.d?(s.w?1.15:1.55):.42)}${swieca(110)}${swieca(300)}`:`${[1,2,3].map(i=>`<g transform="translate(${206+i*47} 252)"><rect x="-19" y="-19" width="38" height="38" rx="8" fill="${s.d>=i?KR:'#fff'}" stroke="${k}" stroke-width="3.5" ${s.d>=i?'':'stroke-dasharray="6 5"'}/>${T(0,7,i,18)}</g>`).join('')}${T(300,304,'dni z kremem',16)}${T(110,258,'nowa',18)}`}`);
+const MJ={kos:['Koszula',206,196],ban:['Bandaż',290,206],koc:['Koc',212,276],fot:['Fotel',120,150]};
+const pokoj=s=>{const zla=s.o==='idz',zd=s.o==='zdj',ok=s.o==='zos';
+return rama(372,`Pacjent siedzi w fotelu, przykryty kocem, z bandażem na ręce. Znalezione resztki kremu: ${s.zn.length?s.zn.map(n=>MJ[n][0].toLowerCase()).join(', '):'jeszcze żadne'}.${zla?' Przy rękawie pojawił się ogień.':zd?' Koszula zdjęta, bandaż i koc zostały.':ok?' Pacjent zostaje, zapalniczka odłożona.':''}`,`
+<path d="M92 330V150Q92 92 150 92H270Q328 92 328 150V330Z" fill="#b8d4e3" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><rect x="70" y="214" width="44" height="122" rx="18" fill="#9cc0d3" stroke="${k}" stroke-width="5"/><rect x="306" y="214" width="44" height="122" rx="18" fill="#9cc0d3" stroke="${k}" stroke-width="5"/>
+<path d="M150 252V188Q152 160 184 158H236Q268 160 270 188V252Z" fill="${zd?SK:'#fff'}" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>${zd?'':`<path d="M210 160V250" stroke="${k}" stroke-width="3"/>`}
+<path d="M264 178Q296 190 300 224" fill="none" stroke="${k}" stroke-width="32" stroke-linecap="round"/><path d="M264 178Q296 190 300 224" fill="none" stroke="${zd?SK:'#fff'}" stroke-width="23" stroke-linecap="round"/><path d="M291 204L301 226" stroke="${k}" stroke-width="32"/><path d="M290 202L302 228" stroke="#f4ead2" stroke-width="24"/><path d="M280 212l22 -8M284 222l22 -8" stroke="${k}" stroke-width="3"/><circle cx="305" cy="238" r="12" fill="${SK}" stroke="${k}" stroke-width="4"/>
+<circle cx="210" cy="124" r="33" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M177 122Q178 88 210 88T243 122Q228 104 210 104T177 122Z" fill="#c9ccd0" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M199 126h0.1M221 126h0.1" stroke="${k}" stroke-width="7" stroke-linecap="round"/><path d="${zla?'M202 144q8 -8 16 0':ok?'M201 138q9 8 18 0':'M202 141h16'}" fill="none" stroke="${k}" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M124 250Q210 232 296 250L306 336H114Z" fill="#cbb9e6" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M122 270Q210 252 300 270M118 304Q210 288 303 304" fill="none" stroke="${k}" stroke-width="2.5"/>
+<g transform="translate(372 316)"><rect x="-18" y="-4" width="34" height="24" rx="4" fill="#fff" stroke="${k}" stroke-width="4"/>${T(-1,-14,'krem',14)}</g>
+${ok?'':`<g transform="translate(${zla?333:372} ${zla?238:240})"><rect x="-8" y="-6" width="16" height="30" rx="4" fill="${CZ}" stroke="${k}" stroke-width="4"/>${zla?'':`${T(0,-16,'',14)}`}</g>`}
+${zla?plom(300,216,1.05):''}
+${Object.entries(MJ).map(([n,[t,x,y]])=>s.zn.includes(n)&&!(zd&&n==='kos')?`<g transform="translate(${x} ${y})"><circle r="15" fill="${KR}" stroke="${k}" stroke-width="4"/><path d="M0 -8Q7 1 4 5T-4 5T0 -8Z" fill="#fff" stroke="${k}" stroke-width="2"/></g>`:'').join('')}
+<g transform="translate(205 42)">${s.o?`<rect x="-180" y="-24" width="360" height="48" rx="12" fill="${ok?TE:CZ}" stroke="#fff" stroke-width="3"/>${T(0,7,zla?'rękaw zajmuje się ogniem':zd?'bandaż i koc nadal są z kremem':'pacjent zostaje, zapalniczka odłożona',18,'#fff')}`:s.zn.length===4?`<path d="M-120 -24H120Q132 -24 132 -12V12Q132 24 120 24H20L6 40 -4 24H-120Q-132 24 -132 12V-12Q-132 -24 -120 -24Z" fill="#fff" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>${T(0,7,'Idę na papierosa.',19)}`:''}</g>`)};
+const ZAB={roz:['Rozmowa o ogniu','gdy ktoś zapyta','przy każdym kremie'],ubr:['Ubranie i pościel','gdy się zabrudzą','zmiana codziennie'],pal:['Palenie','nikt nie pyta','pytanie i pomoc'],dom:['Wypis','sam krem','krem i ostrzeżenie']};
+const oddz=z=>rama(340,`Słoik z kremem i cztery zasady oddziału. Zrobione zmiany: ${Object.values(z).filter(x=>x).length} z 4.`,`
+<g transform="translate(112 170)"><rect x="-74" y="-112" width="148" height="50" rx="10" fill="#dfe6e9" stroke="${k}" stroke-width="5"/><path d="M-64 -62H64V96Q64 116 44 116H-44Q-64 116 -64 96Z" fill="#fff" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>${T(0,-26,'krem',22)}${z.roz?`<rect x="-50" y="-6" width="100" height="104" rx="8" fill="#fff1e6" stroke="${CZ}" stroke-width="4"/>${plom(-2,56,.62)}${T(0,86,'uwaga: ogień',14,CZ)}`:''}</g>
+${[['roz','Rozmowa',z.roz?'zawsze':'czasem'],['ubr','Ubranie',z.ubr?'codziennie':'rzadko'],['pal','Palenie',z.pal?'pomoc':'?'],['dom','Wypis',z.dom?'z ostrzeżeniem':'sam krem']].map(([n,a,b],i)=>`<g transform="translate(216 ${22+i*76})"><rect width="172" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(86,26,a,15)}${T(86,51,b,19,z[n]?TE:CZ)}</g>`).join('')}`);
+const OP={kos:'Krem z rąk i pleców przeszedł na koszulę. Rękaw jest najbliżej zapalniczki.',ban:'Bandaż leży prosto na posmarowanej skórze.',koc:'Koc dotyka posmarowanych nóg. Często wychodzi razem z pacjentem.',fot:'Krem zostaje też na meblach, na których ktoś siada.'};
+const sim={start:()=>({f:0,d:0,w:0,og:0,wo:0,zn:[],o:'',z:{roz:0,ubr:0,pal:0,dom:0}}),
+act(s,t){
+ if(s.f===0&&t==='krem'&&s.d<3){s.d++;s.w=0;s.og=0}
+ else if(s.f===0&&t==='pierz'&&s.d&&!s.w){s.w=1;s.og=0}
+ else if(s.f===0&&t==='ogn'&&!s.og){s.og=1;if(s.w)s.wo=1}
+ else if(t==='pok'&&s.f===0&&s.wo)s.f=1;
+ else if(s.f===1&&MJ[t]&&!s.zn.includes(t))s.zn.push(t);
+ else if(s.f===1&&s.zn.length===4&&['idz','zdj','zos'].includes(t)&&!s.o)s.o=t;
+ else if(s.f===1&&t==='cof'&&s.o&&s.o!=='zos')s.o='';
+ else if(t==='odd'&&s.f===1&&s.o==='zos')s.f=2;
+ else if(s.f===2&&s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ $('pic0').innerHTML=rama(270,'Koszula, bandaż i słoik z kremem, a obok mały płomień zapalniczki.',`${kosz(112,140)}<g transform="translate(232 150)"><rect x="-34" y="-22" width="68" height="84" rx="10" fill="#fff" stroke="${k}" stroke-width="5"/><rect x="-40" y="-46" width="80" height="26" rx="7" fill="#dfe6e9" stroke="${k}" stroke-width="5"/>${T(0,28,'krem',19)}</g><g transform="translate(340 168)"><rect x="-15" y="-8" width="30" height="54" rx="6" fill="${CZ}" stroke="${k}" stroke-width="5"/>${plom(0,-10,.6)}</g><path d="M30 214H380" stroke="${k}" stroke-width="6" stroke-linecap="round"/>`);
+ const f=s.f,z=s.z,ile=Object.values(z).filter(x=>!x).length,all=s.zn.length===4;
+ $('pic1').innerHTML=f===0?test(s):f===1?pokoj(s):oddz(z);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=f===0?(s.og?(s.d?(s.w?'Po praniu nadal groźna':'Ta sama koszula, inny ogień'):'Na razie bez różnicy'):s.w?'Uprana. Czy to już bezpieczne?':'Czy widać, że w koszuli jest krem?'):f===1?({idz:'To jest ten moment',zdj:'To nie wystarczy',zos:'Pacjent zostaje z tobą'}[s.o]||(all?'„Idę na papierosa”':'Gdzie jeszcze jest krem?')):'Ułatw bezpieczne używanie kremu';
+ $('opis').textContent=f===0?(s.og?'Obie koszule są teraz blisko płomienia.':s.d?'Krem codziennie przechodzi ze skóry na koszulę i zasycha.':'Jedna koszula nigdy nie dotknęła kremu. Drugą nosi pacjent.'):f===1?(s.o?{idz:'Pacjent sięga po zapalniczkę.',zdj:'Pacjent zdjął koszulę, ale resztę ma na sobie.',zos:'Mówisz spokojnie, skąd jest zagrożenie, i proponujesz pomoc.'}[s.o]:all?'Pacjent chce wyjść. Wszystko, co ma na sobie, dotykało kremu.':'Pacjent ma posmarowane ręce, nogi i plecy. Wskaż miejsca, do których mógł przejść krem.'):'Włączaj zmiany i patrz, gdzie jeszcze pacjent nie wie o ogniu.';
+ const w=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f===0){w(1,'Wygląd','czysta','');w(2,'Przy ogniu',s.og?(s.d?'szybko i mocno':'jak nowa'):'nie wiadomo',s.og?(s.d?'b':'g'):'')}
+ else if(f===1){w(1,'Znaleziony krem',s.zn.length+' z 4',all?'g':'');w(2,'Zagrożenie',s.o==='zos'?'mniejsze':s.o==='idz'?'pożar':s.o==='zdj'?'zostaje':all?'duże':'ukryte',s.o==='zos'?'g':s.o||all?'b':'')}
+ else{w(1,'Gotowe',4-ile+' z 4',ile?'':'g');w(2,'Luki',ile?''+ile:'brak znanych',ile?'b':'g')}
+ $('kom').textContent=f===0?(s.og?(!s.d?'Koszula pacjenta jest jeszcze bez kremu. Posmaruj skórę i sprawdź ponownie.':s.w?'Pranie usunęło tylko część kremu. Płomień może być mniejszy, ale zagrożenie zostało.':s.wo?'Koszula znów ma w sobie świeży krem. Pranie z poprzedniego dnia już nie pomaga.':'Krem przyspiesza ogień i go wzmacnia. Sprawdź jeszcze, czy pomoże pranie.')
+   :s.w?'Plam nie widać, koszula pachnie świeżo. Sprawdź ją przy płomieniu.':s.d===3?'Trzy dni z kremem. Koszula nadal wygląda na czystą.':s.d?'Dzień '+s.d+'. Krem zasechł i nic nie widać.':'Na oko niczym się nie różnią.')
+  :f===1?(s.o?{idz:'Rękaw z kremem może zająć się bardzo szybko. Połóż pacjenta, zduś płomień kocem gaśniczym i wołaj pomoc. Potem cofnij i wybierz inaczej.',zdj:'Krem jest też w bandażu i w kocu. Mniejsze ryzyko to nadal ryzyko. Cofnij i wybierz inaczej.',zos:'Dobrze. Poproś lekarza o pomoc w rzuceniu palenia. Krem zostaje, bo jest potrzebny.'}[s.o]:all?'Masz komplet. Co mówisz?':s.zn.length?OP[s.zn[s.zn.length-1]]:'Resztek nie widać. Pomyśl, czego dotyka posmarowana skóra.')
+  :ile===4?'Pacjent dostaje krem i nic nie wie o ogniu.'
+  :ile===0?'Pacjent i bliscy wiedzą, a kremu w ubraniu i pościeli jest mniej.'
+  :!z.roz?'Pacjent nadal nie wie, dlaczego ma unikać ognia.'
+  :!z.pal?'Pacjent wie o ogniu, ale z chęcią zapalenia zostaje sam.'
+  :!z.ubr?'Krem zbiera się w tkaninie z dnia na dzień.'
+  :'Na oddziale jest dobrze. W domu czekają świece, kuchenka gazowa i ten sam krem.';
+ const b=(t,x)=>`<button data-t="${t}">${x}</button>`;
+ const v=f===0?(s.d<3?b('krem',s.d?'Kolejny dzień z kremem':'Posmaruj skórę i załóż koszulę'):'')+(s.d&&!s.w?b('pierz','Upierz w wysokiej temperaturze'):'')+(s.og?'':b('ogn','Sprawdź przy płomieniu'))
+  :f===1?(s.o?(s.o==='zos'?'':b('cof','Cofnij i wybierz inaczej')):all?b('idz','„Krem już wsiąkł. Proszę iść”')+b('zdj','„Proszę zdjąć koszulę i iść”')+b('zos','„Proszę zostać. Wyjaśnię dlaczego”'):'<div class="para">'+Object.entries(MJ).filter(([n])=>!s.zn.includes(n)).map(([n,[t]])=>b(n,t)).join('')+'</div>'):'';
+ $('wyb').innerHTML=v;$('wyb').hidden=!v;
+ $('ctl').innerHTML=f<2?'':Object.entries(ZAB).map(([n,[a,x,c]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?c:x}</span></button>`).join('');$('ctl').hidden=f<2;
+ $('dalej').innerHTML=f===0&&s.wo?'<button class="go" data-t="pok">Znajdź krem przy pacjencie</button>':f===1&&s.o==='zos'?'<button class="go" data-t="odd">Zmień zasady na oddziale</button>':'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!s.d&&!s.og}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

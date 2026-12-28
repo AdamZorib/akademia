@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o „miękkiej diecie” i zadławieniu</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku o nieprecyzyjnym zleceniu „dieta miękka” u pacjenta z zaburzeniami połykania. Uczestnik sprawdza, co pod tą nazwą rozumie kuchnia, oddział i rodzina, kontroluje tacę z obiadem i naprawia drogę posiłku. Krótki test i pytania o własny oddział. Musztardowe tło, rysunki talerzy i tacy, pięć kroków u góry. Szkolenie, e-learning, dysfagia, żywienie, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#f0b84e}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb b{display:block;font-weight:600;margin-top:4px}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#543800;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#543800;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='22',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>„Miękka dieta”. Na talerzu był groszek</h1>
+      <p>W&nbsp;dokumentacji pacjenta zapisano, że ma zaburzenia połykania. Na obiad dostał dietę nazwaną „miękką”. Były w&nbsp;niej mięso mielone i&nbsp;groszek.</p>
+      <p>Potem przestał reagować. W&nbsp;nocy trudno było go wentylować. Groszek odessano z&nbsp;rurki dotchawiczej.</p>
+      <p><strong>Obiad pasował do nazwy. Nazwa nie mówiła, co ten pacjent bezpiecznie połknie.</strong></p>
+    </div>
+    <div class="pic" id="pic0"></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Pacjent ma zaburzenia połykania. W&nbsp;zleceniu jest tylko „dieta miękka”. Obiad już przyjechał. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Zobacz, co znaczy „miękka”</button></div>
+    <p class="note">Zdarzenie opisuje alert NHS z&nbsp;czerwca 2018 roku. Nie podaje, jak skończyła się historia tego pacjenta. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić neurologopeda lub lekarz zajmujący się zaburzeniami połykania.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Zapytaj trzy osoby</li><li>Sprawdź tacę</li><li>Napraw drogę</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Talerze i&nbsp;poziomy są przykładem do ćwiczenia. Bezpieczną konsystencję dla prawdziwego pacjenta ustala lekarz lub zespół leczący zaburzenia połykania.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, skąd ta pomyłka</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Jedno słowo, trzy różne talerze</h2>
+    <div class="cmp">
+      <div><b>To mówi, co można podać</b><div><i>poziom pokarmu</i><i>poziom napoju</i></div></div>
+      <div><b>To zostawia miejsce na domysły</b><div><i class="x">miękka</i><i class="x">lekka</i><i class="x">papka</i><i class="x">łatwostrawna</i></div></div>
+    </div>
+    <p>Alert prosi, żeby przestać używać nazwy „miękka dieta” i&nbsp;przejść na międzynarodową skalę IDDSI. Każdy poziom ma w&nbsp;niej numer i&nbsp;kolor, a&nbsp;ta sama skala obejmuje jedzenie i&nbsp;picie. Chodzi także o&nbsp;osoby, które połykają dobrze, ale potrzebują innej konsystencji, na przykład bez protezy zębowej albo po operacji szczęki.</p>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„Przecież to miękkie”</h3><p>Ugotowany groszek jest miękki, ale ma łuskę i&nbsp;toczy się w&nbsp;ustach. Mięso mielone rozpada się na grudki.</p></div>
+      <div><h3>„Łatwostrawna, więc bezpieczna”</h3><p>Ta nazwa mówi o&nbsp;trawieniu, a&nbsp;nie o&nbsp;połykaniu. Kromka chleba może być łatwostrawna i&nbsp;nadal wymagać gryzienia.</p></div>
+      <div><h3>„Zupa to płyn”</h3><p>Zupa z&nbsp;makaronem to płyn i&nbsp;kawałki naraz. W&nbsp;polskich wymaganiach takie mieszanki są na liście produktów wykluczonych z&nbsp;powodu dużego ryzyka zadławienia.</p></div>
+      <div><h3>„Zakaszlał i&nbsp;mu przeszło”</h3><p>Krótkie zakrztuszenie łatwo uznać za drobiazg. To ostrzeżenie: przerwij posiłek i&nbsp;powiedz lekarzowi, zanim będzie następny kęs.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>7</b>zgłoszeń z&nbsp;dwóch lat, w&nbsp;których pacjent prawdopodobnie wyraźnie ucierpiał przez niejasną nazwę „miękka dieta”. Dwie osoby zmarły.</div>
+    <div><b>około 270</b>podobnych zdarzeń bez szkody lub z&nbsp;małą szkodą, na przykład z&nbsp;kaszlem. To szacunek: przejrzano 100 z&nbsp;1154 zgłoszeń i&nbsp;24 pasowały.</div>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Gdy pacjent się dławi</h2>
+    <ul class="lista"><li><strong>Nie może mówić lub oddychać albo kaszle słabo?</strong> Działaj od razu: do 5 uderzeń między łopatki, potem do 5 uciśnięć nadbrzusza, na zmianę. Przestał reagować? Od razu zacznij resuscytację. Ktoś inny wzywa zespół reanimacyjny, poza szpitalem 112.</li><li>Nikogo nie ma obok? Krzycz o&nbsp;pomoc, zadzwoń na głośniku i&nbsp;nie odchodź od pacjenta.</li><li>Kaszle mocno i&nbsp;oddycha? Przerwij posiłek, zostań przy nim i&nbsp;wołaj lekarza. Nie dawaj nic „do popicia”.</li><li>Powiedz zespołowi, co pacjent jadł.</li><li>Po zadławieniu zawsze powiedz lekarzowi. Zapytaj, czy i&nbsp;co pacjent może jeść, pić i&nbsp;połykać. Później pojawia się gorączka, kaszel albo duszność? Wołaj lekarza ponownie.</li></ul>
+    <p>To nasza rada, a&nbsp;nie treść alertu.</p></div>
+    <div><h2 class="m">Gdy taca nie zgadza się ze zleceniem</h2>
+    <ul class="lista"><li>Nie podawaj jej. Nie wybieraj kawałków z&nbsp;talerza, bo część zawsze zostanie.</li><li>Zamów właściwy posiłek i&nbsp;ustal, kiedy będzie. Kuchnia zamknięta? Zapytaj lekarza dyżurnego, co robić do tego czasu. Nie szukaj zamiennika na własną rękę.</li><li>W&nbsp;zleceniu nie ma poziomu? Zapytaj lekarza, w&nbsp;nocy i&nbsp;w&nbsp;weekend dyżurnego. To dotyczy też wody i&nbsp;tabletek: zapytaj, jak podać leki.</li><li>Pacjent dostał insulinę? Od razu powiedz lekarzowi, że posiłek się opóźnia, i&nbsp;zapytaj o&nbsp;kontrolę cukru. Przy niskim cukrze działaj według procedury i&nbsp;wołaj lekarza. Zwykły sok też może trafić do dróg oddechowych.</li></ul>
+    <p>To nasza rada, a&nbsp;nie treść alertu.</p></div>
+  </div>
+  <div class="in" style="padding-top:0">
+    <div class="pl"><h3>W&nbsp;Polsce</h3><p>Od 1&nbsp;stycznia 2026&nbsp;r. obowiązuje standard żywienia w&nbsp;szpitalach, a&nbsp;szpitale miały czas na dostosowanie się do 1&nbsp;września 2026&nbsp;r. Wymagania dla diet o&nbsp;zmienionej konsystencji (kod D09) korzystają z&nbsp;tej samej skali IDDSI. Mówią, że w&nbsp;zleceniu podaje się poziom płynu i&nbsp;poziom pokarmu stałego. Wybiera je lekarz lub zespół leczący zaburzenia połykania, po diagnostyce. Kuchnia sprawdza konsystencję testami tej skali.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Nie mówi, nie oddycha?</b>działaj i&nbsp;od razu wzywaj pomoc</li><li><b>„Miękka” to za mało</b>zapytaj o&nbsp;poziom IDDSI jedzenia i&nbsp;picia</li><li><b>Taca i&nbsp;karta</b>porównaj przed pierwszym kęsem</li><li><b>Nie zgadza się?</b>nie podawaj i&nbsp;zamów właściwy posiłek</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenie, liczby i&nbsp;prośba o&nbsp;rezygnację z&nbsp;nazwy „miękka dieta”: <a href="https://www.england.nhs.uk/publication/patient-safety-alert-safer-modification-of-food-and-fluid/">alert NHS/PSA/RE/2018/004 z&nbsp;27 czerwca 2018</a>.</p>
+    <p>Polski standard: <a href="https://eli.gov.pl/eli/DU/2025/1780/ogl">rozporządzenie Ministra Zdrowia z&nbsp;12 grudnia 2025&nbsp;r., Dz.U. 2025 poz.&nbsp;1780</a>. Poziom w&nbsp;zleceniu, kto go wybiera i&nbsp;produkty wykluczone (w&nbsp;tym zupa z&nbsp;kawałkami, łuski grochu i&nbsp;suche herbatniki): <a href="https://www.gov.pl/web/zdrowie/standard-zywienia--zywienie-dla-zdrowia">wymagania dla diet opublikowane na stronie Ministerstwa Zdrowia</a>, plik „Diety dla osób dorosłych”, dieta D09.</p>
+    <p>Skala IDDSI należy do International Dysphagia Diet Standardisation Initiative (iddsi.org). Tu tylko się na nią powołujemy.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: co wyobrażają sobie kuchnia, oddział i&nbsp;rodzina, wyjaśnienie, dlaczego groszek i&nbsp;mięso mielone są ryzykowne, pułapki „Łatwostrawna…” i&nbsp;„Zakaszlał…”, „Zapamiętaj”, obie listy „Gdy…” i&nbsp;przebieg ćwiczenia.</p>
+    <p>Zawiera informacje sektora publicznego na licencji <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. NHS England go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić neurologopeda lub lekarz zajmujący się zaburzeniami połykania. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="neurologopeda lub lekarz zajmujący się zaburzeniami połykania" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'22',lista:'Jedzenie przy zaburzeniach połykania: do wyjaśnienia na oddziale',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to jeszcze w praktyce: weźcie jedną tacę z dzisiejszego obiadu i porównajcie ją ze zleceniem.',
+odprawa:`W Wielkiej Brytanii pacjent z zaburzeniami połykania dostał na obiad „dietę miękką”: mięso mielone i groszek. Przestał reagować, a groszek odessano potem z rurki dotchawiczej. W dwa lata zgłoszono siedem zdarzeń, w których niejasna nazwa diety prawdopodobnie wyraźnie zaszkodziła pacjentom. Dwie osoby zmarły.
+
+Prosimy o cztery rzeczy:
+1. Pacjent nie może mówić lub oddychać albo kaszle słabo? Wzywamy zespół reanimacyjny, poza szpitalem 112. Do 5 uderzeń między łopatki, potem do 5 uciśnięć nadbrzusza, na zmianę. Przestał reagować? Od razu resuscytacja.
+2. „Miękka”, „lekka” i „papka” to za mało. W zleceniu potrzebny jest poziom IDDSI dla jedzenia i dla picia. Nie ma go? Pytamy lekarza, także o wodę i tabletki.
+3. Przed pierwszym kęsem porównujemy tacę ze zleceniem. Nie zgadza się? Nie podajemy i zamawiamy właściwy posiłek. Jeśli pacjent dostał insulinę, od razu mówimy lekarzowi o opóźnieniu i pytamy o kontrolę cukru.
+4. Prosimy rodzinę, żeby pytała przed podaniem czegokolwiek do jedzenia lub picia.`};
+const QS=[
+ {o:[['Podaję tylko to, co da się rozgnieść widelcem',0,'To nadal zgadywanie.','Nie wiesz, jaka konsystencja jest bezpieczna dla tego pacjenta. Dla jednej osoby rozgniecione wystarczy, dla innej nie.'],
+     ['Wstrzymuję posiłek i pytam o dokładny poziom',1,'Tak.','Zapytaj lekarza o poziom jedzenia i picia. Ustal też, kiedy pacjent dostanie właściwy posiłek, a jeśli dostał insulinę, od razu o tym powiedz.'],
+     ['Podaję obiad, bo zgadza się z nazwą diety',0,'Tak mogło dojść do tego zdarzenia.','Obiad pasował do słowa „miękka”. Nie wiadomo było, czy pasuje do pacjenta.']]},
+ {q:'Które zlecenie mówi kuchni i oddziałowi, co można podać?',
+  o:[['IDDSI: pokarm poziom 4, napoje poziom 2',1,'Tak.','Wiadomo, z jakiej skali są numery. Jest osobno jedzenie i osobno picie, a każdy poziom ma opis. Poziomy ustala lekarz lub zespół leczący zaburzenia połykania.'],['Dieta miękka, najlepiej rozdrobniona',0,'To za mało.','Rozdrobniona do czego? Kuchnia, oddział i rodzina zrozumieją to po swojemu.'],['Dieta łatwostrawna, małe porcje',0,'To inna sprawa.','„Łatwostrawna” mówi o trawieniu. Nie mówi, czy pacjent bezpiecznie to połknie.']]},
+ {q:'Na tacy pacjenta z poziomem 4 (gładkie puree) leży zupa z makaronem. Co robisz?',
+  o:[['Odcedzam makaron i podaję sam wywar',0,'Nie.','Wywar to napój. Pacjent może mieć zlecony inny poziom picia, a drobne kawałki i tak zostaną.'],['Podaję małymi łyżkami i patrzę, czy kaszle',0,'Nie.','Obserwacja nie zmieni konsystencji. Zadławić można się już pierwszą łyżką.'],['Nie podaję zupy i zamawiam właściwy posiłek',1,'Tak.','Sprawdź też resztę tacy. Jeśli jedna rzecz się nie zgadza, inne też mogą być pomylone.']]},
+ {q:'Podczas obiadu pacjent nagle milknie, nie może kaszleć ani mówić. Co robisz?',
+  o:[['Podaję wodę, żeby popił to, co utknęło',0,'Nie.','Przy zadławieniu picie nie pomoże, a może trafić do dróg oddechowych.'],['Od razu ratuję, a ktoś wzywa zespół reanimacyjny',1,'Tak.','To zadławienie. Działaj tak, jak uczy szkolenie z resuscytacji. Nikogo nie ma obok? Krzycz o pomoc i nie odchodź.'],['Biegnę po lekarza i zostawiam otwarte drzwi',0,'Nie zostawiaj go.','Liczą się sekundy. Zostań, ratuj i krzycz, żeby ktoś inny wezwał pomoc.']]}];
+const OD='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',DI='dietetyk lub kuchnia',LE='lekarz kierujący oddziałem';
+const CH=[['Czy w zleceniu diety przy zaburzeniach połykania jest poziom IDDSI jedzenia i picia?',LE],['Czy kuchnia lub firma cateringowa używa tych samych nazw i poziomów co my?',DI],['Czy na tacy albo przy łóżku widać, jaki poziom ma pacjent?',OD],['Czy osoba, która rozdaje posiłki, porównuje tacę ze zleceniem?',OD],['Czy wiadomo, skąd wziąć właściwy posiłek wieczorem, w nocy i w weekend?',DI],['Czy rodzina wie, żeby zapytać przed podaniem jedzenia lub picia?',OD]];
+
+// Ćwiczenie. f: 0 trzy osoby, 1 taca, 2 droga. by = zapytane, zl = wybrane zlecenie; t = tapnięte rzeczy, ost = ostatnia, dec; z = naprawy
+const k='#08212b',PO='#ffd34d',TE='#00606e',CZ='#b3270a',CP='#4f9fd0',ZI='#5fae6e';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,o='')=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${k}" ${o}>${t}</text>`;
+// potrawy na talerzu, środek 0,0, promień 40
+const J={
+ groszek:`<path d="M-26 8q-6-20 14-22 22-2 20 14 2 14-16 16Z" fill="#a8683c" stroke="${k}" stroke-width="3"/>${[[-14,-6],[-4,-2],[-14,6],[-2,8]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3" fill="#7d4722"/>`).join('')}${[[14,-14],[24,-6],[14,-2],[22,8],[12,12],[2,18],[26,18],[4,-20]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="6.5" fill="${ZI}" stroke="${k}" stroke-width="2.5"/>`).join('')}`,
+ puree:`<path d="M-26 10Q-30-10-10-14-4-28 10-18 30-16 26 4 28 20 4 20-20 24-26 10Z" fill="#f2c55c" stroke="${k}" stroke-width="3"/><path d="M-12 4q10-14 24-4 2 12-10 10" fill="none" stroke="#b98a1f" stroke-width="3" stroke-linecap="round"/>`,
+ ziem:`<path d="M-28 6q2-20 20-16 6-12 20-6 18 2 14 18-4 16-24 14-28 6-30-10Z" fill="#f4e3a6" stroke="${k}" stroke-width="3"/><path d="M-14 0l8 6M4-6l8 5M-2 10l10-2" stroke="#b59c49" stroke-width="3" stroke-linecap="round"/>`,
+ banan:`<path d="M-26 -10q10 30 44 18 8-6 6-12-22 6-40-10-6-2-10 4Z" fill="${PO}" stroke="${k}" stroke-width="3" stroke-linejoin="round"/><circle cx="8" cy="20" r="9" fill="#d9a066" stroke="${k}" stroke-width="3"/><circle cx="-10" cy="22" r="7" fill="#d9a066" stroke="${k}" stroke-width="3"/>`,
+ mieso:`<path d="M-24 8Q-26-14-4-16 24-18 24 4 24 20 0 20-20 22-24 8Z" fill="#b9805a" stroke="${k}" stroke-width="3"/><path d="M-10 2q10-10 20 0" fill="none" stroke="#7d4722" stroke-width="3" stroke-linecap="round"/>`,
+ zupa:`<circle r="29" fill="#f3a64a" stroke="${k}" stroke-width="3"/><path d="M-16-6q8-8 14 0t14 0M-12 8q8-8 14 0t10 0" fill="none" stroke="#fff3c9" stroke-width="5" stroke-linecap="round"/><rect x="-6" y="-20" width="9" height="8" fill="#d9542f"/><rect x="10" y="14" width="8" height="8" fill="${ZI}"/>`};
+const talerz=(j,x,y,s=1,ram=k)=>`<g transform="translate(${x} ${y}) scale(${s})"><circle r="46" fill="#fff" stroke="${ram}" stroke-width="${ram===k?4:6}"/><circle r="36" fill="none" stroke="#c4ced4" stroke-width="2.5"/>${J[j]}</g>`;
+const osoba=(x,y,sk,ub,cz,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-34 74q0-42 34-42t34 42Z" fill="${ub}" stroke="${k}" stroke-width="4"/><circle r="26" fill="${sk}" stroke="${k}" stroke-width="4"/>${cz}<path d="M-9 -2h0.1M9 -2h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 10q7 5 14 0" fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round"/></g>`;
+const LU={kuch:['#c98d63','#ffffff',`<path d="M-22 -14q-14 -4 -8 -18 4 -14 18 -10 12 -10 24 0 16 -4 18 10 4 14 -8 18Z" fill="#fff" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>`],piel:['#f2c9a6',CP,`<path d="M-26 0Q-28 -30 0 -30T26 0Q18 -16 0 -16T-26 0Z" fill="#6b3f22" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>`],rodz:['#e2a77f','#d9695f',`<path d="M-28 12Q-34 -32 0 -32T28 12Q24 -10 6 -16 -12 -10 -28 12Z" fill="#c9ccd0" stroke="${k}" stroke-width="4" stroke-linejoin="round"/>`]};
+const KT={kuch:['kuchnia','groszek','„Mielone z groszkiem. Miękkie”'],piel:['oddział','ziem','„Coś rozgniecionego”'],rodz:['rodzina','banan','„Banan i ciasteczka”']};
+const pytaj=s=>{const ok=s.zl==='poz';return rama(372,`Zlecenie: ${ok?'pokarm poziom 4, napoje poziom 2':'dieta miękka'}. ${ok?'Kuchnia, oddział i rodzina widzą ten sam talerz z gładkim puree.':s.by.map(b=>KT[b][0]+': '+KT[b][2]).join(' ')||'Trzy osoby jeszcze nic nie powiedziały.'}`,`
+<g transform="translate(75 20)"><rect width="260" height="${ok?70:62}" rx="10" fill="${ok?'#e3f2f1':'#fff'}" stroke="${ok?TE:k}" stroke-width="4"/>${T(130,26,'Zlecenie diety','style="font-size:15px"')}${T(130,ok?54:50,ok?'IDDSI: pokarm 4, napoje 2':s.zl==='bar'?'„bardzo miękka”':s.zl==='lat'?'„łatwostrawna”':'„miękka”','style="font-size:20px"')}</g>
+${['kuch','piel','rodz'].map((b,i)=>{const x=76+i*129,j=s.by.includes(b)||ok;return `<path d="M205 ${ok?92:84}Q205 104 ${x} 108V122" fill="none" stroke="${j?k:'#a9b6bd'}" stroke-width="4" ${j?'':'stroke-dasharray="7 7"'}/>${j?talerz(ok?'puree':KT[b][1],x,174,1.02,ok?TE:k):`<circle cx="${x}" cy="174" r="46" fill="#eef0ee" stroke="#a9b6bd" stroke-width="4" stroke-dasharray="8 7"/>${T(x,184,'?','style="font-size:32px"')}`}${osoba(x,268,...LU[b],.84)}${T(x,354,KT[b][0],'style="font-size:16px"')}`}).join('')}`)};
+const RZ={krem:['Gładkie puree z dyni','puree',1],mieso:['Mięso zmiksowane na gładko','mieso',1],grosz:['Groszek','groszek',0],zupa:['Zupa z makaronem','zupa',0],herb:['Zwykła herbata','',0],cias:['Herbatnik od rodziny','',0]};
+const ZLE=['grosz','zupa','herb','cias'];
+const RK={krem:'Pasuje: jest gładkie, bez grudek, nie klei się i nie trzeba go gryźć.',mieso:'Pasuje: zmiksowane na gładko, bez włókien i grudek.',grosz:'Nie pasuje. Miękki, ale ma łuskę i jest okrągły. To nie jest gładkie puree.',zupa:'Nie pasuje. Płyn i kawałki trafiają do ust naraz.',herb:'Nie pasuje. Na karcie napoje mają poziom 2, a ta herbata nie jest zagęszczona.',cias:'Nie pasuje. Herbatnik jest suchy i kruchy. Rodzina chciała dobrze, więc spokojnie wyjaśnij, co wolno.'};
+const taca=s=>{const m=(n,x)=>{const j=s.t.includes(n),zl=ZLE.includes(n);return j?`<g transform="translate(${x[0]} ${x[1]})"><circle r="14" fill="${zl?CZ:TE}" stroke="#fff" stroke-width="3"/><path d="${zl?'M-5 -5l10 10M5 -5l-10 10':'M-6 0l4 5 8 -9'}" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>`:''};
+if(s.dec==='nie')return rama(362,'Nowa taca: dwa gładkie puree i zagęszczony napój z oznaczeniem poziomu 2. Zgadza się z kartą.',`${karta()}<rect x="24" y="106" width="362" height="232" rx="22" fill="#cfe3ea" stroke="${k}" stroke-width="4"/>${talerz('puree',106,206,1.35)}${talerz('mieso',232,206,1.2)}<g transform="translate(330 214)"><path d="M-26 -34H26L20 36H-20Z" fill="#e9b45f" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><rect x="-19" y="-12" width="38" height="28" rx="5" fill="#fff" stroke="${k}" stroke-width="3"/>${T(0,9,'2')}</g><g transform="translate(205 306)"><rect x="-92" y="-18" width="184" height="36" rx="18" fill="${TE}"/><text y="7" text-anchor="middle" fill="#fff">zgadza się z kartą</text></g>`);
+return rama(362,`Karta: pokarm poziom 4, napoje poziom 2. Na tacy: puree z dyni, zmiksowane mięso, groszek, zupa z makaronem, zwykła herbata i herbatnik. Sprawdzone: ${s.t.length} z 6.`,`${karta()}<rect x="24" y="106" width="362" height="240" rx="22" fill="#cfe3ea" stroke="${k}" stroke-width="4"/>
+${talerz('puree',86,168,.98)}${talerz('mieso',196,168,.98)}${talerz('zupa',86,284,1.02)}
+<g transform="translate(196 284)"><circle r="46" fill="#fff" stroke="${k}" stroke-width="4"/>${[[-16,-14],[0,-18],[16,-12],[-22,2],[-6,-2],[10,2],[24,4],[-14,16],[2,16],[16,18]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7.5" fill="${ZI}" stroke="${k}" stroke-width="2.5"/>`).join('')}</g>
+<g transform="translate(310 166)"><path d="M32 -16q22 0 20 18t-24 16" fill="none" stroke="${k}" stroke-width="5"/><path d="M-32 -30H34L28 34H-26Z" fill="#fff" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><ellipse cx="1" cy="-28" rx="31" ry="8" fill="#b5642a" stroke="${k}" stroke-width="3.5"/></g>
+<g transform="translate(312 284)"><rect x="-42" y="-28" width="84" height="56" rx="8" fill="#e3b270" stroke="${k}" stroke-width="4"/>${[-24,0,24].map(x=>[-12,12].map(y=>`<circle cx="${x}" cy="${y}" r="3" fill="#8a5a22"/>`).join('')).join('')}</g>
+${m('krem',[122,132])}${m('mieso',[232,132])}${m('zupa',[122,320])}${m('grosz',[232,320])}${m('herb',[352,128])}${m('cias',[352,318])}`)};
+const karta=()=>`<g transform="translate(24 20)"><rect width="362" height="70" rx="10" fill="#fff" stroke="${TE}" stroke-width="4"/>${T(92,28,'Pokarm: IDDSI 4','style="font-size:17px"')}${T(92,53,'gładkie puree','style="font-size:15px"')}${T(270,28,'Napoje: IDDSI 2','style="font-size:17px"')}${T(270,53,'lekko gęste','style="font-size:15px"')}<path d="M181 12v46" stroke="#c4ced4" stroke-width="3"/></g>`;
+const ZAB={zle:['Zlecenie','„miękka”','poziom jedzenia i picia'],kuc:['Kuchnia','własne nazwy','ta sama skala'],tac:['Przy łóżku','nikt nie porównuje','taca z kartą'],rod:['Rodzina','przynosi, co lubi','najpierw pyta']};
+const droga=z=>{const og=[['zle','zlecenie',z.zle?'4 i 2':'miękka'],['kuc','kuchnia',z.kuc?(z.zle?'4 i 2':'jaki poziom?'):'mielone?'],['tac','przy łóżku',z.tac?(z.zle?'sprawdzone':'z czym?'):'podane'],['rod','rodzina',z.rod?'„Czy mogę?”':'ciastka']];const pe=Object.values(z).every(x=>x),cia=z.zle&&z.kuc&&z.tac&&!z.rod,wr=z.zle&&!z.kuc&&z.tac;
+return rama(366,`Droga posiłku: zlecenie, kuchnia, przy łóżku, rodzina. Naprawione: ${Object.values(z).filter(x=>x).length} z 4. ${pe?'Pacjent dostaje gładkie puree.':cia?'Na talerzu jest puree, a obok ciastko z domu.':wr?'Zła taca wraca do kuchni.':'Pacjent może dostać zły posiłek.'}`,`${og.map(([n,a,b],i)=>{const x=i%2?212:24,y=i<2?22:122;return `<g transform="translate(${x} ${y})"><rect width="174" height="82" rx="12" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(87,30,a,'style="font-size:16px"')}<text x="87" y="60" text-anchor="middle" fill="${z[n]?TE:CZ}" style="font-size:20px">${b}</text></g>`}).join('')}
+<path d="M205 212v18m-10 -8l10 12 10 -12" fill="none" stroke="${k}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+${talerz(pe||cia?'puree':'groszek',cia?92:132,296,1.08,pe||cia?TE:CZ)}${cia?`<rect x="152" y="276" width="58" height="42" rx="7" fill="#e3b270" stroke="${CZ}" stroke-width="5"/>${[168,181,194].map(x=>`<circle cx="${x}" cy="297" r="3" fill="#8a5a22"/>`).join('')}`:''}${wr?`<g transform="translate(132 296)"><rect x="-62" y="-17" width="124" height="34" rx="17" fill="${CZ}" stroke="#fff" stroke-width="3"/><text y="6" text-anchor="middle" fill="#fff" style="font-size:16px">do kuchni</text></g>`:''}${osoba(268,276,'#f2c9a6','#a9c9dc',`<path d="M-26 -4Q-28 -30 0 -30T26 -4Q16 -18 0 -18T-26 -4Z" fill="#c9ccd0" stroke="${k}" stroke-width="4"/>`,.98)}`)};
+const sim={start:()=>({f:0,by:[],zl:'',t:[],ost:'',dec:'',z:{zle:0,kuc:0,tac:0,rod:0}}),
+act(s,t){
+ if(s.f===0&&KT[t]&&!s.by.includes(t))s.by.push(t);
+ else if(s.f===0&&['bar','lat','poz'].includes(t)&&s.zl!=='poz')s.zl=t;
+ else if(t==='tac1'&&s.f===0&&s.zl==='poz')s.f=1;
+ else if(s.f===1&&RZ[t]&&!s.t.includes(t)){s.t.push(t);s.ost=t}
+ else if(s.f===1&&['wyj','maly','nie'].includes(t)&&s.dec!=='nie')s.dec=t;
+ else if(t==='dro'&&s.f===1&&s.dec==='nie')s.f=2;
+ else if(s.f===2&&s.z[t]!==undefined)s.z[t]=s.z[t]?0:1},
+draw(s){
+ $('pic0').innerHTML=rama(280,'Karta z napisem dieta miękka i talerz z mięsem mielonym i groszkiem.',`<g transform="translate(24 26)"><rect width="166" height="104" rx="10" fill="#fff" stroke="${k}" stroke-width="4"/>${T(83,38,'Dieta','style="font-size:17px"')}${T(83,74,'„miękka”','style="font-size:26px"')}</g><path d="M107 142q4 50 52 54m-14 -10l16 10 -14 12" fill="none" stroke="${k}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>${talerz('groszek',294,156,1.95)}`);
+ const f=s.f,z=s.z,ile=Object.values(z).filter(x=>!x).length,wsz=s.by.length===3,zn=s.t.filter(x=>ZLE.includes(x)).length,ko=s.t.length===6;
+ $('pic1').innerHTML=f===0?pytaj(s):f===1?taca(s):droga(z);
+ [...$('fazy').children].forEach((l,i)=>{l.classList.toggle('on',i<=f);i===f?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+ $('tyt').textContent=f===0?'Co znaczy „miękka”?':f===1?'Porównaj tacę z kartą':'Napraw drogę posiłku';
+ $('opis').textContent=f===0?(s.zl==='poz'?'Lekarz ustalił poziomy i wpisał je do zlecenia.':wsz?'Trzy osoby, jedno słowo. O jakie zlecenie poprosisz lekarza?':'Pacjent ma zaburzenia połykania. Zapytaj trzy osoby, co wyobrażają sobie pod tą nazwą.'):f===1?(s.dec==='nie'?'Kuchnia przysłała nową tacę.':'Pacjent ma poziom 4 dla jedzenia i poziom 2 dla picia. Sprawdź każdą rzecz na tacy.'):'Włączaj poprawki i patrz, co trafi na talerz.';
+ const w=(i,l,t,c)=>{$('l'+i).textContent=l;$('r'+i).textContent=t;$('r'+i).className=c};
+ if(f===0){const o=s.zl==='poz';w(1,'Różne talerze',o?'jeden':s.by.length?String(s.by.length):'?',o?'g':s.by.length>1?'b':'');w(2,'Co jest bezpieczne?',o?'wiadomo':'nie wiadomo',o?'g':'b')}
+ else if(f===1){w(1,'Sprawdzone',s.dec==='nie'?'nowa taca':s.t.length+' z 6',ko?'g':'');w(2,'Nie pasuje',s.dec==='nie'?'nic':zn?String(zn):ko?'0':'?',s.dec==='nie'?'g':zn?'b':'')}
+ else{w(1,'Naprawione',4-ile+' z 4',ile?'':'g');w(2,'Na talerzu',!ile?'gładkie puree':z.zle&&z.kuc&&z.tac?'i ciastko z domu':z.zle&&z.tac?'taca wraca':'nie wiadomo',ile?'b':'g')}
+ $('kom').textContent=f===0?(s.zl==='bar'?'„Bardzo miękka” to nadal domysł. Każdy wyobrazi sobie coś innego.':s.zl==='lat'?'„Łatwostrawna” mówi o trawieniu. Kuchnia może przysłać kromkę chleba, którą trzeba gryźć.':s.zl==='poz'?'Teraz wszyscy widzą to samo. Poziomów nie wymyśla się przy łóżku: ustala je lekarz lub zespół leczący zaburzenia połykania.':s.by.length?KT[s.by[s.by.length-1]][0].replace(/^./,c=>c.toUpperCase())+': '+KT[s.by[s.by.length-1]][2]+'.'+(wsz?' Każdy rozumie to słowo po swojemu.':' A co powiedzą inni?'):'W zleceniu jest jedno słowo.')
+  :f===1?(s.dec==='wyj'?'Kawałki i łuski zostaną w sosie i na łyżce. Nie poprawiaj złej tacy przy łóżku.':s.dec==='maly'?'Mała łyżka nie zmienia konsystencji. Zadławić można się już pierwszą.':s.dec==='nie'?'Dobrze. Pacjent dostaje właściwy obiad. Pamiętaj: gdy posiłek się opóźnia, a pacjent dostał insulinę, od razu mówisz lekarzowi.':ko?RK[s.ost]+' Cztery z sześciu rzeczy nie pasują. Co robisz z tacą?':s.ost?RK[s.ost]:'Obiad właśnie przyjechał. Nic jeszcze nie podano.')
+  :ile===4?'Na każdym etapie ktoś zgaduje.'
+  :ile===0?'Każdy mówi to samo, a na końcu ktoś porównuje tacę z kartą.'
+  :!z.zle?'Bez poziomu w zleceniu reszta nadal zgaduje. Nie ma też z czym porównać tacy.'
+  :!z.kuc?'Zlecenie jest dokładne, ale kuchnia czyta je po swojemu.'+(z.tac?' Porównanie zatrzyma złą tacę, ale posiłek się opóźni.':'')
+  :!z.tac?'Zlecenie i kuchnia są zgodne. Pomyłki przy rozdawaniu nikt jednak nie zauważy.'
+  :'Posiłek ze szpitala jest dobry. Obok leży jednak ciastko z domu.';
+ const b=(t,x,p)=>`<button data-t="${t}"${p===undefined?'':` aria-pressed="${p}"`}>${x}</button>`;
+ const v=f===0?(s.zl==='poz'?'':wsz?b('bar','Dieta bardzo miękka')+b('poz','IDDSI: pokarm poziom 4, napoje poziom 2')+b('lat','Dieta łatwostrawna'):[['kuch','Zapytaj kuchnię'],['piel','Zapytaj oddział'],['rodz','Zapytaj rodzinę']].filter(([t])=>!s.by.includes(t)).map(([t,x])=>b(t,x)).join(''))
+  :f===1?(s.dec==='nie'?'':ko?b('wyj','Wyjmuję groszek i makaron, resztę podaję')+b('maly','Podaję wszystko małą łyżką')+b('nie','Zatrzymuję tacę i zamawiam właściwą'):'<div class="para">'+Object.entries(RZ).filter(([n])=>!s.t.includes(n)).map(([n,[x]])=>b(n,x)).join('')+'</div>'):'';
+ $('wyb').innerHTML=v;$('wyb').hidden=!v;
+ $('ctl').innerHTML=f<2?'':Object.entries(ZAB).map(([n,[a,x,c]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?c:x}</span></button>`).join('');$('ctl').hidden=f<2;
+ $('dalej').innerHTML=f===0&&s.zl==='poz'?'<button class="go" data-t="tac1">Sprawdź tacę</button>':f===1&&s.dec==='nie'?'<button class="go" data-t="dro">Napraw drogę posiłku</button>':'';$('dalej').hidden=!$('dalej').innerHTML;$('reset').hidden=!f&&!s.by.length}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

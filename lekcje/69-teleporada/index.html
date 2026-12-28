@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o teleporadzie bez badania</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku dla przychodni i poradni o dziewięcioletnim dziecku, które miało dwie teleporady i żadnego badania, a potem zapalenie otrzewnej. Uczestnik prowadzi rozmowę, wybiera, co da się ustalić przez telefon, i ćwiczy trzy sytuacje. Krótki test i pytania o własną przychodnię. Zielone tło, pięć kroków u góry. Szkolenie, e-learning, teleporada, ból brzucha, zapalenie wyrostka, ropień stopy, POZ, bezpieczeństwo pacjenta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#08212b;--soft:#eef4f6;--line:#08212b;--bad:#b3270a;--ok:#00596e;--btn:#08212b;--btnt:#fff;--card:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(33px,6vw,50px)}h2.m{font-size:30px}h3{font-size:22px}p{margin:.7em 0 0;max-width:62ch}
+h1:focus,h2:focus{outline:0}
+.in{max-width:1080px;margin:auto;padding:26px max(5vw,16px)}.air{background:var(--air)}.soft{background:var(--soft)}
+button{font:600 17px/1.3 Barlow,"Segoe UI",sans-serif;color:inherit;cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}a{color:inherit;overflow-wrap:anywhere}
+section[hidden],[hidden]{display:none!important}
+.two{display:grid;gap:22px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}.two.top{align-items:start}}
+/* Przyciski dalej i wstecz */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:10px;padding:12px 22px}
+.dal{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}
+.link{background:none;border:0;text-decoration:underline;padding:0;text-align:left}
+.note{font-size:15px}
+/* Pasek kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav div{max-width:1080px;margin:auto;padding:0 max(3vw,8px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:6px 0 3px;font:600 14px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+nav button.byl{border-color:var(--ld0)}nav button[aria-current]{border-color:var(--bad)}@media(min-width:760px){nav button{font-size:17px}}
+/* Pytania i wyjaśnienia */
+.pic svg{display:block;width:100%;max-width:420px;max-height:440px;margin:auto}.pic text{font:600 17px Barlow,sans-serif}
+.opt{display:grid;gap:10px;margin-top:16px}
+.opt button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+.opt button.no{border-color:var(--bad);border-style:dashed}.opt button.yes{background:var(--btn);color:var(--btnt)}
+.fb{margin-top:14px;padding:13px 16px;border-radius:10px;background:var(--soft);font-weight:500}.fb:empty{display:none}.fb b{display:block}
+.air .fb{background:var(--card)}
+.pyt{margin-bottom:34px}
+/* Ćwiczenie */
+.ctl{display:grid;gap:10px}.ctl button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left}
+.ctl button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%}
+.fazy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:18px 0 14px;padding:0;list-style:none;font:600 15px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.fazy li{border-top:5px solid var(--ld1);padding-top:7px}.fazy li.on{border-color:var(--ink)}.fazy li:not(.on){font-weight:600;opacity:.82}
+/* Dlaczego */
+.traps{display:grid;gap:22px 36px;margin-top:22px}@media(min-width:680px){.traps{grid-template-columns:1fr 1fr}}.traps p{margin-top:.3em}
+.num{display:grid;gap:18px 36px}@media(min-width:680px){.num{grid-template-columns:1fr 1fr}}.num b{display:block;font:700 62px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+ol.four{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){ol.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.four li{background:var(--card);border-radius:10px;padding:14px 16px}.four b{display:block;font:700 24px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.pl{border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:26px}.pl p:first-of-type{margin-top:.35em}
+.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:48px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font:700 32px/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}.zw[open] summary::after{content:"−"}
+.two .zw{border:2px solid var(--line);border-radius:12px;padding:6px 18px;margin-top:16px}.two .zw[open]{padding-bottom:16px}.two .zw h2.m{font-size:22px;margin:0!important}.zw .lista{margin-top:8px}.pl .zw{margin:-8px 0}.two .pl .zw{border:0;border-radius:0;padding:0;margin:-8px 0}
+/* U nas */
+.row{padding:16px 0;border-bottom:1px solid var(--line)}.row p{margin:0 0 10px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.seg button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;font:16px/1.5 Barlow,"Segoe UI",sans-serif;background:var(--card);border-radius:10px;padding:16px;margin:16px 0 0;overflow-wrap:anywhere;max-width:72ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+#karta{display:none}
+@media print{nav,button,.seg,.spis{display:none!important}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+/* Karta na tablicę: klasa kd na czas druku */
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:13.5pt/1.36 Barlow,"Segoe UI",sans-serif;color:#000}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:11.5pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1{font-size:33pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg text{font:600 17px Barlow,sans-serif}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:19pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font:700 23pt/1 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Odczyty i porównania */
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.read div{background:var(--card);border-radius:10px;padding:10px 14px}
+.read dt{font-size:15px}.read dd{margin:0;font:700 25px/1.15 "Barlow Semi Condensed","Arial Narrow",sans-serif}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+.cmp{display:grid;gap:16px;margin-top:18px}.cmp div div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cmp i{font-style:normal;font-weight:600;padding:9px 15px;border-radius:999px;background:var(--btn);color:var(--btnt)}.cmp i.x{background:var(--bad);color:var(--ld2)}
+.oczy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}.oczy button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 4px;font-size:16px;line-height:1.15}.oczy button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+.spis{font-weight:600;font-size:17px;display:inline-flex;align-items:center;min-height:48px}
+/* Tylko ta lekcja */
+:root{--air:#9fd6b0}
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}#wyb button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+#wyb .para{display:grid;grid-template-columns:1fr 1fr;gap:10px}#wyb .trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#wyb .trzy button{text-align:center;padding:9px 6px}#wyb .gr{margin:4px 0 -4px;font-weight:600}
+.lista{margin:.7em 0 0;padding:0 0 0 1.1em;max-width:62ch}.lista li{margin-top:.35em}
+:root{--ld0:#c3d2d8;--ld1:#08212b40;--ld2:#fff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#174528;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}}
+:root[data-theme=dark]{--bg:#0d1a20;--ink:#eaf6fa;--soft:#16282f;--line:#86a9b5;--bad:#ff9a80;--ok:#7fdcf2;--btn:#eaf6fa;--btnt:#0d1a20;--card:#0f2129;--air:#174528;--ld0:#38525d;--ld1:#ffffff40;--ld2:#0d1a20}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 "Barlow Semi Condensed","Arial Narrow",sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+.aka .oc{background:#ffd75e;color:#08212b;margin:0;max-width:none;padding:7px max(4vw,16px);font-size:15px;line-height:1.3;text-align:center}.aka .oc a{color:inherit;display:inline;border:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+</style>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div><p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p></div>
+<script>
+{const N='69',K='akademia-postep';
+if(window.name==='podglad'){document.querySelector('.aka').hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',()=>setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+  <div class="air"><div class="in two">
+    <div>
+      <h1>Dwie teleporady i&nbsp;żadnego badania. Dziecko miało zapalenie wyrostka</h1>
+      <p>Francja. Dziewięcioletnie dziecko choruje. Lekarz rodzinny dwa razy udziela mu teleporady. Po żadnej z&nbsp;nich nikt nie bada dziecka.</p>
+      <p>Podczas drugiej teleporady objawy nadal trwają. Dziecko nie zostaje skierowane ani do gabinetu, ani na SOR.</p>
+      <p>Jedenaście dni po pierwszych objawach stan się pogarsza. Matka zabiera dziecko na SOR. <strong>To zapalenie wyrostka i&nbsp;otrzewnej. Potrzebna jest operacja.</strong></p>
+    </div>
+    <div><div class="pic" id="pic0"></div><p class="note">Rysunek poglądowy. HAS nie podaje, czy to był telefon, czy wideo, ani jakie objawy zgłaszała rodzina.</p></div>
+  </div></div>
+  <div class="in">
+    <h2 class="m">Wyobraź sobie: matka dzwoni drugi raz. Dziecko boli brzuch trzeci dzień i&nbsp;nie przechodzi. Co robisz?</h2>
+    <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+    <div class="dal"><button class="go" data-go="1">Odbierz telefon</button></div>
+    <p class="note">Zdarzenie opisał w&nbsp;grudniu 2022 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz rodzinny, pediatra lub chirurg dziecięcy oraz pielęgniarka lub pielęgniarz przychodni.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Rozmowa</li><li>Telefon czy badanie?</li><li>Trzy sytuacje</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Rozmowy i&nbsp;odpowiedzi w&nbsp;ćwiczeniu są wymyślone. W&nbsp;ćwiczeniu jesteś osobą, która udziela teleporady. To nie jest pełna lista pytań.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza</button><button class="link" data-go="0">Wróć do przypadku</button></div></div>
+</section>
+
+<section id="s2">
+  <div class="air"><div class="in">
+    <h2>Na odległość nie da się zbadać brzucha</h2>
+    <div class="cmp">
+      <div><b>W&nbsp;zdarzeniu</b><div><i>teleporada</i><i>druga teleporada</i><i class="x">bez badania</i></div></div>
+      <div><b>Bezpieczniej</b><div><i>rozmowa</i><i>badanie w&nbsp;porę</i><i>plan na pogorszenie</i></div></div>
+    </div>
+    <p>HAS ocenił, że porada na odległość nie pasowała do stanu dziecka. Teleporada może pomóc, ale trzeba za każdym razem zdecydować, czy wystarczy. Gdy nie wystarcza, pacjent ma dostać badanie.</p>
+  </div></div>
+  <div class="in two top">
+    <div><h2 class="m">Kiedy sama rozmowa nie wystarczy</h2>
+    <ol class="lista"><li><strong>Ten sam problem wraca.</strong> Objawy trwają albo narastają: umów badanie, a&nbsp;nie kolejny telefon.</li><li><strong>Ból brzucha</strong> narasta, nie mija albo przesuwa się w&nbsp;dół na prawą stronę.</li><li><strong>Rana, martwica, obrzęk.</strong> Trzeba obejrzeć i&nbsp;dotknąć, także od spodu. Czarny palec: badanie dziś.</li><li><strong>Masz wątpliwość.</strong> Nawet mała wystarczy, żeby zaproponować wizytę.</li><li><strong>Pacjent lub rodzic prosi o&nbsp;wizytę.</strong> Ma prawo o&nbsp;nią prosić także w&nbsp;trakcie teleporady.</li></ol>
+    <p>Punkty 1, 4 i&nbsp;5 opierają się na zaleceniach HAS, a&nbsp;punkt 5 także na polskim rozporządzeniu. Punkt 2 to rady NHS. Punkt 3 to nasza rada.</p></div>
+    <div><h2 class="m">Zanim odłożysz słuchawkę</h2>
+    <ol class="lista"><li><strong>Zapytaj o objawy nagłe.</strong> Od nich zależy: 112, badanie dziś czy później.</li><li><strong>Powiedz, gdzie i&nbsp;kiedy</strong> będzie badanie. Zapytaj, czy pacjent ma jak dojechać.</li><li><strong>Brak miejsc lub zaraz zamykacie?</strong> Wskaż nocną i&nbsp;świąteczną opiekę albo SOR. Nie ma jak dojechać? Zapytaj o&nbsp;wizytę domową. Nie kończ rozmowy bez rozwiązania.</li><li><strong>Wymień objawy</strong>, przy których trzeba od razu dzwonić pod 112. Poproś o&nbsp;powtórzenie.</li><li><strong>Zapisz</strong>, o&nbsp;co pytano i&nbsp;czego nie dało się zbadać. Następna osoba musi to widzieć.</li></ol>
+    <p>To nasza rada.</p></div>
+  </div>
+  <div class="in">
+    <div class="pl"><h2 class="m" style="margin-top:0">Ból brzucha: objawy alarmowe</h2>
+    <p><strong>Zadzwoń pod 112 albo jedź na SOR od razu, gdy jest ból brzucha i&nbsp;choć jedno z&nbsp;tych:</strong></p>
+    <ul class="lista"><li>ból jest silny, zwłaszcza gdy zaczął się nagle,</li><li>pacjenta trudno dobudzić albo jest wiotki (nasz dopisek),</li><li>splątanie, trudność w&nbsp;oddychaniu, skóra blada lub plamista (to mogą być objawy sepsy),</li><li>wymioty z&nbsp;krwią, zielone albo jak fusy z&nbsp;kawy,</li><li>dużo krwi z&nbsp;odbytu albo czarny, lepki stolec,</li><li>pacjent w&nbsp;ogóle nie może oddać moczu albo nie oddaje ani stolca, ani gazów,</li><li>wysypka, która nie blednie pod uciskiem.</li></ul>
+    <p><strong>Trudno dobudzić, splątanie, trudność w&nbsp;oddychaniu, blada lub plamista skóra, wymioty z&nbsp;krwią lub jak fusy, dużo krwi z&nbsp;odbytu lub czarny stolec?</strong> Tylko 112, nie samochód. To nasza rada. Przy pozostałych objawach chory nie powinien sam prowadzić. <strong>Nie reaguje i&nbsp;nie oddycha normalnie? 112 i&nbsp;resuscytacja.</strong></p>
+    <p><strong>Uwaga na nietypowy ból.</strong> U&nbsp;małych dzieci, osób starszych i&nbsp;w&nbsp;ciąży ból przy zapaleniu wyrostka bywa słabszy, wolniejszy albo w&nbsp;innym miejscu. Ból nagle osłabł, a&nbsp;potem wrócił w&nbsp;całym brzuchu? Wyrostek mógł pęknąć. To stan nagły.</p>
+    <p><strong>To nie zawsze wyrostek.</strong> Ciąża lub nietypowe krwawienie z&nbsp;pochwy: pilne badanie dziś, a&nbsp;przy silnym bólu lub omdleniu 112. Chłopiec: zapytaj, czy boli lub puchnie jądro. Jeśli tak, SOR od razu. Dziecko dużo pije i&nbsp;sika, a&nbsp;do tego wymiotuje lub szybko oddycha? To może być cukrzyca: SOR od razu.</p>
+    <p>Na podstawie stron NHS o&nbsp;zapaleniu wyrostka i&nbsp;bólu brzucha. NHS pisze o&nbsp;brytyjskim numerze 999. Resuscytacja, omdlenie, jądro i&nbsp;cukrzyca to nasz dopisek.</p></div>
+    <h2 class="m" style="margin-top:36px">Cztery pułapki, w&nbsp;które wpadają uważni ludzie</h2>
+    <div class="traps">
+      <div><h3>„To pewnie grypa żołądkowa”</h3><p>Wymioty i&nbsp;biegunka mogą się pojawić także przy zapaleniu wyrostka.</p></div>
+      <div><h3>„Bez zmian, czyli dobrze”</h3><p>Brak poprawy to ważna wiadomość. We Francji objawy trwały, a&nbsp;druga rozmowa nie skończyła się badaniem.</p></div>
+      <div><h3>„Mam zdjęcie”</h3><p>Zdjęcie pokazuje tylko to, co ktoś sfotografował. Nie pokaże bólu przy dotyku ani ropnia z&nbsp;drugiej strony.</p></div>
+      <div><h3>„Pacjent nie chce przyjść”</h3><p>Zapytaj dlaczego. Inny pacjent, opisany niżej, bał się zakażenia koronawirusem. Powód często da się usunąć.</p></div>
+    </div>
+  </div>
+  <div class="soft"><div class="in num">
+    <div><b>11 dni</b>minęło od pierwszych objawów dziecka do wizyty na SOR. Po drodze były dwie teleporady.</div>
+    <div><b>15 dni</b>lekarz prowadził na odległość osiemdziesięcioletniego pacjenta z&nbsp;chorobą tętnic nóg i&nbsp;martwicą palca stopy. Na SOR znaleziono ropień pod stopą. Mimo amputacji i&nbsp;zabiegu na tętnicach tego samego wieczoru pacjent zmarł na wstrząs septyczny. HAS nie podaje, jak często dochodzi do takich zdarzeń.</div>
+  </div></div>
+  <div class="in">
+    <div class="pl"><h3 data-zwin>W&nbsp;Polsce: kiedy przychodnia POZ musi przyjąć osobiście</h3><p>Rozporządzenie o&nbsp;teleporadzie w&nbsp;POZ wymienia świadczenia tylko w&nbsp;bezpośrednim kontakcie:</p><ul class="lista"><li>dzieci do 6. roku życia; wyjątkiem są kontrole w&nbsp;trakcie leczenia ustalonego po osobistym badaniu, jeśli da się je zrobić bez badania,</li><li>choroba przewlekła, która się pogorszyła albo dała inne objawy,</li><li>podejrzenie nowotworu,</li><li>pierwsza wizyta u&nbsp;osoby wybranej w&nbsp;deklaracji,</li><li>brak zgody pacjenta lub opiekuna na teleporadę (są wyjątki, na przykład recepty na kontynuację leczenia i&nbsp;zaświadczenia).</li></ul><p>Pacjent nie odbiera? Przed anulowaniem teleporady trzeba spróbować co najmniej trzy razy, co najmniej co 5 minut.</p><p><strong>Dziewięcioletniego dziecka z&nbsp;bólem brzucha nie ma na tej liście.</strong> Czy teleporada wystarczy, ustala lekarz, pielęgniarka lub położna, w&nbsp;porozumieniu z&nbsp;rodzicem. Rejestracja pyta o&nbsp;objawy nagłe i&nbsp;od razu przekazuje rozmowę. Nie decyduje, że telefon wystarczy (to nasza rada).</p><p>Czarny palec przy przewlekłej chorobie tętnic to pogorszenie choroby przewlekłej, więc naszym zdaniem jest na tej liście.</p><p>Czytaliśmy tekst jednolity z&nbsp;2022 roku. Sprawdźcie, czy nic się nie zmieniło.</p></div>
+  </div>
+  <div class="air"><div class="in">
+    <h2 class="m">Zapamiętaj cztery rzeczy</h2>
+    <ol class="four"><li><b>Drugi telefon</b>w&nbsp;tej samej sprawie: umów badanie</li><li><b>„Bez zmian”</b>to nie znaczy „dobrze”</li><li><b>Objawy nagłe</b>zapytaj o&nbsp;nie za każdym razem</li><li><b>Plan</b>gdzie, kiedy i&nbsp;kiedy pod 112</li></ol>
+    <div class="dal"><button class="go" data-go="3">Przejdź do testu</button><button class="link" data-go="1">Wróć do ćwiczenia</button></div>
+  </div></div>
+</section>
+
+<section id="s3">
+  <div class="air"><div class="in"><h2>Trzy pytania</h2><p id="score" aria-live="polite"></p></div></div>
+  <div class="in" id="quiz" style="padding-bottom:0"></div>
+  <div class="in" style="padding-top:0"><div class="dal" style="margin:0"><button class="go" data-go="4">Sprawdź swój oddział</button><button class="link" data-go="2">Wróć do przyczyn</button></div></div>
+</section>
+
+<section id="s4">
+  <div class="air"><div class="in"><h2>Czy to może się zdarzyć u&nbsp;nas?</h2><p>Odpowiedz tak, jak jest dzisiaj. „Nie” i&nbsp;„nie wiem” trafią na listę do wyjaśnienia.</p></div></div>
+  <div class="in" id="chk" style="padding-top:10px"></div>
+  <div class="soft"><div class="in two top">
+    <div>
+      <h2 class="m">Lista do wyjaśnienia</h2>
+      <div class="txt" id="out" tabindex="0"></div>
+      <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+    </div>
+    <div>
+      <h2 class="m">Minuta na odprawie lub raporcie</h2>
+      <p>Gotowy tekst do przeczytania zespołowi na głos.</p>
+      <div class="txt" id="odp" tabindex="0"></div>
+      <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę na tablicę</button><span id="cp2" aria-live="polite"></span></div>
+    </div>
+  </div></div>
+  <div class="in note" id="zrodla">
+    <h3>Źródła i&nbsp;zastrzeżenia</h3>
+    <p>Zdarzenia i&nbsp;przyczyny: HAS, Flash sécurité patient: <a href="https://www.has-sante.fr/upload/docs/application/pdf/2022-12/spa_239_fsp_teleconsultation_vf.pdf">„Téléconsultation. À distance, redoubler de vigilance”</a>, 1 grudnia 2022, zdarzenia 1 i&nbsp;2 (<a href="https://www.has-sante.fr/jcms/p_3394347">strona dokumentu</a>). Odczyt 28 grudnia 2026.</p>
+    <p>Objawy: NHS, <a href="https://www.nhs.uk/conditions/appendicitis/">„Appendicitis”</a> (przegląd 9 sierpnia 2024) i&nbsp;<a href="https://www.nhs.uk/conditions/stomach-ache/">„Stomach ache”</a> (przegląd 20 października 2026), licencja <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. NHS nie zatwierdził tej lekcji.</p>
+    <p>Polska: §&nbsp;3 <a href="https://api.sejm.gov.pl/eli/acts/DU/2022/1194/text.pdf">rozporządzenia o&nbsp;standardzie teleporady w&nbsp;POZ</a>, Dz.U. 2022 poz. 1194.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: pytanie z&nbsp;pierwszego kroku, słowa w&nbsp;cudzysłowach przy pułapkach, całe ćwiczenie, sytuacje w&nbsp;teście, listy oznaczone jako nasza rada i&nbsp;prośby na karcie.</p>
+    <p>Źródło: Haute Autorité de Santé (HAS), francuski urząd do spraw jakości opieki zdrowotnej. Tekst źródłowy jest na licencji <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf">Licence Ouverte 2.0</a>. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. HAS go nie zatwierdził.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz rodzinny, pediatra lub chirurg dziecięcy oraz pielęgniarka lub pielęgniarz przychodni. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+    <div class="dal"><button class="link" id="nowa">Zacznij lekcję od nowa dla następnej osoby</button><a class="spis" id="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" id="powt" href="../../powtorka.html">Pięć pytań na dziś</a></div>
+  </div>
+</section>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="lekarz rodzinny, pediatra lub chirurg dziecięcy oraz pielęgniarka lub pielęgniarz przychodni" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'69',lista:'Teleporada i badanie: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to teraz: weźcie pięć ostatnich teleporad i zobaczcie, czy zapisano, czego nie dało się zbadać.',karta:'Karta dla personelu przychodni',
+odprawa:`We Francji dziewięcioletnie dziecko miało dwie teleporady. Nikt go nie zbadał. Trafiło na SOR 11 dni po pierwszych objawach, z zapaleniem wyrostka i otrzewnej.
+
+Prosimy o pięć rzeczy:
+1. Zawsze pytamy o objawy nagłe. Trudno dobudzić, splątanie, duszność, bladość lub plamy, wymioty z krwią lub jak fusy, dużo krwi lub czarny stolec? Tylko 112. Ból brzucha i choć jedno: silny ból, zielone wymioty, brak moczu, brak stolca i gazów, wysypka, która nie blednie? Od razu 112 albo SOR. Lista nie jest pełna.
+2. Ból brzucha narasta, nie mija lub schodzi w dół na prawo? Badanie dziś. Brak miejsc? Nocna opieka albo SOR.
+3. Drugi telefon w tej samej sprawie i brak poprawy? Badanie, a nie kolejna teleporada.
+4. Czarny palec stopy? Badanie dziś, także od spodu.
+5. Mówimy, gdzie i kiedy badanie i przy czym dzwonić pod 112. Zapisujemy, czego nie zbadano.
+
+Kto u nas znajdzie dziś miejsce dla pacjenta po teleporadzie?`};
+const QS=[
+ {o:[['Zmieniam lek i umawiam telefon na jutro',0,'To będzie trzecia rozmowa bez badania.','We Francji po drugiej teleporadzie dziecka nadal nikt nie zbadał.'],
+     ['Pytam o objawy nagłe i umawiam badanie na dziś',1,'Tak.','Ból, który nie mija, wymaga pilnego badania. Są objawy nagłe? Wtedy 112 albo SOR od razu.'],
+     ['Proszę matkę, żeby ucisnęła brzuch i opisała ból',0,'Rodzic nie zastąpi badania.','Matka może powiedzieć, gdzie boli. Nie oceni jednak, czy brzuch jest twardy.']]},
+ {q:'Rodzic mówi: „Boli tak samo jak trzy dni temu”. Jak to rozumiesz?',
+  o:[['Stan jest stabilny, więc możemy jeszcze poczekać',0,'Bez zmian to nie to samo co dobrze.','Ból, który nie mija, jest powodem do pilnego badania.'],['Lek nie działa, więc trzeba zmienić go na inny',0,'Lek może nie być problemem.','Najpierw trzeba ustalić, skąd bierze się ból.'],['Ból nie mija, więc potrzebne jest pilne badanie',1,'Tak.','Tak radzi NHS przy bólu, który nie ustępuje albo stopniowo narasta.']]},
+ {q:'Badanie jest dziś o 16.00. Co jeszcze mówisz rodzicowi, zanim skończysz rozmowę?',
+  o:[['Przy jakich objawach nie czekać i dzwonić pod 112',1,'Tak.','Podaj konkretne objawy i poproś o powtórzenie. Stan dziecka może się zmienić przed 16.00.'],['Że w razie czego można zadzwonić do przychodni',0,'„W razie czego” nic nie mówi.','Rodzic nie wie, co jest groźne. Telefon do przychodni może też opóźnić pomoc.'],['Że to raczej nic groźnego i można spokojnie czekać',0,'Tego jeszcze nie wiesz.','Rodzic uspokojony na wyrost zadzwoni później.']]},
+ {q:'Dziecko trzeba zbadać dziś. Jest 17.50, przychodnia zaraz się zamyka. Objawów nagłych nie ma. Co mówisz?',
+  o:[['Proszę przyjść jutro rano, przyjmiemy bez kolejki',0,'To cała noc bez badania.','Ból może narastać, a rodzic będzie czekał na poranek.'],['Proszę jechać teraz na nocną opiekę albo na SOR',1,'Tak.','Podaj adres i telefon. Uprzedź: „Dziecko trzeba zbadać, kolejna teleporada nie wystarczy”. Nie mają jak dojechać? Szukaj rozwiązania, zanim skończysz rozmowę, na przykład wizyty domowej. Objawy nagłe: 112.'],['Proszę poszukać w internecie, kto dziś przyjmuje',0,'To zadanie przychodni, nie rodzica.','Rodzic może nie znaleźć miejsca i zostać w domu.']]}];
+const KP='kierownik przychodni',LR='lekarz rodzinny',RE='rejestracja';
+const CH=[['Czy rejestracja pyta, czy to kolejny telefon w tej samej sprawie?',RE],['Czy mamy wolne miejsca na badanie tego samego dnia po teleporadzie?',KP],['Czy mamy pod ręką pytania o objawy nagłe, także w rejestracji?',LR],['Czy zapisujemy, czego nie dało się zbadać w czasie teleporady?',LR],['Czy każdy wie, dokąd wysłać pacjenta wieczorem i w weekend?',KP],['Czy ktoś sprawdza, że pacjent wysłany pilnie na badanie tam dotarł?',KP]];
+
+// Ćwiczenie. f: 0 rozmowa, 1 podział, 2 sytuacje. q = zadane pytania, g = decyzja (1 koniec, 2 badanie), x = podpowiedź; n = numer, o = odpowiedź
+const k='#08212b',TE='#00606e',CZ='#b3270a',SK='#f2c9a6';
+const rama=(h,o,x)=>`<svg viewBox="0 0 410 ${h}" role="img" aria-label="${o}"><rect x="4" y="4" width="402" height="${h-8}" rx="14" fill="#fffef4" stroke="${k}" stroke-width="4"/>${x}</svg>`;
+const T=(x,y,t,s=18,f=k,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const pasek=(t,c,y=36)=>`<rect x="45" y="${y-22}" width="320" height="44" rx="10" fill="${c}"/>${T(205,y+7,t,19,'#fff')}`;
+const kropki=(n,ile,o,y=312)=>Array.from({length:ile},(_,i)=>`<circle cx="${205-(ile-1)*16+i*32}" cy="${y}" r="9" fill="${i<n||(i===n&&o)?k:'#fff'}" stroke="${k}" stroke-width="3.5"/>`).join('');
+const karty=(l,z)=>l.map(([n,a,b,c],i)=>`<g transform="translate(208 ${22+i*76})"><rect width="182" height="66" rx="10" fill="${z[n]?'#e3f2f1':'#fff'}" stroke="${z[n]?TE:CZ}" stroke-width="4" ${z[n]?'':'stroke-dasharray="9 7"'}/>${T(91,26,a,15)}${T(91,51,z[n]?c:b,19,z[n]?TE:CZ)}</g>`).join('');
+const osoba=(x,y,n,{bl=0,w=0,wl='#5a3b24',s=1}={})=>`<g transform="translate(${x} ${y}) scale(${s})" ${bl?'opacity=".38"':''}><path d="M-56 76V52Q-56 22 -24 20H24Q56 22 56 52V76Z" fill="#8fc7b8" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><circle cy="-8" r="28" fill="${SK}" stroke="${k}" stroke-width="5"/><path d="M-28 -12Q-24 -38 0 -38T28 -12Q14 -24 0 -24T-28 -12Z" fill="${wl}" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M-9 -8h0.1M9 -8h0.1" stroke="${k}" stroke-width="6" stroke-linecap="round"/><path d="M-7 6H7" stroke="${k}" stroke-width="3" stroke-linecap="round"/>${T(0,58,n,24)}${w?wir(-38,56,.9)+wir(36,46,.75)+wir(38,66,.6):''}</g>`;
+const wir=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -11V11M-11 0H11M-8 -8L8 8M8 -8L-8 8" stroke="${CZ}" stroke-width="3" stroke-linecap="round"/><circle r="6.5" fill="${CZ}"/></g>`;
+const PY=[['gdz','Gdzie boli?','gdzie boli','w dół na prawo',1],['nar','Czy ból narasta?','narasta?','tak, od rana',1],['ruc','Co przy ruchu?','ruch','nie chce chodzić',1],['pic','Czy je i pije?','je i pije?','pije, nie je',0],['nag','Objawy nagłe?','objawy nagłe','nie ma',0]];
+// dziecko widziane od przodu: prawa strona dziecka jest po lewej stronie rysunku. b: 0 pytajnik, 1 ból po prawej w dole, 2 cały brzuch
+const dzi=(b,o='')=>`<path d="M66 206V250M126 206V250" stroke="${k}" stroke-width="30" stroke-linecap="round"/><path d="M66 206V250M126 206V250" stroke="${SK}" stroke-width="21" stroke-linecap="round"/><path d="M50 112Q96 96 142 112L146 212H46Z" fill="#ffe08a" stroke="${k}" stroke-width="5" stroke-linejoin="round"/><path d="M50 118L30 176M142 118L162 176" stroke="${k}" stroke-width="22" stroke-linecap="round"/><path d="M50 118L30 176M142 118L162 176" stroke="${SK}" stroke-width="13" stroke-linecap="round"/><circle cx="96" cy="66" r="34" fill="${o||SK}" stroke="${k}" stroke-width="5"/><path d="M62 60Q66 28 96 28T130 60Q112 44 96 46T62 60Z" fill="#5a3b24" stroke="${k}" stroke-width="4" stroke-linejoin="round"/><path d="M85 68h0.1M107 68h0.1" stroke="${k}" stroke-width="6.5" stroke-linecap="round"/><path d="M87 86Q96 79 105 86" fill="none" stroke="${k}" stroke-width="3.5" stroke-linecap="round"/>${b===1?`<circle cx="96" cy="160" r="9" fill="none" stroke="${CZ}" stroke-width="3" stroke-dasharray="4 4"/><circle cx="74" cy="188" r="14" fill="${CZ}"/>`:b===2?`<ellipse cx="96" cy="172" rx="38" ry="32" fill="${CZ}"/>`:T(96,180,'?',38,CZ)}`;
+const kar=(y,a,b,c)=>`<rect x="190" y="${y}" width="208" height="40" rx="8" fill="${c?'#fff':'#fffdf0'}" stroke="${c||'#7b8b92'}" stroke-width="${c?4.5:3.5}" ${c?'':'stroke-dasharray="7 6"'}/>${T(200,y+26,a,15,k,'start')}${T(390,y+26,b,15.5,c||'#4c616a','end')}`;
+const dym=(y,a,b,c)=>`<rect x="194" y="${y}" width="202" height="${b?62:44}" rx="10" fill="#fff" stroke="${c||k}" stroke-width="4.5"/>${T(295,y+28,a,17,c||k)}${b?T(295,y+50,b,17,c||k):''}`;
+const UW=[
+ ['Od kiedy boli i czy ból narasta?','od kiedy boli','tel','Rodzic albo pacjent powie to przez telefon. To jedno z najważniejszych pytań.','Badanie tego nie pokaże. Trzeba zapytać.'],
+ ['Czy brzuch jest twardy przy dotyku?','twardy brzuch','bad','Ktoś musi dotknąć brzucha. Żadne pytanie tego nie zastąpi, wideo też nie.','Rodzic nie wie, czego szukać. Potrzebne są ręce osoby, która bada.'],
+ ['Czy pacjent pije i oddaje mocz?','picie i mocz','tel','To da się ustalić w rozmowie. Zapytaj, kiedy ostatnio.','Wystarczy zapytać. Nie trzeba z tym czekać na wizytę.'],
+ ['Pacjent ma martwicę palca. Co jest pod stopą?','spód stopy','bad','We Francji inny pacjent miał ropień pod stopą. Podczas teleporady nikt go nie zauważył.','Pacjent może nie widzieć spodu stopy. We Francji ropień u innego pacjenta znaleziono dopiero na SOR.'],
+ ['Kto może przywieźć pacjenta na badanie?','kto przywiezie','tel','Zapytaj o to od razu. Bez dojazdu badania nie będzie.','To pytanie na teraz. Na wizycie będzie za późno.']];
+const kol=(x,h,c,l)=>`<rect x="${x}" y="18" width="182" height="244" rx="12" fill="#fff" stroke="${c}" stroke-width="4.5"/>${T(x+91,46,h,19,c)}${l.map((a,i)=>`<rect x="${x+10}" y="${62+i*48}" width="162" height="38" rx="8" fill="#e3f2f1" stroke="${c}" stroke-width="3"/>${T(x+91,87+i*48,a,16)}`).join('')}`;
+const pod=s=>{const z=UW.slice(0,s.n+(s.o===UW[s.n][2]?1:0)),e=n=>z.filter(u=>u[2]===n).map(u=>u[1]);return rama(280,'Dwie kolumny. Rozmowa: '+(e('tel').join(', ')||'pusto')+'. Badanie: '+(e('bad').join(', ')||'pusto')+'.',kol(16,'rozmowa',TE,e('tel'))+kol(212,'badanie','#5b2a86',e('bad')))};
+const nog=(d)=>`<g${d?' transform="translate(196 0) scale(-1 1)"':''}><path d="M62 236Q46 176 50 122Q54 92 96 90Q138 92 142 124Q146 164 130 200Q126 236 98 248Q74 252 62 236Z" fill="${SK}" stroke="${k}" stroke-width="5"/>${[[60,76,17],[86,68,11],[107,70,10.5],[125,78,10],[140,91,9]].map(([x,y,r],i)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${i===2?'#2b2020':SK}" stroke="${k}" stroke-width="4"/>`).join('')}${d?`<circle cx="98" cy="142" r="20" fill="${CZ}" stroke="${k}" stroke-width="3.5"/>`:''}</g>${T(98,34,d?'spód stopy':'góra stopy',16)}`;
+const RP=[
+ ['Pacjent ma 80 lat, chore tętnice nóg i czarny palec stopy. To trzecia teleporada w dwa tygodnie. Mówi: „Bez zmian”.',['Proszę o zdjęcie palca i dzwonię za tydzień','Umawiam badanie całej stopy na dziś, także od spodu'],1,['Zdjęcie palca nie pokaże ropnia pod stopą. We Francji taki ropień przeoczono podczas teleporady.','Dobrze. Lekarz ogląda stopę dziś i ustala pilną ocenę w szpitalu. Nie da się dziś? SOR. Gorączka, dreszcze, splątanie, ropa, szybko szerząca się czerwień albo noga nagle zimna, blada, drętwa lub bardzo bolesna: 112 albo SOR od razu.'],()=>dym(48,'trzeci telefon','')+dym(120,'„bez zmian”','')],
+ ['Badanie dziecka jest dziś o 16.00. O 13.00 dzwoni ojciec: „Jest blade, trudno je dobudzić i bardzo boli je brzuch”.',['Proszę od razu dzwonić pod 112','Przesuwam wizytę na 14.00'],0,['Dobrze. Zapisz adres i numer. Ojciec dzwoni pod 112, bo jest przy dziecku. Nie może? Dzwonisz Ty i podajesz adres. Dziecku nic do jedzenia i picia. Nie reaguje i nie oddycha normalnie? Resuscytacja, dyspozytor prowadzi. Oddzwoń po kilku minutach, żeby nie zajmować linii.','Godzina to za długo. Silny ból, bladość i trudność z dobudzeniem to stan nagły.'],()=>dym(48,'badanie: 16.00','')+dym(120,'13.00: gorzej','',CZ)],
+ ['Rodzic prosi o teleporadę dla czterolatka. Dziecko od rana boli brzuch. Jeszcze nikt go nie badał.',['Robię teleporadę, a badanie umówię, gdy nie przejdzie','Pytam o objawy nagłe i umawiam badanie na dziś'],1,['W polskiej POZ dziecko do 6. roku życia trzeba przyjąć osobiście. Wyjątkiem są kontrole w trakcie leczenia.','Dobrze. Krótka rozmowa pokaże, czy wystarczy przychodnia, czy trzeba dzwonić pod 112.'],()=>dym(48,'4 lata','')+dym(120,'pierwszy raz','')]];
+const syt=s=>{const R=RP[s.n],ok=s.o===R[2];return rama(280,['Stopa z czarnym palcem.','Dziecko z bólem całego brzucha.','Małe dziecko z bólem brzucha.'][s.n],(s.n?dzi(s.n===1?2:0,s.n===1?'#f3e6dc':''):nog(ok))+R[4]()+(s.o===null?'':dym(192,ok?['badanie stopy','112 teraz','badanie dziś'][s.n]:['ropień przeoczony','za późno','bez badania'][s.n],'',ok?TE:CZ)))};
+const sim={start:()=>({f:0,q:[],g:0,x:0,n:0,o:null}),
+act(s,t){
+ if(s.f===0){if(!s.g){if(PY.some(p=>p[0]===t)&&!s.q.includes(t)){s.q=[...s.q,t];s.x=t}else if(t==='kon')s.g=1;else if(t==='bad'){if(s.q.includes('nag'))s.g=2;else s.x='brak'}}
+  else if(t==='cof'&&s.g===1){s.g=0;s.x=0}else if(t==='dal'&&s.g===2){s.f=1;s.n=0;s.o=null}}
+ else if(s.f===1){const ok=s.o===UW[s.n][2];if((t==='tel'||t==='bad')&&!ok)s.o=t;else if(t==='nast'&&ok&&s.n<4){s.n++;s.o=null}else if(t==='dal'&&ok&&s.n===4){s.f=2;s.n=0;s.o=null}}
+ else{const ok=s.o===RP[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ $('pic0').innerHTML=rama(280,'Dziecko z bólem brzucha. Dwie teleporady, badania nie było.',dzi(0)+dym(36,'teleporada 1','bez badania')+dym(112,'teleporada 2','bez badania')+dym(188,'SOR: 11 dni','od pierwszych objawów',CZ));
+ const f=s.f,il=s.q.length,U=UW[f===1?s.n:0],R=RP[f===2?s.n:0],dob=f===1?s.o===U[2]:s.o===R[2],zle=PY.filter(p=>p[4]&&s.q.includes(p[0])).length;
+ $('pic1').innerHTML=f===0?(s.g?rama(280,s.g===1?'Dziecko z bólem brzucha. Badania nie było.':'Dziecko z bólem brzucha. Badanie umówione na dziś.',dzi(s.q.includes('gdz')?1:0)+(s.g===1?dym(60,'leki i telefon','za dwa dni',CZ)+dym(150,'nikt nie zbadał','brzucha',CZ):dym(60,'badanie','dziś o 16.00',TE)+dym(150,'gorzej?','112 od razu',TE)))
+   :rama(280,'Dziecko i pięć pytań. Zadano '+il+' z 5.',dzi(s.q.includes('gdz')?1:0)+PY.map(([n,,a,b,z],i)=>{const q=s.q.includes(n);return kar(18+i*50,a,q?b:'?',q?(z?CZ:TE):'')}).join('')))
+  :f===1?pod(s):syt(s);
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const W=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,q)=>`<button data-t="${t}"${q===undefined?'':` aria-pressed="${!!q}"`}>${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?(s.g===1?'Brzucha nikt nie zbadał':s.g===2?'Badanie jeszcze dziś':'Dzwoni matka'):f===1?'Telefon czy badanie?':'Co robisz?';
+ $('opis').textContent=f===0?(s.g===1?'Matka usłyszała, że to pewnie grypa żołądkowa. Dziecko zostaje w domu.':s.g===2?'Matka zna godzinę i objawy, przy których ma dzwonić pod 112. Powtórzyła je.':'„Wymiotuje i boli je brzuch. Chyba coś zjadło”. Zapytaj o szczegóły albo zdecyduj.')
+  :f===1?U[0]:R[0];
+ if(f===0){W(1,'Pytania',il+' z 5');W(2,'Decyzja',s.g===1?'bez badania':s.g===2?'badanie dziś':'?',s.g===1?'b':s.g===2?'g':'')}
+ else if(f===1){W(1,'Pytanie',s.n+1+' z 5');W(2,'Wybór',s.o===null?'?':dob?'dobry':'do zmiany',s.o===null?'':dob?'g':'b')}
+ else{W(1,'Sytuacja',s.n+1+' z 3');W(2,'Twoja decyzja',s.o===null?'?':dob?'dobra':'do zmiany',s.o===null?'':dob?'g':'b')}
+ $('kom').textContent=f===0?(s.g===1?(zle?'Odpowiedzi matki wskazywały, że trzeba zbadać brzuch jeszcze dziś.':'Matka powiedziała, co podejrzewa. Nikt nie zapytał, gdzie boli i czy ból narasta.'):s.g===2?(zle?'Przy takim obrazie lekarz może też od razu skierować dziecko na SOR.':'Objawów nagłych nie ma, ale brzuch trzeba zbadać.'):s.x==='brak'?'Najpierw pytanie o objawy nagłe. Od niego zależy, czy wystarczy gabinet dziś, czy trzeba dzwonić pod 112.':s.x==='nag'?'Pytasz o silny ból, splątanie, bladość, duszność, wymioty z krwią lub zielone i wysypkę.':zle?'To ważny sygnał. Brzuch trzeba zbadać.':'Matka podaje własne wyjaśnienie. Sprawdź je pytaniami.')
+  :f===1?(s.o===null?'Wystarczy zapytać czy trzeba zbadać?':dob?U[3]:U[4])
+  :s.o===null?'Co robisz?':R[3][s.o]+(dob&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?(s.g?'':`<div class="para">${PY.filter(p=>!s.q.includes(p[0])).map(p=>B(p[0],p[1])).join('')}</div>`+B('kon','Zalecam leki i telefon za dwa dni')+B('bad','Umawiam badanie na dziś')):f===1?(dob?'':`<div class="para">${B('tel','Wystarczy rozmowa')+B('bad','Trzeba zbadać')}</div>`):s.o===null?R[1].map((x,i)=>B('o'+i,x)).join(''):'');
+ pokaz('ctl','');
+ pokaz('dalej',f===0?(s.g===1?'<button class="go" data-t="cof">Cofnij i zapytaj</button>':s.g===2?'<button class="go" data-t="dal">Dalej</button>':''):f===1?(!dob?'':s.n<4?'<button class="go" data-t="nast">Następne pytanie</button>':'<button class="go" data-t="dal">Trzy sytuacje</button>'):s.o===null?'':!dob?'<button class="go" data-t="cof">Zrób to inaczej</button>':s.n<2?'<button class="go" data-t="nast">Dalej</button>':'');
+ $('reset').hidden=!f&&!il&&!s.g}};
+
+// ===== Silnik lekcji: taki sam w każdej lekcji. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy();
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'Możesz zmieniać odpowiedzi. Wyjaśnienie pojawi się od razu.':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw pozostałe, korzystając z wyjaśnień.`;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k]');if(!b)return;const d=b.dataset;
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw()});
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+// Na telefonie rozwija się tylko to, co w treści ma znacznik data-zwin przy nagłówku. Postępowania w nagłych sytuacjach nie zwijaj.
+if(matchMedia('(max-width:759px)').matches)document.querySelectorAll('#s2 [data-zwin]').forEach(h=>{const d=document.createElement('details'),s=document.createElement('summary'),r=[];
+ for(let e=h.nextElementSibling;e&&e.tagName!==h.tagName;e=e.nextElementSibling)r.push(e);d.className='zw';h.before(d);s.append(h);d.append(s,...r)});
+draw();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
