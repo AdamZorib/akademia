@@ -13,3 +13,5 @@ Pracujesz w ochronie zdrowia? Otwórz [stronę dla specjalistów](https://adamzo
 ## Źródła
 
 Alerty i materiały NHS England, MHRA i innych urzędów z Wielkiej Brytanii (Open Government Licence v3.0), HAS z Francji oraz CDC i FDA z USA. Dokładne źródło, data i licencja są na końcu każdej lekcji. To nieoficjalne polskie opracowanie. Żadna z tych instytucji go nie zatwierdziła.
+
+Pomysł i realizacja: Adam Birosz + AI
