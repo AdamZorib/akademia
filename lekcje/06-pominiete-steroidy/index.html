@@ -39,7 +39,10 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 /* Krok 1: historia i jedno pytanie */
 .hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
 @media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
-@media(max-width:759px){.hist{margin:0 -8px}}
+@media(max-width:759px){main{margin-top:10px}.hist{margin:0 -8px;padding:20px 20px 16px}.hist .meta{margin-bottom:8px}.hist h1{font-size:30px}.hist h1+p{margin-top:12px}.hist .art{margin-top:14px}.dec{padding-top:22px}.dec h2{font-size:23px}.dec .opt{margin-top:16px}}
+#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p{color:var(--ink)}
+#pytg,#hlis{scroll-margin-top:calc(var(--gora) + 16px)}
+#dopyt{display:none}@media(max-width:759px){#dopyt:not([hidden]){display:inline-flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));width:auto;z-index:4;white-space:nowrap;box-shadow:0 8px 28px -6px #0b152088}}
 .meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
 .dec h2{font-size:clamp(26px,2.8vw,36px)}.art{margin-top:28px}.art .pic svg{max-height:320px}@media(max-width:759px){.art .pic svg{max-height:270px}}
 .os{list-style:none;margin:20px 0 0;padding:0}.os li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 16px;padding-bottom:14px}.os b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
@@ -85,9 +88,10 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 .lista{margin:0;padding:0 0 0 1.1em;color:var(--text);max-width:66ch}.lista li{margin-top:.45em}.lista li:first-child{margin-top:0}
 /* Krok 4: jedno pytanie naraz */
 .quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-#ktore{display:flex;gap:8px;margin-bottom:26px}#ktore button{width:44px;border:0;border-radius:50%;background:var(--soft);padding:0;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
+#ktp{margin:0 0 12px;font-size:15px;color:var(--dim)}#ktore{display:flex;gap:8px;margin-bottom:12px}#ktore button{min-width:44px;border:0;border-radius:99px;white-space:nowrap;background:var(--soft);padding:0 13px;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
 .pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
 /* Krok 5 */
+#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
 #chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
 .txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
@@ -104,18 +108,18 @@ footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items
 .plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @page{size:A4;margin:13mm 14mm}
-#karta{display:none}
 @media print{nav,button,.seg,.spis,footer,.licz{display:none!important}main,main>section{width:auto;margin:0;padding:0;border:0;box-shadow:none}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
-/* Karta na tablicę: klasa kd na czas druku */
-.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block;font:12.6pt/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;color:#000}
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block}}
+/* Karta na tablicę. Klasa kd na czas druku. Style karty są poza @media print, żeby zmiesc() w silnik.js mogło ją zmierzyć przed drukiem */
+#karta{display:none;font:12.6pt/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;color:#000}#karta.mierz{display:block;position:absolute;left:0;top:0;width:182mm;visibility:hidden}
 #karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:10pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
 #karta h1,#karta h2{letter-spacing:-.02em}#karta p,#karta a{color:#000}#karta h1{font-size:28pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
 #karta svg{display:block;width:100%;max-height:62mm}#karta svg[width]{width:auto;height:auto;max-width:100%;margin:auto}#karta svg text{font-size:17px;font-weight:600}#karta .kr p+p{margin-top:2.5mm}
 #karta h2{font-size:16.5pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font-size:19pt;line-height:1;font-weight:700}
 #karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
-/* Długa karta (ponad 1140 znaków): trochę mniejsze litery, żeby zmieściła się na jednej stronie */
-.kd #karta.gk{font-size:11.6pt;line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
-#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}}
+/* Długa karta: ciaśniejszy układ. Rozmiar liter dobiera zmiesc() w silnik.js */
+#karta.gk{line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}
 /* Tylko ta lekcja: karta podań */
 :root{--air:#ffb884}
 .karta{background:var(--card);border:3px solid var(--line);border-radius:14px;overflow:hidden}
@@ -153,11 +157,12 @@ footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items
 <script>
 {const N='06',K='akademia-postep';
 if(window.name==='podglad'){for(const e of document.querySelectorAll('.aka,.oc'))e.hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
-else addEventListener('click',()=>setTimeout(()=>{try{
- const p=JSON.parse(localStorage.getItem(K)||'{}'),s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}');if(od){delete p[N];return localStorage.setItem(K,JSON.stringify(p))}
+ const s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
  if(k>0)s.k=k;
- if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))&&!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
- if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}}))}
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))){if(!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());const b=t.filter(o=>!o.querySelector('.yes')).length;if(b)s.z=b;else delete s.z}
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}})})}
 </script>
 <!--/PASEK-->
 <nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
@@ -167,13 +172,14 @@ else addEventListener('click',()=>setTimeout(()=>{try{
  <div class="hist air">
   <p class="meta">Lekcja 06 · 5 minut · wersja próbna</p>
   <h1>Dwa dni bez steroidu</h1>
-<p>Pacjent przewrócił się w&nbsp;domu i&nbsp;złamał kość udową. Czterdzieści lat wcześniej usunięto mu guz przysadki i&nbsp;od tamtej pory na stałe brał steroidy.</p>
-<p>W&nbsp;szpitalu przez dwa dni ich nie dostał. Potem zwymiotował, zachłysnął się i&nbsp;doszło do zatrzymania krążenia. Pacjent zmarł.</p>
+<p>Pacjent przewrócił się w&nbsp;domu i&nbsp;złamał kość udową. Czterdzieści lat wcześniej usunięto mu guz przysadki i&nbsp;od tamtej pory na stałe bierze steroidy.</p>
+
   <div class="art"><div class="karta" id="pic0"></div></div>
  </div>
  <div class="dec">
-  <h2>Przyjmujesz tego pacjenta. Co robisz w&nbsp;sprawie steroidów?</h2>
+  <h2 id="pytg">Przyjmujesz tego pacjenta. Co robisz w&nbsp;sprawie steroidów?</h2>
   <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+  <div id="ciag" hidden><h3>Co było dalej</h3><p>W&nbsp;szpitalu przez dwa dni nie dostał steroidu. Potem zwymiotował, zachłysnął się i&nbsp;doszło do zatrzymania krążenia. Pacjent zmarł.</p></div>
   <div class="dal"><button class="go" data-go="1" id="cta">Poprowadź go przez dwa dni <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
  </div>
 </section>
@@ -246,18 +252,20 @@ else addEventListener('click',()=>setTimeout(()=>{try{
 <section id="s3">
   <div class="quiz">
     <div id="ktore" role="group" aria-label="Pytania testu"></div>
+    <p id="ktp"></p>
     <h2 class="cichy">Test</h2>
     <div id="quiz"></div>
     <p id="score" aria-live="polite"></p>
-    <div class="dal"><button class="go" id="nast"></button></div>
+    <div class="dal"><button class="go" id="nast"></button><button class="link" id="mimo" data-go="4" hidden>Przejdź do „U&nbsp;nas”</button></div>
   </div>
 </section>
 
 <section id="s4">
   <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
   <div id="chk"></div>
+  <div id="ilec" hidden><span id="ilet"></span><button class="link" id="dolis" data-do="hlis">Zobacz listę ↓</button></div>
   <div class="blok" id="lis">
-    <h2 class="m">Lista do wyjaśnienia</h2>
+    <h2 class="m" id="hlis">Lista do wyjaśnienia</h2>
     <div class="txt" id="out" tabindex="0"></div>
     <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
   </div>
@@ -271,6 +279,8 @@ else addEventListener('click',()=>setTimeout(()=>{try{
   <div class="dal konc"><a class="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" href="../../powtorka.html">Pięć pytań na dziś</a><button class="link" data-okno="ono">Zacznij tę lekcję od nowa</button></div>
 </section>
 
+<button class="go" id="dopyt" data-do="pytg" hidden>Przejdź do pytania ↓</button>
+
 <footer><div><p id="nota">To prawdziwe zdarzenie z&nbsp;alertu NHS z&nbsp;2020 roku. Rysunek jest uproszczony, a&nbsp;alert nie podaje płci pacjenta. Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić lekarz, najlepiej endokrynolog.</p><p id="notak" hidden>Wersja próbna. Przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista.</p><p>Pomysł i&nbsp;realizacja: Adam Birosz + AI</p></div><button class="link" data-okno="ozr">Źródła</button></footer>
 
 <dialog id="ozr" aria-labelledby="hzr"><div class="gora"><h2 id="hzr">Źródła i&nbsp;zastrzeżenia</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
@@ -283,7 +293,7 @@ else addEventListener('click',()=>setTimeout(()=>{try{
   </div>
 </dialog>
 <dialog id="ono" aria-labelledby="hno"><div class="gora"><h2 id="hno">Zacząć od nowa?</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
-  <p>Znikną odpowiedzi, wynik testu i&nbsp;lista z&nbsp;tej lekcji. Postęp w&nbsp;innych lekcjach zostanie.</p>
+  <p>Znikną odpowiedzi, wynik testu i&nbsp;lista z&nbsp;tej lekcji, a&nbsp;lekcja przestanie się liczyć jako zrobiona. Postęp w&nbsp;innych lekcjach zostanie.</p>
   <div class="dal"><button class="go" id="nowa">Wyczyść i&nbsp;zacznij</button></div>
 </dialog>
 
@@ -379,13 +389,14 @@ ${cien(196,216,176,9,.14)}<rect x="24" y="100" width="13" height="104" rx="6.500
 <path d="M104 184Q98 152 128 146Q176 142 204 130Q222 108 252 110Q284 113 296 138Q306 152 350 156Q364 160 364 176Q364 186 354 186H116Q106 188 104 184Z" fill="url(#${P}ko)"/><path d="M128 146Q118 152 118 166Q172 164 216 144Q206 134 204 130Q176 142 128 146Z" fill="#fff" opacity=".85"/><path d="M226 134Q246 120 268 130M302 166Q326 164 344 170" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".22"/>
 <path d="M0 232H400V330H0Z" fill="#fff" opacity=".6"/>${[0,1,2].map(i=>kielich(P,72+i*128,248,w[i],teraz===i)).join('')}${LAB.map((l,i)=>nap(72+i*128,302,l[0],16)+nap(72+i*128,319,l[1],15,'#3a5063')).join('')}`)};
 const stary=sim.draw;sim.draw=s=>{stary(s);const kon=s.n===4,b=pusto(s),d=s.w[3],stan=!b?0:kon?(d?1:2):s.n===3?(s.od&&!d?2:1):0,p=$('pic1').querySelector('.p');
- $('pic0').innerHTML=sala('a',[0,0,0],-1,3,1);
+ // przed wyborem widać tylko chwilę przyjęcia, a dwa dni bez leku dopiero po nim
+ $('pic0').innerHTML=poWyborze()?sala('a',[0,0,0],-1,3,1):sala('a',[],0,0,0);
  $('pic1').innerHTML=sala('b',s.w,s.n<3&&!s.od?s.n:-1,kon?3:s.n,stan)+p.outerHTML}}}
 
 // ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
 const nowy=()=>({step:0,pyt:1,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
-let S=nowy();
+let S=nowy(),zapisuj=0,zaDolem=0;
 $('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
 $('ktore').innerHTML=[1,2,3].map(i=>`<button data-p="${i}">${i}</button>`).join('');
 $('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt" id="pyt${i}"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
@@ -395,8 +406,11 @@ $('odp').textContent=INFO.odprawa;
 // Lista z kroku 5, pogrupowana według tego, kogo zapytać
 const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
  return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
-// najbliższe pytanie bez odpowiedzi, najpierw dalsze, potem pominięte; 4 to krok „U nas”
-const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||4;
+// czy można już pokazać dalszy ciąg historii: po wyborze albo gdy ktoś był w następnych krokach
+const poWyborze=()=>S.q[0]!==null||S.byl.slice(1).some(Boolean);
+const doPoprawy=()=>[1,2,3].filter(i=>S.q[i]!==null&&!QS[i].o[S.q[i]][1]);
+// najbliższe pytanie bez odpowiedzi, najpierw dalsze, potem pominięte, na końcu pierwsze błędne; 4 to krok „U nas”
+const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||doPoprawy()[0]||4;
 // przewija tylko tyle, żeby było widać wyjaśnienie
 const pokaz=e=>{if(!e||!e.getClientRects().length)return;const r=e.getBoundingClientRect(),g=document.querySelector('nav').getBoundingClientRect().bottom;if(r.bottom>innerHeight-12||r.top<g)e.scrollIntoView({block:'nearest'})};
 const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
@@ -405,21 +419,26 @@ const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.data
  document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
   const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h;e.className='fb '+(a===null?'':QS[i].o[a][1]?'dobrze':'zle')}});
  const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
- $('score').textContent=an.length<3?'':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Wróć do pytań oznaczonych ×.`;
+ $('score').textContent=an.length<3?'':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw te oznaczone ×.`;
  // Test pokazuje jedno pytanie naraz. Pozostałe są ukryte, ale zostają na stronie (czyta je katalog i powtórka).
- [1,2,3].forEach(i=>{const a=S.q[i],w=a===null?0:QS[i].o[a][1]?1:2,b=$('ktore').children[i-1];$('pyt'+i).hidden=i!==S.pyt;b.textContent=[i,'✓','×'][w];b.className=['','yes','no'][w];b.setAttribute('aria-label',`Pytanie ${i}, ${['bez odpowiedzi','poprawnie','do poprawy'][w]}`);i===S.pyt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
- const cel=dokad();$('nast').innerHTML=(cel>3?'Jak jest u was?':cel<=S.pyt?'Wróć do pominiętego':'Dalej')+' <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';$('nast').hidden=S.q[S.pyt]===null;
+ [1,2,3].forEach(i=>{const a=S.q[i],w=a===null?0:QS[i].o[a][1]?1:2,b=$('ktore').children[i-1];$('pyt'+i).hidden=i!==S.pyt;b.textContent=i+['',' ✓',' ×'][w];b.className=['','yes','no'][w];b.setAttribute('aria-label',`Pytanie ${i}, ${['bez odpowiedzi','poprawnie','do poprawy'][w]}`);i===S.pyt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ const cel=dokad(),pop=an.length===3&&ok<3;$('ktp').textContent=`Pytanie ${S.pyt} z 3.`+(S.q[S.pyt]===null?'':' Możesz zmienić odpowiedź.');
+ $('nast').innerHTML=(cel>3?'Jak jest u Was?':pop?ok<2?'Popraw odpowiedzi':'Popraw odpowiedź':cel<=S.pyt?'Wróć do pominiętego':'Dalej')+' <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';$('nast').hidden=S.q[S.pyt]===null;$('mimo').hidden=!pop;
  // Przycisk „dalej” pokazuje się dopiero po odpowiedzi. Kto chce pominąć pytanie, ma kroki u góry i numery pytań.
  $('cta').hidden=S.q[0]===null;$('lis').hidden=!S.c.some(v=>v>0)&&S.c.includes(null);$('nota').hidden=S.step>0;$('notak').hidden=!S.step||!!$('karta').dataset.zat;
  document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ const nc=S.c.filter(v=>v!==null).length;$('ilec').hidden=!nc;$('ilet').textContent=`Odpowiedzi: ${nc} z ${CH.length}`;$('dolis').hidden=!S.c.some(v=>v>0);
+ if($('ciag'))$('ciag').hidden=!poWyborze();
+ $('dopyt').hidden=!zaDolem||S.step>0||S.q[0]!==null;
  $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
- try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+ if(zapisuj)try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
 const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
 const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{const o=$(id).closest('details');if(o)o.open=true;getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k],[data-p],[data-okno],[data-zamknij]');if(!b)return;const d=b.dataset;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k],[data-p],[data-do],[data-okno],[data-zamknij]');if(!b)return;const d=b.dataset;
  if(d.okno)return $(d.okno).showModal();
  if('zamknij'in d)return b.closest('dialog').close();
  if(d.p)return pytanie(+d.p);
+ if(d.do){const h=$(d.do);h.tabIndex=-1;h.focus({preventScroll:true});return h.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
  if(d.go)return go(+d.go,1);
  if(d.k)return kopiuj(...d.k.split(' '));
  if(d.t)sim.act(S.s,d.t);
@@ -427,21 +446,29 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-
  if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
  draw();if(d.a){const w=$('fb'+b.parentNode.dataset.q),n=$(b.parentNode.dataset.q==='0'?'cta':'nast');pokaz(n.getBoundingClientRect().bottom-w.getBoundingClientRect().top<innerHeight-170?n:w)}if(d.t)pokaz($('kom'))});
 const pytanie=i=>{S.pyt=i;draw();const h=$('q'+i);h.tabIndex=-1;h.focus({preventScroll:true});scrollTo(0,0)};
-$('nast').onclick=()=>{const i=dokad();i>3?go(4,1):pytanie(i)};
+// błędną odpowiedź zdejmujemy, żeby można było wybrać jeszcze raz
+$('nast').onclick=()=>{const i=dokad();if(i>3)return go(4,1);S.q[i]=null;pytanie(i)};
 document.querySelectorAll('dialog').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.close()}));
 $('reset').onclick=()=>{S.s=sim.start();draw()};
 $('nowa').onclick=()=>{$('ono').close();S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
-addEventListener('hashchange',()=>{const i=ADRES.indexOf(location.hash.slice(1));if(i>=0&&i!==S.step)go(i)});
-const dobry=d=>d&&d.q&&d.s&&d.byl&&d.c?.length===CH.length;
+// „Wstecz” do adresu bez dopisku to powrót do przypadku
+addEventListener('hashchange',()=>{const h=location.hash.slice(1),i=h?ADRES.indexOf(h):0;if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q?.length===4&&d.s&&d.byl&&d.c?.length===CH.length&&Object.keys(sim.start()).every(k=>k in d.s);
 const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
- if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p};
- const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}draw()};
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p,step:0};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}
+ // zapis włączamy dopiero po odczycie; stan z innej wersji lekcji, którego nie da się narysować, odrzucamy
+ zapisuj=1;try{draw()}catch{S=nowy();if(i>=0){S.step=i;S.byl[i]=1}draw()}};
 // Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
 const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
  return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
-$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();$('karta').classList.toggle('gk',INFO.odprawa.length>1140||!!INFO.ciasno);document.documentElement.classList.add('kd');print()};
+// Największe litery, przy których karta mieści się na jednej stronie A4. Każdy komputer ma inną czcionkę, więc mierzymy tuż przed drukiem. 1003 px to około 265 mm z 271.
+const zmiesc=()=>{const K=$('karta');K.classList.add('mierz');for(let f=12.6;f>8;f-=.2){K.style.fontSize=f+'pt';K.classList.toggle('gk',f<11.7);if(K.scrollHeight<=1003)break}K.classList.remove('mierz')};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();zmiesc();document.documentElement.classList.add('kd');print()};
 addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
 draw();
+// Na telefonie pytanie bywa niżej niż pierwszy ekran. Dopóki go nie widać, na dole jest skrót.
+if(window.IntersectionObserver)new IntersectionObserver(([e])=>{zaDolem=e.intersectionRatio<.95&&e.boundingClientRect.top>200;$('dopyt').hidden=!zaDolem||S.step>0||S.q[0]!==null},{threshold:[0,.95]}).observe($('pytg'));
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script>

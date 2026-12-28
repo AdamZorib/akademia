@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekcja o leku rozcieńczonym wodą</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Interaktywna, około pięciominutowa mikrolekcja po polsku dla intensywnej terapii, stacji dializ, aptek szpitalnych i oddziałów, na których rozcieńcza się leki. Albuminę rozcieńczono wodą zamiast soli i krwinki pękały. Uczestnik wybiera płyn i ogląda krwinki pod lupą, układa bezpieczne miejsce do przygotowania leków i rozwiązuje trzy sytuacje. Krótki test i pytania o własny oddział. Szkolenie, e-learning, albumina, woda do wstrzykiwań, sól fizjologiczna, rozcieńczanie, hemoliza, czerwony mocz, wymiana osocza, plazmafereza, bezpieczeństwo pacjenta.">
+<style>
+/* Na ekranie jedna myśl, reszta schodzi z drogi. */
+:root{color-scheme:light dark;--bg:#fff;--card:#fff;--ink:#0f2438;--text:#3a5063;--dim:#566b7d;--line:#8195a6;--faint:#e3e9ee;--soft:#f3f6f8;--focus:#1a62d8;--accent:#006f70;--btn:#007773;--btnt:#fff;--ok:#08614c;--okb:#e6f6ee;--bad:#a3301e;--badb:#fff1ec;--gora:64px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-.022em;line-height:1.16;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.5vw,56px);line-height:1.05;letter-spacing:-.035em}h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.03em}h2.m{font-size:clamp(25px,2.8vw,34px)}h3{font-size:19px}
+h1:focus,h2:focus,h3:focus{outline:0}
+p{margin:.8em 0 0;max-width:62ch;color:var(--text)}strong{color:var(--ink)}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+button{font-family:inherit;font-size:17px;font-weight:600;line-height:1.35;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+section[hidden],[hidden]{display:none!important}
+.ik{display:inline-block;flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+/* Jeden wiersz u góry: znak akademii i pięć kroków. Pozostałe strony portalu są na stronie startowej. */
+html .aka{position:absolute;left:0;right:0;z-index:6;background:none;color:var(--ink);pointer-events:none;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+html .aka div{width:min(1100px,100% - max(6vw,40px));max-width:none;padding:0}html .aka a{display:none}
+html .aka .dom{display:inline-flex;pointer-events:auto;color:var(--ink);font-size:17px;font-weight:650;letter-spacing:-.02em;gap:10px;border:0;min-height:var(--gora)}html .aka .dom:focus-visible{outline-color:var(--focus)}
+html .aka .dom::before{content:"";width:28px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23008581' d='M13 5Q13 2 16 2h8q3 0 3 3v8h8q3 0 3 3v8q0 3-3 3h-8v8q0 3-3 3h-8q-3 0-3-3v-8H5q-3 0-3-3v-8q0-3 3-3h8Z'/%3E%3Cpath d='M2 21H13l4-7 5 13 4-8 2 2h10' stroke='%23fff' stroke-linejoin='round' fill='none' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Pięć kroków */
+nav{position:sticky;top:0;z-index:5;background:var(--bg)}
+nav div{width:min(1100px,100% - max(6vw,40px));margin:auto;display:flex;justify-content:flex-end;gap:26px}
+nav button{background:none;border:0;padding:0;min-height:var(--gora);font-size:15.5px;font-weight:500;color:var(--dim);box-shadow:inset 0 -2px transparent}
+nav button.byl{color:var(--ink)}nav button[aria-current]{color:var(--accent);font-weight:700;box-shadow:inset 0 -3px var(--btn)}
+@media(max-width:759px){html .aka{position:static}html .aka .dom{min-height:52px}nav div{gap:6px;padding-bottom:8px;display:grid;grid-template-columns:1.35fr 1.05fr 1.2fr .8fr .85fr;justify-content:stretch}nav button{min-height:44px;font-size:13.5px;letter-spacing:-.02em;text-align:center;border-top:3px solid var(--faint);box-shadow:none}nav button.byl{border-color:var(--line)}nav button[aria-current]{border-color:var(--btn);box-shadow:none}}
+/* Miejsce na treść */
+main{width:min(1100px,100% - max(6vw,40px));margin:18px auto 0}
+main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{from{opacity:0;transform:translateY(8px)}}
+.in{padding:0}.two{display:grid;gap:26px}@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center}.two.top{align-items:start}}
+.note{font-size:14.5px;color:var(--dim)}
+/* Krok 1: historia i jedno pytanie */
+.hist{background:radial-gradient(95% 75% at 100% 0,var(--hist1),transparent),radial-gradient(85% 65% at 0 100%,var(--hist2),transparent),var(--hist0);border-radius:30px;padding:clamp(24px,4vw,48px)}.dec{padding:36px 4px 0}
+@media(min-width:760px){#s0{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}.dec{padding:clamp(24px,4vw,48px) 0 0;align-self:start;position:sticky;top:var(--gora)}}
+@media(max-width:759px){main{margin-top:10px}.hist{margin:0 -8px;padding:20px 20px 16px}.hist .meta{margin-bottom:8px}.hist h1{font-size:30px}.hist h1+p{margin-top:12px}.hist .art{margin-top:14px}.dec{padding-top:22px}.dec h2{font-size:23px}.dec .opt{margin-top:16px}}
+#ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p{color:var(--ink)}
+#pytg,#hlis{scroll-margin-top:calc(var(--gora) + 16px)}
+#dopyt{display:none}@media(max-width:759px){#dopyt:not([hidden]){display:inline-flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));width:auto;z-index:4;white-space:nowrap;box-shadow:0 8px 28px -6px #0b152088}}
+.meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
+.dec h2{font-size:clamp(26px,2.8vw,36px)}.art{margin-top:28px}.art .pic svg{max-height:320px}@media(max-width:759px){.art .pic svg{max-height:270px}}
+.os{list-style:none;margin:20px 0 0;padding:0}.os li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 16px;padding-bottom:14px}.os b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* Przyciski */
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:99px;padding:13px 26px;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px}
+#cta,#nast{scroll-margin:0 0 24px}
+.link{background:none;border:0;padding:0;color:var(--accent);text-align:left}
+.dal{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:28px}
+@media(max-width:759px){.go{width:100%}}
+@media(hover:hover){.link:hover{text-decoration:underline;text-underline-offset:4px}.go:hover{filter:brightness(.93)}}
+/* Odpowiedzi. Znaki ✓ i × są w stylu, żeby nie trafiały do tekstu przycisku. */
+.pic svg{display:block;width:100%;max-width:440px;max-height:460px;margin:auto}.pic text{font-size:17px;font-weight:600}.pic svg>rect:first-child{stroke:none;fill:var(--pole)}.art .pic svg>rect:first-child{fill:none}
+.opt{display:grid;gap:10px;margin-top:26px}
+.opt button{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;background:var(--soft);border:2px solid transparent;border-radius:16px;padding:16px 18px;min-height:64px;font-weight:550}
+.opt button.yes{background:var(--okb);color:var(--ok);border-color:var(--ok)}.opt button.yes::after{content:"✓"}.opt button.no{background:var(--badb);color:var(--bad);border-color:var(--bad)}.opt button.no::after{content:"×"}.opt button::after{font-size:21px;font-weight:700}
+@media(hover:hover){.opt button:not(.yes):not(.no):hover{border-color:var(--line)}}
+.fb{margin-top:22px;color:var(--text);scroll-margin:90px 0 20px}.fb:empty{display:none}.fb b{display:block;font-size:20px;letter-spacing:-.02em;color:var(--ink)}.fb.dobrze b{color:var(--ok)}.fb.zle b{color:var(--bad)}
+/* Krok 2: rysunek pierwszy, obok sterowanie */
+#s1 .air .in>h2{margin-bottom:22px}#s1>.in>p{max-width:70ch;margin-top:26px!important;font-size:14.5px;color:var(--dim)}
+#pic1.pic{background:var(--pole);border-radius:28px;padding:14px}
+.ctl,#s1 #wyb{display:grid;gap:9px}#s1 #wyb:not(:empty){margin:0 0 9px}
+.ctl button,#s1 #wyb button{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--soft);border:2px solid transparent;border-radius:14px;padding:12px 16px;min-height:54px;text-align:left;font-weight:600}
+.ctl span{font-weight:500;text-align:right;flex:0 0 auto;max-width:48%;color:var(--accent)}.ctl button[aria-pressed=true],#s1 #wyb button[aria-pressed=true]{background:var(--okb);color:var(--ok);border-color:var(--ok)}.ctl button[aria-pressed=true] span{color:inherit}
+.fazy{display:flex;flex-wrap:wrap;gap:2px 20px;margin:-10px 0 20px;padding:0;list-style:none;font-size:15px;color:var(--dim)}.fazy li[aria-current]{color:var(--accent);font-weight:700}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:0 0 16px}.read dt{font-size:14.5px;color:var(--dim)}.read dd{margin:0;font-size:22px;font-weight:700;letter-spacing:-.03em;line-height:1.2}.read dd.b{color:var(--bad)}.read dd.g{color:var(--ok)}
+#s1 .fb{color:var(--ink);font-weight:550;margin-top:0}
+@media(max-width:759px){#s1 #pic1.pic{padding:10px;margin:0 -8px}#s1 #pic1.pic svg{max-height:42vh}}
+/* Krok 3: duże zdanie, wykres, stan nagły, cztery sytuacje */
+.hero{padding:clamp(14px,4vw,48px) 0 0}.hero{position:relative}.hero::before{content:"";position:absolute;z-index:-1;inset:-140px 0 -40px;background:radial-gradient(38% 50% at 40% 36%,var(--s1),transparent),radial-gradient(36% 46% at 63% 30%,var(--s2),transparent);opacity:.2;pointer-events:none}
+.hero h2{font-size:clamp(33px,5vw,58px);line-height:1.05;letter-spacing:-.036em;max-width:17ch}.hero p:not(.note){font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin-top:22px;max-width:56ch}
+.wykres{margin-top:34px}.wykres>.miara{margin-top:0}
+@media(min-width:960px){.hero.obok{display:grid;grid-template-columns:7fr 5fr;gap:0 72px;grid-template-rows:auto 1fr}.hero.obok>*{grid-column:1}.hero.obok .wykres{grid-column:2;grid-row:1/4;align-self:center;margin-top:0}.hero.obok .miara{margin:0}.hero.obok h2{font-size:52px}}
+.miara{margin:34px 0 0;display:grid;gap:20px;max-width:760px}.miara dt{font-weight:650}.miara dd{margin:7px 0 0;color:var(--text)}.miara i{display:block;height:26px;border-radius:8px;background:var(--btn);margin-bottom:5px}.miara .pusta{background:none;border:2.5px dashed var(--btn)}.miara .zle i{background:var(--bad)}.miara .zle i.pusta{background:none;border-color:var(--bad)}.miara .zle span{color:var(--bad);font-weight:700}
+.nagle{margin-top:clamp(44px,6vw,76px);border-radius:28px;background:var(--badb);padding:clamp(24px,4vw,48px)}.nagle h2{font-size:clamp(25px,2.8vw,34px);color:var(--bad);max-width:24ch}.nagle h2 .ik{display:block;width:34px;height:34px;margin-bottom:12px}.nagle h3{margin-top:30px}.nagle>p{font-size:15.5px;color:var(--ink)}
+@media(max-width:759px){.nagle{margin-left:-8px;margin-right:-8px}}
+.obj{list-style:none;margin:20px 0 0;padding:0;columns:2;column-gap:24px;font-weight:600}.obj li{break-inside:avoid;padding:4px 0;line-height:1.3}@media(min-width:900px){.obj{columns:3}}
+.kogo{margin:22px 0 0}.kogo div{display:grid;gap:2px 34px;padding:14px 0;border-top:1px solid var(--bad)}.kogo dt{color:var(--ink)}.kogo dd{margin:0;font-weight:700;color:var(--bad)}@media(min-width:760px){.kogo div{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.kroczki{margin:18px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:14px;max-width:66ch}.kroczki li{counter-increment:n;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}.kroczki li::before{content:counter(n);font-weight:700;font-size:20px;line-height:1.3;color:var(--bad)}
+.blok{margin-top:clamp(44px,6vw,76px)}
+.ikony{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:30px 52px}@media(min-width:680px){.ikony{grid-template-columns:1fr 1fr}}
+.ikony li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 16px;align-items:start}.ikony .ik{width:36px;height:36px;color:var(--accent);stroke-width:1.5}.ikony b{display:block;font-size:19px;line-height:1.3;letter-spacing:-.015em}.ikony span{display:block;color:var(--text)}.ikony strong{display:block;color:var(--accent);font-weight:650}
+.wiecej{border-bottom:1px solid var(--faint)}.zw{border-top:1px solid var(--faint)}.zw summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:62px}.zw summary::-webkit-details-marker{display:none}.zw summary::after{content:"+";font-size:28px;font-weight:300;color:var(--accent)}.zw[open] summary::after{content:"−"}.zw[open]{padding-bottom:22px}.zw summary+p{margin-top:0}
+.lista{margin:0;padding:0 0 0 1.1em;color:var(--text);max-width:66ch}.lista li{margin-top:.45em}.lista li:first-child{margin-top:0}
+/* Krok 4: jedno pytanie naraz */
+.quiz{max-width:720px;margin:clamp(6px,4vw,46px) auto 0}.cichy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ktp{margin:0 0 12px;font-size:15px;color:var(--dim)}#ktore{display:flex;gap:8px;margin-bottom:12px}#ktore button{min-width:44px;border:0;border-radius:99px;white-space:nowrap;background:var(--soft);padding:0 13px;color:var(--dim)}#ktore button[aria-current]{background:var(--btn);color:var(--btnt)}#ktore button.yes:not([aria-current]){background:var(--okb);color:var(--ok)}#ktore button.no:not([aria-current]){background:var(--badb);color:var(--bad)}
+.pyt h3{font-size:clamp(24px,3vw,34px);line-height:1.18;letter-spacing:-.028em}#score{font-weight:600;color:var(--ink)}#score:empty{display:none}
+/* Krok 5 */
+#ilec{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;background:var(--bg);border-top:1px solid var(--faint);font-weight:600}
+#chk{margin-top:26px}.row{display:grid;gap:14px;padding:22px 0;border-top:1px solid var(--faint)}.row p{margin:0;color:var(--ink);font-weight:550;max-width:none}@media(min-width:760px){.row{grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center}}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:14px;padding:3px}.seg button{background:none;border:0;border-radius:11px;padding:6px;font-size:16px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.txt{white-space:pre-wrap;background:var(--soft);border-radius:18px;padding:20px;margin-top:18px;font-size:16px;overflow-wrap:anywhere;max-width:760px}#dodp{margin-top:20px;border:0}#dodp summary{justify-content:flex-start}#dodp h3{font-size:17px;color:var(--accent)}#dodp .txt{margin-top:0}
+.nastepna{display:flex;align-items:center;gap:20px;margin-top:clamp(44px,6vw,76px);color:var(--ink);text-decoration:none}.nastepna svg{width:112px;height:112px;border-radius:22px;flex:none}.nastepna small{display:block;font-size:15px;color:var(--dim)}.nastepna b{font-size:clamp(20px,2.4vw,27px);line-height:1.2;letter-spacing:-.022em}
+.konc{margin-top:34px;border-top:1px solid var(--faint);padding-top:16px}.spis{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+/* Rysunki: obraz ma własne tło i zaokrąglone rogi, także gdy ogranicza go wysokość ekranu */
+.pic svg[width],.karta svg[width]{display:block;width:auto;height:auto;max-width:100%;max-height:480px;margin:auto;border-radius:26px}.pic svg[width] text,.karta svg[width] text{font-family:inherit;font-weight:650;letter-spacing:-.01em}
+#pic0.pic,#pic0.karta{background:none;padding:0;border:0;border-radius:0;box-shadow:none;overflow:visible}#s1 #pic1:not(.x){background:none;padding:0;border:0;border-radius:0;overflow:visible}.karta .p{border:0!important;padding:14px 4px 0!important}
+@media(max-width:759px){#s1 #pic1:not(.x){margin:0 -8px}#s1 #pic1 svg[width]{max-height:44vh}.art svg[width]{max-height:300px}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) svg[width]{filter:brightness(.92)}}:root[data-theme=dark] svg[width]{filter:brightness(.92)}
+/* Stopka i okna */
+footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items:start;gap:4px 40px;font-size:14px}footer p{margin:0;color:var(--dim);max-width:78ch;padding-top:11px}footer .link{font-size:14.5px;flex:none}@media(max-width:759px){footer{flex-direction:column}}
+.gora{display:flex;justify-content:space-between;align-items:center;gap:14px}.gora h2{font-size:26px}dialog{background:var(--card);color:var(--ink);border:0;border-radius:28px;padding:28px;width:min(94%,620px);max-height:88vh;overflow:auto}dialog::backdrop{background:#071d32a6}dialog .gora button{background:none;border:0;width:44px;padding:0;display:grid;place-items:center}
+.plyn{animation:plynie 1s linear infinite}@keyframes plynie{to{stroke-dashoffset:-18}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:A4;margin:13mm 14mm}
+@media print{nav,button,.seg,.spis,footer,.licz{display:none!important}main,main>section{width:auto;margin:0;padding:0;border:0;box-shadow:none}section{display:none!important}#s4{display:block!important}.air,.soft{background:none}
+.kd,.kd body{background:#fff;color:#000}.kd #s4{display:none!important}.kd #karta{display:block}}
+/* Karta na tablicę. Klasa kd na czas druku. Style karty są poza @media print, żeby zmiesc() w silnik.js mogło ją zmierzyć przed drukiem */
+#karta{display:none;font:12.6pt/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;color:#000}#karta.mierz{display:block;position:absolute;left:0;top:0;width:182mm;visibility:hidden}
+#karta .kg{display:flex;justify-content:space-between;gap:8mm;align-items:center;border-bottom:1.2mm solid #000;padding-bottom:3mm;font-size:10pt;font-weight:600}#karta .kp{border:.7mm solid #000;padding:1.2mm 3mm;text-align:right}
+#karta h1,#karta h2{letter-spacing:-.02em}#karta p,#karta a{color:#000}#karta h1{font-size:28pt;margin:5mm 0 4mm}#karta p{max-width:none;margin:0}#karta .kr{display:grid;grid-template-columns:66mm 1fr;gap:7mm;align-items:center;margin-bottom:4mm}#karta .kr.sam{grid-template-columns:1fr}
+#karta svg{display:block;width:100%;max-height:62mm}#karta svg[width]{width:auto;height:auto;max-width:100%;margin:auto}#karta svg text{font-size:17px;font-weight:600}#karta .kr p+p{margin-top:2.5mm}
+#karta h2{font-size:16.5pt;margin:0 0 2.5mm}#karta ol{list-style:none;margin:0;padding:0;counter-reset:n}#karta li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;align-items:start;padding:2.2mm 0;border-top:.35mm solid #000;font-weight:500}#karta li::before{content:counter(n);font-size:19pt;line-height:1;font-weight:700}
+#karta .kq{border:.8mm solid #000;border-radius:3mm;padding:3mm 4mm;margin-top:3mm;font-weight:600}#karta .kz{margin-top:4mm;font-size:10.5pt}#karta .kz span{display:inline-block;border-bottom:.3mm solid #000;width:52mm}#karta .kz span.kd2{width:26mm}
+/* Długa karta: ciaśniejszy układ. Rozmiar liter dobiera zmiesc() w silnik.js */
+#karta.gk{line-height:1.32}#karta.gk h1{font-size:24pt;margin:3.5mm 0 3mm}#karta.gk svg{max-height:50mm}#karta.gk li{padding:1.7mm 0}
+#karta .ks{margin-top:3mm;font-size:7.6pt;line-height:1.3}#karta .ks p{margin-top:.6mm}#karta a{text-decoration:none}
+/* Tylko ta lekcja */
+#wyb{display:grid;gap:10px}#wyb button{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 14px}
+#s1 #wyb button[data-t=wo][aria-pressed=true]{background:var(--badb);color:var(--bad);border-color:var(--bad)}
+:root{--hist0:#eee2ff;--hist1:#d0c4f1;--hist2:#e1d9f6;--pole:#f4edff;--s1:#8a6bdb;--s2:#e6d6ff}
+/* Ciemny motyw */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#1d1c47;--hist1:#292162;--hist2:#231e54}}
+:root[data-theme=dark]{--bg:#0b1520;--card:#182a3c;--ink:#f2f8ff;--text:#c3d3e2;--dim:#a3b7ca;--line:#6d8ba1;--faint:#2a3f53;--soft:#15263a;--focus:#90bfff;--accent:#65e1cf;--btn:#6ae0d1;--btnt:#09272b;--ok:#8ce5bf;--okb:#123e38;--bad:#ffa793;--badb:#3d2424;--hist0:#1d1c47;--hist1:#292162;--hist2:#231e54}
+</style>
+</head>
+<body>
+<!--PASEK-->
+<style>
+.aka{background:#08212b;color:#fff;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+.aka div{max-width:1240px;margin:auto;padding:0 max(4vw,16px);display:flex;align-items:stretch;gap:0 26px}
+.aka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.aka a:hover{text-decoration:underline;text-underline-offset:4px}.aka a:focus-visible{outline:3px solid #ffd75e;outline-offset:-3px}.aka a.tu{border-bottom-color:#ffd75e}
+.aka .dom{font-size:20px;font-weight:700;margin-right:auto}
+@media(max-width:640px){.aka div{justify-content:space-between;gap:0 12px}.aka .dom{display:none}.aka.start div{flex-wrap:wrap}.aka.start .dom{display:flex;flex:0 0 100%;min-height:44px;border-bottom:0}}
+@media print{.aka{display:none!important}}
+.oc{position:relative;z-index:7;background:#ffe9a8;color:#3b2a05;margin:0;max-width:none;padding:8px max(4vw,16px);font:500 14.5px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;text-align:center}.oc a{color:inherit;text-underline-offset:3px}@media print{.oc{display:none!important}}
+</style>
+<p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div></div>
+<script>
+{const N='131',K='akademia-postep';
+if(window.name==='podglad'){for(const e of document.querySelectorAll('.aka,.oc'))e.hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTimeout(()=>{try{
+ const p=JSON.parse(localStorage.getItem(K)||'{}');if(od){delete p[N];return localStorage.setItem(K,JSON.stringify(p))}
+ const s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
+ if(k>0)s.k=k;
+ if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))){if(!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());const b=t.filter(o=>!o.querySelector('.yes')).length;if(b)s.z=b;else delete s.z}
+ if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}})})}
+</script>
+<!--/PASEK-->
+<nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
+<main>
+
+<section id="s0">
+ <div class="hist air">
+  <p class="meta">Lekcja 131 · 5 minut · wersja próbna</p>
+  <h1>Lek rozcieńczono wodą, a&nbsp;nie solą</h1>
+<p>Stany Zjednoczone, 1998 rok. Aparat ma zabrać pacjentowi osocze i&nbsp;podać w&nbsp;zamian albuminę, czyli białko osocza.</p>
+<p>Gotowej, słabszej albuminy brakuje wtedy w&nbsp;całym kraju. Ta dla niego jest z&nbsp;mocniejszej, którą trzeba rozcieńczyć.</p>
+
+  <div class="art"><div class="pic" id="pic0"></div></div><p class="note">Rysunek poglądowy, aparat jest uproszczony. Raport nie podaje, jak wyglądała sala ani kto zauważył kolor.</p>
+ </div>
+ <div class="dec">
+  <h2 id="pytg">Brakuje gotowej albuminy 5% i&nbsp;trzeba rozcieńczyć mocniejszą. Książka z&nbsp;półki podaje: jałową wodą. Co robisz?</h2>
+  <div class="opt" data-q="0"></div><div class="fb" id="fb0" aria-live="polite"></div>
+  <div id="ciag" hidden><h3>Co było dalej</h3><p>Użyto jałowej wody zamiast soli 0,9%. W&nbsp;czasie zabiegu osocze w&nbsp;drenach i&nbsp;mocz w&nbsp;worku robią się czerwonawe. Zabieg przerwano. Pacjent niczego nie zgłasza. Osiem godzin po zabiegu ma wstrząs i&nbsp;zatrzymanie krążenia. Krążenie wraca, ale pacjent umiera 72 godziny po zabiegu.</p></div>
+  <div class="dal"><button class="go" data-go="1" id="cta">Wybierz płyn i&nbsp;zobacz krwinki <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+ </div>
+</section>
+
+<section id="s1">
+  <div class="air"><div class="in" id="sim">
+    <h2 id="tyt"></h2>
+    <ol class="fazy" id="fazy"><li>Trzy płyny</li><li>Blat</li><li>Trzy sytuacje</li></ol>
+    <div class="two top">
+      <div class="pic" id="pic1"></div>
+      <div>
+        <p id="opis" style="margin:0 0 14px"></p>
+        <dl class="read"><div><dt id="l1"></dt><dd id="r1"></dd></div><div><dt id="l2"></dt><dd id="r2"></dd></div></dl>
+        <div class="fb" id="kom" aria-live="polite" style="margin:0 0 14px"></div>
+        <div id="wyb"></div>
+        <div class="ctl" id="ctl"></div>
+        <div class="dal" id="dalej" style="margin-top:14px"></div>
+        <button class="link" id="reset" style="margin-top:8px">Zacznij ćwiczenie od nowa</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="in"><p style="margin:0">Blat, osoby i&nbsp;sytuacje są wymyślone. Krwinki narysowaliśmy bez skali. Płyn do każdego leku sprawdzaj w&nbsp;jego charakterystyce, a&nbsp;nie w&nbsp;tym ćwiczeniu.</p>
+  <div class="dal"><button class="go" data-go="2">Zobacz, dlaczego to się zdarza <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
+</section>
+
+<section id="s2">
+  <div class="hero obok">
+    <h2>W&nbsp;samej wodzie krwinki puchną i&nbsp;pękają</h2>
+    <p>Albumina rozcieńczona wodą ma za mało rozpuszczonych cząstek. Woda wnika do krwinek, aż pękną. To hemoliza. Czerwony barwnik trafia do osocza i&nbsp;moczu.</p>
+    <div class="wykres"><dl class="miara">
+      <div><dt>Osocze</dt><dd><i style="width:100%"></i><span>krwinki zostają całe</span></dd></div>
+      <div class="zle"><dt>Albumina 25% rozcieńczona wodą do 5%</dt><dd><i style="width:20%"></i><span>około jednej piątej, krwinki pękają</span></dd></div>
+    </dl>
+    <p class="note">Osmolarność, czyli ile cząstek jest rozpuszczonych w&nbsp;płynie. Proporcja według CDC.</p></div>
+    <p><strong>Zanim rozcieńczysz jakikolwiek lek, przeczytaj na głos nazwę płynu i&nbsp;sprawdź w&nbsp;charakterystyce leku, czy wolno go użyć.</strong></p>
+  </div>
+  <div class="nagle">
+    <h2><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17v.1"/></svg>Czerwonawy mocz w&nbsp;czasie wlewu albo czerwonawy płyn w&nbsp;drenach aparatu</h2>
+    <p><strong>Zatrzymaj wlew i&nbsp;od razu wołaj lekarza, także wtedy, gdy pacjent czuje się dobrze.</strong> Nie wiesz, skąd ten kolor? Zrób to samo.</p>
+    <ol class="kroczki"><li><span><strong>Kroplówka lub pompa?</strong> Zatrzymaj wlew i&nbsp;zamknij zacisk. Nie zwalniaj.</span></li><li><span><strong>Dializa albo wymiana osocza?</strong> Od razu powiedz osobie, która obsługuje aparat. To ona zatrzymuje zabieg. Na własną rękę nie rozłączaj pacjenta i&nbsp;nie zwracaj krwi.</span></li><li><span><strong>Zostaw wkłucie, ale nie przepłukuj zestawu.</strong> Zostań przy pacjencie.</span></li><li><span><strong>Zmierz</strong> ciśnienie, tętno, oddech, saturację i&nbsp;temperaturę.</span></li><li><span><strong>Zachowaj worek z&nbsp;etykietą i&nbsp;zestaw.</strong> Powiedz lekarzowi, jaki to lek i&nbsp;czym go rozcieńczono.</span></li><li><span><strong>Obserwuj dalej i&nbsp;przekaż to następnej zmianie.</strong> W&nbsp;opisanym przypadku wstrząs przyszedł po ośmiu godzinach.</span></li></ol>
+    <dl class="kogo">
+      <div><dt>Lekarz nie może przyjść od razu albo ciśnienie spada, tętno przyspiesza, pacjent jest splątany, senny lub krwawi</dt><dd>Od razu także zespół wczesnego reagowania lub anestezjolog</dd></div>
+      <div><dt>Oni też nie mogą przyjść albo pacjent mdleje, trudno go obudzić, jest siny, ma drgawki, silną duszność lub bardzo niskie ciśnienie</dt><dd>Zespół resuscytacyjny, a&nbsp;gdy go nie ma, 112</dd></div>
+      <div><dt>Nie reaguje i&nbsp;nie oddycha prawidłowo</dt><dd>Zespół resuscytacyjny, a&nbsp;gdy go nie ma, 112. Zacznij resuscytację</dd></div>
+    </dl>
+    <p>Trwa przetaczanie krwi? Postępuj jak w&nbsp;lekcji 77.</p>
+    <p class="note">Rady w&nbsp;tej ramce są nasze, a&nbsp;nie z&nbsp;raportu CDC. O&nbsp;leczeniu decyduje lekarz.</p>
+  </div>
+  <div class="blok">
+    <h2 class="m">Kiedy łatwo sięgnąć po zły płyn</h2>
+    <ul class="ikony">
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h7v11l-2 2H5l-2-2zM14 4h7v11l-2 2h-3l-2-2zM6.500 17v4M17.500 17v4"/></svg><div><b>Płyny wyglądają tak samo</b><span>Woda do wstrzykiwań, sól 0,9% i&nbsp;glukoza 5% są przezroczyste. Różnią się napisem.</span><strong>Czytaj etykietę na głos, także gdy pracujesz w&nbsp;pojedynkę.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6l1.500 1.500L8 5M4 12l1.500 1.500L8 11M4 18l1.500 1.500L8 17M12 6h8M12 12h8M12 18h8"/></svg><div><b>Pomyłka jest w&nbsp;książce</b><span>W&nbsp;pięciu z&nbsp;dziesięciu przypadków, także w&nbsp;tym śmiertelnym, farmaceuci korzystali z&nbsp;podręcznika z&nbsp;błędną instrukcją.</span><strong>Sprawdzaj w&nbsp;aktualnej charakterystyce leku.</strong></div></li>
+      <li><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v13h-9l-5 4v-4H3z"/><path d="M9.800 8.500a2.300 2.300 0 1 1 3.200 2.300c-.7.3-1 .7-1 1.400M12 14.300v.1"/></svg><div><b>Brakuje gotowego leku</b><span>Większość przypadków zdarzyła się, gdy w&nbsp;USA brakowało albuminy 5%.</span><strong>Robicie coś pierwszy raz? Ustalcie płyn z&nbsp;apteką i&nbsp;wpiszcie go na etykietę worka.</strong></div></li>
+    </ul>
+    <p style="margin-top:30px">Zakaz wody dotyczy albuminy. Wiele leków w&nbsp;proszku rozpuszcza się właśnie w&nbsp;wodzie do wstrzykiwań, dlatego każdy lek sprawdzaj osobno.</p>
+    <p class="note">Rady pod sytuacjami są nasze.</p>
+  </div>
+  <div class="blok wiecej">
+    <details class="zw"><summary><h3>Co opisało CDC</h3></summary>
+      <p>Raport jest z&nbsp;1999 roku. Od 1994 roku zgłoszono 10 przypadków. U&nbsp;czterech osób nie było powikłań, u&nbsp;pięciu doszło do ostrej niewydolności nerek, dwie zmarły, w&nbsp;tym jedna z&nbsp;powodu choroby podstawowej. Te grupy się nakładają, więc ich nie dodawaj. Zgłoszenia nie mówią, jak często to się zdarza.</p>
+      <p>U&nbsp;pacjenta z&nbsp;naszej historii hematokryt przez pierwsze cztery godziny się nie zmienił, wzrosło za to LDH. Po zatrzymaniu krążenia doszło do rozsianego wykrzepiania, a&nbsp;nerki pracowały gorzej. Według CDC prawdopodobnie wywołała to hemoliza.</p>
+      <p>Druga opisana osoba też nie miała dolegliwości. Jej nerki pogorszyły się, ale w&nbsp;ciągu dwóch tygodni wróciły do normy.</p></details>
+    <details class="zw"><summary><h3>Jak jest w&nbsp;Polsce</h3></summary>
+      <p>CDC pisze o&nbsp;albuminie 25%, u&nbsp;nas jest też 20%. <a href="https://labeling.csl.com/SMPC/PL/Alburex/PL/Alburex-20-spc.pdf">Charakterystyka jednej z&nbsp;nich</a> też zabrania wody, a&nbsp;dopuszcza na przykład sól 0,9% lub glukozę 5%. Nie wiemy, jak często polskie szpitale same rozcieńczają albuminę.</p></details>
+  </div>
+  <div class="dal"><button class="go" data-go="3">Przejdź do testu <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+</section>
+
+<section id="s3">
+  <div class="quiz">
+    <div id="ktore" role="group" aria-label="Pytania testu"></div>
+    <p id="ktp"></p>
+    <h2 class="cichy">Test</h2>
+    <div id="quiz"></div>
+    <p id="score" aria-live="polite"></p>
+    <div class="dal"><button class="go" id="nast"></button><button class="link" id="mimo" data-go="4" hidden>Przejdź do „U&nbsp;nas”</button></div>
+  </div>
+</section>
+
+<section id="s4">
+  <div class="hero"><h2>Jak jest u&nbsp;Was?</h2><p>Odpowiedz tak, jak jest dzisiaj. Z&nbsp;„nie” i&nbsp;„nie wiem” zrobimy listę spraw do wyjaśnienia.</p></div>
+  <div id="chk"></div>
+  <div id="ilec" hidden><span id="ilet"></span><button class="link" id="dolis" data-do="hlis">Zobacz listę ↓</button></div>
+  <div class="blok" id="lis">
+    <h2 class="m" id="hlis">Lista do wyjaśnienia</h2>
+    <div class="txt" id="out" tabindex="0"></div>
+    <div class="dal"><button class="go" id="copy" data-k="out cp">Kopiuj listę</button><span id="cp" aria-live="polite"></span></div>
+  </div>
+  <div class="blok">
+    <h2 class="m">Opowiedz o&nbsp;tym na odprawie</h2>
+    <p>Mamy gotowy tekst na minutę i&nbsp;kartę A4 na tablicę.</p>
+    <div class="dal"><button class="go" data-k="odp cp2">Kopiuj tekst</button><button class="link" id="druk">Drukuj kartę</button><span id="cp2" aria-live="polite"></span></div>
+    <details class="zw" id="dodp"><summary><h3>Zobacz tekst</h3></summary><div class="txt" id="odp" tabindex="0"></div></details>
+  </div>
+  <a class="nastepna" href="../01-butla-z-tlenem/index.html"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="o01a" gradientTransform="rotate(47.8 .5 .5)"><stop stop-color="#3da9cf"/><stop offset="1" stop-color="#135f8c"/></linearGradient><linearGradient id="o01b" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cdf0f5"/></linearGradient><radialGradient id="o01c" cx="0.8" cy="0" r=".9"><stop stop-color="#cdf0f5" stop-opacity=".75"/><stop offset="1" stop-color="#cdf0f5" stop-opacity="0"/></radialGradient></defs><rect width="400" height="400" fill="url(#o01a)"/><rect width="400" height="400" fill="url(#o01c)"/><path d="M-20 70L-20 92.1L0 101.5L20 108.1L40 111.4L60 110.9L80 106.5L100 99.2L120 88.7L140 77.2L160 64.5L180 53.3L200 41.7L220 34.6L240 29.4L260 28.4L280 31.2L300 36.9L320 47.3L340 58.2L360 70.9L380 81.7L400 94.3L420 102.6V420H-20Z" fill="#3da9cf" opacity="0.3"/><path d="M-20 136L-20 176.2L0 177.6L20 175.3L40 169.3L60 160.5L80 149.4L100 136.8L120 125.3L140 113L160 104.5L180 97.5L200 94.6L220 95.1L240 99.2L260 106.8L280 117.4L300 128.3L320 141.7L340 154.1L360 162.8L380 172L400 176.1L420 177.3V420H-20Z" fill="#cdf0f5" opacity="0.4"/><path d="M-20 202L-20 238.8L0 231.3L20 221.3L40 209.4L60 197L80 184.7L100 174.6L120 166.5L140 161.7L160 160.4L180 163L200 169.1L220 178L240 189.6L260 201.7L280 213.9L300 224.1L320 233.8L340 240.5L360 243.4L380 242.6L400 238.2L420 229.5V420H-20Z" fill="#3da9cf" opacity="0.5"/><path d="M-20 268L-20 281.6L0 269.3L20 257L40 245.5L60 236.3L80 229.7L100 226.6L120 227.2L140 231.3L160 238.8L180 249.1L200 261.3L220 273L240 286.5L260 296.2L280 304L300 308.4L320 309.4L340 306.7L360 299.7L380 292.3L400 281.1L420 268V420H-20Z" fill="#cdf0f5" opacity="0.6"/><path d="M-20 334L-20 317.2L0 306.6L20 298.6L40 293.7L60 292.4L80 295L100 300.9L120 309.7L140 321.1L160 333.5L180 346.4L200 357.4L220 366L240 372.6L260 375.4L280 374.5L300 370L320 362.8L340 352.8L360 341L380 326.8L400 314.4L420 305.7V420H-20Z" fill="#3da9cf" opacity="0.7"/><circle cx="267.6" cy="93.8" r="42.1" fill="#fff" opacity=".85"/></svg><span><small>Następna lekcja</small><b>Butla pełna, a&nbsp;pacjent bez tlenu</b></span></a>
+  <div class="dal konc"><a class="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" href="../../powtorka.html">Pięć pytań na dziś</a><button class="link" data-okno="ono">Zacznij tę lekcję od nowa</button></div>
+</section>
+
+<button class="go" id="dopyt" data-do="pytg" hidden>Przejdź do pytania ↓</button>
+
+<footer><div><p id="nota">Zdarzenie opisała w&nbsp;marcu 1999 roku amerykańska agencja zdrowia publicznego CDC. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić farmaceuta szpitalny oraz nefrolog lub anestezjolog.</p><p id="notak" hidden>Wersja próbna. Przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista.</p><p>Pomysł i&nbsp;realizacja: Adam Birosz + AI</p></div><button class="link" data-okno="ozr">Źródła</button></footer>
+
+<dialog id="ozr" aria-labelledby="hzr"><div class="gora"><h2 id="hzr">Źródła i&nbsp;zastrzeżenia</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <div id="zrodla">
+    <p>Zdarzenia, liczby i&nbsp;przyczyny: CDC, <a href="https://www.cdc.gov/mmwr/preview/mmwrhtml/00056596.htm">„Hemolysis Associated with 25% Human Albumin Diluted with Sterile Water. United States, 1994–1998”</a>, MMWR 1999, tom 48, nr 8, strony 157–159, 5 marca 1999. Odczyt 28 grudnia 2026.</p>
+    <p>Polska: <a href="https://labeling.csl.com/SMPC/PL/Alburex/PL/Alburex-20-spc.pdf">charakterystyka produktu leczniczego Alburex 20</a>, punkty 4.2, 4.4 i&nbsp;6.6 (czym wolno rozcieńczyć, zakaz użycia wody). Piszemy o&nbsp;niej krótko, własnymi słowami. Innych leków z&nbsp;albuminą nie sprawdzaliśmy.</p>
+    <p>Nasze wnioski, a&nbsp;nie treść alertu: pytanie z&nbsp;pierwszego kroku, czytanie nazwy płynu na głos, rady przy trzech sytuacjach, uwaga o&nbsp;lekach w&nbsp;proszku, wszystkie rady z&nbsp;czerwonej ramki (także zatrzymanie wlewu, zostawienie wkłucia bez płukania zestawu oraz to, kogo i&nbsp;kiedy wezwać), całe ćwiczenie, sytuacje w&nbsp;teście i&nbsp;prośby na karcie.</p>
+    <p>Źródło: CDC, amerykańska agencja zdrowia publicznego. Oryginał jest dostępny za darmo na stronie <a href="https://www.cdc.gov/">cdc.gov</a> i&nbsp;<a href="https://www.cdc.gov/other/agencymaterials.html">wolno z&nbsp;niego korzystać</a>. Nie oznacza to, że CDC, amerykański resort zdrowia (HHS) lub rząd USA popiera lub poleca tę lekcję. To nieoficjalne polskie opracowanie przygotowane z&nbsp;pomocą AI. CDC go nie zatwierdziło.</p>
+    <p>Lekcja jest wersją próbną: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić farmaceuta szpitalny oraz nefrolog lub anestezjolog. Nie zastępuje procedur szpitala ani decyzji lekarza.</p>
+    <p>Podpowiedzi „kogo zapytać” i&nbsp;tekst na odprawę to nasza propozycja. Dopasujcie je do swojego szpitala.</p>
+  </div>
+</dialog>
+<dialog id="ono" aria-labelledby="hno"><div class="gora"><h2 id="hno">Zacząć od nowa?</h2><button data-zamknij aria-label="Zamknij"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p>Znikną odpowiedzi, wynik testu i&nbsp;lista z&nbsp;tej lekcji, a&nbsp;lekcja przestanie się liczyć jako zrobiona. Postęp w&nbsp;innych lekcjach zostanie.</p>
+  <div class="dal"><button class="go" id="nowa">Wyczyść i&nbsp;zacznij</button></div>
+</dialog>
+
+<!-- Karta A4 na tablicę. Widać ją tylko na wydruku. -->
+<div id="karta" data-kto="farmaceuta szpitalny oraz nefrolog lub anestezjolog" data-zat=""></div>
+</main>
+<script>
+{
+// ===== Treść tej lekcji =====
+const INFO={nr:'131',lista:'Czym rozcieńczamy leki: do wyjaśnienia u nas',tak:'Na wszystkie pytania odpowiedź brzmi „tak”. Sprawdźcie to teraz: niech ktoś weźmie z blatu trzy przezroczyste płyny i przeczyta na głos ich nazwy. Potem znajdźcie w charakterystyce jednego leku, czym wolno go rozcieńczyć.',karta:'Karta do miejsca, w którym przygotowujemy i podajemy leki',
+odprawa:`W USA w 1998 roku albuminę rozcieńczono jałową wodą zamiast soli 0,9%. Krwinki pękały. Osocze i mocz zrobiły się czerwonawe, a pacjent niczego nie zgłaszał. Osiem godzin po zabiegu miał wstrząs. Zmarł.
+
+Prosimy o pięć rzeczy:
+1. Zanim połączymy lek z płynem, czytamy na głos nazwę płynu. Woda do wstrzykiwań i sól 0,9% wyglądają tak samo.
+2. W charakterystyce leku sprawdzamy, czym wolno go rozcieńczyć. Albuminy nigdy wodą, ale wiele proszków właśnie wodą.
+3. Na worku piszemy lek i płyn. Nie wiemy, jaki to płyn? Nie podłączamy i pytamy.
+4. Czerwonawy mocz w czasie wlewu albo czerwonawy płyn w drenach aparatu? Zatrzymujemy wlew i od razu wołamy lekarza, choć pacjent czuje się dobrze. Wkłucie zostaje, zestawu nie płuczemy, worek zachowujemy. Dializa lub wymiana osocza? Od razu mówimy osobie, która obsługuje aparat. Sami nie rozłączamy i nie zwracamy krwi.
+5. Obserwujemy dalej, także na następnej zmianie. Lekarz nie może przyjść od razu albo ciśnienie spada, tętno przyspiesza, pacjent jest splątany, senny lub krwawi? Także zespół wczesnego reagowania lub anestezjolog. Oni też nie mogą albo pacjent mdleje, trudno go obudzić, sinieje, ma drgawki, silną duszność lub bardzo niskie ciśnienie? Zespół resuscytacyjny, a gdy go nie ma, 112. Nie reaguje i nie oddycha prawidłowo? Także resuscytacja.
+
+Gdzie u nas sprawdzamy, czym rozcieńczyć lek?`};
+const QS=[
+ {o:[['Rozcieńczam jałową wodą, skoro tak podaje książka',0,'Książka też może się mylić.','W pięciu z dziesięciu amerykańskich przypadków farmaceuci korzystali z podręcznika, w którym instrukcja była błędna.'],
+     ['Sprawdzam w charakterystyce tego leku, czym wolno go rozcieńczyć',1,'Tak.','Charakterystyka pisze o tym konkretnym leku. Przy albuminie zabrania wody. Zanim dolejesz płyn, przeczytaj jeszcze na głos jego nazwę.'],
+     ['Pytam kogoś z długim stażem i robię tak, jak powie',0,'Dobrze, że pytasz, ale to za mało.','Ta osoba może pamiętać zdanie z tej samej książki. Otwórzcie razem charakterystykę leku.']]},
+ {q:'Jesteś przy pacjencie w czasie wymiany osocza. Płyn w drenie aparatu robi się czerwonawy. Pacjent rozwiązuje krzyżówkę i mówi, że czuje się świetnie. Co robisz?',
+  o:[['Mierzę ciśnienie. Jeśli jest dobre, zabieg trwa dalej',0,'Dobre ciśnienie niczego jeszcze nie wyklucza.','W opisanym przypadku wstrząs przyszedł dopiero po ośmiu godzinach. Zabieg trzeba zatrzymać od razu.'],
+     ['Proszę, żeby zwolnić zabieg, i zaglądam co kilka minut',0,'To nie wystarczy.','Jeśli w worku jest zły płyn, nadal trafia do krwi, tylko wolniej.'],
+     ['Od razu mówię osobie przy aparacie i wołam lekarza',1,'Tak.','Zabieg zatrzymuje osoba, która obsługuje aparat. Na własną rękę nie rozłączaj pacjenta i nie zwracaj krwi. Obie osoby opisane w raporcie też nie miały dolegliwości.']]},
+ {q:'Lek jest w proszku. Jego charakterystyka każe go rozpuścić w wodzie do wstrzykiwań. Obok stoi sól 0,9%. Co bierzesz?',
+  o:[['Wodę do wstrzykiwań, bo tak podaje charakterystyka',1,'Tak.','Zakaz z tej lekcji dotyczy albuminy. Sprawdź jeszcze, czy ten lek trzeba potem rozcieńczyć przed wlewem i jakim płynem.'],
+     ['Sól 0,9%, bo woda niszczy krwinki',0,'To rozsądna obawa, ale o płynie decyduje charakterystyka leku.','Nie każdy lek można rozpuścić w soli. Masz wątpliwość? Zadzwoń do apteki.'],
+     ['Sól albo wodę, przy tak małej ilości to bez różnicy',0,'Różnica może być duża.','Dla każdego leku płyn jest ustalony. Znajdziesz go w charakterystyce.']]},
+ {q:'Wlew zatrzymano, bo mocz zrobił się czerwonawy. Cztery godziny później hematokryt jest taki sam jak przedtem, a pacjent czuje się dobrze. Kończysz dyżur. Co robisz?',
+  o:[['Mówię następnej zmianie, że sprawa jest zamknięta',0,'Na to jest za wcześnie.','W opisanym przypadku hematokryt przez pierwsze cztery godziny też się nie zmienił, a osiem godzin po zabiegu przyszedł wstrząs.'],
+     ['Przekazuję, co się stało, i proszę o dalszą obserwację',1,'Tak.','Powiedz też, gdzie jest zachowany worek i przy jakich objawach od razu wzywać pomoc. Jak długo obserwować, ustala lekarz.'],
+     ['Proszę pacjenta, żeby zadzwonił, gdy poczuje się gorzej',0,'To za mało.','Pacjent może nic nie czuć albo nie zdążyć zadzwonić. Ktoś z zespołu musi do niego zaglądać i mierzyć ciśnienie.']]}];
+const AP='farmaceuta szpitalny',KO='pielęgniarka oddziałowa lub pielęgniarz oddziałowy',OR='lekarz kierujący oddziałem';
+const CH=[['Czy przy blacie da się od razu sprawdzić, czym wolno rozcieńczyć każdy lek, którego używamy?',AP],['Czy nasza ściąga o rozcieńczaniu powstała z aktualnych charakterystyk i ma datę?',AP],['Czy woda do wstrzykiwań stoi u nas osobno, z dala od soli 0,9% i glukozy?',KO],['Czy na przygotowanym worku zawsze piszemy, jakim płynem rozcieńczono lek?',KO],['Gdy brakuje gotowego leku, czy ktoś ustala z apteką, jak przygotować zamiennik?',AP],['Czy każda osoba na dyżurze wie, co zrobić, gdy w czasie wlewu mocz robi się czerwonawy?',OR]];
+
+// Ćwiczenie. f: 0 trzy płyny, 1 blat, 2 sytuacje. p: wybrany płyn (wo, so, gl), q: płyny już obejrzane; ksi, glo, ety, dru = zmiany przy blacie; n = numer, o = odpowiedź. Rysunki są w nowy/rysunki/131.js
+const PL={wo:'Woda do wstrzykiwań',so:'Sól 0,9%',gl:'Glukoza 5%'};
+const ZM=['ksi','glo','ety','dru'],ile=s=>ZM.filter(z=>s[z]).length,stop=s=>!!(s.ksi&&(s.glo||s.dru)),gotowe=s=>!!(s.ksi&&s.glo);
+const widac=s=>s.q.includes('wo')&&s.q.length>1;
+const RP=[
+ ['Antybiotyk jest w proszku. Charakterystyka każe go rozpuścić w wodzie do wstrzykiwań. Na blacie stoją woda i sól.',['Biorę sól, bo woda niszczy krwinki','Biorę wodę, bo tak podaje charakterystyka tego leku'],1,['Przy albuminie to prawda. Ten lek ma jednak inną instrukcję i to jej trzeba się trzymać.','Dobrze. Zakaz wody dotyczył albuminy, a tu woda jest właściwa. Sprawdź jeszcze, czym rozcieńczyć lek przed wlewem.'],['zgodnie z charakterystyką','nie ten płyn']],
+ ['Trwa wlew albuminy. Mocz w worku robi się czerwonawy. Pacjent mówi: „Czuję się dobrze”.',['Zatrzymuję wlew i od razu wołam lekarza','Obserwuję, bo nic go nie boli'],0,['Dobrze. Worek z etykietą zostaje, a pacjenta obserwujecie dalej, także na następnej zmianie.','Obie osoby opisane w raporcie też nie miały dolegliwości. Jedna z nich osiem godzin później była we wstrząsie.'],['wlew zatrzymany','wlew leci dalej']],
+ ['Dostajesz worek podpisany tylko „albumina 5%”. Nikt nie napisał, czym ją rozcieńczono.',['Podłączam, płyn jest przejrzysty i wygląda dobrze','Pytam, czym ją rozcieńczono. Do tego czasu nie podłączam'],1,['Woda i sól wyglądają w worku tak samo. Zanim podłączysz, zapytaj, czego użyto.','Dobrze. Nikt nie wie albo to była woda? Nie podłączaj i zadzwoń do apteki lub lekarza. Poproś też o nazwę płynu na etykiecie.'],['najpierw pytanie','a jeśli to woda?']]];
+const sim={start:()=>({f:0,p:'',q:[],ksi:0,glo:0,ety:0,dru:0,n:0,o:null}),
+act(s,t){
+ if(s.f===0){if(PL[t]){s.p=t;if(!s.q.includes(t))s.q=[...s.q,t]}else if(t==='dal'&&widac(s))s.f=1}
+ else if(s.f===1){if(ZM.includes(t))s[t]=s[t]?0:1;else if(t==='dal'&&gotowe(s)){s.f=2;s.n=0;s.o=null}}
+ else{const ok=s.o===RP[s.n][2];if((t==='o0'||t==='o1')&&s.o===null)s.o=+t[1];else if(t==='cof'&&s.o!==null&&!ok)s.o=null;else if(t==='nast'&&ok&&s.n<2){s.n++;s.o=null}}},
+draw(s){
+ const f=s.f,p=s.p,R=RP[f===2?s.n:0],dob=s.o===R[2],n=ile(s),z=p==='wo';
+ [...$('fazy').children].forEach((e,i)=>{e.classList.toggle('on',i<=f);i===f?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ const w=(i,a,t,q='')=>{$('l'+i).textContent=a;$('r'+i).textContent=t;$('r'+i).className=q};
+ const B=(t,x,a='')=>`<button data-t="${t}"${a}>${x}</button>`,GO=(t,x)=>`<button class="go" data-t="${t}">${x}</button>`;
+ const pokaz=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+ const zmiany=(Z,z)=>pokaz('ctl',Object.entries(Z).map(([n,[a,x,q]])=>`<button data-t="${n}" aria-pressed="${!!z[n]}">${a}<span>${z[n]?q:x}</span></button>`).join(''));
+ $('tyt').textContent=f===0?!p?'Czym rozcieńczysz albuminę?':z?'Krwinki pękają':'Krwinki są całe':f===1?stop(s)?'Do albuminy trafia sól':'Ktoś bierze wodę zamiast soli':['Lek w proszku','„Czuję się dobrze”','Worek bez nazwy płynu'][s.n];
+ $('opis').textContent=f===0?!p?'Zabrakło gotowej albuminy 5%. Rozcieńczasz mocniejszą. Na blacie stoją trzy przezroczyste płyny. Weź jeden i zobacz, co stanie się z krwinkami.':'Płyn: '+PL[p].toLowerCase()+'. Pod lupą widać krwinki po zmieszaniu z tak przygotowaną albuminą.'
+  :f===1?'Na początku jest tu stara książka z błędną instrukcją. Zmień to miejsce tak, żeby woda nie trafiła do pacjenta.':R[0];
+ if(f===0){w(1,'Krwinki',!p?'?':z?'pękają':'całe',!p?'':z?'b':'g');w(2,'Osocze w drenie',!p?'?':z?'czerwonawe':'żółtawe',!p?'':z?'b':'g')}
+ else if(f===1){w(1,'Zmiany',n+' z 4',n===4?'g':n?'':'b');w(2,'Woda',stop(s)?'zostaje na blacie':'trafi do pacjenta',stop(s)?'g':'b')}
+ else{w(1,'Sytuacja',s.n+1+' z 3');w(2,'Twoja decyzja',s.o===null?'?':dob?'dobra':'do zmiany',s.o===null?'':dob?'g':'b')}
+ $('kom').textContent=f===0?!p?'Z daleka nie da się ich odróżnić. Trzeba przeczytać napis.':z?'Woda wnika do krwinek, a one puchną i pękają. Czerwony barwnik trafia do osocza, a potem do moczu. Pacjent może nic nie czuć.'+(widac(s)?'':' Zobacz, co zrobi inny płyn.'):(p==='so'?'W soli 0,9% krwinki zachowują kształt.':'W glukozie 5% też są całe. Polska charakterystyka dopuszcza ją do albuminy. Przy innym leku może być inaczej.')+(widac(s)?'':' Zobacz jeszcze, co zrobi woda.')
+  :f===1?(!s.ksi?(s.glo||s.dru?'Na etykiecie jest „woda” i w książce też jest „woda”. Wszystko się zgadza, a lek i tak będzie zły. Zmień źródło.':s.ety?'Na worku widać już, że użyto wody. Przy łóżku ktoś może to wychwycić, ale błąd powstał wcześniej.':'Książka podaje wodę, płyny wyglądają tak samo i nikt nie czyta etykiety.')
+   :!s.glo?(s.dru?'Druga osoba zauważyła wodę. W nocy może jej jednak nie być. Czytaj nazwę na głos także wtedy, gdy pracujesz w pojedynkę.':'Kartka mówi, że wody użyć nie wolno. Nikt jednak nie przeczytał, co jest w butelce.')
+   :!s.ety?'Czytasz „woda”, patrzysz na kartkę i odstawiasz butelkę. Dopisz jeszcze płyn na etykiecie worka, żeby wiedzieli o nim też przy łóżku.':!s.dru?'Woda zostaje na blacie, a na worku widać lek i płyn. Gdy jest ktoś obok, poproś, żeby też sprawdził.':'Kartka, głos, etykieta i druga osoba. Woda zostaje na blacie, a do albuminy trafia sól.')
+  :s.o===null?'Co robisz?':R[3][s.o]+(dob&&s.n===2?' To koniec ćwiczenia.':'');
+ pokaz('wyb',f===0?Object.keys(PL).map(t=>B(t,PL[t],` aria-pressed="${p===t}"`)).join(''):f===2&&s.o===null?R[1].map((x,j)=>B('o'+j,x)).join(''):'');
+ if(f===1)zmiany({ksi:['Skąd wiemy, czym rozcieńczyć','ze starej książki','z charakterystyki leku'],glo:['Nazwa płynu','nikt jej nie czyta','czytana na głos'],ety:['Etykieta gotowego worka','sam lek','lek i płyn'],dru:['Druga osoba','nie ma jej','sprawdza płyn']},s);else pokaz('ctl','');
+ pokaz('dalej',f===0?(widac(s)?GO('dal','Urządź blat bezpieczniej'):''):f===1?(gotowe(s)?GO('dal','Przejdź do trzech sytuacji'):''):s.o===null?'':!dob?GO('cof','Wybierz inną odpowiedź'):s.n<2?GO('nast','Następna sytuacja'):'');
+ $('reset').hidden=!f&&!p}};
+
+{const G=(a,b,k=0)=>`url(#~g${a.slice(1)}${b.slice(1)}${k})`;
+const BL=(a,o=90)=>`url(#~r${a.slice(1)}_${o})`;
+const scena=(P,w,h,opis,x,{tlo=['#fff4e8','#ffd9c4'],blask=[w*.3,h*.4,h*.55],podl}={})=>{const t=`<rect width="${w}" height="${h}" fill="${G(tlo[0],tlo[1],1)}"/>${blask?`<circle cx="${blask[0]}" cy="${blask[1]}" r="${blask[2]}" fill="${BL('#ffffff',90)}"/>`:''}${podl?`<path d="M0 ${podl[0]}Q${w/2} ${podl[0]-12} ${w} ${podl[0]}V${h}H0Z" fill="${G(podl[1],podl[2])}"/>`:''}`+x,d=[...new Set([...t.matchAll(/~(g[0-9a-f]{12}\d|r[0-9a-f]{6}_\d+)/g)].map(m=>m[1]))].map(i=>i[0]==='g'?`<linearGradient id="${P}${i}" x2="${[0,.35,1][i[13]]}" y2="${[1,1,0][i[13]]}"><stop stop-color="#${i.slice(1,7)}"/><stop offset="1" stop-color="#${i.slice(7,13)}"/></linearGradient>`:`<radialGradient id="${P}${i}"><stop stop-color="#${i.slice(1,7)}" stop-opacity="${i.split('_')[1]/100}"/><stop offset="1" stop-color="#${i.slice(1,7)}" stop-opacity="0"/></radialGradient>`).join('');return `<svg viewBox="0 0 ${w} ${h}" width="${w*3}" height="${h*3}" role="img" aria-label="${opis}"><defs>${d}</defs>${t.replaceAll('#~','#'+P).replaceAll('"~','"'+P)}</svg>`};
+const wst=(x,y,s,t,r=0)=>`<g transform="translate(${x} ${y})${r?` rotate(${r})`:''}${s!==1?` scale(${s})`:''}">${t}</g>`;
+const nap=(x,y,t,s=17,f='#0f2438',a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" style="font-size:${s}px">${t}</text>`;
+const cien=(x,y,rx,ry=rx*.15,o=.15)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#3b1730" opacity="${o}"/>`;
+const znak=(x,y,ok,r=13)=>`<circle cx="${x}" cy="${y}" r="${r+3}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${r}" fill="${ok?'#00807a':'#c22f3d'}"/><path d="${ok?`M${x-6} ${y+.5}l4 4.500 8-9`:`M${x-4.5} ${y-4.5}l9 9M${x+4.5} ${y-4.5}l-9 9`}" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+const pigula=(x,y,t,f='#00706c',w=t.length*9.2+34)=>`<rect x="${x-w/2}" y="${y-19}" width="${w}" height="38" rx="19" fill="${f}"/>${nap(x,y+6,t,17,'#fff')}`;
+const strzalka=(d,c='#00807a',id='s')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 11"/>`;
+const SK={j:'#f6c6a0',s:'#e0a97e',c:'#a9714d',b:'#efcfba',z:'#dcd0cf'};
+const twarz=(oc='o',us='n',k='#5a3340',pol=.4)=>`<g fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round">${oc==='z'?'<path d="M-15 3q4 4 8 0M7 3q4 4 8 0"/>':`<circle cx="-11" cy="2" r="2.900" fill="${k}" stroke="none"/><circle cx="11" cy="2" r="2.900" fill="${k}" stroke="none"/>`}${us==='o'?'<ellipse cy="15" rx="6" ry="5" fill="#a5525f" stroke="none"/>':`<path d="${{n:'M-5 15H5',u:'M-7 12Q0 19 7 12',s:'M-7 17Q0 11 7 17'}[us]}"/>`}</g><circle cx="-18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/><circle cx="18" cy="11" r="5.500" fill="#f0606c" opacity="${pol}"/>`;
+const WL={kr:'M-31-1Q-35-37 0-37Q35-37 31-1Q25-18 9-20Q-11-15-21-15Q-28-11-31-1Z',pr:'M-31 0Q-36-38 2-37Q35-36 31 0Q27-14 20-18Q0-10-22-18Q-28-12-31 0Z',ly:'M-31 4Q-34-8-29-14Q-28-4-27 4ZM31 4Q34-8 29-14Q28-4 27 4Z'};
+const glowa=(sk,wl,fr,tw)=>`<circle cx="-30" cy="4" r="6" fill="${sk}"/><circle cx="30" cy="4" r="6" fill="${sk}"/>${fr==='kok'?`<circle cx="4" cy="-39" r="13" fill="${wl}"/>`:''}<circle r="31" fill="${sk}"/><ellipse cx="-8" cy="-10" rx="20" ry="16" fill="#fff" opacity=".13"/><path d="${WL[fr]||WL.kr}" fill="${wl}"/>${tw}`;
+const buzia=({sk=SK.j,wl='#6b3b34',fr='kr',oc,us,pol,ms,ma,wa,cz}={})=>glowa(sk,wl,fr,twarz(oc,ms||ma?'n':us,undefined,pol))+(cz?'<path d="M-33-6Q-36-42 0-42Q36-42 33-6Q0-22-33-6Z" fill="#8fd0d6"/><path d="M-33-6Q0-22 33-6" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>':'')+(ms?'<path d="M-24 7Q0 1 24 7L20 24Q0 34-20 24Z" fill="#d9eff5"/><path d="M-24 8L-30 3M24 8L30 3M-15 14H15M-14 20H14" stroke="#a9d3df" stroke-width="2.200" stroke-linecap="round"/>':'')+(ma?'<path d="M-30 6Q0-2 30 6" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M-15 6Q0-6 15 6L17 20Q0 32-17 20Z" fill="#dff4f7" opacity=".9"/><path d="M-10 9Q-2 1 7 5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>':'')+(wa?'<path d="M-30 5Q-14 12-4 9M30 5Q14 12 4 9" fill="none" stroke="#9fd9e2" stroke-width="3.500" stroke-linecap="round"/>':'');
+const osoba=(x,y,s,o={})=>{const {sk=SK.j,wl='#6b3b34',fr='kr',ub='#5aa9c9',le}=o;return wst(x,y,s,`${fr==='dl'?`<path d="M-34 0Q-38-39 0-39Q38-39 34 0L37 38Q0 54-37 38Z" fill="${wl}"/>`:''}<path d="M-58 200L-56 108Q-58 52-18 43H18Q58 52 56 108L58 200Z" fill="${le?'#fff':ub}"/><path d="M-11 20H11V44Q0 56-11 44Z" fill="${sk}"/><path d="M-11 30Q0 40 11 30V36Q0 46-11 36Z" fill="#8a3b3b" opacity=".16"/>${le?`<path d="M-18 43L-4 76L-10 200H10L4 76L18 43L8 49Q0 56-8 49Z" fill="${ub}"/><path d="M-20 45Q-26 78-8 84M20 45Q27 70 16 82" fill="none" stroke="#33495c" stroke-width="4" stroke-linecap="round"/><circle cx="15" cy="87" r="6" fill="#33495c"/>`:''}${buzia(o)}`)};
+const lozko=(x,y,s,o={})=>{const {ko=['#5fb3b8','#2f7f93'],pot,brzuch=0}=o;return wst(x,y,s,`${cien(176,2,172,9,.16)}<path d="M34-24V-4M318-24V-4" stroke="#b9c6d2" stroke-width="8" stroke-linecap="round"/><circle cx="34" cy="0" r="7" fill="#5b6b7c"/><circle cx="318" cy="0" r="7" fill="#5b6b7c"/><rect x="0" y="-128" width="13" height="108" rx="6.500" fill="#fff"/><rect x="336" y="-94" width="13" height="74" rx="6.500" fill="#fff"/><rect x="6" y="-50" width="338" height="27" rx="12" fill="${G('#ffffff','#dfe9f1')}"/><g transform="rotate(-9 52 -78)"><rect x="14" y="-100" width="82" height="46" rx="20" fill="#fff"/></g>${wst(64,-92,.8,buzia(o)+(pot?'<path d="M-26-22q-6 9 0 11q6-2 0-11ZM29-16q-5 8 0 10q5-2 0-10Z" fill="#7cc3e6"/>':''),-7)}<path d="M80-38Q74-70 104-76Q152-80 184-${90+brzuch}Q206-${100+brzuch*2} 232-${92+brzuch}Q262-82 278-74Q302-68 326-66Q340-62 340-48Q340-36 330-36H92Q82-36 80-38Z" fill="${G(ko[0],ko[1],1)}"/><path d="M104-76Q94-70 94-56Q142-58 178-72Q172-82 168-84Q146-79 104-76Z" fill="#fff" opacity=".85"/><path d="M196-${84+brzuch*1.6}Q214-${92+brzuch*1.6} 234-82M280-56Q302-58 320-52" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".25"/>`)};
+const stojak=(x,y1,y2,haki=[])=>{const a=Math.min(x,...haki),b=Math.max(x,...haki);return `${cien(x,y2+8,52,8,.18)}<path d="M${x-35} ${y2+8}Q${x} ${y2-14} ${x+35} ${y2+8}" fill="none" stroke="#a9b8c6" stroke-width="9" stroke-linecap="round"/><circle cx="${x-35}" cy="${y2+10}" r="7" fill="#5b6b7c"/><circle cx="${x+35}" cy="${y2+10}" r="7" fill="#5b6b7c"/><rect x="${x-4}" y="${y1}" width="8" height="${y2-y1}" rx="4" fill="${G('#f4f7fa','#a9b8c6',2)}"/>${haki.length?`<path d="M${a} ${y1+12}V${y1+10}Q${a} ${y1+4} ${a+6} ${y1+4}H${b-6}Q${b} ${y1+4} ${b} ${y1+10}V${y1+12}" fill="none" stroke="#b9c6d2" stroke-width="7" stroke-linecap="round"/>`:''}`};
+const worek=(x,y,s=1,{ety='',ek='#ffffff',pl=['#cfeafa','#8fc6e8'],ile=.8}={})=>{const t=20+118*(1-ile);return wst(x,y,s,`<path d="M0 0v16" stroke="#9fb0bd" stroke-width="4" stroke-linecap="round"/><rect x="-33" y="17" width="76" height="126" rx="20" fill="#3b1730" opacity=".1"/><path d="M-37 32q0-18 18-18h38q18 0 18 18v84q0 18-14 23l-13 5h-20l-13-5q-14-5-14-23Z" fill="${G('#ffffff','#e3f1fa')}"/>${ile>.12?`<path d="M-37 ${Math.max(32,t)}q18-7 37 0t37 0V116q0 18-14 23l-13 5h-20l-13-5q-14-5-14-23Z" fill="${G(pl[0],pl[1])}"/>`:''}<rect x="-10" y="21" width="20" height="7" rx="3.500" fill="#8fb9d2" opacity=".7"/><path d="M-28 34V106" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".75"/>${ety?`<rect x="${-Math.max(37,ety.length*5+8)}" y="64" width="${Math.max(74,ety.length*10+16)}" height="38" rx="11" fill="${ek}"/>${nap(0,89,ety,16,ek==='#ffffff'?'#0f2438':'#fff')}`:'<rect x="-22" y="64" width="46" height="42" rx="7" fill="#fff" opacity=".95"/><path d="M-14 74h29M-14 82h22M-14 90h27M-14 98h15" stroke="#9db0c0" stroke-width="3" stroke-linecap="round"/>'}<rect x="-5" y="142" width="10" height="13" rx="3" fill="#7fa9c4"/><rect x="-8" y="154" width="16" height="28" rx="7" fill="#fff" opacity=".9"/><path d="M-8 170h16v5a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7Z" fill="${pl[1]}"/>`)};
+const linia=(d,c='#4aa3d2',rusza=1)=>`<path d="${d}" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path${rusza?' class="plyn"':''} d="${d}" fill="none" stroke="${c}" stroke-width="3.500" stroke-dasharray="9 9" stroke-linejoin="round"/>`;
+const fiolka=(x,y,s=1,{ek='#ffffff',ety='',ka='#5b8fd0',pl='#cfe6f5'}={})=>wst(x,y,s,`${cien(0,50,34,5,.18)}<rect x="-17" y="-52" width="34" height="18" rx="6" fill="${ka}"/><rect x="-13" y="-36" width="26" height="12" fill="#e8eff5"/><path d="M-15-26H15Q32-20 32-4V38Q32 50 20 50H-20Q-32 50-32 38V-4Q-32-20-15-26Z" fill="${G('#ffffff',pl,1)}"/><path d="M-25-8V40" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".6"/><rect x="-32" y="-6" width="64" height="38" fill="${ek}"/>${ety?nap(0,18,ety,14):'<path d="M-20 5H20M-20 14H10M-20 23H15" stroke="#0f2438" stroke-width="3" stroke-linecap="round" opacity=".3"/>'}`);
+const butelka=(x,y,s=1,{ko=['#d98a4e','#a8552e'],ek='#ffffff',ety='',e2='',ka='#f4f7fa',pompka=0}={})=>wst(x,y,s,`${cien(0,72,42,6,.18)}${pompka?'<path d="M0-72V-92H-26V-84" fill="none" stroke="#c3d2de" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>':''}<rect x="-19" y="-78" width="38" height="24" rx="7" fill="${ka}"/><path d="M-16-56H16V-44Q38-36 38-14V56Q38 72 22 72H-22Q-38 72-38 56V-14Q-38-36-16-44Z" fill="${G(ko[0],ko[1],1)}"/><rect x="-38" y="-14" width="76" height="62" fill="${ek}"/>${ety?nap(0,e2?12:23,ety,16)+(e2?nap(0,33,e2,14.5,'#3a5063'):''):'<path d="M-24 2H24M-24 14H12M-24 26H18" stroke="#0f2438" stroke-width="3.500" stroke-linecap="round" opacity=".3"/>'}<path d="M-29-20V58" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".35"/>`);
+const kartka=(x,y,w,h,t='',{tyt='',kat=0,klips=0}={})=>`<g${kat?` transform="rotate(${kat} ${x+w/2} ${y+h/2})"`:''}><rect x="${x+3}" y="${y+6}" width="${w}" height="${h}" rx="12" fill="#3b1730" opacity=".13"/>${klips?`<rect x="${x-9}" y="${y-9}" width="${w+18}" height="${h+18}" rx="16" fill="${G('#c98f5c','#a56a3c')}"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${klips?6:12}" fill="#fff"/>${klips?`<rect x="${x+w/2-26}" y="${y-18}" width="52" height="18" rx="7" fill="#8fa1b3"/>`:''}${tyt?`${nap(x+16,y+28,tyt,16.5,'#0f2438','start')}<path d="M${x+16} ${y+39}H${x+w-16}" stroke="#dbe3ec" stroke-width="3" stroke-linecap="round"/>`:''}${t}</g>`;
+const lupa=(x,y,r,t,id='l')=>`<clipPath id="~${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath><path d="M${x+r*.72} ${y+r*.72}L${x+r*1.25} ${y+r*1.25}" stroke="#5b6b7c" stroke-width="${r*.2}" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="${r+8}" fill="#fff"/><g clip-path="url(#~${id})">${t}</g><path d="M${x-r*.66} ${y-r*.36}Q${x-r*.5} ${y-r*.7} ${x-r*.14} ${y-r*.78}" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/>`;
+const stol=(x,y,w,c=['#ffffff','#d5e0ea'],nogi=46)=>`${nogi?`<path d="M${x+22} ${y+14}V${y+nogi}M${x+w-22} ${y+14}V${y+nogi}" stroke="#b9c6d2" stroke-width="9" stroke-linecap="round"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="17" rx="8.500" fill="${G(c[0],c[1])}"/>`;
+const dzwoni=(x,y,s,o={})=>osoba(x,y,s,o)+wst(x,y,s,`<path d="M38 72L61 98L44 23" fill="none" stroke="#3b1730" stroke-width="29" stroke-linecap="round" stroke-linejoin="round" opacity=".06"/><path d="M38 72L61 98L44 23" fill="none" stroke="${o.le?'#fff':o.ub||'#5aa9c9'}" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><rect x="25" y="-18" width="17" height="38" rx="6" fill="#1b2440" transform="rotate(10 33 1)"/><circle cx="41" cy="10" r="11.500" fill="${o.sk||SK.j}"/>`);
+const chmura=(x,y,w,l,ox=60)=>{const h=l.length*23+24;return `<path d="M${x+ox-12} ${y+h-4}L${x+ox-6} ${y+h+20}L${x+ox+16} ${y+h-4}Z" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="22" fill="#fff"/>${l.map((t,i)=>nap(x+w/2,y+29+i*23,t,17)).join('')}`};
+const grot=(x,y,r,c,s=1)=>`<path d="M-8-8L2 0L-8 8" transform="translate(${x} ${y}) rotate(${r}) scale(${s})" fill="none" stroke="${c}" stroke-width="6.500" stroke-linecap="round" stroke-linejoin="round"/>`;
+// Lekcja 131: pacjent, u którego mocz i płyn w drenie są czerwonawe, krwinki pod lupą w trzech płynach, blat do przygotowania leków i trzy sytuacje. Stan i teksty (PL, RP, stop) pochodzą z treści lekcji.
+{const DO='#00706c',ZLE='#b8263c',CZ=['#f3a3a6','#d1505f'],ZO=['#f7e7a8','#e6c65c'],TLO={tlo:['#f1fbfa','#b9e0de'],podl:[290,'#8cc7c4','#5a9fa0']};
+// przezroczysta butelka z płynem: wszystkie są takie same, różni je tylko napis (l1, l2)
+const plyn=(x,y,s,l1,l2='')=>wst(x,y,s,`${cien(0,78,50,6,.2)}<rect x="-20" y="-82" width="40" height="22" rx="7" fill="#7d93a8"/><path d="M-15-62H15V-52Q50-46 50-22V62Q50 78 34 78H-34Q-50 78-50 62V-22Q-50-46-15-52Z" fill="${G('#ffffff','#d3e9f4',1)}"/><path d="M-50-14H50V62Q50 78 34 78H-34Q-50 78-50 62Z" fill="#a8d7ec" opacity=".45"/><rect x="-50" y="-10" width="100" height="58" fill="#ffffff"/><path d="M-50-10H50M-50 48H50" stroke="#c3d6e2" stroke-width="2"/>${nap(0,l2?14:25,l1,l2?16:18)}${l2?nap(0,35,l2,16):''}<path d="M-41-26V-16M-41 54V62" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`);
+const NA={wo:['woda do','wstrzykiwań'],so:['sól 0,9%'],gl:['glukoza','5%']};
+// krwinka: cała, spuchnięta (r większe) albo pęknięta
+const krw=(x,y,r=24,kat=0)=>wst(x,y,1,`<ellipse cx="2" cy="4" rx="${r}" ry="${r*.8}" fill="#7a1f2e" opacity=".16"/><ellipse rx="${r}" ry="${r*.8}" fill="${G('#f58d8f','#d44a58',1)}"/><ellipse rx="${r*.46}" ry="${r*.34}" fill="#b93a49" opacity=".4"/><path d="M${-r*.62} ${-r*.3}Q${-r*.35} ${-r*.62} ${r*.05} ${-r*.62}" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/>`,kat);
+const puch=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${G('#fbb9b6','#ec8088',1)}"/><path d="M${x-r*.6} ${y-r*.35}Q${x-r*.35} ${y-r*.68} ${x+r*.05} ${y-r*.7}" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75"/>`;
+const pek=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r*1.5}" fill="${BL('#d1505f',60)}"/><path d="M${x+r*.35} ${y-r*.9}A${r} ${r} 0 1 0 ${x+r*.95} ${y-r*.2}" fill="none" stroke="#e58a90" stroke-width="7" stroke-linecap="round"/>${[[.7,-.95,6],[1.15,-.75,5],[1.05,-1.2,4]].map(([a,b,c])=>`<circle cx="${x+a*r}" cy="${y+b*r}" r="${c}" fill="#d1505f"/>`).join('')}`;
+const wejdz=(x,y,k)=>`<path d="M-20 0H-3M-10-7L-2 0L-10 7" transform="translate(${x} ${y}) rotate(${k})" fill="none" stroke="#2f7fae" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+const pole=(p,x,y)=>p==='wo'?`<rect x="${x-120}" y="${y-120}" width="240" height="240" fill="${G('#fbe3e0','#f3bfc0')}"/>${pek(x+38,y+36,27)}${puch(x-22,y-18,35)}${wejdz(x-62,y-22,6)}${wejdz(x-26,y-58,86)}${wejdz(x-38,y+24,-62)}${pek(x+44,y-44,17)}`
+:`<rect x="${x-120}" y="${y-120}" width="240" height="240" fill="${G('#fffbe8','#f6e8b4')}"/>${(p==='so'?[[-40,-34,25,-12],[34,-22,24,16],[-14,30,26,4],[52,42,20,-20]]:[[-46,8,25,14],[8,-46,24,-8],[20,22,26,20],[62,-14,19,0],[-22,60,20,-14]]).map(([a,b,r,k])=>krw(x+a,y+b,r,k)).join('')}`;
+const dren=(d,z,w=15)=>`<path d="${d}" fill="none" stroke="#3b1730" stroke-width="${w+7}" stroke-linecap="round" opacity=".1" transform="translate(2 4)"/><path d="${d}" fill="none" stroke="#ffffff" stroke-width="${w+7}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${z?'#d1505f':'#ecd27a'}" stroke-width="${w}" stroke-linecap="round"/><path class="plyn" d="${d}" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="7 11" stroke-linecap="round" opacity=".55"/>`;
+// worek na mocz, wisi na haku w (x,y)
+const mocz=(x,y,s,z)=>wst(x,y,s,`<path d="M-18 0V14M18 0V14" stroke="#8fa1b3" stroke-width="5" stroke-linecap="round"/><rect x="-37" y="13" width="80" height="100" rx="16" fill="#3b1730" opacity=".12"/><rect x="-40" y="9" width="80" height="100" rx="16" fill="${G('#ffffff','#e6eff4')}"/><path d="M-34 ${z?42:52}H34V92Q34 103 23 103H-23Q-34 103-34 92Z" fill="${z?G(CZ[0],CZ[1]):G(ZO[0],ZO[1])}"/><path d="M12 34H26M18 50H26M12 66H26M18 82H26" stroke="#5b6b7c" stroke-width="3" stroke-linecap="round" opacity=".55"/>`);
+const PAC={wl:'#8b7f8c',fr:'kr',us:'u',pol:.45,ko:['#7fb6d9','#3f7fae']};
+// krok 1: łóżko, aparat do wymiany osocza (uproszczony) i czerwonawy mocz
+// po=0: przed zabiegiem, płyny są żółtawe; po=1: dalszy ciąg, pokazuje się po wyborze odpowiedzi
+const sala=(P,po)=>scena(P,400,320,'Pacjent leży w łóżku. Obok stoi aparat do wymiany osocza z workiem albuminy. '+(po?'Pacjent uśmiecha się i mówi: czuję się dobrze. Osocze w drenie i w worku przy aparacie oraz mocz w worku pod łóżkiem są czerwonawe.':'Osocze i mocz są żółtawe.'),
+`${worek(330,8,.62,{pl:ZO})}<path d="M330 0V16" stroke="#a9b8c6" stroke-width="7" stroke-linecap="round"/><path d="M330 118V136" stroke="#d9bf5c" stroke-width="5"/>
+${lozko(8,290,.78,PAC)}${cien(334,300,60,8,.2)}<rect x="284" y="130" width="98" height="164" rx="22" fill="${G('#ffffff','#cfdde6')}"/><rect x="296" y="142" width="74" height="38" rx="10" fill="#12263f"/><path d="M306 161h12l5-10 8 20 6-14 4 4h18" fill="none" stroke="#74e4ea" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="294" y="190" width="78" height="88" rx="14" fill="#ffffff"/><path d="M299 208Q316 202 333 208T367 208V262Q367 273 356 273H310Q299 273 299 262Z" fill="${po?G(CZ[0],CZ[1]):G(ZO[0],ZO[1])}"/><rect x="299" y="222" width="68" height="28" rx="7" fill="#ffffff"/>${nap(333,242,'osocze',16)}
+${dren('M296 214C262 206 240 232 206 236S160 232 142 234',po,9)}${mocz(214,254,.56,po)}${po?chmura(16,22,184,['„Czuję się dobrze”'],66):''}`,{...TLO,podl:[284,'#8cc7c4','#5a9fa0'],blask:[120,130,170]});
+// ćwiczenie 1: trzy butelki albo jedna butelka, lupa i dren
+const trzy=P=>scena(P,400,300,'Na blacie stoją trzy jednakowe butelki z przezroczystym płynem. Napisy: woda do wstrzykiwań, sól 0,9%, glukoza 5%. Przed nimi leży fiolka z albuminą.',
+`${stol(-10,214,420,['#ffffff','#cfe3e6'],0)}<rect x="0" y="231" width="400" height="69" fill="${G('#e3f1f2','#b5d3d6')}"/>${['wo','so','gl'].map((t,i)=>`<g data-t="${t}" style="cursor:pointer">${plyn(72+i*128,138,1.08,...NA[t])}</g>`).join('')}${fiolka(148,246,.9,{ek:'#ffe9a8',ka:'#b98a3e',pl:'#f3dd92'})}${nap(190,258,'mocna albumina',17,'#0f2438','start')}`,{...TLO,podl:null,blask:[200,110,170]});
+const podLupa=(P,p)=>{const z=p==='wo';return scena(P,400,340,`Butelka z napisem ${PL[p].toLowerCase()}. Pod lupą krwinki ${z?'puchną i pękają, a płyn wokół jest różowy. Osocze w drenie jest czerwonawe':'są całe. Osocze w drenie jest żółtawe'}.`,
+`${plyn(74,140,1.12,...NA[p])}${lupa(266,122,96,pole(p,266,122))}${dren('M-20 284C80 248 170 316 262 284S380 262 420 280',z,24)}${nap(22,254,'osocze w drenie',16.5,'#0f2438','start')}${znak(364,284,!z,15)}`,{...TLO,podl:null,blask:[260,120,190]})};
+// ćwiczenie 2: blat; zanim zmiany zadziałają, w ręku jest woda
+const ksiazka=(x,y)=>`<rect x="${x+3}" y="${y+7}" width="158" height="98" rx="10" fill="#3b1730" opacity=".14"/><rect x="${x}" y="${y}" width="158" height="100" rx="10" fill="#a8693f"/><path d="M${x+8} ${y+6}Q${x+44} ${y-4} ${x+79} ${y+8}V${y+94}Q${x+44} ${y+82} ${x+8} ${y+92}Z" fill="#fff6dd"/><path d="M${x+150} ${y+6}Q${x+114} ${y-4} ${x+79} ${y+8}V${y+94}Q${x+114} ${y+82} ${x+150} ${y+92}Z" fill="#ffefc6"/>${nap(x+43,y+40,'albu-',15.5)}${nap(x+43,y+58,'mina',15.5)}${nap(x+115,y+40,'jałowa',15.5)}${nap(x+115,y+58,'woda',15.5)}<path d="M${x+20} ${y+72}h44M${x+94} ${y+72}h42" stroke="#d9c79a" stroke-width="4" stroke-linecap="round"/>`;
+const blat=(P,s)=>{const k=stop(s),nz=k?'w soli 0,9%':'w wodzie';return scena(P,400,400,`Blat do przygotowania leków. ${s.ksi?'Na ścianie kartka: albumina, sól 0,9% lub glukoza 5%, nie woda.':'Na ścianie otwarta stara książka: albumina, jałowa woda.'} ${s.glo?'Osoba przy blacie czyta na głos nazwę płynu.':'Osoba przy blacie nie czyta etykiety.'} ${s.dru?'Druga osoba patrzy na butelkę.':'Drugiej osoby nie ma.'} W butelce jest ${k?'sól 0,9%':'woda do wstrzykiwań'}. Na gotowym worku jest napis: albumina${s.ety?', '+nz:' i nic o płynie'}.`,
+`<g data-t="ksi" style="cursor:pointer">${s.ksi?kartka(224,16,162,112,`${znak(246,72,1,8)}${nap(262,78,'sól 0,9%',16,'#0f2438','start')}${znak(246,94,1,8)}${nap(262,100,'glukoza 5%',16,'#0f2438','start')}${znak(246,116,0,8)}${nap(262,122,'woda',16,'#0f2438','start')}`,{tyt:'albumina'}):ksiazka(228,20)}</g>
+${osoba(70,158,.98,{ub:'#2f8f97',wl:'#4a2f28',cz:1,us:s.glo?'o':'n'})}${s.dru?osoba(336,196,.86,{ub:'#4f86c6',wl:'#8a4f2c',fr:'kok',sk:SK.s,us:k?'u':'n'}):''}
+<rect x="0" y="318" width="400" height="82" fill="${G('#e8f4f5','#b0d0d4')}"/><rect x="-6" y="308" width="412" height="17" rx="8" fill="#ffffff"/>
+${plyn(160,238,.98,...NA[k?'so':'wo'])}<g data-t="ety" style="cursor:pointer">${wst(262,172,.98,`<rect x="-45" y="6" width="98" height="136" rx="20" fill="#3b1730" opacity=".12"/><rect x="-48" y="0" width="98" height="138" rx="20" fill="${G('#ffffff','#e6eff4')}"/><path d="M-42 34Q-18 26 2 34T44 34V116Q44 132 28 132H-26Q-42 132-42 116Z" fill="${G('#f8ebb6','#ecd27a')}"/><rect x="-46" y="52" width="94" height="58" rx="8" fill="#ffffff"/>${s.ety?nap(1,75,'albumina',16.5)+nap(1,97,nz,15.5,k?DO:ZLE):nap(1,75,'albumina',16.5)+'<path d="M-26 93H28" stroke="#c3cfdd" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/>'}`)}</g>
+${s.glo?chmura(8,24,206,[k?'„to woda, biorę sól”':'„woda do wstrzykiwań”'],70):''}${pigula(200,362,k?'woda zostaje na blacie':'woda trafi do pacjenta',k?DO:ZLE,254)}`,{...TLO,podl:null,blask:[110,150,190]})};
+// ćwiczenie 3: trzy sytuacje, przed decyzją (t 0), po dobrej (1) i po złej (2)
+const proszek=(P,t)=>`${kartka(18,5,364,56,nap(200,27,'charakterystyka tego leku:',16.5)+nap(200,50,'rozpuścić w wodzie do wstrzykiwań',17,DO))}${stol(-10,226,420,['#ffffff','#cfe3e6'],0)}
+${wst(78,178,1.05,`${cien(0,50,34,5,.18)}<rect x="-17" y="-52" width="34" height="18" rx="6" fill="#8a6fc0"/><rect x="-13" y="-36" width="26" height="12" fill="#e8eff5"/><path d="M-15-26H15Q32-20 32-4V38Q32 50 20 50H-20Q-32 50-32 38V-4Q-32-20-15-26Z" fill="${G('#ffffff','#dcecf5',1)}"/>${t?`<path d="M-29 4H29V38Q29 47 20 47H-20Q-29 47-29 38Z" fill="#f3e6b0"/>`:'<path d="M-28 40Q-14 24 2 30T28 32V38Q28 47 20 47H-20Q-28 47-28 38Z" fill="#fffdf5" stroke="#e3dcc4" stroke-width="2"/>'}<path d="M-24-8V34" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>`)}${t?'':nap(78,256,'proszek',16.5)}
+${t===2?'':plyn(t?250:196,153,.94,...NA.wo)}${t===1?'':plyn(t?250:320,153,.94,...NA.so)}${t?`${strzalka('M196 176H128',t===1?DO:ZLE)}${grot(124,176,180,t===1?DO:ZLE)}${znak(312,112,t===1,16)}`:''}`;
+const bezNazwy=(P,t)=>`${t===2?`${stojak(356,24,262,[318])}${worek(318,26,.94,{ety:'albumina 5%',pl:ZO})}${lozko(14,266,.8,{...PAC,us:'n'})}${linia('M318 196C318 234 246 218 208 218S160 214 146 212','#d9bf5c')}${wst(204,96,1,`<circle r="32" fill="#fff"/>${nap(0,14,'?',40,ZLE)}`)}`:`${worek(300,24,1.2,{ety:'albumina 5%',pl:ZO})}${t===1?`${dzwoni(92,132,1.05,{ub:'#2f8f97',wl:'#4a2f28',sk:SK.j,us:'o'})}${chmura(92,16,150,['„Czym ją','rozcieńczono?”'],44)}`:`${osoba(92,132,1.05,{ub:'#2f8f97',wl:'#4a2f28'})}${wst(196,130,1,`<circle r="30" fill="#fff"/>${nap(0,13,'?',38,ZLE)}`)}`}`}`;
+const syt=(P,s)=>{const R=RP[s.n],t=s.o===null?0:s.o===R[2]?1:2,na=t?R[4][t-1]:'';if(s.n===1)return sala2(P,t,na);return scena(P,400,320,`${['Kartka z charakterystyki każe rozpuścić lek w wodzie do wstrzykiwań, obok stoi proszek w fiolce','Worek podpisany: albumina 5%, bez nazwy płynu'][s.n?1:0]}.${t?` Skutek decyzji: ${na}.`:''}`,(s.n?bezNazwy:proszek)(P,t)+(t?pigula(200,292,na,t===1?DO:ZLE):''),{...TLO,podl:s.n?[272,'#8cc7c4','#5a9fa0']:null,blask:[160,130,170]})};
+const sala2=(P,t,na)=>scena(P,400,340,`Pacjent leży w łóżku i mówi: czuję się dobrze. Mocz w worku jest czerwonawy.${t===1?' Zacisk na drenie jest zamknięty, przy łóżku stoi lekarz.':t===2?' Wlew leci dalej, mocz jest ciemniejszy.':''}`,
+`${stojak(362,24,284,[336])}${worek(336,26,.86,{ety:'albumina',pl:ZO})}${t===1?osoba(256,124,.82,{le:1,ub:'#5aa9c9',wl:'#5a2f3a',fr:'kok',sk:SK.s}):''}${lozko(14,276,.84,PAC)}${t===1?`<path d="M336 184C336 236 252 226 214 226S166 222 150 220" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M336 184C336 236 252 226 214 226S166 222 150 220" fill="none" stroke="#ecd27a" stroke-width="4" stroke-linecap="round"/><rect x="319" y="190" width="34" height="22" rx="8" fill="${ZLE}"/><path d="M328 201H344" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`:linia('M336 184C336 236 252 226 214 226S166 222 150 220','#d9bf5c')}
+${mocz(238,236,.66,1)}${t===2?`<rect x="215" y="262" width="46" height="42" rx="8" fill="#9c2438" opacity=".55"/>`:''}${chmura(16,14,184,['„Czuję się dobrze”'],66)}${t?pigula(112,312,na,t===1?DO:ZLE):''}`,{...TLO,podl:[270,'#8cc7c4','#5a9fa0'],blask:[120,130,170]});
+const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=sala('a',poWyborze());$('pic1').innerHTML=s.f===0?(s.p?podLupa('b',s.p):trzy('b')):s.f===1?blat('b',s):syt('b',s)}}}
+
+// ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
+const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
+const nowy=()=>({step:0,pyt:1,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
+let S=nowy(),zapisuj=0,zaDolem=0;
+$('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
+$('ktore').innerHTML=[1,2,3].map(i=>`<button data-p="${i}">${i}</button>`).join('');
+$('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt" id="pyt${i}"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
+document.querySelectorAll('.opt[data-q]').forEach(d=>d.innerHTML=QS[d.dataset.q].o.map((o,j)=>`<button data-a="${j}">${o[0]}</button>`).join(''));
+$('chk').innerHTML=CH.map(([t],i)=>`<div class="row"><p id="c${i}">${t}</p><div class="seg" role="group" aria-labelledby="c${i}">${ODP.map((a,j)=>`<button data-c="${i}" data-v="${j}">${a}</button>`).join('')}</div></div>`).join('');
+$('odp').textContent=INFO.odprawa;
+// Lista z kroku 5, pogrupowana według tego, kogo zapytać
+const lista=()=>{const w=CH.map((c,i)=>[c[1],c[0],S.c[i]]).filter(x=>x[2]>0),kto=[...new Set(w.map(x=>x[0]))];
+ return w.length?`${INFO.lista}\n\n`+kto.map(k=>`Kogo zapytać: ${k}\n`+w.filter(x=>x[0]===k).map(x=>`• ${x[1]} (${ODP[x[2]]})`).join('\n')).join('\n\n'):S.c.includes(null)?'Tu pojawią się pytania z odpowiedzią „nie” lub „nie wiem”.':INFO.tak};
+// czy można już pokazać dalszy ciąg historii: po wyborze albo gdy ktoś był w następnych krokach
+const poWyborze=()=>S.q[0]!==null||S.byl.slice(1).some(Boolean);
+const doPoprawy=()=>[1,2,3].filter(i=>S.q[i]!==null&&!QS[i].o[S.q[i]][1]);
+// najbliższe pytanie bez odpowiedzi, najpierw dalsze, potem pominięte, na końcu pierwsze błędne; 4 to krok „U nas”
+const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||doPoprawy()[0]||4;
+// przewija tylko tyle, żeby było widać wyjaśnienie
+const pokaz=e=>{if(!e||!e.getClientRects().length)return;const r=e.getBoundingClientRect(),g=document.querySelector('nav').getBoundingClientRect().bottom;if(r.bottom>innerHeight-12||r.top<g)e.scrollIntoView({block:'nearest'})};
+const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
+ KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
+ document.querySelectorAll('.opt[data-q]').forEach(d=>{const i=+d.dataset.q,a=S.q[i];[...d.children].forEach((b,j)=>{b.className=a===j?(QS[i].o[j][1]?'yes':'no'):'';b.setAttribute('aria-pressed',a===j)});
+  const h=a===null?'':`<b>${QS[i].o[a][2]}</b>${QS[i].o[a][3]}`,e=$('fb'+i);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h;e.className='fb '+(a===null?'':QS[i].o[a][1]?'dobrze':'zle')}});
+ const an=[1,2,3].filter(i=>S.q[i]!==null),ok=an.filter(i=>QS[i].o[S.q[i]][1]).length;
+ $('score').textContent=an.length<3?'':ok===3?'Wszystkie trzy odpowiedzi są poprawne.':`Poprawne odpowiedzi: ${ok} z 3. Popraw te oznaczone ×.`;
+ // Test pokazuje jedno pytanie naraz. Pozostałe są ukryte, ale zostają na stronie (czyta je katalog i powtórka).
+ [1,2,3].forEach(i=>{const a=S.q[i],w=a===null?0:QS[i].o[a][1]?1:2,b=$('ktore').children[i-1];$('pyt'+i).hidden=i!==S.pyt;b.textContent=i+['',' ✓',' ×'][w];b.className=['','yes','no'][w];b.setAttribute('aria-label',`Pytanie ${i}, ${['bez odpowiedzi','poprawnie','do poprawy'][w]}`);i===S.pyt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ const cel=dokad(),pop=an.length===3&&ok<3;$('ktp').textContent=`Pytanie ${S.pyt} z 3.`+(S.q[S.pyt]===null?'':' Możesz zmienić odpowiedź.');
+ $('nast').innerHTML=(cel>3?'Jak jest u Was?':pop?ok<2?'Popraw odpowiedzi':'Popraw odpowiedź':cel<=S.pyt?'Wróć do pominiętego':'Dalej')+' <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';$('nast').hidden=S.q[S.pyt]===null;$('mimo').hidden=!pop;
+ // Przycisk „dalej” pokazuje się dopiero po odpowiedzi. Kto chce pominąć pytanie, ma kroki u góry i numery pytań.
+ $('cta').hidden=S.q[0]===null;$('lis').hidden=!S.c.some(v=>v>0)&&S.c.includes(null);$('nota').hidden=S.step>0;$('notak').hidden=!S.step||!!$('karta').dataset.zat;
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
+ const nc=S.c.filter(v=>v!==null).length;$('ilec').hidden=!nc;$('ilet').textContent=`Odpowiedzi: ${nc} z ${CH.length}`;$('dolis').hidden=!S.c.some(v=>v>0);
+ if($('ciag'))$('ciag').hidden=!poWyborze();
+ $('dopyt').hidden=!zaDolem||S.step>0||S.q[0]!==null;
+ $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
+ if(zapisuj)try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
+const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
+const kopiuj=async(id,st)=>{try{await navigator.clipboard.writeText($(id).textContent);$(st).textContent='Skopiowano.'}catch{const o=$(id).closest('details');if(o)o.open=true;getSelection().selectAllChildren($(id));$(st).textContent='Tekst jest zaznaczony. Skopiuj go ręcznie.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-t],[data-a],[data-c],[data-k],[data-p],[data-do],[data-okno],[data-zamknij]');if(!b)return;const d=b.dataset;
+ if(d.okno)return $(d.okno).showModal();
+ if('zamknij'in d)return b.closest('dialog').close();
+ if(d.p)return pytanie(+d.p);
+ if(d.do){const h=$(d.do);h.tabIndex=-1;h.focus({preventScroll:true});return h.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+ if(d.go)return go(+d.go,1);
+ if(d.k)return kopiuj(...d.k.split(' '));
+ if(d.t)sim.act(S.s,d.t);
+ if(d.a)S.q[b.parentNode.dataset.q]=+d.a;
+ if(d.c){S.c[d.c]=S.c[d.c]===+d.v?null:+d.v;$('cp').textContent=''}
+ draw();if(d.a){const w=$('fb'+b.parentNode.dataset.q),n=$(b.parentNode.dataset.q==='0'?'cta':'nast');pokaz(n.getBoundingClientRect().bottom-w.getBoundingClientRect().top<innerHeight-170?n:w)}if(d.t)pokaz($('kom'))});
+const pytanie=i=>{S.pyt=i;draw();const h=$('q'+i);h.tabIndex=-1;h.focus({preventScroll:true});scrollTo(0,0)};
+// błędną odpowiedź zdejmujemy, żeby można było wybrać jeszcze raz
+$('nast').onclick=()=>{const i=dokad();if(i>3)return go(4,1);S.q[i]=null;pytanie(i)};
+document.querySelectorAll('dialog').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.close()}));
+$('reset').onclick=()=>{S.s=sim.start();draw()};
+$('nowa').onclick=()=>{$('ono').close();S=nowy();$('cp').textContent=$('cp2').textContent='';go(0,1)};
+// „Wstecz” do adresu bez dopisku to powrót do przypadku
+addEventListener('hashchange',()=>{const h=location.hash.slice(1),i=h?ADRES.indexOf(h):0;if(i>=0&&i!==S.step)go(i)});
+const dobry=d=>d&&d.q?.length===4&&d.s&&d.byl&&d.c?.length===CH.length&&Object.keys(sim.start()).every(k=>k in d.s);
+const start=d=>{let p;try{p=JSON.parse(sessionStorage.getItem(PAM))}catch{}
+ if(dobry(d)&&d.nr===INFO.nr)S={...S,...d};else if(dobry(p))S={...S,...p,step:0};
+ const i=ADRES.indexOf(location.hash.slice(1));if(i>=0){S.step=i;S.byl[i]=1}
+ // zapis włączamy dopiero po odczycie; stan z innej wersji lekcji, którego nie da się narysować, odrzucamy
+ zapisuj=1;try{draw()}catch{S=nowy();if(i>=0){S.step=i;S.byl[i]=1}draw()}};
+// Karta A4 na tablicę: tytuł, rysunek z kroku 1 i tekst na odprawę. W Claude drukowanie nie działa, więc przycisk znika.
+const kartaA4=()=>{const K=$('karta').dataset,cz=INFO.odprawa.trim().replace(/(^|[ „(])([aiowzuAIOWZU]) /gm,'$1$2\u00a0').split('\n\n'),i=cz.findIndex(x=>/^1\. /m.test(x)),li=cz[i].split('\n'),r=$('pic0')?.innerHTML.replace(/ id="/g,' id="k').replace(/url\(#/g,'url(#k')||'',p=l=>l.map(x=>`<p>${x}</p>`).join('');
+ return `<div class="kg"><span>${INFO.karta||'Karta dla personelu oddziału'}</span><span class="kp">${K.zat?'Sprawdził specjalista: '+K.zat:'WERSJA PRÓBNA. Nie wieszaj, zanim sprawdzi ją specjalista.'}</span></div><h1>${document.querySelector('h1').innerHTML}</h1><div class="kr${r?'':' sam'}">${r?`<div>${r}</div>`:''}<div>${p(cz.slice(0,i))}</div></div><h2>${li.filter(x=>!/^\d+\. /.test(x)).join(' ')}</h2><ol>${li.filter(x=>/^\d+\. /.test(x)).map(x=>`<li>${x.replace(/^\d+\. /,'')}</li>`).join('')}</ol>${cz.length>i+1?`<div class="kq">${p(cz.slice(i+1))}</div>`:''}${K.zat?'':`<p class="kz">Powinien sprawdzić: ${K.kto}.<br>Kto sprawdził: <span></span> Data: <span class="kd2"></span></p>`}<div class="ks">${[...$('zrodla').querySelectorAll('p')].filter(x=>!/wersją próbną|kogo zapytać|Nasze wnioski/.test(x.textContent)).map(x=>`<p>${x.innerHTML}</p>`).join('')}${/Nasze wnioski/.test($('zrodla').textContent)?'<p>Część rad na tej karcie może być nasza, a nie ze źródła. Lekcja mówi, które.</p>':''}<p>Nie zastępuje procedur szpitala ani decyzji lekarza.</p></div>`};
+// Największe litery, przy których karta mieści się na jednej stronie A4. Każdy komputer ma inną czcionkę, więc mierzymy tuż przed drukiem. 1003 px to około 265 mm z 271.
+const zmiesc=()=>{const K=$('karta');K.classList.add('mierz');for(let f=12.6;f>8;f-=.2){K.style.fontSize=f+'pt';K.classList.toggle('gk',f<11.7);if(K.scrollHeight<=1003)break}K.classList.remove('mierz')};
+$('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();zmiesc();document.documentElement.classList.add('kd');print()};
+addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
+draw();
+// Na telefonie pytanie bywa niżej niż pierwszy ekran. Dopóki go nie widać, na dole jest skrót.
+if(window.IntersectionObserver)new IntersectionObserver(([e])=>{zaDolem=e.intersectionRatio<.95&&e.boundingClientRect.top>200;$('dopyt').hidden=!zaDolem||S.step>0||S.q[0]!==null},{threshold:[0,.95]}).observe($('pytg'));
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+<script data-goatcounter="https://ziemiaczarne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
