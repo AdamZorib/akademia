@@ -42,7 +42,8 @@ main>section{padding-bottom:20px;animation:wejdz .4s ease-out}@keyframes wejdz{f
 @media(max-width:759px){main{margin-top:10px}.hist{margin:0 -8px;padding:20px 20px 16px}.hist .meta{margin-bottom:8px}.hist h1{font-size:30px}.hist h1+p{margin-top:12px}.hist .art{margin-top:14px}.dec{padding-top:22px}.dec h2{font-size:23px}.dec .opt{margin-top:16px}}
 #ciag{margin-top:26px;border-top:1px solid var(--faint);padding-top:20px}#ciag p:not(.note){color:var(--ink)}#ciag .pic{margin-top:18px}#pic0b:empty{display:none}#ciag .note{margin-top:10px}
 #pytg,#hlis{scroll-margin-top:calc(var(--gora) + 16px)}
-#dopyt{display:none}@media(max-width:759px){#dopyt:not([hidden]){display:inline-flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));width:auto;z-index:4;white-space:nowrap;box-shadow:0 8px 28px -6px #0b152088}}
+/* Skrót do pytania stoi w nagłówku, w zwykłym układzie, więc niczego nie zasłania. Gdy brakuje miejsca, najpierw łamie się nazwa, a potem skrót schodzi do drugiego wiersza. */
+#dopyt{display:none}@media(max-width:759px){html .aka div{flex-wrap:wrap;align-items:center;gap:0 6px}html .aka .dom{flex:1 1 auto;width:min-content;max-width:max-content;white-space:normal;overflow-wrap:normal;font-size:16px;gap:6px}html .aka .dom::before{width:24px;height:24px;flex:none}#dopyt:not([hidden]){display:inline-flex;align-items:center;flex:none;margin-left:auto;pointer-events:auto;white-space:nowrap;background:var(--soft);color:var(--accent);border:0;border-radius:14px;padding:0 10px;font-size:14.5px}}
 .meta{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--dim)}.hist h1+p{margin-top:20px}.hist p{color:var(--ink)}.hist .meta,.hist .note{color:var(--text)}
 .dec h2{font-size:clamp(26px,2.8vw,36px)}.art{margin-top:28px}.art .pic svg{max-height:320px}@media(max-width:759px){.art .pic svg{max-height:270px}}
 .os{list-style:none;margin:20px 0 0;padding:0}.os li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 16px;padding-bottom:14px}.os b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
@@ -146,16 +147,17 @@ footer{margin:40px 0 30px;display:flex;justify-content:space-between;align-items
 .oc{position:relative;z-index:7;background:#ffe9a8;color:#3b2a05;margin:0;max-width:none;padding:8px max(4vw,16px);font:500 14.5px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;text-align:center}.oc a{color:inherit;text-underline-offset:3px}@media print{.oc{display:none!important}}
 </style>
 <p class="oc">Wersja do oceny. Nie używaj jej jeszcze do szkolenia ani leczenia. <a href="../../zatwierdzanie.html">Oceń lekcję</a></p>
-<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a></div></div>
+<div class="aka" role="navigation" aria-label="Akademia bezpieczeństwa"><div><a class="dom" href="../../index.html">Akademia bezpieczeństwa</a><a href="../../index.html" class="tu">Lekcje</a><a href="../../powtorka.html">Pięć pytań</a><a href="../../zatwierdzanie.html">Dla specjalistów</a><button id="dopyt" data-do="pytg" aria-label="Przejdź do pytania" hidden>Pytanie ↓</button></div></div>
 <script>
 {const N='62',K='akademia-postep';
-if(window.name==='podglad'){for(const e of document.querySelectorAll('.aka,.oc'))e.hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
-else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTimeout(()=>{try{
+if(window.name==='podglad'){for(const e of document.querySelectorAll('.aka a,.oc'))e.hidden=true;document.addEventListener('DOMContentLoaded',()=>{if(!window.claude)for(const a of document.querySelectorAll('a[href^=http]')){a.target='_blank';a.rel='noopener'}for(const a of document.querySelectorAll('.spis'))a.hidden=true})}
+else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa'),wl=!!e.target.closest?.('button:not([data-okno],[data-zamknij]),[data-t]');setTimeout(()=>{try{
  const p=JSON.parse(localStorage.getItem(K)||'{}');if(od){delete p[N];return localStorage.setItem(K,JSON.stringify(p))}
+ if(!p[N]&&!wl)return;
  const s=p[N]||{},k=[...document.querySelectorAll('nav [data-go]')].findIndex(b=>b.getAttribute('aria-current')),t=[...document.querySelectorAll('#s3 .opt[data-q]')],d=new Date(),z=x=>String(x).padStart(2,'0');
- if(k>0)s.k=k;
+ if(k>0)s.k=k;else if(s.k===undefined&&document.querySelector('#s0 .opt [aria-pressed=true]'))s.k=0;
  if(t.length&&t.every(o=>o.querySelector('[aria-pressed=true]'))){if(!s.d)s.d=d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());const b=t.filter(o=>!o.querySelector('.yes')).length;if(b)s.z=b;else delete s.z}
- if(s.k||s.d){p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}})})}
+ if(s.k>=0||s.d){s.t=Date.now();p[N]=s;localStorage.setItem(K,JSON.stringify(p))}}catch{}})})}
 </script>
 <!--/PASEK-->
 <nav aria-label="Kroki lekcji"><div id="nav"></div></nav>
@@ -289,8 +291,6 @@ else addEventListener('click',e=>{const od=!!e.target.closest?.('#nowa');setTime
   <a class="nastepna" href="../63-zatkana-rurka/index.html"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="o63a" gradientTransform="rotate(46.4 .5 .5)"><stop stop-color="#4fb7b9"/><stop offset="1" stop-color="#1a5f86"/></linearGradient><linearGradient id="o63b" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d9f6ea"/></linearGradient><radialGradient id="o63c" cx="0.89" cy="0" r=".9"><stop stop-color="#d9f6ea" stop-opacity=".75"/><stop offset="1" stop-color="#d9f6ea" stop-opacity="0"/></radialGradient></defs><rect width="400" height="400" fill="url(#o63a)"/><rect width="400" height="400" fill="url(#o63c)"/><path d="M-20 70L-20 88.4L0 82.5L20 75.5L40 68L60 60.5L80 54.2L100 49.2L120 46L140 44.9L160 46.2L180 49.4L200 54.6L220 61.8L240 68.5L260 76.7L280 82.6L300 89.1L320 92.6L340 94.9L360 94.6L380 92.1L400 87.2L420 81.4V420H-20Z" fill="#4fb7b9" opacity="0.3"/><path d="M-20 136L-20 137.8L0 130.3L20 123.3L40 117.4L60 113.4L80 111.2L100 111.3L120 113.5L140 117.6L160 123.8L180 130.7L200 137.9L220 146.2L240 152.4L260 156.8L280 160.3L300 161L320 159.8L340 155.7L360 150.5L380 143.5L400 137.3L420 129.2V420H-20Z" fill="#d9f6ea" opacity="0.4"/><path d="M-20 202L-20 186.2L0 181.2L20 178L40 176.9L60 178.1L80 181.6L100 186.7L120 192.9L140 200.2L160 207.9L180 214.6L200 220.8L220 224.9L240 226.8L260 226.6L280 224.4L300 220.4L320 213.7L340 205.9L360 199.5L380 192.6L400 185.1L420 181V420H-20Z" fill="#4fb7b9" opacity="0.5"/><path d="M-20 268L-20 243.2L0 243.2L20 245.5L40 249.8L60 255.9L80 262.9L100 270.3L120 277.7L140 284.3L160 289.1L180 292.1L200 293.1L220 291.6L240 288.4L260 282.6L280 276.4L300 269.2L320 262.4L340 254.2L360 249.7L380 245.3L400 243L420 243.4V420H-20Z" fill="#d9f6ea" opacity="0.6"/><path d="M-20 334L-20 313.4L0 318.6L20 325.2L40 332.6L60 340.1L80 346.8L100 352.9L120 356.9L140 358.8L160 358.7L180 356.5L200 351.7L220 345.4L240 338.3L260 331.2L280 324.7L300 318.4L320 312.9L340 309.6L360 309L380 310.4L400 313.4L420 320V420H-20Z" fill="#4fb7b9" opacity="0.7"/><circle cx="107.9" cy="90.8" r="42.6" fill="#fff" opacity=".85"/></svg><span><small>Następna lekcja</small><b>Zatkana rurka i&nbsp;brak zapasowej</b></span></a>
   <div class="dal konc"><a class="spis" href="../../index.html">Wszystkie lekcje</a><a class="spis" href="../../powtorka.html">Pięć pytań na dziś</a><button class="link" data-okno="ono">Zacznij tę lekcję od nowa</button></div>
 </section>
-
-<button class="go" id="dopyt" data-do="pytg" hidden>Przejdź do pytania ↓</button>
 
 <footer><div><p id="nota">Zdarzenie opisał w&nbsp;lipcu 2026 roku HAS, francuski urząd do spraw jakości opieki zdrowotnej. Nie podaje nazwy leku ani tego, czy pacjent miał już wcześniej stent. To wersja próbna: przed użyciem w&nbsp;szkoleniu musi ją sprawdzić anestezjolog, kardiolog i&nbsp;farmaceuta szpitalny.</p><p id="notak" hidden>Wersja próbna. Przed użyciem w&nbsp;szkoleniu musi ją sprawdzić specjalista.</p><p>Pomysł i&nbsp;realizacja: Adam Birosz + AI</p></div><button class="link" data-okno="ozr">Źródła</button></footer>
 
@@ -479,7 +479,7 @@ const stary=sim.draw;sim.draw=s=>{stary(s);$('pic0').innerHTML=wstep('a',0);$('p
 // ===== Silnik lekcji, nowy wygląd. Treść (QS, CH, INFO, sim) jest wyżej. =====
 const $=i=>document.getElementById(i),KROKI=['Przypadek','Spróbuj','Dlaczego','Test','U nas'],ADRES=['przypadek','sprobuj','dlaczego','test','u-nas'],ODP=['tak','nie','nie wiem'],PAM='akademia-'+INFO.nr;
 const nowy=()=>({step:0,pyt:1,byl:[1,0,0,0,0],q:[null,null,null,null],c:CH.map(()=>null),s:sim.start()});
-let S=nowy(),zapisuj=0,zaDolem=0;
+let S=nowy(),zapisuj=0;
 $('nav').innerHTML=KROKI.map((n,i)=>`<button data-go="${i}">${n}</button>`).join('');
 $('ktore').innerHTML=[1,2,3].map(i=>`<button data-p="${i}">${i}</button>`).join('');
 $('quiz').innerHTML=[1,2,3].map(i=>`<div class="pyt" id="pyt${i}"><h3 id="q${i}">${QS[i].q}</h3><div class="opt" role="group" aria-labelledby="q${i}" data-q="${i}"></div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join('');
@@ -496,6 +496,9 @@ const doPoprawy=()=>[1,2,3].filter(i=>S.q[i]!==null&&!QS[i].o[S.q[i]][1]);
 const dokad=()=>[1,2,3].find(i=>i>S.pyt&&S.q[i]===null)||[1,2,3].find(i=>i!==S.pyt&&S.q[i]===null)||doPoprawy()[0]||4;
 // przewija tylko tyle, żeby było widać wyjaśnienie
 const pokaz=e=>{if(!e||!e.getClientRects().length)return;const r=e.getBoundingClientRect(),g=document.querySelector('nav').getBoundingClientRect().bottom;if(r.bottom>innerHeight-12||r.top<g)e.scrollIntoView({block:'nearest'})};
+// Na telefonie pytanie bywa niżej niż pierwszy ekran. Wtedy w nagłówku jest skrót. Liczymy od góry strony, więc przewijanie go nie zmienia: znika razem z nagłówkiem.
+const zaDolem=()=>{const r=$('pytg').getBoundingClientRect();return r.top+scrollY+.95*r.height>innerHeight};
+const skrot=()=>{$('dopyt').hidden=S.step>0||S.q[0]!==null||!zaDolem()};
 const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.dataset.t;
  KROKI.forEach((_,i)=>{$('s'+i).hidden=i!==S.step;const b=$('nav').children[i];b.classList.toggle('byl',!!S.byl[i]);i===S.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
  sim.draw(S.s);if(f){const w=[...document.querySelectorAll('#sim button[data-t]')].filter(e=>e.getClientRects().length),c=w.find(e=>e.dataset.t===f)||w.find(e=>'f'in e.dataset)||w[0]||$('sim').querySelector('h2');if(c.tagName==='H2')c.tabIndex=-1;c.focus({preventScroll:true})}
@@ -512,7 +515,7 @@ const draw=()=>{const f=document.activeElement?.closest?.('#sim [data-t]')?.data
  document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',S.c[b.dataset.c]===+b.dataset.v));
  const nc=S.c.filter(v=>v!==null).length;$('ilec').hidden=!nc;$('ilet').textContent=`Odpowiedzi: ${nc} z ${CH.length}`;$('dolis').hidden=!S.c.some(v=>v>0);
  if($('ciag'))$('ciag').hidden=!poWyborze();
- $('dopyt').hidden=!zaDolem||S.step>0||S.q[0]!==null;
+ skrot();
  $('out').textContent=lista();$('copy').hidden=!S.c.some(v=>v>0);
  if(zapisuj)try{sessionStorage.setItem(PAM,JSON.stringify(S))}catch{}};
 const go=(i,klik)=>{S.step=i;S.byl[i]=1;draw();scrollTo(0,0);if(klik){const h=$('s'+i).querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true});if(location.hash.slice(1)!==ADRES[i])location.hash=ADRES[i]}};
@@ -550,8 +553,7 @@ const zmiesc=()=>{const K=$('karta');K.classList.add('mierz');for(let f=12.6;f>8
 $('druk').hidden=!!window.claude;$('druk').onclick=()=>{$('karta').innerHTML=kartaA4();zmiesc();document.documentElement.classList.add('kd');print()};
 addEventListener('afterprint',()=>document.documentElement.classList.remove('kd'));
 draw();
-// Na telefonie pytanie bywa niżej niż pierwszy ekran. Dopóki go nie widać, na dole jest skrót.
-if(window.IntersectionObserver)new IntersectionObserver(([e])=>{zaDolem=e.intersectionRatio<.95&&e.boundingClientRect.top>200;$('dopyt').hidden=!zaDolem||S.step>0||S.q[0]!==null},{threshold:[0,.95]}).observe($('pytg'));
+addEventListener('resize',skrot);
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,nr:INFO.nr}));hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script>

@@ -261,10 +261,14 @@ const st=l=>W[l.f.split('-')[0]]||{},ma=(l,k,x)=>l[k].split(' ').includes(x);
 let gdzie='',temat='',slowo='';try{const z=JSON.parse(sessionStorage.start||'{}');if(M[z.gdzie])gdzie=z.gdzie;if(T[z.temat])temat=z.temat}catch{}
 // codziennie inna kolejność; najpierw lekcje z tego miejsca pracy (pierwsze w „m”), potem ogólne; zrobione na końcu
 const KOL=L.map((_,i)=>L[(dzien*6+i)%L.length]),blisko=(l,g)=>{const m=l.m.split(' ');return !g||m[0]===g?0:m.length<4?1:2},kolej=(a,g)=>a.map((l,i)=>[l,st(l).d?1:0,blisko(l,g),i]).sort((a,b)=>a[1]-b[1]||a[2]-b[2]||a[3]-b[3]).map(x=>x[0]);
-const nr=l=>l.f.split('-')[0],kart=(l,z)=>`<a class="kart" href="${l.a}${st(l).z?'#test':''}">${l.x}${st(l).z?'<span class="stan">Do powtórki</span>':st(l).d?'<span class="stan">Zrobiona</span>':st(l).k?'<span class="stan">Zaczęta</span>':''}<h3>${l.t}</h3><small>${z===1?`Lekcja ${nr(l)} · `:''}${T[l.n].replace(/ (i|z|w) /g,' $1\u00a0')}</small></a>`;
+// zaczęta: ma zapisany krok (0 to wybór w przypadku) i nie ma ukończonego testu. Ostatnio używana jest pierwsza, starsze wpisy bez czasu na końcu.
+const zacz=l=>st(l).k>=0&&!st(l).d,zaczete=()=>L.filter(zacz).sort((a,b)=>(st(b).t||0)-(st(a).t||0));
+// jeden adres lekcji dla przycisku na górze, półek i wyszukiwania: lekcja do powtórki otwiera test, a zaczęta ostatni krok
+const adres=l=>l.a+(st(l).z?'#test':zacz(l)&&KROK[st(l).k]?'#'+KROK[st(l).k]:'');
+const nr=l=>l.f.split('-')[0],kart=(l,z)=>`<a class="kart" href="${adres(l)}">${l.x}${st(l).z?'<span class="stan">Do powtórki</span>':st(l).d?'<span class="stan">Zrobiona</span>':zacz(l)?'<span class="stan">Zaczęta</span>':''}<h3>${l.t}</h3><small>${z===1?`Lekcja ${nr(l)} · `:''}${T[l.n].replace(/ (i|z|w) /g,' $1\u00a0')}</small></a>`;
 const polka=(t,l,co)=>l.length?`<section class="polka"><div class="nag"><h2>${t}</h2>${co||''}${l.length>5?`<button class="strz" data-w="-1" aria-label="Przewiń w lewo: ${t}"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button class="strz" data-w="1" aria-label="Przewiń w prawo: ${t}"><svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>`:''}</div><div class="rzad scroll">${l.map(x=>kart(x)).join('')}</div></section>`:'';
 function draw(){
- const za=L.filter(l=>st(l).k&&!st(l).d),zr=L.filter(l=>st(l).d).length;
+ const za=zaczete(),zr=L.filter(l=>st(l).d).length,pow=L.filter(l=>st(l).z);
  $('gdzie').innerHTML=[['','Wszędzie'],...Object.entries(M)].map(([i,n])=>`<button data-m="${i}" aria-pressed="${gdzie===i&&!slowo&&!temat}">${i?IM[i]:''}${n}</button>`).join('');
  const siatka=(t,l)=>`<section class="polka"><div class="nag"><h2 tabindex="-1" id="hs">${t}</h2><button data-m="">Wróć do półek</button></div><div class="siatka">${l.map(x=>kart(x,slowo?1:0)).join('')}</div></section>`;
  let h='',ile='';
@@ -274,16 +278,16 @@ function draw(){
  else if(temat)h=siatka(T[temat],kolej(KOL.filter(l=>ma(l,'g',temat))));
  else if(gdzie){const l=KOL.filter(l=>ma(l,'m',gdzie));h=Object.keys(T).map(t=>polka(T[t],kolej(l.filter(x=>x.n===t),gdzie))).join('')}
  else{const byly=new Set(),bierz=(l,g)=>{const a=kolej(l,g),w=[...a.filter(x=>!byly.has(x)&&!st(x).d),...a.filter(x=>byly.has(x)||st(x).d)].slice(0,10);w.slice(0,6).forEach(x=>byly.add(x));return w};
-  h=polka('Zaczęte',za)+polka('Do powtórki',L.filter(l=>st(l).z))+polka('Na dziś',bierz(KOL))+Object.entries(M).map(([i,n])=>{const l=KOL.filter(l=>ma(l,'m',i));return polka(n,bierz(l,i),`<button data-m="${i}">Wszystkie ${l.length}</button>`)}).join('')}
+  h=polka('Zaczęte',za)+polka('Do powtórki',pow)+polka('Na dziś',bierz(KOL))+Object.entries(M).map(([i,n])=>{const l=KOL.filter(l=>ma(l,'m',i));return polka(n,bierz(l,i),`<button data-m="${i}">Wszystkie ${l.length}</button>`)}).join('')}
  $('polki').innerHTML=h;$('ile').textContent=ile;$('ile').hidden=!ile;$('tem').hidden=!!(slowo||temat);
- if(zr||za.length){$('jak').hidden=true;$('male').textContent=`Masz za sobą ${zr} z ${L.length} lekcji. To wersje próbne, żadnej nie zatwierdził jeszcze specjalista.`}
+ if(zr||za.length){$('jak').hidden=true;$('male').textContent=`${zr?`Bez błędów ${zr-pow.length} z ${L.length} · Do powtórki ${pow.length}`:`Zaczęte lekcje: ${za.length}`}. To wersje próbne, żadnej nie zatwierdził jeszcze specjalista.`}
  $('zeruj').hidden=!zr&&!za.length;
  try{sessionStorage.start=JSON.stringify({gdzie,temat})}catch{}
 }
 // Zaproszenie na górze: najpierw lekcja zaczęta, potem dzisiejsza
 // Odpowiedzi zostają w otwartej karcie przeglądarki. Gdy ich już nie ma, nie obiecujemy „Dokończ”.
 const jest=l=>{try{return !!sessionStorage.getItem('akademia-'+nr(l))}catch{return false}};
-const gora=()=>{const za=L.find(l=>st(l).k&&!st(l).d),d=za||KOL.find(l=>!st(l).d)||KOL[0],e=$('dzis');e.href=d.a+(za?'#'+(KROK[st(za).k]||''):'');e.innerHTML=`${d.x}<div><small>${za?'Zaczęta lekcja':'Na dziś'}</small><h2>${d.t}</h2><p>${d.o}</p><span class="go">${za?jest(za)?'Dokończ':'Wróć do lekcji':'Zacznij'} <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>`;document.body.style.setProperty('--s1',d.b[0]);document.body.style.setProperty('--s2',d.b[1])};
+const gora=()=>{const za=zaczete()[0],d=za||KOL.find(l=>!st(l).d)||KOL[0],e=$('dzis');e.href=za?adres(za):d.a;e.innerHTML=`${d.x}<div><small>${za?'Zaczęta lekcja':'Na dziś'}</small><h2>${d.t}</h2><p>${d.o}</p><span class="go">${za?jest(za)?'Dokończ':'Wróć do lekcji':'Zacznij'} <svg class="ik" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>`;document.body.style.setProperty('--s1',d.b[0]);document.body.style.setProperty('--s2',d.b[1])};
 $('tematy').innerHTML=Object.entries(T).map(([i,n])=>{const l=L.find(l=>l.n===i),k=L.filter(l=>ma(l,'g',i)).length;return `<button data-t="${i}" style="--b1:${l.b[0]};--b3:${l.b[2]}">${l.x}<b>${n}</b><small>${k} ${odm(k)}</small></button>`}).join('');
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.w){const r=b.closest('.polka').querySelector('.rzad');return r.scrollBy({left:d.w*r.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
